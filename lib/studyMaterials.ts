@@ -387,6 +387,10 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     ],
     trapWarning:
       'Opsi "melempar ke bagian informasi / menyuruh datang lagi besok / menutup loket tepat waktu saat antrean panjang" biasanya hanya bernilai 1–2 poin.',
+    sourceMaterials: [
+      { title: 'Modul TKP Pelayanan Publik', href: '/materials/sahatu-tkp/modul-pelayanan-publik.pdf' },
+      { title: 'Modul TKP Sosial Budaya', href: '/materials/sahatu-tkp/modul-sosial-budaya.pdf' },
+    ],
   },
   {
     id: 'tkp-jejaring-pro-tik',
@@ -407,6 +411,11 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     ],
     trapWarning:
       'Opsi yang terlihat baik tapi "jalan sendiri tanpa koordinasi atasan/tim" umumnya turun ke skor 3–4 dibanding opsi yang berkoordinasi.',
+    sourceMaterials: [
+      { title: 'Modul TKP Jejaring Kerja', href: '/materials/sahatu-tkp/modul-jejaring-kerja.pdf' },
+      { title: 'Modul TKP Profesionalisme', href: '/materials/sahatu-tkp/modul-profesionalisme.pdf' },
+      { title: 'Modul TKP Adaptasi TIK', href: '/materials/sahatu-tkp/modul-adaptasi-tik.pdf' },
+    ],
   },
   {
     id: 'tkp-integritas-lead-antirad',
@@ -427,6 +436,9 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     ],
     trapWarning:
       'Diam/pasif melihat kecurangan atau menyalahkan pihak lain di TKP hampir selalu mendapat skor 1–2.',
+    sourceMaterials: [
+      { title: 'Modul TKP Anti Radikalisme', href: '/materials/sahatu-tkp/modul-anti-radikalisme.pdf' },
+    ],
   },
   // ── JALUR LANJUTAN: PPPK (SKOR 1-4), PSIKOTES SKB & KEDINASAN ─────────────
   {

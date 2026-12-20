@@ -520,3 +520,16 @@ Fitur dianggap selesai bila:
 - [ ] Tryout CAT menggunakan soal terreview.
 - [ ] Tryout Bareng memakai urutan soal identik.
 - [ ] Semua perubahan dapat di-rollback.
+
+## Import TKP Sahatu / Tegar (20 Desember 2026)
+
+- [x] Ekstrak 19 PDF latihan: 18 paket topik dan 1 paket campuran, masing-masing 20 soal.
+- [x] Pertahankan lima pilihan, skor TKP 1–5, pembahasan lengkap, tabel alasan, dan provenance halaman sumber.
+- [x] Tambahkan enam PDF modul TKP sebagai bahan unduhan di halaman materi terkait.
+- [x] Deteksi 380/380 soal; tidak ada soal tertahan atau kandidat duplikasi pada batch ini.
+- [x] Promosikan 380 soal ke bank lokal dan bangun ulang shard TKP.
+- [x] Audit struktur: setiap soal punya lima opsi, rubrik skor unik 1–5, pembahasan dan halaman provenance; validator strict dan production build lulus.
+- [ ] Review manusia seluruh kunci/rubrik dan pembahasan.
+- [ ] Deploy produksi setelah review.
+
+Koleksi `sahatu-tkp` berisi 380 soal: Adaptasi TIK 60, Anti Radikalisme 60, Jejaring Kerja 60, Pelayanan Publik 60, Profesionalisme 60, Sosial Budaya 60, dan Campuran 20. Batch staging disimpan pada `data/import-staging/tkp-sahatu-*.json`; perubahan masih lokal dan status item tetap `pending` sampai review manusia.

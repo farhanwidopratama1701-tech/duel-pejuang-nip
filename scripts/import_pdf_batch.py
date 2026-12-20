@@ -231,6 +231,39 @@ def normalized_layout_text(lines):
     return re.sub(r"\n{2,}", "\n", result).strip()
 
 
+def format_tkp_explanation(lines):
+    """Keep TKP source sections and score tables readable on narrow screens."""
+    sections = []
+    paragraph = []
+    in_score_table = False
+    for raw in lines:
+        line = clean_line(raw)
+        if not line:
+            continue
+        if line.casefold() == "cek opsi":
+            in_score_table = False
+        if in_score_table:
+            split_row = re.match(r"^([A-E])\s+([1-5])\s+(.+)$", line, re.I)
+            if split_row:
+                line = f"{split_row.group(1).upper()} | {split_row.group(2)} | {split_row.group(3)}"
+            elif line.casefold().startswith("urutan skor:"):
+                in_score_table = False
+        is_table_row = line.count("|") >= 2
+        is_heading = line.casefold() in {"maksud soal", "penyelesaian", "cek opsi"}
+        if is_table_row or is_heading:
+            if paragraph:
+                sections.append(normalized_text(paragraph))
+                paragraph = []
+            sections.append(line)
+            if line.casefold() == "opsi | skor | alasan":
+                in_score_table = True
+        else:
+            paragraph.append(line)
+    if paragraph:
+        sections.append(normalized_text(paragraph))
+    return "\n\n".join(section for section in sections if section)
+
+
 def strip_source_watermarks(text):
     value = str(text or "")
     while True:
@@ -258,6 +291,7 @@ def is_header(line):
         cleaned in HEADER_LINES
         or is_section_heading(line)
         or cleaned == "pembahasan"
+        or bool(re.fullmatch(r"tkp\s+.+?\s*·\s*(?:paket\s+\d+|\d+\s+soal)", cleaned))
         or cleaned == "perbandingan kuantitatif"
         or bool(re.fullmatch(r"by\s*:\s*yudi pilato", cleaned))
         or bool(re.fullmatch(r"pembahasan\s*:?", cleaned))
@@ -490,6 +524,27 @@ def _score_signature(scores):
 
 def parse_tkp_scores(block, choices=None):
     text = normalized_text(block["lines"])
+    # Sahatu TKP bundles print the rubric as a three-column table:
+    # ``A | 4 | explanation``. PyMuPDF keeps each row intact after table
+    # extraction, so read those cells directly before trying inline markers.
+    table_scores = {}
+    raw_lines = [clean_line(line) for line in block["lines"]]
+    for raw_line in raw_lines:
+        cells = [clean_line(cell) for cell in raw_line.split("|")]
+        if len(cells) >= 3 and re.fullmatch(r"[A-E]", cells[0], re.I) and re.fullmatch(r"[1-5]", cells[1]):
+            table_scores[cells[0].upper()] = int(cells[1])
+    # On a few page breaks, PDF extraction moves the final rubric row into
+    # separate `E`, `4`, `reason` lines. Preserve and read that row too.
+    for index, line in enumerate(raw_lines[:-1]):
+        if re.fullmatch(r"[A-E]", line, re.I):
+            next_index = index + 1
+            while next_index < len(raw_lines) and is_header(raw_lines[next_index]):
+                next_index += 1
+            if next_index < len(raw_lines) and re.fullmatch(r"[1-5]", raw_lines[next_index]):
+                table_scores[line.upper()] = int(raw_lines[next_index])
+    if len(table_scores) == 5 and sorted(table_scores.values()) == [1, 2, 3, 4, 5]:
+        return table_scores
+
     entries = _tkp_marker_entries(text)
     scores = {letter: set() for letter in OPTIONS}
     for entry in entries:
@@ -759,9 +814,24 @@ def build_items(
                 )
                 continue
             answer = None
-            explanation = re.sub(
-                r"^(?:Nomor|Soal)\s+\d{1,3}[^\n]*\n?", "", normalized_layout_text(explanation_block["lines"]), count=1, flags=re.I
-            )
+            # Remove the heading from its source line before joining wrapped
+            # paragraph lines. Removing it after normalization would consume
+            # every prose line up to the first table row.
+            explanation_lines = list(explanation_block["lines"])
+            first_section = next((
+                index for index, line in enumerate(explanation_lines)
+                if clean_line(line).casefold() == "maksud soal"
+            ), None)
+            if first_section is not None:
+                # The numbered title can wrap onto a second line before the
+                # first section heading (often at a page or column boundary).
+                explanation_lines = explanation_lines[first_section:]
+            elif explanation_lines and re.match(
+                r"^(?:Nomor|Soal)\s+\d{1,3}(?:\s*[·•].*)?$",
+                clean_line(explanation_lines[0]), re.I
+            ):
+                explanation_lines = explanation_lines[1:]
+            explanation = format_tkp_explanation(explanation_lines)
         else:
             is_figural = category == "TIU" and "figural" in subcategory.casefold()
             if is_figural:

@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "batch": "tkp-sahatu-tkp-pelayanan-publik-paket-1",
+  "generatedOn": "2026-12-20",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-tkp",
+    "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-001",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas loket di kantor Disdukcapil. Pagi itu antrean sangat panjang. Seorang ibu hamil tua mengambil nomor antrean biasa dan terlihat kelelahan. Kantor Anda menyediakan loket prioritas yang saat itu sedang kosong. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyarankan ibu itu meminta izin warga yang antre lebih dulu agar didahulukan.",
+        "B": "Saya mengantar ibu itu ke loket prioritas dan memastikan berkasnya segera diproses.",
+        "C": "Saya menyediakan kursi agar ibu itu nyaman sambil menunggu nomor antreannya dipanggil.",
+        "D": "Saya memberi tahu ibu itu bahwa tersedia loket prioritas yang bisa ia gunakan.",
+        "E": "Saya membiarkannya antre seperti warga lain karena aturan antrean berlaku untuk semua."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSoal ini menguji cara melayani warga yang berhak didahulukan. Petunjuk pentingnya ada di kalimat keempat: loket prioritas sedang kosong.\n\nPenyelesaian\n\nIbu hamil termasuk kelompok yang wajib diberi perlakuan khusus (UU 25/2009 Pasal 29). Karena fasilitasnya sudah ada dan sedang kosong, jawaban terbaik harus memakai loket itu, bukan sekadar membuat ibu itu nyaman. Opsi kursi sering dipilih karena terlihat paling sopan, padahal hak ibu itu untuk didahulukan malah tidak dipakai.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Petugas tahu ibu itu perlu didahulukan, tapi menyuruhnya minta izin sendiri ke warga lain. Itu tugas petugas.\n\nB | 5 | Petugas mengantar sendiri ke loket prioritas dan memastikan berkasnya diproses. Haknya terpenuhi saat itu juga.\n\nC | 3 | Kursi membuat ibu itu lebih nyaman menunggu, padahal ia seharusnya tidak perlu menunggu di antrean biasa.\n\nD | 4 | Informasinya benar, tapi petugas berhenti di situ. Belum tentu ibu itu akhirnya dilayani.\n\nE | 1 | Aturan antrean dijadikan alasan untuk menolak perlakuan khusus yang justru diwajibkan undang-undang.\n\nUrutan skor: B, D, C, A, E",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-002",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas di kantor cabang BPJS Kesehatan. Seorang nenek berusia 70 tahun datang dengan berkas lengkap untuk mengubah data kepesertaan. Petugas di pintu masuk memintanya mendaftar lewat aplikasi dulu, tetapi ia tidak punya ponsel pintar. Standar pelayanan kantor masih menyediakan layanan tatap muka bagi peserta yang tidak bisa memakai aplikasi. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menjelaskan bahwa ia berhak dilayani tatap muka dan mengarahkannya ke loket tersebut.",
+        "B": "Saya menjelaskan bahwa sekarang semua layanan diutamakan lewat aplikasi.",
+        "C": "Saya meminta keluarganya datang besok untuk membantu mendaftarkannya lewat aplikasi.",
+        "D": "Saya melayaninya langsung lewat layanan tatap muka sampai perubahan data kepesertaannya selesai.",
+        "E": "Saya memintanya pulang dan kembali setelah ia memiliki akun di aplikasi."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSeorang nenek 70 tahun datang dengan berkas lengkap, tapi tidak bisa memakai aplikasi. Yang diuji: apakah kamu tetap melayaninya, atau ikut menyuruhnya mendaftar lewat aplikasi.\n\nPenyelesaian\n\nKalimat terakhir soal jadi kuncinya. Standar pelayanan kantor masih menyediakan layanan tatap muka, jadi tidak ada alasan untuk menolak. Lansia juga berhak atas perlakuan khusus (UU 25/2009 Pasal 29). Pola ini diangkat dari laporan Ombudsman RI tahun 2026 tentang lansia yang pulang tanpa dilayani karena disuruh mendaftar lewat aplikasi. Ingat, soal pelayanan menilai apakah warga terlayani, bukan apakah warga sudah memakai aplikasi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Penjelasan haknya sudah tepat. Sayangnya nenek itu cuma diarahkan, belum dipastikan benar-benar dilayani.\n\nB | 2 | Penjelasannya keliru karena jalur tatap muka masih ada. Nenek itu bisa pulang dengan anggapan ia tidak bisa dilayani.\n\nC | 3 | Urusannya ditunda ke besok dan bebannya dipindah ke keluarga, padahal hari ini pun bisa selesai.\n\nD | 5 | Kamu sendiri yang melayaninya lewat jalur tatap muka sampai datanya selesai diubah.\n\nE | 1 | Menyuruh pulang berarti tidak memberi pelayanan sama sekali. Ini jenis maladministrasi yang paling banyak dilaporkan ke Ombudsman.\n\nUrutan skor: D, A, C, B, E",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-003",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas pelayanan di kantor kecamatan. Seorang warga marah karena surat keterangan yang ia urus seminggu lalu belum selesai, padahal standar pelayanan menyebut tiga hari kerja. Setelah dicek, berkasnya tertahan menunggu paraf kepala seksi yang sedang dinas luar. Kantor memiliki pelaksana harian (Plh) yang berwenang menandatangani. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mencatat keluhannya dan menyarankan ia menyampaikan aduan resmi lewat kanal pengaduan kantor.",
+        "B": "Saya menjelaskan bahwa setiap surat memang wajib diparaf kepala seksi sebelum diterbitkan.",
+        "C": "Saya meminta maaf, menjelaskan posisi berkas, lalu mengajukannya ke Plh hari ini.",
+        "D": "Saya meminta warga bersabar karena keterlambatan itu bukan kesalahan petugas loket.",
+        "E": "Saya menjelaskan bahwa berkasnya menunggu paraf dan berjanji mengabari setelah kepala seksi kembali."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSurat warga sudah lewat batas tiga hari kerja dan warganya marah. Soal ini menguji apakah kamu bisa menyelesaikan keterlambatan, bukan sekadar menjelaskannya.\n\nPenyelesaian\n\nCari kalimat yang membuka jalan keluar: kantor punya Plh yang berwenang menandatangani. Kalau ada pejabat sah yang bisa menyelesaikan hari ini, opsi yang memakainya pasti paling tinggi. Opsi skor 4 sering menjebak karena sudah jujur dan berjanji mengabari, tapi suratnya tetap menunggu kepala seksi kembali. Dasarnya UU 25/2009 Pasal 15 huruf f: pelayanan wajib sesuai standar, termasuk soal waktu.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Keluhannya dicatat, tapi warga malah disuruh mengadu lewat kanal lain. Masalahnya sebenarnya bisa beres di loket.\n\nB | 2 | Isinya cuma aturan paraf. Warga tetap tidak tahu kapan suratnya jadi.\n\nC | 5 | Minta maaf, jelaskan berkasnya tertahan di mana, lalu ajukan ke Plh hari itu juga. Warga dapat penjelasan dan suratnya selesai.\n\nD | 1 | Petugas sibuk membela diri dan tidak menawarkan apa pun.\n\nE | 4 | Jujur dan memberi kepastian kabar. Keterlambatannya tetap dibiarkan berlanjut padahal\n\nada Plh. Urutan skor: C, E, A, B, D",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-004",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas Disdukcapil. Seorang warga marah sambil merekam Anda dengan ponsel karena pengajuan Kartu Identitas Anak (KIA) anaknya ditolak, lalu mengancam memviralkannya. Penolakan terjadi karena nama anak di akta kelahiran berbeda dengan di kartu keluarga. Loket perbaikan data kartu keluarga di sebelah Anda bisa menyelesaikan perbaikan pada hari yang sama. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menjelaskan perbedaan datanya dengan tenang, lalu mengantarnya ke loket perbaikan kartu keluarga.",
+        "B": "Saya meminta petugas keamanan mengeluarkan warga itu karena merekam tanpa izin.",
+        "C": "Saya menunjukkan dengan tenang bagian data yang berbeda dan perlu diperbaiki sebelum KIA diproses.",
+        "D": "Saya menerima pengajuan KIA dengan data yang berbeda agar warga tidak jadi memviralkannya.",
+        "E": "Saya memanggil atasan agar ia yang menghadapi warga yang sedang merekam itu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nWarga marah sambil merekam dan mengancam memviralkan. Soal ini menguji apakah kamu tetap tenang dan tetap ikut prosedur di bawah tekanan.\n\nPenyelesaian\n\nAkar masalahnya nama anak yang berbeda di akta dan kartu keluarga. Soal sudah menyebut loket perbaikan di sebelahmu bisa membereskannya hari itu, jadi jawaban terbaik menjelaskan dengan tenang lalu membawa warga ke loket itu. Kamera memang membuat opsi “terima saja” terasa aman. Data yang tidak sesuai tetap tidak boleh diproses (UU 25/2009 Pasal 34 huruf o).\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Perbedaan data dijelaskan dengan tenang dan warga langsung diantar ke loket perbaikan. Masalahnya beres hari itu.\n\nB | 1 | Warga diusir. Ia pulang tanpa dilayani dan masalahnya makin panas.\n\nC | 4 | Penjelasannya tenang dan jelas. Bedanya dengan skor 5, warga tidak dibawa ke loket perbaikan yang ada di sebelah.\n\nD | 2 | Pengajuan dengan data berbeda diterima supaya tidak viral. Prosedur dilonggarkan karena takut.\n\nE | 3 | Warga dilempar ke atasan hanya karena petugas tidak nyaman direkam.\n\nUrutan skor: A, C, E, D, B",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-005",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas pelayanan di Disdukcapil. Seseorang mengaku saudara dari seorang warga dan meminta salinan kartu keluarga serta alamat lengkap warga tersebut untuk urusan warisan. Ia tidak membawa surat kuasa atau dokumen dasar permintaan lainnya. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menolak memberikan data itu dan menjelaskan prosedur resmi permohonan data kependudukan.",
+        "B": "Saya memberikan salinan data tersebut karena ia mengaku masih keluarga dekat warga itu.",
+        "C": "Saya menolak memberikan data itu dengan sopan dan mempersilakannya meninggalkan loket.",
+        "D": "Saya hanya memperlihatkan alamatnya di layar tanpa memberikan salinan kartu keluarga.",
+        "E": "Saya menyampaikan akan menanyakan kepada atasan dulu apakah data itu boleh diberikan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nOrang yang mengaku saudara meminta kartu keluarga dan alamat warga lain tanpa surat kuasa. Yang diuji: menjaga data pribadi tanpa menjadi tidak membantu.\n\nPenyelesaian\n\nData kependudukan dilindungi undang-undang (UU 25/2009 Pasal 34 huruf m dan UU 27/2022 tentang Pelindungan Data Pribadi), dan pengakuan “saya saudaranya” tidak cukup. Karena aturannya sudah jelas, kamu tidak perlu menunda atau bertanya ke atasan. Urusan warisannya sendiri sah, jadi skor 5 menolak sambil menunjukkan jalur resmi permohonan data.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Data tidak diberikan, dan pemohon tahu cara mengajukan permohonan data yang sah.\n\nB | 1 | Salinan data diberikan hanya karena pengakuan lisan. Ini pelanggaran paling berat di soal ini.\n\nC | 4 | Datanya aman. Hanya saja pemohon pulang tanpa tahu harus mengurus lewat mana.\n\nD | 2 | Kelihatannya kompromi, padahal alamat yang diperlihatkan di layar tetap data pribadi yang bocor.\n\nE | 3 | Aturannya sudah jelas, tapi petugas masih menunda dengan bertanya ke atasan. Peluang data bocor jadi terbuka.\n\nUrutan skor: A, C, E, D, B",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-006",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas layanan pelanggan di kantor PDAM milik pemerintah daerah. Seorang pemuda ingin mengurus balik nama sambungan air atas nama ayahnya yang sedang dirawat di rumah sakit. Ia tidak membawa surat kuasa, padahal persyaratan resmi mewajibkannya. Pemuda itu memohon agar berkasnya diterima dulu. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyarankannya bertanya ke bagian informasi tentang cara membuat surat kuasa.",
+        "B": "Saya menjelaskan alasan surat kuasa wajib dan memberinya contoh format surat kuasa.",
+        "C": "Saya menjelaskan dengan sopan bahwa surat kuasa wajib dan memintanya kembali setelah melengkapi.",
+        "D": "Saya menerima berkasnya dulu dan memintanya menyusulkan surat kuasa dari ayahnya minggu depan.",
+        "E": "Saya mengembalikan berkasnya tanpa penjelasan dan memanggil nomor antrean berikutnya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPemohon tidak membawa surat kuasa yang wajib, tapi alasannya membuat iba. Soal ini menguji apakah kamu bisa membantu tanpa melonggarkan syarat.\n\nPenyelesaian\n\nPersyaratan resmi mewajibkan surat kuasa, jadi berkasnya tidak bisa diterima dulu. Di TKP, membantu tidak boleh dengan cara keluar dari aturan (UU 25/2009 Pasal 34 huruf o). Pembeda skor 5 dan 4 ada di bantuan nyata: contoh format surat kuasa membuat kedatangan berikutnya langsung selesai.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Pemohon dioper ke bagian informasi untuk hal yang sebenarnya bisa kamu jelaskan sendiri.\n\nB | 5 | Syarat tetap dijaga, alasannya dijelaskan, dan pemohon pulang membawa contoh format. Besok ia tinggal meminta tanda tangan ayahnya.\n\nC | 4 | Sopan dan sesuai aturan. Pemohon harus mencari sendiri cara membuat surat kuasa.\n\nD | 2 | Paling terasa membantu, tapi berkas yang belum lengkap diterima. Ini melonggarkan prosedur.\n\nE | 1 | Berkas dikembalikan tanpa sepatah kata. Pemohon bahkan tidak tahu apa yang kurang.\n\nUrutan skor: B, C, A, D, E",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-007",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda koordinator loket di Mal Pelayanan Publik sebuah kabupaten yang baru dilanda banjir. Banyak korban banjir datang mengurus ulang dokumen yang hilang, bercampur dengan pemohon layanan reguler. Pimpinan sudah menetapkan korban bencana sebagai penerima pelayanan khusus, tetapi belum ada loket khusus. Anda berwenang mengatur pembagian loket hari itu. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya tetap melayani semua pemohon sesuai nomor antrean agar tidak ada satu pun yang merasa dibedakan.",
+        "B": "Saya menolak korban banjir yang tidak membawa dokumen apa pun meski dokumennya hilang.",
+        "C": "Saya meminta korban banjir antre biasa, tetapi mendahulukan mereka bila ada loket yang sedang longgar.",
+        "D": "Saya meminta setiap loket mendahulukan korban banjir sambil meminta maaf kepada pemohon reguler.",
+        "E": "Saya membuka loket khusus korban banjir dan mengabarkan perkiraan waktu kepada pemohon reguler."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKorban banjir dan pemohon reguler bercampur di satu antrean. Soal ini menguji cara menjalankan perlakuan khusus tanpa membuat layanan lain kacau.\n\nPenyelesaian\n\nJawabannya ditentukan dua kalimat di soal. Pimpinan sudah menetapkan korban bencana sebagai penerima pelayanan khusus, dan kamu berwenang mengatur loket, jadi kamu bisa sekaligus wajib membuka loket khusus. Korban bencana memang berhak atas perlakuan khusus (UU 25/2009 Pasal 29). Opsi “semua sesuai nomor antrean” terdengar adil, padahal dalam pelayanan publik adil berarti memberi perlakuan khusus kepada yang berhak.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kelihatannya netral, tapi keputusan pimpinan dan kewajiban perlakuan khusus diabaikan.\n\nB | 1 | Orang yang dokumennya hilang karena banjir justru ditolak. Yang paling butuh malah tidak dilayani.\n\nC | 3 | Perlakuan khususnya bergantung pada ada tidaknya loket yang longgar, jadi tidak pasti.\n\nD | 4 | Arahnya benar. Kalau semua loket mendahulukan korban banjir sekaligus, antrean reguler ikut macet.\n\nE | 5 | Loket khusus dibuka dengan kewenangan yang kamu punya, dan pemohon reguler tetap diberi tahu perkiraan waktunya.\n\nUrutan skor: E, D, C, A, B",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-008",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda admin media sosial resmi dinas perhubungan kota. Seorang warga mengunggah keluhan bahwa lampu penyeberangan di depan sekolah mati sebulan, padahal ia sudah melapor lewat kanal pengaduan dan belum mendapat jawaban. Unggahannya viral dan banyak komentar bernada kasar. Bidang teknis dinas sebenarnya bisa memperbaiki lampu tersebut. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menjelaskan bahwa perbaikan lampu harus menunggu anggaran perubahan tahun ini.",
+        "B": "Saya meminta maaf, meneruskan laporan ke bidang teknis, dan mengabarkan perkembangan perbaikannya secara terbuka.",
+        "C": "Saya menyembunyikan unggahan dan komentar itu agar citra dinas tidak memburuk.",
+        "D": "Saya meminta warga itu melapor ulang lewat SP4N-LAPOR! agar laporannya tercatat resmi.",
+        "E": "Saya menanggapi unggahan itu dengan permintaan maaf dan janji meneruskannya ke bidang terkait."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKeluhan warga viral karena laporannya sebulan tidak dijawab. Yang diuji: cara admin akun resmi menanggapi keluhan publik.\n\nPenyelesaian\n\nWarga ini sudah melapor lewat kanal resmi, jadi masalahnya bukan laporan yang belum masuk. Yang ia butuhkan adalah tindak lanjut, dan soal menyebut bidang teknis bisa memperbaiki lampunya. Hati-hati dengan opsi SP4N-LAPOR!. Kanal itu tepat kalau laporan belum ada, bukan untuk menyuruh warga melapor ulang. Penyelenggara wajib menindaklanjuti pengaduan (UU 25/2009 Pasal 36 ayat 3).\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Isinya alasan anggaran dan perintah menunggu. Lampu di depan sekolah tetap mati.\n\nB | 5 | Minta maaf, laporan diteruskan ke bidang teknis, lalu perkembangannya diumumkan terbuka. Warga dan publik sama-sama tahu masalahnya ditangani.\n\nC | 1 | Keluhan disembunyikan demi citra dinas. Masalahnya tidak selesai dan kepercayaan warga makin turun.\n\nD | 3 | Warga disuruh melapor ulang padahal laporannya sudah sebulan menunggu.\n\nE | 4 | Tanggapannya cepat dan sopan, tapi “akan diteruskan” belum memberi kepastian apa pun.\n\nUrutan skor: B, E, D, A, C",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-009",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas perizinan di Mal Pelayanan Publik. Setelah izin usahanya selesai, seorang pemilik warung menyelipkan amplop sebagai ucapan terima kasih. Layanan itu gratis dan maklumat pelayanan menyatakan petugas tidak menerima imbalan dalam bentuk apa pun. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menolak amplop itu dan langsung melanjutkan pelayanan untuk warga yang antre berikutnya.",
+        "B": "Saya menerima amplop itu lalu melaporkannya ke Unit Pengendalian Gratifikasi instansi.",
+        "C": "Saya mengembalikan amplop itu dengan santun dan menjelaskan bahwa layanan ini gratis.",
+        "D": "Saya menerima amplop itu karena diberikan setelah pelayanan selesai.",
+        "E": "Saya menyarankan pemilik warung memasukkan uang itu ke kotak infak masjid kantor saja."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nWarga menyelipkan amplop sebagai ucapan terima kasih setelah izinnya selesai. Soal ini menguji sikapmu terhadap gratifikasi.\n\nPenyelesaian\n\nLayanannya gratis dan maklumat pelayanan sudah menyatakan petugas tidak menerima imbalan. Peraturan KPK 1/2026 mewajibkan pegawai negeri menolak gratifikasi yang terkait jabatan. Kalau terlanjur diterima, barulah wajib dilaporkan ke UPG atau KPK paling lambat 30 hari kerja. Karena itu opsi “terima lalu lapor” tidak salah secara hukum dan tidak boleh mendapat skor rendah. Selama masih bisa menolak, menolak tetap lebih tinggi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Menolaknya sudah benar. Karena tidak ada penjelasan, warga bisa saja mencoba lagi di loket lain.\n\nB | 3 | Melapor ke UPG memang kewajiban hukum, tapi aturan meminta kamu menolak dulu selagi bisa.\n\nC | 5 | Amplop dikembalikan dengan santun dan warga diberi tahu bahwa layanan ini gratis. Ia tidak akan mengulanginya ke petugas lain.\n\nD | 1 | Waktu pemberian dijadikan alasan. Gratifikasi tetap gratifikasi meski diberikan setelah layanan selesai.\n\nE | 2 | Uangnya tidak masuk kantong sendiri, tapi imbalan tetap diterima lewat jalan lain.\n\nUrutan skor: C, A, B, E, D",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-010",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas loket informasi di kantor pertanahan. Seorang petani menanyakan sertifikat tanah program PTSL yang dijanjikan terbit enam bulan lalu. Di sistem, berkasnya tercatat \"menunggu ukur ulang\" tanpa jadwal. Anda tidak berwenang menjadwalkan pengukuran, tetapi bisa meneruskan permintaan ke seksi survei. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyarankannya memakai jasa perantara agar sertifikatnya lebih cepat terbit.",
+        "B": "Saya menyampaikan apa adanya bahwa berkasnya masih menunggu ukur ulang dan meminta maaf.",
+        "C": "Saya memintanya terus bersabar menunggu sampai ada panggilan dari kantor.",
+        "D": "Saya menjelaskan status berkasnya, meneruskannya ke seksi survei, lalu mengabarinya jadwal ukur ulang.",
+        "E": "Saya menyarankannya bertanya langsung ke seksi survei di lantai dua."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSertifikat PTSL sudah enam bulan tertunda tanpa jadwal ukur ulang. Kamu tidak berwenang menjadwalkan, dan justru itu yang diuji.\n\nPenyelesaian\n\n“Tidak berwenang” bukan alasan untuk berhenti. Soal sudah memberi jalannya, yaitu meneruskan permintaan ke seksi survei. Skor 5 memberi kepastian status, meneruskan ke pihak yang berwenang, lalu mengabari warga. Penundaan berlarut adalah jenis maladministrasi terbanyak kedua dalam laporan Ombudsman RI 2025 (21,25%).\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Menyarankan perantara sama saja mendorong praktik calo.\n\nB | 4 | Jujur dan sopan. Sayangnya berkasnya tetap diam di tempat.\n\nC | 2 | Disuruh bersabar sampai ada panggilan tanpa kepastian apa pun. Inilah wujud penundaan berlarut.\n\nD | 5 | Petani tahu posisi berkasnya, permintaannya sampai ke seksi survei, dan ia akan dikabari jadwalnya.\n\nE | 3 | Petani disuruh naik ke lantai dua sendiri, padahal kamu bisa meneruskannya.\n\nUrutan skor: D, B, E, C, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-011",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas verifikasi perizinan bangunan di dinas penanaman modal dan PTSP. Sistem perizinan sudah daring, tetapi pemohon tetap diminta menyerahkan berkas fisik yang sama karena data belum terhubung ke dinas teknis. Banyak pemohon mengeluh harus datang dua sampai tiga kali. Kantor Anda rutin menggelar rapat evaluasi layanan setiap bulan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya berhenti meminta berkas fisik dan mengirim tautan berkas ke dinas teknis atas inisiatif sendiri.",
+        "B": "Saya membantu pemohon memeriksa kelengkapan berkas fisik agar tidak perlu bolak-balik.",
+        "C": "Saya memastikan berkas pemohon lengkap sekali datang, lalu mengusulkan pemakaian berkas unggahan di rapat evaluasi.",
+        "D": "Saya menyarankan pemohon menyampaikan keluhannya lewat kanal pengaduan sebagai bahan evaluasi.",
+        "E": "Saya tetap meminta berkas fisik karena itu prosedurnya, dan keluhan pemohon bukan urusan saya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSistemnya sudah daring, tapi pemohon tetap diminta berkas fisik yang sama dan harus bolak-balik. Soal ini menguji cara menolong pemohon sambil memperbaiki layanan.\n\nPenyelesaian\n\nSoal ini memuat dua masalah: pemohon yang kesulitan hari ini dan sistem yang belum terhubung. Prosedur berkas fisik masih berlaku, jadi kamu tidak boleh menghapusnya sendiri. Jalur resminya sudah disebut, yaitu rapat evaluasi layanan setiap bulan. Opsi skor 2 tampak paling maju, tapi perubahan prosedur harus lewat forum resmi. Pola ini diangkat dari temuan Ombudsman RI (Juli 2026) tentang berkas berulang dan data antarunit yang belum terhubung.\n\nCek opsi\n\nOpsi Skor Alasan\n\nA | 2 | Niatnya baik, tapi prosedur yang masih berlaku diubah sendiri tanpa keputusan resmi.\n\nB | 4 | Bantuannya nyata untuk pemohon hari itu. Akar masalahnya tidak dibawa ke mana pun.\n\nC | 5 | Berkas pemohon lengkap dalam sekali datang, lalu usulan memakai berkas unggahan dibawa ke rapat evaluasi.\n\nD | 3 | Perbaikan layanan diserahkan ke warga lewat pengaduan, padahal kamu tahu masalahnya dan punya forum untuk mengusulkannya.\n\nE | 1 | Pemohon dibiarkan bolak-balik dan keluhannya dianggap bukan urusanmu.\n\nUrutan skor: C, B, D, A, E",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-012",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda staf layanan akademik di sebuah kampus negeri. Antrean legalisir ijazah hari itu panjang. Sepupu Anda, alumni kampus tersebut, datang dan meminta legalisirnya didahulukan karena ia harus segera mengirim lamaran kerja. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mendahulukannya asalkan mahasiswa lain di antrean tidak keberatan.",
+        "B": "Saya langsung memproses berkasnya karena ia keluarga sendiri dan sedang terburu-buru.",
+        "C": "Saya menjelaskan bahwa saya tidak bisa mendahulukannya dan memintanya ikut antre.",
+        "D": "Saya menyerahkan kepada rekan di loket sebelah untuk memutuskan apakah sepupu saya boleh didahulukan.",
+        "E": "Saya memintanya mengambil nomor antrean dan memberi tahu perkiraan waktu legalisirnya selesai."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSepupumu minta didahulukan di antrean legalisir yang panjang. Soal ini menguji perlakuan setara kepada semua pemohon.\n\nPenyelesaian\n\nSemua pemohon berhak diperlakukan sama (UU 25/2009 Pasal 4 huruf g dan Pasal 34 huruf a), jadi jawabannya jelas tidak mendahulukan. Yang membedakan skor 5 dari 4 adalah pelayanan yang tetap diberikan. Sepupumu ikut antre, tapi ia tahu kapan legalisirnya selesai sehingga bisa mengatur waktu mengirim lamaran.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Perlakuan istimewa dibungkus syarat. Warga yang antre jadi sungkan menolak.\n\nB | 1 | Berkas keluarga sendiri langsung diproses. Ini diskriminatif dan nepotis.\n\nC | 4 | Sudah adil. Hanya saja ia tidak tahu kapan legalisirnya jadi.\n\nD | 3 | Keputusan dilempar ke rekan, padahal jawabannya sudah jelas. Peluang perlakuan istimewa masih terbuka.\n\nE | 5 | Sepupumu antre seperti yang lain dan mendapat perkiraan waktu selesai. Adil, dan ia tetap terbantu.\n\nUrutan skor: E, C, D, A, B",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-013",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda pegawai baru di unit pengujian kendaraan bermotor dinas perhubungan. Anda melihat rekan senior meminta \"uang rokok\" Rp50 ribu dari setiap pemohon agar kendaraannya cepat lolos uji. Praktik itu sudah berlangsung lama. Instansi Anda memiliki whistleblowing system yang menjamin kerahasiaan pelapor. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya diam dan menerima bagian yang ditawarkan agar hubungan kerja tetap baik.",
+        "B": "Saya menceritakan kejadian itu kepada rekan seangkatan untuk meminta pendapat mereka.",
+        "C": "Saya menegur rekan itu secara pribadi dan tetap melayani pemohon sesuai tarif resmi.",
+        "D": "Saya mencatat kejadiannya secara rinci lalu melaporkannya melalui whistleblowing system instansi.",
+        "E": "Saya mengunggah video rekan itu ke media sosial agar pungli tersebut segera diusut."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKamu pegawai baru yang melihat rekan senior memungut “uang rokok” dari setiap pemohon. Soal ini menguji keberanian melapor lewat jalur yang benar.\n\nPenyelesaian\n\nPraktiknya sudah lama dan menimpa setiap pemohon, jadi ini bukan kekhilafan satu kali. Soal juga menyebut whistleblowing system yang menjamin kerahasiaan pelapor. Itulah jalur resmi untuk kecurangan internal, selain Inspektorat. Teguran pribadi terasa paling santun, tapi tidak cukup untuk pungli yang sudah berjalan lama.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Ikut menerima bagian berarti kamu menjadi bagian dari pungli.\n\nB | 3 | Bercerita ke teman seangkatan belum berbuat apa-apa terhadap pungli itu.\n\nC | 4 | Kamu sendiri bersih dan rekan sudah ditegur. Pungli yang sudah lama itu tetap tidak tersentuh sistem.\n\nD | 5 | Kejadiannya dicatat rinci, lalu dilaporkan lewat whistleblowing system. Ada bukti dan identitasmu terlindungi.\n\nE | 2 | Tujuannya benar, tapi mengunggah video ke media sosial bisa merusak pembuktian dan keluar dari jalur resmi.\n\nUrutan skor: D, C, B, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-014",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas kantor pos yang menyalurkan bantuan sosial tunai. Kepala desa meminta Anda menyerahkan bantuan milik 15 warga lansia kepada perangkat desa agar praktis, karena para lansia sulit datang. Prosedur mewajibkan bantuan diterima langsung oleh penerima atau kuasanya, dan tersedia layanan antar ke rumah bagi penerima lansia atau sakit. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta arahan atasan di kantor cabang sebelum menjawab permintaan kepala desa.",
+        "B": "Saya menyerahkan bantuan itu kepada perangkat desa karena kepala desa yang menjaminnya.",
+        "C": "Saya menjelaskan kepada kepala desa bahwa bantuan wajib diterima langsung atau melalui kuasa resmi.",
+        "D": "Saya menyerahkan bantuan kepada perangkat desa asalkan disertai daftar tanda tangan penerima.",
+        "E": "Saya menolak penitipan itu dengan sopan dan menjadwalkan layanan antar ke rumah para lansia sesuai prosedur."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKepala desa meminta bantuan milik 15 lansia dititipkan ke perangkat desa. Soal ini menguji keteguhan pada prosedur di depan pihak berpengaruh, tanpa menelantarkan lansia.\n\nPenyelesaian\n\nProsedurnya tegas: bantuan diterima langsung oleh penerima atau kuasanya. Soal juga memberi jalan keluar, yaitu layanan antar ke rumah bagi lansia. Kamu tidak perlu memilih antara taat aturan dan membantu lansia karena keduanya bisa berjalan bersama. Opsi yang memakai daftar tanda tangan terasa aman, tapi bantuan tetap tidak sampai langsung ke tangan penerima (UU 25/2009 Pasal 34 huruf o).\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Prosedurnya sudah jelas, jadi meminta arahan atasan hanya menunda jawaban.\n\nB | 1 | Jaminan kepala desa dipakai sebagai alasan untuk melanggar prosedur.\n\nC | 4 | Penjelasan ke kepala desa sudah benar, tapi lansia yang sulit datang belum terbantu.\n\nD | 2 | Daftar tanda tangan tidak mengubah fakta bahwa bantuan berpindah ke tangan orang\n\n| | lain.\n\nE | 5 | Penitipan ditolak dengan sopan dan layanan antar dijadwalkan. Lansia tetap menerima bantuan sesuai prosedur.\n\nUrutan skor: E, C, A, D, B",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-015",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas di Mal Pelayanan Publik. Sejak pagi sistem antrean dan aplikasi layanan error, sementara puluhan warga sudah menunggu. Tim TI memperkirakan perbaikan butuh sekitar dua jam. Kantor Anda memiliki prosedur darurat berupa pencatatan manual. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengumumkan perkiraan waktu perbaikan, lalu menjalankan pencatatan manual sesuai prosedur darurat.",
+        "B": "Saya meminta warga tetap menunggu sampai sistem pulih tanpa penjelasan tambahan.",
+        "C": "Saya menutup loket sementara karena gangguan sistem berada di luar tanggung jawab saya.",
+        "D": "Saya mencatat nomor telepon warga yang menunggu dan menghubungi mereka begitu sistem pulih.",
+        "E": "Saya mempersilakan warga yang tidak bisa menunggu untuk datang kembali besok."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSistem antrean error selama sekitar dua jam, sementara puluhan warga menunggu. Soal ini menguji cara menjaga layanan tetap berjalan saat sistem bermasalah.\n\nPenyelesaian\n\nKalimat terakhir soal menyebut prosedur darurat berupa pencatatan manual. Begitu ada prosedur cadangan, layanan tidak boleh berhenti. Mencatat kontak warga lalu mengabari mereka memang membantu, tapi tanpa pencatatan manual layanannya baru jalan dua jam lagi. Asas kecepatan dan keterbukaan ada di UU 25/2009 Pasal 4.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Warga tahu situasinya, dan layanan tetap berjalan lewat pencatatan manual.\n\nB | 2 | Warga disuruh menunggu tanpa tahu sampai kapan.\n\nC | 1 | Loket ditutup dengan alasan gangguan bukan tanggung jawabmu. Warga tidak dilayani sama sekali.\n\nD | 4 | Warga tidak perlu menunggu di tempat dan pasti dikabari. Layanannya tetap berhenti dua jam.\n\nE | 3 | Warga diberi pilihan pulang, tapi layanannya tetap tertunda.\n\nUrutan skor: A, D, E, B, C",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-016",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda ASN di loket pelayanan kantor kelurahan. Menjelang pilkada, seorang warga yang sedang Anda layani bertanya calon bupati mana yang menurut Anda paling layak dipilih. Beberapa warga lain di antrean ikut mendengarkan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya merekomendasikan calon petahana karena programnya sudah terbukti di daerah ini.",
+        "B": "Saya tidak menanggapi pertanyaan itu dan segera melanjutkan pelayanan sesuai prosedur yang berlaku.",
+        "C": "Saya menjawab bahwa semua calon sama baiknya supaya warga yang bertanya tidak tersinggung.",
+        "D": "Saya menyampaikan pilihan pribadi saya, tetapi meminta warga itu tidak menyebarkannya.",
+        "E": "Saya menjelaskan dengan ramah bahwa ASN wajib netral, lalu melanjutkan pelayanan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nWarga menanyakan pilihan calon bupati saat kamu sedang melayaninya di loket. Soal ini menguji netralitas ASN tanpa bersikap ketus.\n\nPenyelesaian\n\nASN wajib netral dari pengaruh dan intervensi politik (UU 20/2023 Pasal 9 ayat 2). Karena netral adalah kewajiban hukum, opsi yang menjaga netralitas tidak ada yang di bawah skor 3. Pembedanya ada di cara. Memberi alasan dengan ramah lebih baik daripada diam, dan diam lebih baik daripada mengelak dengan basa-basi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Merekomendasikan calon saat bertugas sama dengan berkampanye.\n\nB | 4 | Tetap netral. Karena pertanyaannya didiamkan, warga bisa merasa diabaikan.\n\nC | 3 | Masih netral, tapi “semua sama baiknya” itu jawaban mengelak, bukan alasan yang jujur.\n\nD | 2 | Pilihan pribadi disampaikan di loket meski dengan pesan jangan disebarkan. Netralitasnya sudah dilanggar.\n\nE | 5 | Warga tahu kenapa kamu tidak menjawab, suasana tetap ramah, dan pelayanan selesai.\n\nUrutan skor: E, B, C, D, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-017",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas Disdukcapil. Seorang warga melapor bahwa tanggal lahir di KTP-el barunya salah, dan setelah dicek kesalahan berasal dari input petugas. Blangko KTP-el sedang kosong selama dua minggu, padahal warga itu butuh identitas untuk wawancara kerja lusa. Warga itu memiliki ponsel pintar, dan kantor dapat mengaktifkan Identitas Kependudukan Digital (IKD) yang sah sebagai identitas. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengakui kekeliruan petugas dan memasukkan namanya ke daftar prioritas cetak saat blangko tiba.",
+        "B": "Saya mencatat perbaikan datanya dan memintanya memantau ketersediaan blangko di media sosial kantor.",
+        "C": "Saya meminta maaf, membetulkan datanya, mengaktifkan IKD, dan menjadwalkan cetak ulang KTP- elnya.",
+        "D": "Saya menjelaskan bahwa blangko memang sedang kosong, tetapi tidak menawarkan solusi lain.",
+        "E": "Saya memintanya membuktikan dulu bahwa kesalahan itu berasal dari petugas, bukan dari berkasnya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKTP-el warga salah cetak karena kesalahan petugas, blangko sedang kosong, dan warga butuh identitas untuk wawancara lusa. Soal ini menguji tanggung jawab atas kesalahan kantor sendiri.\n\nPenyelesaian\n\nKesalahan sudah terbukti berasal dari petugas, jadi permintaan maaf wajib. Blangko kosong dua minggu sementara wawancaranya lusa, sehingga cetak ulang KTP-el tidak akan sempat. Jalan keluarnya ada di kalimat terakhir: kantor bisa mengaktifkan IKD yang sah sebagai identitas. Skor 4 terlihat bertanggung jawab karena mengakui kesalahan dan mendahulukan cetak ulang, padahal wawancara kerjanya tetap terlewat.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Kesalahan diakui dan KTP-elnya didahulukan begitu blangko ada. Kebutuhan identitas untuk lusa tetap tidak terpenuhi.\n\nB | 3 | Data dibetulkan, tapi warga sendiri yang harus memantau blangko.\n\nC | 5 | Minta maaf, data dibetulkan, IKD diaktifkan untuk wawancara lusa, dan cetak ulang KTP-el dijadwalkan.\n\nD | 2 | Kondisi blangko dijelaskan tanpa solusi apa pun, padahal IKD tersedia.\n\nE | 1 | Warga diminta membuktikan kesalahan yang sudah jelas dari pengecekan kantor sendiri.\n\nUrutan skor: C, A, B, D, E",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-018",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda pegawai yang menyusun laporan Survei Kepuasan Masyarakat (SKM) di unit layanan Anda. Nilai terendah ada pada unsur kejelasan persyaratan, dan banyak warga menulis bahwa mereka harus bolak-balik karena berkas kurang. Laporan akan dibahas dalam rapat evaluasi bulan depan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya melaporkan hasil apa adanya disertai usulan perbaikan informasi persyaratan ke rapat evaluasi.",
+        "B": "Saya menyadari masalahnya, tetapi menunggu arahan atasan sebelum melakukan apa pun.",
+        "C": "Saya menjelaskan persyaratan lebih rinci kepada setiap warga yang datang ke loket pelayanan saya.",
+        "D": "Saya menyerahkan laporan dengan nilai asli kepada atasan beserta catatan keluhan warga.",
+        "E": "Saya menghapus unsur kejelasan persyaratan dari laporan agar nilai unit tetap baik."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nHasil Survei Kepuasan Masyarakat menunjukkan unsur kejelasan persyaratan paling rendah. Soal ini menguji kejujuran pada data dan kemauan memperbaiki layanan.\n\nPenyelesaian\n\nLaporan akan dibahas di rapat evaluasi, dan itulah forum resmi untuk membawa usulan perbaikan. Melaporkan data apa adanya sudah akuntabel. Skor 5 juga membawa usulan supaya informasi persyaratan diperbaiki untuk semua warga. Menjelaskan syarat lebih rinci di loket sendiri terasa aktif, tapi hanya menolong warga yang kebetulan datang ke loketmu. Asas akuntabilitas ada di UU 25/2009 Pasal 4.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Data dilaporkan apa adanya dan usulan perbaikan informasi persyaratan ikut dibawa ke rapat.\n\nB | 2 | Kamu tahu masalahnya, tapi memilih menunggu arahan.\n\nC | 3 | Membantu warga di loketmu, tapi warga di loket lain tetap bolak-balik.\n\nD | 4 | Jujur, dan keluhan warga ikut diserahkan. Usulan perbaikannya belum ada.\n\nE | 1 | Unsur yang nilainya jelek dihapus. Ini manipulasi data.\n\nUrutan skor: A, D, C, B, E",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-019",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda pengurus BUMDes yang mengelola layanan air bersih desa. Beberapa warga mengeluh tarif bulanan tiba-tiba naik tanpa pemberitahuan. Kenaikan itu sudah diputuskan dalam musyawarah desa bulan lalu, tetapi pengumumannya hanya ditempel di kantor desa. Desa memiliki grup percakapan warga per RT. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta warga menanyakan kenaikan tarif itu langsung kepada kepala desa.",
+        "B": "Saya meminta warga yang keberatan untuk berhenti berlangganan jika memang tidak sanggup membayar.",
+        "C": "Saya menunjukkan salinan berita acara musyawarah kepada warga yang datang ke kantor BUMDes.",
+        "D": "Saya menjelaskan dasar kenaikan tarif dan mengumumkannya ke warga lewat grup tiap RT.",
+        "E": "Saya memaklumi keluhan warga, tetapi tidak menjelaskan alasannya karena itu bukan keputusan saya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nTarif air BUMDes naik dan warga merasa tidak diberi tahu. Soal ini menguji keterbukaan informasi layanan.\n\nPenyelesaian\n\nKenaikan tarifnya sah karena sudah diputuskan musyawarah desa. Masalahnya ada di pengumuman yang hanya ditempel di kantor desa. Soal menyebut grup warga per RT, jadi skor 5 memakai grup itu supaya semua pelanggan tahu. Membuka bukti hanya kepada warga yang datang ke kantor tidak menyelesaikan akar masalahnya. Warga berhak mengetahui standar pelayanan, termasuk biayanya (UU 25/2009 Pasal 18 huruf a).\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Warga dioper ke kepala desa padahal kamu pengelola layanannya.\n\nB | 1 | Warga yang keberatan disuruh berhenti berlangganan. Ini merendahkan dan tidak melayani.\n\nC | 4 | Bukti keputusannya dibuka, tapi hanya untuk yang datang. Pelanggan lain tetap kaget saat tagihan datang.\n\nD | 5 | Dasar kenaikan dijelaskan dan diumumkan lewat grup tiap RT. Warga yang belum mengeluh pun ikut tahu.\n\nE | 2 | Kamu memaklumi keluhan, tapi tidak menjelaskan apa pun karena merasa itu bukan keputusanmu.\n\nUrutan skor: D, C, A, E, B",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-pelayanan-publik-paket-1-020",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda petugas informasi di Mal Pelayanan Publik. Anda mendapati chatbot WhatsApp resmi kantor masih memberi daftar syarat lama, sehingga sebagian warga datang tanpa formulir pernyataan yang kini wajib. Seorang warga yang datang dari jauh marah karena berkasnya dikembalikan. Formulir itu bisa diisi di tempat, dan konten chatbot dikelola bidang TI. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta warga itu menyampaikan keluhannya lewat kanal pengaduan resmi agar chatbot segera diperbaiki.",
+        "B": "Saya meminta maaf, membantunya mengisi formulir, dan meminta bidang TI memperbarui chatbot.",
+        "C": "Saya menjelaskan bahwa syarat terbaru sudah diumumkan di papan informasi kantor.",
+        "D": "Saya menenangkan warga itu, lalu menuntunnya melengkapi formulir di meja layanan sampai berkasnya diterima.",
+        "E": "Saya menyalahkan warga karena tidak memeriksa situs resmi sebelum datang."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nChatbot resmi masih memberi syarat lama, dan warga yang datang dari jauh marah karena berkasnya dikembalikan. Soal ini menguji cara menolong warga sekaligus menutup sumber masalahnya.\n\nPenyelesaian\n\nKesalahannya ada di kanal resmi kantor, bukan di warga. Soal memberi dua petunjuk: formulir bisa diisi di tempat, dan chatbot dikelola bidang TI. Opsi skor 4 dan 5 sama-sama menolong warga ini. Bedanya, skor 5 juga meminta bidang TI memperbarui chatbot supaya warga berikutnya tidak mengalami hal yang sama. Dasarnya asas akuntabilitas dan kemudahan dalam UU 25/2009 Pasal 4.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Warga yang sudah dirugikan malah disuruh membuat pengaduan, padahal kamu tahu masalahnya.\n\nB | 5 | Minta maaf, bantu isi formulir, dan laporkan ke bidang TI. Urusan warga selesai dan chatbot diperbaiki.\n\nC | 2 | Papan informasi dijadikan alasan, padahal kanal resmi kantor sendiri yang salah.\n\nD | 4 | Berkas warga ini diterima, tapi chatbot tetap memberi syarat lama ke warga lain.\n\nE | 1 | Warga disalahkan atas kesalahan kantor.\n\nUrutan skor: B, D, A, C, E",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Pelayanan Publik/TKP Pelayanan Publik Paket 1.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-20",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

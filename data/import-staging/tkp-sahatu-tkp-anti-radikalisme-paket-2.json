@@ -1,0 +1,743 @@
+{
+  "schemaVersion": 1,
+  "batch": "tkp-sahatu-tkp-anti-radikalisme-paket-2",
+  "generatedOn": "2026-12-20",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-tkp",
+    "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-001",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Rekan seangkatan pelatihan dasar CPNS mengirimi Anda tautan pendaftaran sekolah kader daring. Materinya membahas cara mendirikan negara baru yang menggantikan Pancasila. Ia meminta Anda mendaftar dan meneruskan tautan itu ke grup angkatan yang berisi lebih dari seratus ASN. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menolak dengan sopan, tidak meneruskan tautannya, dan melaporkannya ke bagian kepegawaian.",
+        "B": "Saya meneruskan tautan itu ke grup angkatan dengan catatan bahwa saya sendiri tidak ikut.",
+        "C": "Saya menolak ajakannya dan menyampaikan kepadanya bahwa materi itu bertentangan dengan sumpah ASN.",
+        "D": "Saya tidak mendaftar, tetapi juga tidak membalas pesannya sama sekali.",
+        "E": "Saya mendaftar dulu karena materinya bisa dipelajari tanpa harus ikut kegiatannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekanmu mengajak ikut sekolah kader yang ingin mengganti Pancasila dan memintamu menyebarkannya ke ratusan ASN. Soal ini menguji apakah kamu menolak sekaligus menutup jalur penyebarannya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: tautan itu diminta diteruskan ke grup berisi lebih dari seratus ASN. ASN wajib setia pada Pancasila (UU 20/2023 Pasal 24 ayat (1) huruf a). Skor 5 menolak tanpa memusuhi, tidak menyebarkan, dan membawa ajakannya ke bagian yang berwenang membina. Skor 4 sikapnya benar, tapi rekanmu masih bisa mengirim tautan itu ke orang lain.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kamu menolak dengan santun dan memastikan ajakannya ditangani pihak yang berwenang.\n\nB | 1 | Catatan pribadimu tidak menghentikan rekan lain membuka tautan yang kamu sebarkan.\n\nC | 4 | Penolakanmu jelas, tapi ajakan itu masih bisa menyebar lewat jalur lain.\n\nD | 3 | Kamu tidak ikut, tapi diam membuat ajakan itu tidak dihentikan siapa pun.\n\nE | 2 | Mendaftar berarti kamu sudah masuk ke jaringan yang ingin mengganti Pancasila.\n\nUrutan skor: A, C, D, E, B",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-002",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Di grup WhatsApp ibu-ibu PKK, beredar pesan bahwa beras bantuan dari gudang yang dikelola pengusaha suku tertentu sengaja dicampur zat berbahaya. Beberapa anggota mengajak menolak beras itu dan memboikot toko milik suku tersebut. Dinas Ketahanan Pangan sudah mengumumkan hasil uji laboratorium bahwa beras itu aman. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menulis di grup bahwa pengirim pesan itu bodoh karena percaya kabar murahan.",
+        "B": "Saya meneruskan pesan itu ke grup keluarga dan meminta mereka tidak memakai beras bantuan itu dulu.",
+        "C": "Saya membagikan pengumuman hasil uji laboratorium itu ke grup tanpa menambahkan komentar apa pun.",
+        "D": "Saya membagikan hasil uji dinas ke grup dan mengajak anggota tidak memboikot toko itu.",
+        "E": "Saya diam di grup, lalu menyimpan beras bantuan itu tanpa memakainya dulu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKabar soal beras bantuan dipakai untuk menuduh satu suku, dan ajakan boikot sudah muncul. Soal ini menguji caramu meluruskan hoaks SARA dengan sumber resmi sambil meredam ajakan memusuhi.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: dinas sudah mengumumkan hasil uji laboratorium. Skor 5 memakai data resmi itu di grup yang sama dan menanggapi ajakan boikotnya, karena hoaks ini menyasar satu suku, bukan hanya berasnya. Skor 4 meluruskan soal beras, tapi ajakan memusuhi toko suku itu dibiarkan. Menyebarkan informasi yang memicu kebencian berbasis suku bisa dijerat UU ITE Pasal 28 ayat (2) jo. UU 1/2024.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Menghina pengirim memanaskan grup tanpa meluruskan isi pesannya.\n\nB | 1 | Kamu ikut menyebarkan hoaks yang menyudutkan satu suku.\n\nC | 4 | Soal berasnya terjawab, tapi ajakan boikot terhadap satu suku tidak ditanggapi.\n\nD | 5 | Hoaksnya dibantah dengan data resmi, dan ajakan memusuhi suku itu ikut diredam.\n\nE | 3 | Kamu tidak ikut menyebarkan, tapi grup tetap percaya kabar yang salah.\n\nUrutan skor: D, C, E, A, B",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-003",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Nadia, rekan satu tim proyek Anda, beberapa bulan terakhir menyebut rekan yang berbeda pendapat dengannya sebagai musuh agama. Ia kini menolak duduk satu meja dengan mereka saat rapat tim. Pekerjaan tim mulai terganggu, dan Nadia masih mau mengobrol dengan Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengajak Nadia bicara empat mata, menanyakan alasannya, lalu berbagi pandangan saya.",
+        "B": "Saya ikut tidak mengajak Nadia bicara karena ia sendiri yang memilih menjauh.",
+        "C": "Saya mengirim pesan kepada Nadia bahwa sikapnya menyakiti rekan dan mengganggu kerja tim.",
+        "D": "Saya meminta ketua tim mengeluarkan Nadia dari proyek supaya rapat kembali lancar.",
+        "E": "Saya membiarkan Nadia duduk terpisah asalkan pekerjaannya tetap selesai tepat waktu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekan yang masih dekat denganmu mulai memusuhi orang yang tidak sepaham. Soal ini menguji apakah kamu merangkulnya lewat dialog atau ikut membuatnya makin terkucil.\n\nPenyelesaian\n\nPetunjuknya kalimat terakhir: Nadia masih mau mengobrol denganmu. Di tahap ini belum ada ajakan kekerasan atau unggahan ke publik, jadi langkah pertama adalah dialog. Skor 5 memakai kedekatan itu untuk mendengar dan meluruskan. Skor 4 benar isinya, tapi teguran tanpa mendengarkan bisa membuat Nadia merasa diserang dan makin menutup diri.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Dialog dimulai dari mendengarkan, jadi Nadia merasa ditanggapi, bukan dihakimi.\n\nB | 1 | Menjauhinya justru mendorong Nadia makin dalam ke cara pandangnya.\n\nC | 4 | Isi teguranmu benar, tapi tanpa mendengar alasannya, Nadia bisa makin menutup diri.\n\nD | 2 | Mengeluarkan Nadia menyelesaikan rapat, tapi membuatnya makin terkucil.\n\nE | 3 | Pekerjaan berjalan, tapi sikapnya terhadap rekan lain dibiarkan begitu saja.\n\nUrutan skor: A, C, E, D, B",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-004",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda pembawa acara webinar kantor yang disiarkan langsung di kanal video resmi instansi. Seorang narasumber tamu mulai menyebut satu suku sebagai penjajah yang harus diusir dari daerah Anda. Sebagai pembawa acara, Anda bisa mematikan mikrofon narasumber dan menghentikan siaran. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya membiarkan siaran tetap berjalan, lalu menyampaikan keberatan saya kepada narasumber itu setelah acara selesai.",
+        "B": "Saya membiarkannya bicara karena setiap narasumber berhak menyampaikan pendapatnya.",
+        "C": "Saya mematikan mikrofonnya, menyampaikan sikap instansi kepada peserta, lalu melapor ke pimpinan.",
+        "D": "Saya mematikan mikrofon narasumber itu dan langsung melanjutkan ke sesi berikutnya.",
+        "E": "Saya membantah narasumber itu dengan nada tinggi di tengah siaran langsung."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nNarasumber di acara resmi kantormu mengajak mengusir satu suku, dan siarannya sedang tayang. Soal ini menguji caramu menghentikan konten provokatif di saluran yang kamu pegang.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kamu bisa mematikan mikrofon dan menghentikan siaran. Ajakan mengusir satu suku termasuk ujaran kebencian, jadi kebebasan berpendapat tidak melindunginya. Skor 5 menghentikan penyebarannya, meluruskan di depan peserta, dan memberi tahu pimpinan supaya rekamannya ditangani. Skor 4 menghentikan ucapannya, tapi peserta tidak tahu sikap instansi dan pimpinan tidak tahu kejadiannya.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Keberatanmu benar, tapi ajakan itu sudah tersiar lewat kanal resmi kantor.\n\nB | 1 | Ajakan mengusir satu suku bukan pendapat yang dilindungi.\n\nC | 5 | Ujarannya berhenti, peserta tahu sikap instansi, dan pimpinan bisa menindaklanjuti.\n\nD | 4 | Ujarannya berhenti, tapi peserta dibiarkan menafsirkan sendiri kejadian itu.\n\nE | 2 | Bantahan dengan nada tinggi membuat siaran makin ricuh di depan publik.\n\nUrutan skor: C, D, A, E, B",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-005",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda petugas pendaftaran di rumah sakit daerah. Rekan Anda meminta seorang pasien bercadar membuka cadarnya di loket terbuka untuk difoto. Pasien itu menolak dan antrean mulai ribut. Aturan rumah sakit menyebut verifikasi wajah bisa dilakukan petugas perempuan di ruang tertutup. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta pasien menunggu di samping loket sampai antrean di belakangnya selesai.",
+        "B": "Saya meminta pasien itu pulang dan datang lagi setelah bersedia difoto tanpa cadar di loket.",
+        "C": "Saya mengantar pasien ke ruang tertutup untuk diverifikasi petugas perempuan, lalu menjelaskannya ke rekan.",
+        "D": "Saya meminta petugas perempuan memverifikasi wajah pasien itu di ruang tertutup sesuai aturan.",
+        "E": "Saya meminta pasien mengalah dan membuka cadar sebentar supaya antrean cepat jalan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSeorang pasien menolak membuka cadar di tempat terbuka, padahal rumah sakit punya cara lain yang sah. Soal ini menguji caramu menghormati keyakinan warga sambil tetap menjalankan aturan layanan.\n\nPenyelesaian\n\nPetunjuknya kalimat terakhir: aturan rumah sakit sudah menyediakan verifikasi di ruang tertutup oleh petugas perempuan. Melayani dengan adil berarti memakai jalan yang menghormati keyakinan pasien, bukan memaksanya. Skor 5 melayani pasien sesuai aturan dan memberi tahu rekan, supaya kejadian serupa tidak terulang. Skor 4 benar untuk pasien ini, tapi rekanmu mungkin mengulang cara yang sama besok.\n\nCek opsi\n\nOpsi Skor Alasan\n\nA | 3 | Antrean jalan, tapi pasien itu belum dilayani.\n\nB | 1 | Pasien ditolak, padahal aturan sudah menyediakan jalan keluarnya.\n\nC | 5 | Pasien terlayani sesuai aturan, dan rekanmu jadi tahu caranya.\n\nD | 4 | Pasien terlayani dengan benar, tapi rekan bisa mengulang kesalahan yang sama.\n\nE | 2 | Kamu memintanya melepas keyakinannya demi kecepatan antrean.\n\nUrutan skor: C, D, A, E, B",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-006",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda staf humas pemerintah kabupaten. Mahasiswa akan berunjuk rasa menolak kenaikan tarif parkir, dan surat pemberitahuannya sudah diterima polisi. Di media sosial, akun tanpa identitas menyebar seruan agar demo itu dijadikan revolusi untuk mengganti Pancasila. Atasan meminta saran Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyarankan pimpinan menerima perwakilan mahasiswa untuk berdialog soal tarif parkir itu.",
+        "B": "Saya menyarankan polisi diminta membatalkan demo karena bisa ditunggangi kelompok tertentu.",
+        "C": "Saya menyarankan pemerintah daerah tidak menanggapi demo itu sampai keadaan tenang.",
+        "D": "Saya menyarankan perwakilan mahasiswa diterima berdialog, dan seruan akun itu dilaporkan ke polisi.",
+        "E": "Saya menyebarkan informasi bahwa demo mahasiswa itu gerakan makar supaya warga tidak ikut-ikutan berdemo."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAda kritik sah dari mahasiswa, dan ada seruan mengganti Pancasila yang menumpang di atasnya. Soal ini menguji apakah kamu bisa memisahkan keduanya.\n\nPenyelesaian\n\nPetunjuknya kalimat kedua: surat pemberitahuan sudah diterima polisi. Unjuk rasa seperti ini hak yang dijamin UU 9/1998, jadi tidak perlu dilarang. Yang bermasalah adalah seruan mengganti Pancasila. Skor 5 melayani kritik lewat dialog dan membawa seruan itu ke polisi. Skor 4 benar soal dialog, tapi seruan mengganti Pancasila dibiarkan beredar.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Dialognya tepat, tapi seruan mengganti Pancasila belum ditangani.\n\nB | 2 | Hak menyampaikan pendapat yang sah ikut dikorbankan.\n\nC | 3 | Diam tidak menjawab kritik mahasiswa dan tidak menangani seruan itu.\n\nD | 5 | Kritik yang sah dilayani, dan seruan mengganti Pancasila ditangani pihak berwenang.\n\nE | 1 | Kamu menuduh mahasiswa makar tanpa dasar dan memperkeruh suasana.\n\nUrutan skor: D, A, C, B, E",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-007",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda panitia festival budaya yang diadakan dinas Anda. Saat gladi bersih, Anda melihat seorang penari menyimpan bendera kecil gerakan separatis di antara properti tarinya. Ia berkata akan mengibarkannya di akhir penampilan. Pembina sanggarnya ikut hadir di lokasi. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta penari itu menyerahkan bendera tersebut kepada saya sebelum tampil.",
+        "B": "Saya mengajak penari dan pembinanya bicara, lalu meminta bendera itu tidak dibawa tampil.",
+        "C": "Saya membiarkannya karena festival budaya memang ruang bebas berekspresi.",
+        "D": "Saya mencoret penampilan sanggar itu dari susunan acara tanpa memberi penjelasan apa pun kepada mereka.",
+        "E": "Saya melaporkan rencana penari itu kepada ketua panitia dan menunggu keputusannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSeorang penari berniat mengibarkan bendera separatis di acara resmi, dan pembinanya ada di tempat. Soal ini menguji caramu mencegah simbol separatis tampil sambil tetap merangkul pelakunya.\n\nPenyelesaian\n\nPetunjuknya kalimat terakhir: pembina sanggar hadir di lokasi. Pola simbol separatis dijawab dengan mencegah penyebarannya, berdialog soal NKRI, dan melibatkan pihak yang bisa membina. Skor 5 melakukan ketiganya. Skor 4 mencegah benderanya tampil, tapi tanpa dialog dan tanpa pembina, alasan penari itu tidak tersentuh.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Benderanya tertahan, tapi alasan penari itu tidak diajak bicara.\n\nB | 5 | Benderanya tidak tampil, dan penari diajak bicara bersama pembinanya.\n\nC | 1 | Simbol separatis tampil di acara resmi dinas.\n\nD | 2 | Sanggar dihukum tanpa penjelasan, jadi peluang membina hilang.\n\nE | 3 | Kamu melapor, tapi pembina yang ada di tempat tidak kamu libatkan.\n\nUrutan skor: B, A, E, D, C",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-008",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda pegawai di kantor kecamatan. Di bawah kursi ruang tunggu ada ransel yang sudah ditinggalkan lebih dari satu jam, dan dari celah ritsletingnya terlihat kabel menjuntai. Ruang tunggu sedang ramai warga yang mengurus surat. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya membuka ransel itu untuk memastikan isinya karena mungkin hanya barang tertinggal.",
+        "B": "Saya mengosongkan ruang tunggu dan melaporkan ransel itu kepada camat untuk diputuskan.",
+        "C": "Saya mengumumkan lewat pengeras suara agar pemilik ransel segera mengambil barangnya.",
+        "D": "Saya memotret ransel itu dan mengirimnya ke grup kantor supaya semua waspada.",
+        "E": "Saya meminta warga menjauh dari ruang tunggu, lalu segera menelepon polisi."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAda ransel tak bertuan dengan kabel di ruangan yang ramai. Soal ini menguji apakah kamu mendahulukan keselamatan orang dan melapor ke pihak yang tepat.\n\nPenyelesaian\n\nPetunjuknya kalimat kedua: ransel sudah lama ditinggalkan dan ada kabel yang terlihat. Untuk dugaan bahan peledak, yang pertama dijauhkan adalah orang, lalu polisi dipanggil. Jangan menyentuh atau membuka barangnya. Skor 5 melakukan keduanya. Skor 4 sudah menjauhkan warga, tapi melapor ke pihak yang tidak bisa menangani bahan peledak, jadi penanganannya tertunda.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Membuka ransel mencurigakan bisa membahayakan dirimu dan warga.\n\nB | 4 | Warga aman, tapi laporanmu sampai ke pihak yang tidak bisa menangani bahan peledak.\n\nC | 3 | Pengumuman bisa membantu, tapi warga tetap berada dekat benda yang berbahaya.\n\nD | 2 | Foto di grup menyebar cemas tanpa menjauhkan warga atau memanggil polisi.\n\nE | 5 | Warga dijauhkan dulu, lalu pihak yang bisa menangani bahan peledak dipanggil.\n\nUrutan skor: E, B, C, D, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-009",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Rekan ASN di dinas Anda memasang logo organisasi yang sudah dibubarkan pemerintah sebagai foto profil. Ia rutin membagikan artikel organisasi itu yang menolak Pancasila ke grup kerja dinas. Dua minggu lalu Anda sudah mengajaknya bicara, tetapi ia tetap melakukannya. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyindirnya di grup kerja supaya ia malu dan berhenti mengirim artikel.",
+        "B": "Saya keluar dari grup kerja dinas supaya tidak ikut membaca artikel- artikelnya.",
+        "C": "Saya melaporkannya ke bagian kepegawaian dengan melampirkan tangkapan layar unggahannya.",
+        "D": "Saya membiarkannya karena artikel itu tidak ada hubungannya dengan pekerjaan saya.",
+        "E": "Saya mengajaknya bicara sekali lagi dan memintanya berhenti membagikan artikel itu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekanmu terus menyebarkan artikel anti-Pancasila ke grup kerja, padahal sudah kamu ajak bicara. Soal ini menguji kapan dialog sudah cukup dan kapan harus melapor.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kamu sudah mengajaknya bicara, dan ia tetap menyebarkan artikel itu ke banyak rekan. SKB 11 menteri dan kepala lembaga tahun 2019 memasukkan penyebaran konten yang menolak Pancasila sebagai pelanggaran ASN. Skor 5 membawa masalahnya ke pihak yang berwenang membina, dengan bukti. Skor 4 masih sopan, tapi dialog yang sama sudah terbukti tidak menghentikan penyebarannya.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Sindiran di grup memicu ribut tanpa menghentikan penyebarannya.\n\nB | 3 | Kamu menghindar, sementara rekan lain di grup tetap menerima artikelnya.\n\nC | 5 | Penyebarannya ditangani pihak yang berwenang, dan buktinya jelas.\n\nD | 1 | Penyebaran konten anti-Pancasila oleh ASN dibiarkan terus berjalan.\n\nE | 4 | Niatmu baik, tapi dialog yang sama sudah tidak menghentikannya.\n\nUrutan skor: C, E, B, A, D",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-010",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Keponakan Anda yang berusia 15 tahun dititipkan di rumah Anda selama orang tuanya bekerja di luar kota. Anda melihat pemain lain di gim daringnya mengirim hadiah item gim dan mengajaknya masuk grup obrolan tertutup. Grup itu berisi video yang memuji serangan bom. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya memblokir akun pemain itu dan menghapus seluruh percakapan di ponselnya.",
+        "B": "Saya menyimpan bukti percakapannya, memberi tahu orang tuanya, lalu melaporkannya ke polisi.",
+        "C": "Saya memarahi keponakan saya dan menyita ponselnya sampai orang tuanya pulang.",
+        "D": "Saya membiarkannya karena anak seusia itu memang senang mencoba hal baru.",
+        "E": "Saya menelepon orang tuanya di luar kota dan mengirimkan tangkapan layar percakapan itu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSeorang anak didekati akun asing dengan hadiah, lalu diajak ke grup berisi pujian terhadap serangan bom. Soal ini menguji langkahmu saat anak menjadi sasaran perekrutan daring.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: isi grupnya memuji serangan bom. Itu sudah lebih dari sekadar gangguan di gim, jadi polisi perlu tahu. Pola perekrutan anak dijawab dengan menyimpan bukti, memberi tahu orang tua, dan melapor. Skor 5 melakukan ketiganya. Skor 4 sudah menjaga bukti dan melibatkan orang tua, tapi akun perekrut masih bebas mendekati anak lain.\n\nCek opsi\n\nOpsi Skor Alasan\n\nA | 3 | Akunnya terblokir, tapi bukti yang dibutuhkan polisi ikut terhapus.\n\nB | 5 | Bukti tersimpan, orang tua tahu, dan perekrutnya bisa ditindak.\n\nC | 2 | Marah dan menyita ponsel tidak menangani akun yang mendekatinya.\n\nD | 1 | Ajakan masuk grup pemuji bom bukan sekadar rasa ingin tahu.\n\nE | 4 | Langkahmu benar, tapi akun perekrut belum dilaporkan.\n\nUrutan skor: B, E, A, C, D",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-011",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda guru ASN di sebuah SD negeri. Sekolah mengikuti karnaval pakaian adat dalam rangka hari jadi kabupaten. Seorang orang tua siswa menulis di grup kelas bahwa pakaian adat itu sesat dan mengajak orang tua lain melarang anaknya ikut. Beberapa orang tua mulai ragu. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta kepala sekolah yang menanggapi tulisan orang tua itu di grup.",
+        "B": "Saya menghapus orang tua itu dari grup kelas supaya ajakannya tidak meluas.",
+        "C": "Saya menjelaskan di grup kelas bahwa karnaval itu kegiatan budaya, bukan ibadah.",
+        "D": "Saya mewajibkan semua siswa ikut dan memberi nilai jelek kepada siswa yang tidak ikut karnaval.",
+        "E": "Saya menghubungi orang tua itu secara pribadi, lalu menjelaskan tujuan karnaval di grup kelas."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSeorang orang tua menyebut tradisi daerah sesat dan mengajak orang lain menjauhinya. Soal ini menguji caramu menjaga kegiatan budaya tanpa memaksa dan tanpa menghakimi.\n\nPenyelesaian\n\nModerasi beragama dalam Perpres 58/2023 menghargai budaya lokal yang tidak melanggar hukum, dan tetap menghormati keyakinan setiap orang. Skor 5 berdialog dengan orang tua itu dan meluruskan di grup, tanpa memaksa keluarga mana pun. Skor 4 meluruskan, tapi orang tua yang menulis tidak diajak bicara, jadi ia bisa makin merasa diserang.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Kamu melempar tanggapan ke orang lain, padahal grup itu tanggung jawabmu.\n\nB | 2 | Mengeluarkannya dari grup memutus dialog dan bisa memancing ribut.\n\nC | 4 | Penjelasanmu benar, tapi orang tua yang menulis tidak diajak bicara.\n\nD | 1 | Memaksa ikut dengan ancaman nilai sama kerasnya dengan melarang ikut.\n\nE | 5 | Kamu berdialog dan meluruskan tanpa memaksa keluarga mana pun.\n\nUrutan skor: E, C, A, B, D",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-012",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda pegawai perusahaan daerah. Seorang tamu kantor menawari Anda beasiswa S2 gratis dari sebuah yayasan. Syaratnya, Anda berbaiat setia kepada pemimpin yayasan yang menolak pemerintahan sah, dan merahasiakan baiat itu dari keluarga. Ia juga menawarkan beasiswa yang sama kepada rekan-rekan Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta waktu untuk berpikir dan tidak membahasnya dengan siapa pun.",
+        "B": "Saya menerima tawaran itu karena biaya kuliah S2 sangat mahal.",
+        "C": "Saya menolak tawaran itu dan mengingatkan rekan-rekan saya supaya tidak ikut menerima beasiswa tersebut.",
+        "D": "Saya menerima beasiswanya, tetapi tidak sungguh-sungguh menjalankan baiatnya.",
+        "E": "Saya menolak dengan sopan, lalu melaporkan tawaran itu ke pimpinan dan bagian SDM."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nTawaran beasiswa dipakai sebagai umpan untuk masuk kelompok yang menolak pemerintahan sah. Soal ini menguji apakah kamu menolak sekaligus melindungi rekan lain.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: syaratnya baiat rahasia kepada pemimpin yang menolak pemerintahan sah. Kerahasiaan dari keluarga adalah tanda khas perekrutan kelompok tertutup. Skor 5 menolak dan membawa tawaran itu ke pihak kantor yang bisa melindungi semua pegawai. Skor 4 peduli pada rekan, tapi tamu itu masih bebas datang menawari orang lain.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Menunda jawaban membiarkan tawaran itu tetap terbuka.\n\nB | 1 | Kamu masuk ke kelompok yang menolak pemerintahan sah demi biaya kuliah.\n\nC | 4 | Rekan-rekanmu terlindungi, tapi tamu itu masih bebas datang lagi.\n\nD | 2 | Menerima berarti kamu sudah terikat dengan kelompok itu.\n\nE | 5 | Kamu menolak, dan kantor bisa mencegah tamu itu menawari pegawai lain.\n\nUrutan skor: E, C, A, D, B",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-013",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Di grup kantor, seorang rekan meneruskan potongan video ceramah tokoh agama yang terdengar menghina umat agama lain. Ia menambahkan komentar marah dan mengajak rekan lain membagikannya. Video utuhnya di kanal resmi lembaga keagamaan tokoh itu menunjukkan ia sedang mengutip pendapat yang ia bantah. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya tidak ikut membagikan video itu dan tidak menanggapi apa pun di grup.",
+        "B": "Saya membagikan video utuhnya ke grup dan mengajak rekan tidak meneruskan potongan itu.",
+        "C": "Saya membagikan potongan video itu ke grup lain supaya lebih banyak orang tahu isinya.",
+        "D": "Saya meminta rekan itu secara pribadi menghapus potongan video dari grup kantor.",
+        "E": "Saya membalas di grup bahwa rekan itu memang suka mengadu domba antarumat beragama di kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nVideo yang dipotong membuat seorang tokoh agama tampak menghina agama lain, dan rekanmu mengajak menyebarkannya. Soal ini menguji caramu meluruskan dengan sumber asli sebelum kemarahan meluas.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: video utuh di kanal resmi menunjukkan konteks yang berbeda. Skor 5 memakai sumber asli itu di grup yang sama, jadi rekan yang sudah menonton potongannya ikut tahu. Skor 4 sopan, tapi rekan lain yang sudah menonton tetap salah paham. Menyebarkan konten yang memicu kebencian berbasis agama bisa dijerat UU ITE Pasal 28 ayat (2) jo. UU 1/2024.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Kamu tidak ikut menyebarkan, tapi salah paham di grup dibiarkan.\n\nB | 5 | Salah paham diluruskan dengan sumber asli di grup yang sama.\n\nC | 1 | Kamu ikut menyebarkan potongan yang memicu kebencian antarumat.\n\nD | 4 | Videonya mungkin terhapus, tapi rekan lain belum tahu konteks aslinya.\n\nE | 2 | Tuduhanmu memanaskan grup tanpa meluruskan isi videonya.\n\nUrutan skor: B, D, A, E, C",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-014",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Adik Anda, mahasiswa tingkat dua, mulai ikut kelompok kajian di tempat kosnya. Sejak itu ia menolak hadir di acara keluarga besar karena menyebut kerabat yang berbeda paham sebagai orang tersesat. Ibu Anda sedih, dan adik Anda masih sering membalas pesan dari Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mendatangi kelompok kajian itu dan memarahi pengurusnya di depan anggota lain.",
+        "B": "Saya membiarkannya dulu karena ia sedang mencari jati diri.",
+        "C": "Saya menasihati adik lewat pesan bahwa sikapnya menyakiti hati ibu.",
+        "D": "Saya menemui adik secara pribadi, mendengar ceritanya, lalu pelan- pelan menyampaikan pandangan saya.",
+        "E": "Saya berhenti membalas pesan adik sampai ia mau datang ke acara keluarga."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAdikmu mulai memusuhi kerabat yang berbeda paham, tapi masih dekat denganmu. Soal ini menguji apakah kamu merangkul lewat dialog atau malah memutus hubungan.\n\nPenyelesaian\n\nPetunjuknya kalimat terakhir: adikmu masih sering membalas pesanmu. Orang yang mulai menutup diri lebih mau mendengar orang yang ia percaya daripada teguran. Skor 5 memakai kedekatan itu untuk mendengar dan meluruskan. Skor 4 benar isinya, tapi nasihat tanpa mendengarkan bisa membuat adikmu merasa dihakimi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Marah di depan anggota kelompok membuat adikmu makin membela kelompoknya.\n\nB | 3 | Hubungan tetap baik, tapi perubahan sikapnya dibiarkan.\n\nC | 4 | Nasihatmu benar, tapi tanpa mendengar alasannya, adikmu bisa makin menutup diri.\n\nD | 5 | Dialog dimulai dari mendengarkan, jadi adikmu merasa ditanggapi, bukan dihakimi.\n\nE | 2 | Memutus komunikasi menjauhkan adikmu dari satu-satunya orang yang masih ia dengar.\n\nUrutan skor: D, C, B, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-015",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda pengelola perpustakaan di sebuah SMP negeri. Anda menemukan buku sumbangan yang berisi ajakan mengkafirkan pemerintah dan memeranginya. Catatan peminjaman menunjukkan buku itu sudah dipinjam lima siswa bulan ini. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya memindahkan buku itu ke rak paling atas supaya jarang dilihat siswa.",
+        "B": "Saya menarik buku itu, melapor ke kepala sekolah, dan meminta lima siswa itu didampingi.",
+        "C": "Saya menarik buku itu dari rak dan melaporkan isinya kepada kepala sekolah.",
+        "D": "Saya membiarkannya di rak karena semua buku sumbangan sudah diterima sekolah.",
+        "E": "Saya membakar buku itu di halaman sekolah supaya semua siswa tahu bahwa isi buku itu berbahaya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nBuku yang mengajak memerangi pemerintah sudah dibaca beberapa siswa. Soal ini menguji caramu menghentikan penyebaran konten provokatif dan menangani yang sudah terpapar.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: buku itu sudah dipinjam lima siswa. Menarik buku menghentikan penyebaran ke depan, tapi lima siswa itu sudah membacanya. Skor 5 juga memastikan mereka didampingi guru. Skor 4 benar dalam menarik dan melapor, tapi siswa yang sudah membaca tidak mendapat penjelasan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Bukunya masih bisa dipinjam siapa pun yang mencarinya.\n\nB | 5 | Penyebarannya berhenti, dan siswa yang sudah membaca didampingi.\n\nC | 4 | Bukunya tertarik, tapi siswa yang sudah membaca belum didampingi.\n\nD | 1 | Konten yang mengajak memerangi pemerintah tetap beredar di sekolah.\n\nE | 2 | Membakar buku di depan siswa memancing ribut tanpa menjelaskan isinya.\n\nUrutan skor: B, C, A, E, D",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-016",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda kepala seksi yang menyusun jadwal piket pelayanan. Rekan beragama Hindu meminta tukar jadwal karena piketnya jatuh pada Hari Raya Nyepi, dan rekan lain bersedia menggantikan. Seorang staf memprotes di grup bahwa rekan itu diistimewakan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta kedua rekan itu mengatur sendiri pertukaran jadwal piketnya.",
+        "B": "Saya menyetujui pertukaran jadwal piket itu tanpa menanggapi protes di grup.",
+        "C": "Saya menyetujui pertukaran itu dan menjelaskan di grup bahwa semua hari raya diperlakukan sama.",
+        "D": "Saya menolak pertukaran itu dan meminta rekan tersebut tidak membawa urusan agama ke pekerjaan.",
+        "E": "Saya menolak permintaan itu dan meminta rekan tersebut tetap piket sesuai jadwal yang sudah ditetapkan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekanmu ingin menjalankan hari raya agamanya, dan ada yang menganggapnya perlakuan istimewa. Soal ini menguji caramu memberi kesempatan beribadah secara adil untuk semua.\n\nPenyelesaian\n\nPetunjuknya kalimat kedua: ada rekan yang bersedia menggantikan, jadi pelayanan tetap jalan. Menghormati keyakinan orang lain berarti memberi kesempatan beribadah dengan aturan yang sama untuk semua agama. Skor 5 menyetujui dan meluruskan kesan diistimewakan. Skor 4 adil kepada rekan itu, tapi salah paham di grup dibiarkan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Sebagai penyusun jadwal, kamu melepas tanggung jawab yang seharusnya kamu pegang.\n\nB | 4 | Keputusannya adil, tapi kesan diistimewakan tetap beredar di grup.\n\nC | 5 | Rekanmu bisa beribadah, dan aturan yang adil untuk semua dijelaskan.\n\nD | 1 | Kesempatan beribadah ditolak, dan keyakinan rekanmu dianggap gangguan.\n\nE | 2 | Jadwal dijadikan alasan menolak hak beribadah, padahal ada pengganti.\n\nUrutan skor: C, B, A, E, D",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-017",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda petugas dinas perdagangan yang sering bertugas di pasar. Para pedagang menolak rencana relokasi dan ingin menyampaikan keberatan. Seorang pria dari luar pasar mengajak mereka berhenti membayar retribusi dan mengusir aparat dari pasar dengan senjata tajam. Dinas Anda membuka jadwal audiensi untuk pedagang. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta pedagang berhenti menolak relokasi karena keputusannya sudah ditetapkan.",
+        "B": "Saya ikut mendukung ajakan berhenti membayar retribusi supaya suara pedagang lebih didengar dinas.",
+        "C": "Saya menghindari pasar sementara waktu sampai suasana di sana kembali tenang.",
+        "D": "Saya membantu pedagang mendaftar audiensi dan melaporkan ajakan bersenjata itu ke polisi.",
+        "E": "Saya membantu perwakilan pedagang mendaftar audiensi dengan dinas dan menyiapkan keberatannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKeberatan pedagang itu sah, tapi ada orang luar yang mengajak melawan aparat dengan senjata. Soal ini menguji apakah kamu bisa memisahkan kritik yang sah dari ajakan melanggar hukum.\n\nPenyelesaian\n\nPetunjuknya kalimat terakhir: dinas membuka jadwal audiensi. Keberatan pedagang punya jalur sah, jadi tidak perlu dibungkam. Ajakan membawa senjata tajam berbeda, karena itu ancaman kekerasan. Skor 5 menyalurkan keberatan lewat audiensi dan membawa ajakan itu ke polisi. Skor 4 membantu pedagang, tapi ajakan bersenjata masih bisa memancing bentrok.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Keberatan yang sah dibungkam, padahal jalurnya tersedia.\n\nB | 1 | Kamu ikut mendukung ajakan melanggar aturan.\n\nC | 2 | Menghindar membuat pedagang hanya mendengar ajakan pria itu.\n\nD | 5 | Keberatan pedagang tersalur, dan ajakan kekerasan ditangani polisi.\n\nE | 4 | Pedagang terbantu, tapi ajakan membawa senjata belum ditangani.\n\nUrutan skor: D, E, A, C, B",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-018",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda staf kelurahan yang sedang lewat di depan masjid. Sekelompok warga menangkap seorang pria yang dituduh mencuri kotak amal dan bersiap memukulinya. Beberapa warga merekam dengan ponsel. Anda menyimpan nomor Bhabinkamtibmas kelurahan Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta warga menahan diri, menjauhkan pria itu dari kerumunan, dan menelepon Bhabinkamtibmas.",
+        "B": "Saya ikut membentak pria itu supaya ia mengaku dan warga tidak memukulinya.",
+        "C": "Saya membiarkan warga memberi pelajaran kepada pria itu asalkan tidak sampai melukai dirinya.",
+        "D": "Saya menelepon Bhabinkamtibmas dan meminta ia segera datang ke depan masjid.",
+        "E": "Saya meminta warga berhenti merekam supaya kejadian ini tidak menyebar di media sosial."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nWarga hendak main hakim terhadap terduga pencuri. Soal ini menguji apakah kamu mencegah kekerasan dan menyerahkan perkaranya ke aparat.\n\nPenyelesaian\n\nPetunjuknya kalimat kedua: warga sudah bersiap memukul. Dalam situasi ini, keselamatan pria itu dan proses hukum sama-sama penting. Skor 5 meredam warga dulu, lalu memanggil aparat. Skor 4 memanggil aparat yang tepat, tapi selama menunggu, pemukulan bisa sudah terjadi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kekerasan dicegah di tempat, dan perkaranya diserahkan ke aparat.\n\nB | 2 | Membentak ikut memanaskan suasana dan menghakimi sebelum ada bukti.\n\nC | 1 | Kamu membenarkan main hakim sendiri.\n\nD | 4 | Aparat dipanggil, tapi pemukulan bisa terjadi sebelum ia datang.\n\nE | 3 | Rekamannya berhenti, tapi warga masih bersiap memukul.\n\nUrutan skor: A, D, E, B, C",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-019",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda guru ASN yang mengajar di SMA negeri. Beberapa siswa menunjukkan catatan pelajaran dari seorang guru ASN lain yang menyebut demokrasi haram dan melarang siswa hormat bendera. Orang tua siswa sudah mengeluh kepada Anda. Kepala sekolah belum tahu soal ini. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengajak guru itu bicara dan memintanya berhenti menyampaikan materi tersebut.",
+        "B": "Saya menjelaskan kepada siswa di kelas saya bahwa guru itu salah dan tidak perlu didengar.",
+        "C": "Saya meminta orang tua siswa melapor sendiri kepada kepala sekolah.",
+        "D": "Saya membiarkannya karena itu urusan guru tersebut dengan kelasnya.",
+        "E": "Saya melaporkannya ke kepala sekolah beserta catatan siswa, lalu menenangkan orang tua."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekan sesama guru ASN mengajarkan paham anti-Pancasila kepada siswa, dan orang tua sudah mengeluh. Soal ini menguji kapan cukup berdialog dan kapan harus melapor.\n\nPenyelesaian\n\nPetunjuknya kalimat kedua: materi itu sudah disampaikan ke siswa di kelas, jadi sudah menyebar, bukan sekadar pendapat pribadi. Pola rekan yang terpapar dijawab dengan dialog kalau masih pribadi, dan laporan kalau sudah disebarkan. Skor 5 membawa bukti ke kepala sekolah yang berwenang. Skor 4 masih santun, tapi siswa di kelas itu tetap menerima materinya selama menunggu.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Dialognya baik, tapi siswa sudah terpapar dan kepala sekolah tetap tidak tahu.\n\nB | 2 | Menjelekkan rekan di depan siswa tidak menyelesaikan masalah di kelasnya.\n\nC | 3 | Kamu sudah tahu, tapi melemparkan beban melapor ke orang tua.\n\nD | 1 | Paham anti-Pancasila dibiarkan diajarkan kepada siswa.\n\nE | 5 | Pihak yang berwenang tahu, dan buktinya jelas.\n\nUrutan skor: E, A, C, B, D",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-anti-radikalisme-paket-2-020",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda guru bimbingan konseling di sebuah SMA negeri. Seorang siswa mengganti foto profilnya dengan bendera kelompok teror dan menulis kagum pada pelaku bom bunuh diri. Teman sekelasnya bercerita bahwa siswa itu sering berbalas pesan dengan akun luar negeri yang mengajaknya berangkat. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya membina siswa itu, memanggil orang tuanya, dan melaporkan akun itu ke polisi.",
+        "B": "Saya meminta wali kelasnya memantau siswa itu selama beberapa minggu ke depan.",
+        "C": "Saya menegur siswa itu di depan kelas supaya teman-teman sekelasnya tidak ikut meniru perbuatannya.",
+        "D": "Saya mengajak siswa itu bicara secara pribadi dan memanggil orang tuanya ke sekolah.",
+        "E": "Saya menganggapnya wajar karena remaja sering mengunggah hal yang sedang ramai."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSeorang siswa memuji pelaku bom dan diajak berangkat oleh akun luar negeri. Soal ini menguji langkahmu saat anak menjadi sasaran perekrutan kelompok teror.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ada akun luar negeri yang mengajak siswa itu berangkat. Itu sudah tanda perekrutan, jadi polisi perlu tahu, selain sekolah dan orang tua. Skor 5 membina siswa, melibatkan orang tua, dan melapor. Skor 4 menangani siswa dengan baik, tapi akun perekrutnya tetap bebas.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Siswa dibina, orang tua tahu, dan akun perekrut bisa ditindak.\n\nB | 3 | Memantau saja terlalu lambat untuk ajakan berangkat yang sudah ada.\n\nC | 2 | Teguran di depan kelas bisa membuat siswa makin menutup diri.\n\nD | 4 | Siswa ditangani dengan baik, tapi akun perekrut belum dilaporkan.\n\nE | 1 | Pujian kepada pelaku bom dan ajakan berangkat bukan hal yang wajar.\n\nUrutan skor: A, D, B, C, E",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Anti Radikalisme/TKP Anti Radikalisme Paket 2.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-20",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

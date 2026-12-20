@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 1,
+  "batch": "tkp-sahatu-tkp-jejaring-kerja-paket-1",
+  "generatedOn": "2026-12-20",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-tkp",
+    "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-001",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda staf bagian umum sebuah dinas. Menjelang jam pulang, staf bidang keuangan meminta bantuan menyiapkan data inventaris barang untuk laporan yang dikirim besok pagi. Data inventaris memang dikelola bagian Anda, dan pekerjaan Anda hari itu sudah selesai. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengirimkan berkas inventaris yang ada apa adanya untuk diolah sendiri oleh staf keuangan.",
+        "B": "Saya menyiapkan data inventaris sesuai format laporan, lalu mengirimkannya hari itu juga.",
+        "C": "Saya bersedia membantu asalkan staf keuangan mengirim surat permintaan resmi lebih dulu.",
+        "D": "Saya menyarankan staf keuangan lain kali meminta data lebih awal, lalu membantu besok pagi.",
+        "E": "Saya menolak membantu karena laporan keuangan bukan tanggung jawab bagian saya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nUnit lain butuh data yang kebetulan kamu pegang, dan waktunya sudah mepet. Soal ini menguji kesediaanmu membantu unit lain saat permintaannya masuk akal dan kamu punya waktu.\n\nPenyelesaian\n\nAda dua petunjuk: data inventaris dikelola bagianmu, dan pekerjaanmu sudah selesai. Jadi tidak ada alasan menunda. Skor 5 tidak cuma mengirim data, tapi memastikan data itu langsung bisa dipakai untuk laporan besok. Sikap ini sejalan dengan nilai Kolaboratif dalam UU 20/2023 Pasal 4, yaitu mau bekerja sama demi hasil kerja instansi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Kamu membantu, hanya saja pekerjaan merapikan datanya dilempar balik ke staf keuangan.\n\nB | 5 | Data dikirim hari itu dalam bentuk yang siap dipakai, jadi laporan besok aman.\n\nC | 3 | Surat resmi tidak perlu untuk data internal yang memang dikelola bagianmu. Bantuannya jadi tertahan.\n\nD | 2 | Nasihat soal waktu boleh saja. Masalahnya, bantuan baru datang besok pagi, mepet dengan jadwal kirim.\n\nE | 1 | Kamu menolak padahal punya data dan waktu. Laporan instansi yang jadi korban.\n\nUrutan skor: B, A, C, D, E",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-002",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda staf dinas sosial yang mengelola data penerima bantuan. Seorang pegawai dinas lain menelepon dan meminta daftar penerima lengkap dengan NIK dan alamat untuk program dinasnya. Ia belum mengirim permintaan resmi. Dinas Anda punya rekap data tanpa identitas yang boleh dibagikan antarinstansi. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya langsung mengirim daftar lengkap itu lewat aplikasi pesan karena peminta sesama instansi pemerintah.",
+        "B": "Saya menyatakan keberatan membagikan data apa pun yang dikelola dinas saya.",
+        "C": "Saya mengirim rekap tanpa identitas, lalu menjelaskan prosedur permintaan resmi untuk data lengkapnya.",
+        "D": "Saya memintanya mengirim surat permintaan data resmi agar bisa diproses sesuai prosedur.",
+        "E": "Saya meneruskan teleponnya kepada atasan dan tidak ikut membahas permintaan data itu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nUnit lain minta data, tapi datanya memuat NIK dan alamat warga. Yang diuji: bisakah kamu tetap membantu tanpa melanggar aturan data pribadi.\n\nPenyelesaian\n\nNIK dan alamat termasuk data pribadi yang dilindungi UU 27/2022 tentang Pelindungan Data Pribadi. UU 14/2008 Pasal 17 huruf h juga mengecualikan rahasia pribadi dari informasi yang boleh dibuka. Tapi soal ini memberi jalan: ada rekap tanpa identitas yang boleh dibagikan. Skor 5 memakai jalan itu supaya kerja dinas lain tetap jalan, sambil menunjukkan jalur resmi kalau mereka butuh data lengkap.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | NIK dan alamat warga keluar lewat aplikasi pesan tanpa dasar resmi. Ini pelanggaran data pribadi.\n\nB | 2 | Data dianggap milik dinas sendiri, padahal sebagian boleh dan perlu dibagikan antarinstansi.\n\nC | 5 | Kebutuhan mereka terbantu hari itu juga, dan data pribadi warga tetap aman.\n\nD | 4 | Prosedurnya benar. Rekap yang sebenarnya boleh dibagikan saja yang tidak kamu tawarkan.\n\nE | 3 | Kamu tidak salah langkah, tapi juga tidak membantu. Penelepon tidak tahu harus bagaimana.\n\nUrutan skor: C, D, E, B, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-003",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda anggota tim penyusun laporan kinerja tahunan. Dua minggu sebelum tenggat, satu rekan mengerjakan hampir semua bagian, sementara dua anggota lain jarang ikut bekerja. Ketua tim belum membagi tugas secara rinci sejak awal. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya membantu rekan yang kewalahan dengan mengerjakan sebagian bagian laporan miliknya.",
+        "B": "Saya mengurangi bagian kerja saya karena rekan itu tampak sanggup menyelesaikannya sendiri.",
+        "C": "Saya menunggu sampai rekan yang kewalahan itu sendiri datang dan meminta bantuan kepada saya.",
+        "D": "Saya mengusulkan kepada ketua tim pembagian tugas yang rinci, lalu mengerjakan bagian saya.",
+        "E": "Saya meminta ketua tim menegur dua anggota yang jarang ikut bekerja."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nBeban kerja tim tidak merata, dan sumber masalahnya kelihatan: tugas tidak pernah dibagi jelas. Soal ini menguji apakah kamu memperbaiki akar masalahnya atau cuma menambal.\n\nPenyelesaian\n\nPetunjuknya di kalimat ketiga: ketua tim belum membagi tugas secara rinci. Jadi masalahnya bukan rekan yang malas, melainkan pembagian yang kabur. Skor 5 mengusulkan pembagian yang jelas lewat ketua tim dan langsung mengambil bagian sendiri. Skor 4 menolong rekan, tapi pembagiannya tetap kabur dan dua anggota lain tetap tidak bekerja.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Rekan terbantu, sementara pembagian tetap kabur dan dua anggota lain tetap pasif.\n\nB | 1 | Kamu malah menambah beratnya beban rekan itu. Ini kebalikan dari kerja tim.\n\nC | 2 | Kamu melihat rekan kewalahan, tapi memilih menunggu dipanggil.\n\nD | 5 | Akar masalahnya beres: semua orang tahu bagiannya, dan kamu ikut kerja.\n\nE | 3 | Teguran tidak menjawab masalah. Yang kurang justru pembagian tugasnya.\n\nUrutan skor: D, A, E, C, B",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-004",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Dalam rapat koordinasi antarbidang, usulan jadwal kegiatan dari bidang Anda ditolak peserta dari bidang lain. Menurut Anda, alasan penolakannya kurang tepat. Pimpinan rapat meminta kedua bidang mencari jalan tengah sebelum rapat ditutup. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyampaikan bahwa bidang tersebut memang sering mempersulit kegiatan bidang saya.",
+        "B": "Saya diam dan mengikuti keputusan rapat meskipun merasa usulan saya lebih tepat.",
+        "C": "Saya menjelaskan dasar usulan saya, mendengar keberatan mereka, lalu menawarkan jadwal alternatif.",
+        "D": "Saya meminta pimpinan rapat yang memutuskan jadwal karena kedua bidang sulit sepakat.",
+        "E": "Saya menjelaskan ulang dasar usulan saya dengan tenang dan menyerahkan keputusan kepada forum."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nUsulanmu ditolak, dan kamu merasa alasannya kurang pas. Yang diuji: cara kamu menyikapi beda pendapat dengan unit lain di depan forum.\n\nPenyelesaian\n\nKalimat petunjuknya: pimpinan rapat meminta kedua bidang mencari jalan tengah. Artinya yang dicari bukan siapa yang menang, tapi jadwal yang bisa diterima keduanya. Skor 5 tetap menyampaikan alasannya, mau mendengar, lalu datang membawa jalan keluar. Skor 4 sopan, tapi tidak menjawab permintaan pimpinan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Beda pendapat dibawa ke urusan antarbidang. Hubungan kerja bisa rusak.\n\nB | 2 | Kamu memendam pendapat. Forum kehilangan pertimbangan yang mungkin penting.\n\nC | 5 | Kamu membela usulanmu dengan alasan, lalu menawarkan jalan tengah yang diminta.\n\nD | 3 | Tugas mencari titik temu dikembalikan ke pimpinan, padahal yang diminta kedua bidang.\n\nE | 4 | Sikapnya tenang. Hanya saja jalan tengah yang diminta pimpinan tidak muncul.\n\nUrutan skor: C, E, D, B, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-005",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda menyusun laporan triwulan yang membutuhkan data dari tiga bidang. Satu bidang belum mengirim datanya padahal tenggatnya sudah lewat dua hari. Laporan harus dikirim ke kementerian akhir minggu ini. Anda belum tahu apa kendala bidang tersebut. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengirim pengingat resmi kepada bidang tersebut dengan menyebut tenggat pengiriman laporan triwulan ke kementerian.",
+        "B": "Saya menulis di grup kantor bahwa bidang itulah yang membuat laporan terlambat.",
+        "C": "Saya cukup menunggu datanya datang, toh bidang itu sudah pernah saya ingatkan.",
+        "D": "Saya meminta atasan menegur kepala bidang itu supaya datanya segera dikirim.",
+        "E": "Saya menghubungi penanggung jawab data di bidang itu, menanyakan kendalanya, dan menyepakati tanggal kirim."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nUnit lain terlambat dan laporanmu ikut terancam. Soal ini menguji cara kamu mengejar data dari unit lain tanpa merusak hubungan kerja.\n\nPenyelesaian\n\nPetunjuknya di kalimat terakhir: kamu belum tahu kendalanya. Mungkin datanya belum lengkap, mungkin petugasnya sedang cuti. Selama kendalanya belum jelas, teguran atau sindiran tidak menyelesaikan apa-apa. Skor 5 bertanya langsung, lalu mengunci tanggal kirim yang masih cukup untuk laporan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Pengingatnya sopan dan resmi, tapi kendala bidang itu tetap tidak kamu ketahui.\n\nB | 1 | Mempermalukan bidang lain di grup merusak hubungan, dan datanya tetap belum\n\n| | datang.\n\nC | 2 | Kalau hanya menunggu, laporan ke kementerian ikut terlambat.\n\nD | 3 | Atasan dipakai untuk menekan, padahal kamu belum pernah bertanya langsung.\n\nE | 5 | Kamu tahu masalahnya, dan ada tanggal kirim yang disepakati bersama.\n\nUrutan skor: E, A, D, C, B",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-006",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda staf bidang pemberdayaan masyarakat. Bidang lain di instansi Anda ternyata menyiapkan pelatihan UMKM dengan sasaran dan waktu yang hampir sama dengan pelatihan Anda. Kedua kegiatan masih dalam tahap perencanaan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengajak bidang itu menyelaraskan sasaran dan materi, lalu melaporkan kesepakatannya ke atasan.",
+        "B": "Saya tetap menjalankan rencana pelatihan sesuai anggaran bidang saya yang sudah disetujui.",
+        "C": "Saya memastikan daftar peserta kedua pelatihan tidak sama tanpa membahas materinya.",
+        "D": "Saya mempercepat pelatihan saya supaya peserta lebih dulu ikut kegiatan bidang saya.",
+        "E": "Saya melaporkan kemiripan kedua kegiatan itu kepada atasan saya dan menunggu arahannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nDua bidang di instansi yang sama menyiapkan kegiatan yang mirip. Yang diuji: apakah kamu mau berkoordinasi supaya tidak ada kerja dan anggaran ganda.\n\nPenyelesaian\n\nKalimat petunjuknya: kedua kegiatan masih dalam tahap perencanaan. Jadi masih ada waktu untuk menyelaraskan, sebelum anggaran terpakai dua kali untuk hal yang sama. Skor 5 bicara langsung dengan bidang itu dan tetap melapor ke atasan. Skor 1 malah mengubah rekan kerja jadi pesaing.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Koordinasi terjadi sejak perencanaan, dan atasan tahu hasilnya.\n\nB | 2 | Anggaran yang sudah disetujui tidak menghapus masalah kerja ganda.\n\nC | 3 | Peserta tidak dobel, tapi materi dan sasarannya masih bisa tumpang tindih.\n\nD | 1 | Kegiatan sesama bidang dijadikan perlombaan berebut peserta.\n\nE | 4 | Melapor itu langkah yang benar. Kamu sendiri belum berbicara dengan bidang yang bersangkutan.\n\nUrutan skor: A, E, C, B, D",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-007",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Seorang CPNS baru ditempatkan di seksi Anda dan belum mengenal alur kerja serta aplikasi kantor. Atasan sedang dinas luar selama seminggu. Sebelum berangkat, atasan meminta seksi Anda melibatkan pegawai baru itu dalam pekerjaan yang sedang berjalan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya membiarkannya mengamati pekerjaan rekan-rekan sampai ia mengerti sendiri.",
+        "B": "Saya memberinya panduan alur kerja dan menawarkan diri untuk ditanya kapan saja.",
+        "C": "Saya memberinya tugas fotokopi saja karena ia belum bisa diandalkan untuk tugas yang lain.",
+        "D": "Saya memintanya mempelajari dokumen alur kerja sambil menunggu atasan kembali.",
+        "E": "Saya mengenalkannya kepada rekan-rekan, menjelaskan alur kerja, lalu mengajaknya mengerjakan tugas yang berjalan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAda orang baru di timmu dan atasan sedang tidak ada. Soal ini menguji kesediaanmu merangkul rekan baru supaya cepat bisa bekerja.\n\nPenyelesaian\n\nPetunjuknya: atasan sudah meminta pegawai baru dilibatkan dalam pekerjaan yang berjalan. Jadi yang dicari bukan sekadar memberi bahan bacaan, melainkan membuatnya ikut bekerja. Skor 5 mengenalkannya ke tim dan langsung memberinya peran dalam tugas yang sedang jalan. Skor 4 ramah, tapi pegawai baru itu masih belajar sendirian.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Ia dibiarkan mencari tahu sendiri tanpa ada yang membimbing.\n\nB | 4 | Bantuannya nyata, hanya saja ia belum dilibatkan dalam pekerjaan seperti pesan atasan.\n\nC | 1 | Ia dianggap tidak mampu sebelum diberi kesempatan.\n\nD | 3 | Seminggu hanya membaca dokumen. Pesan atasan untuk melibatkannya tidak dijalankan.\n\nE | 5 | Pegawai baru langsung punya teman kerja dan peran nyata, sesuai pesan atasan.\n\nUrutan skor: E, B, D, A, C",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-008",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Instansi Anda bekerja sama dengan sebuah perguruan tinggi untuk survei kepuasan masyarakat, dan Anda ditunjuk sebagai penghubung. Tim kampus meminta data pengaduan warga lengkap dengan nama dan nomor telepon. Perjanjian kerja sama hanya membolehkan pertukaran data tanpa identitas. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta tim kampus mengajukan permintaannya langsung kepada pimpinan instansi.",
+        "B": "Saya memberikan seluruh data mentah karena tim kampus adalah mitra resmi yang sudah dikenal instansi.",
+        "C": "Saya memberikan data tanpa identitas sesuai isi perjanjian kerja sama.",
+        "D": "Saya menolak memberikan data apa pun, termasuk yang tanpa identitas, kepada tim kampus.",
+        "E": "Saya memberikan data tanpa identitas, lalu mencari cara lain bersama kampus untuk menjangkau responden."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nMitra resmi meminta data lebih dari yang dibolehkan perjanjian. Yang diuji: cara kamu tetap bekerja sama dengan pihak luar tanpa melanggar batas yang sudah disepakati.\n\nPenyelesaian\n\nPetunjuknya di kalimat ketiga: perjanjian hanya membolehkan data tanpa identitas. Itu batasmu, tapi bukan alasan untuk berhenti bekerja sama. Skor 5 memberi yang boleh diberi, lalu mencari jalan lain bersama kampus, misalnya instansi yang menghubungi warga untuk meminta persetujuan mereka lebih dulu. Nama dan nomor telepon warga dilindungi UU 27/2022 tentang Pelindungan Data Pribadi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Kamu penghubungnya, tapi urusannya dilempar ke pimpinan.\n\nB | 1 | Status mitra resmi tidak memberi hak atas data pribadi di luar perjanjian.\n\nC | 4 | Sudah sesuai perjanjian, tapi masalah kampus menjangkau responden dibiarkan.\n\nD | 2 | Data yang sebenarnya boleh dibagikan pun ditahan. Kerja sama jadi macet.\n\nE | 5 | Batas perjanjian dijaga, dan survei tetap punya jalan untuk berjalan.\n\nUrutan skor: E, C, A, D, B",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-009",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Tim Anda menyelesaikan inovasi layanan yang kemudian dipuji kepala dinas. Dalam rapat pimpinan, kepala dinas menyebut inovasi itu sebagai hasil kerja Anda seorang. Padahal dua rekan dari bidang lain ikut menyumbang ide dan tenaga, dan keduanya juga hadir di rapat itu. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya berterima kasih, lalu menyebutkan di rapat itu peran kedua rekan dari bidang lain.",
+        "B": "Saya diam saja karena sungkan mengoreksi kepala dinas di depan peserta rapat.",
+        "C": "Saya menerima pujian itu karena saya yang memimpin pembuatan inovasi tersebut.",
+        "D": "Saya berterima kasih kepada kedua rekan itu secara langsung setelah rapat selesai.",
+        "E": "Saya menyampaikan kepada kepala dinas secara pribadi setelah rapat bahwa inovasi itu hasil kerja bersama."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPujian untuk kerja tim jatuh ke kamu seorang. Soal ini menguji kejujuranmu soal kontribusi orang lain.\n\nPenyelesaian\n\nPetunjuknya: kedua rekan itu hadir di rapat. Kalau kamu diam, mereka mendengar sendiri jasa mereka tidak disebut. Skor 5 meluruskan saat itu juga, dengan cara yang tetap sopan kepada kepala dinas. Skor 4 juga meluruskan, tapi hanya kepala dinas yang tahu, sementara peserta rapat lain tetap mengira inovasi itu karyamu sendiri.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kontribusi rekan diakui di forum yang sama dengan pujian itu.\n\nB | 2 | Rasa sungkan membuat jasa rekan hilang di depan pimpinan.\n\nC | 1 | Pujian atas kerja bersama diakui sebagai milik sendiri.\n\nD | 3 | Rekan merasa dihargai, tapi catatan di depan pimpinan tetap keliru.\n\nE | 4 | Kepala dinas jadi tahu, sedangkan peserta rapat lain tetap salah paham.\n\nUrutan skor: A, E, D, B, C",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-010",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Dua rekan satu tim Anda berselisih soal pembagian tugas persiapan sebuah acara, sehingga persiapannya tersendat. Acara tinggal lima hari lagi. Keduanya sama-sama dekat dengan Anda dan masih mau mendengar pendapat Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya tidak ikut campur dan fokus mengerjakan bagian tugas saya sendiri.",
+        "B": "Saya membela rekan yang menurut saya benar karena ia selama ini lebih sering membantu saya.",
+        "C": "Saya melaporkan perselisihan itu kepada ketua tim agar ia yang menyelesaikannya.",
+        "D": "Saya mengajak keduanya bicara bersama, mendengar keberatan masing-masing, lalu membantu menyepakati pembagian tugas.",
+        "E": "Saya berbicara dengan masing- masing rekan secara terpisah untuk meredakan suasana."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nDua rekan berselisih dan acara ikut terancam. Yang diuji: kesediaanmu menengahi dengan netral, bukan memihak atau menghindar.\n\nPenyelesaian\n\nKalimat petunjuknya: keduanya dekat denganmu dan masih mau mendengar. Posisimu pas untuk menengahi. Skor 5 mempertemukan keduanya dan mengarahkan pembicaraan ke hal yang dipersoalkan, yaitu pembagian tugas. Bicara terpisah memang meredakan suasana, tapi pembagian tugasnya tetap belum disepakati.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kalau kamu menghindar, persiapan acara tetap tersendat.\n\nB | 1 | Memihak membuat perselisihan makin panas, apalagi alasannya kedekatan pribadi.\n\nC | 3 | Kamu yang paling bisa menengahi, tapi urusannya diserahkan ke ketua tim.\n\nD | 5 | Keduanya bertemu, masalahnya dibahas, dan pembagian tugas disepakati.\n\nE | 4 | Suasana mungkin reda. Pembagian tugas yang jadi sumber masalah belum selesai.\n\nUrutan skor: D, E, C, A, B",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-011",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda staf bagian perencanaan. Setiap bulan, data dari bagian keuangan datang dengan format yang berbeda-beda sehingga laporan Anda sering terlambat. Kedua bagian belum pernah membahas masalah ini. Kepala bagian Anda mendukung jika ada usulan perbaikan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menulis di laporan bahwa keterlambatan selalu disebabkan oleh bagian keuangan.",
+        "B": "Saya meminta kepala bagian menegur bagian keuangan supaya format datanya diseragamkan.",
+        "C": "Saya membuat templat format data yang saya butuhkan, lalu mengirimkannya kepada bagian keuangan untuk dipakai.",
+        "D": "Saya mengusulkan rapat kedua bagian untuk menyepakati satu format data yang dituangkan dalam panduan.",
+        "E": "Saya terus menyusun ulang data dari bagian keuangan setiap bulan seperti biasa."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nMasalah yang sama terjadi tiap bulan. Soal ini menguji apakah kamu membereskan sumbernya bersama unit lain, atau terus menambal sendiri.\n\nPenyelesaian\n\nPetunjuknya: kepala bagian mendukung usulan perbaikan, jadi jalurnya sudah terbuka. Skor 5 mengajak bagian keuangan menyepakati format bersama dan menjadikannya panduan, sehingga masalahnya tidak muncul lagi bulan depan. Satu standar data untuk semua pihak juga prinsip Perpres 39/2019 tentang Satu Data Indonesia. Skor 4 sudah berusaha, tapi formatnya kamu tentukan sendiri dan belum tentu cocok dengan cara kerja bagian keuangan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Menyalahkan unit lain di laporan merusak hubungan dan tidak memperbaiki apa pun.\n\nB | 3 | Teguran dari atasan bisa membuat bagian keuangan defensif, dan formatnya belum tentu cocok.\n\nC | 4 | Ada usaha memperbaiki, tapi formatnya ditetapkan sepihak tanpa dibahas bersama.\n\nD | 5 | Masalah berulang diselesaikan dari sumbernya, dengan format yang disepakati kedua bagian.\n\nE | 2 | Kamu menanggung masalah yang sama setiap bulan tanpa pernah membahasnya.\n\nUrutan skor: D, C, B, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-012",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda pengelola arsip kepegawaian. Seorang rekan dari bagian lain meminta melihat nilai kinerja seorang pegawai yang akan masuk ke timnya. Ia ingin mengenal kemampuan calon anggota tim itu. Atasan langsung pegawai tersebut bisa memberinya gambaran tentang kemampuan kerjanya. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menolak memperlihatkan nilai itu dengan sopan karena termasuk data kepegawaian pribadi.",
+        "B": "Saya memperlihatkan seluruh berkas kepegawaian pegawai itu karena yang meminta sesama pegawai.",
+        "C": "Saya menolak membuka nilai itu dengan santun, lalu menyarankannya bertanya kepada atasan langsung pegawai itu.",
+        "D": "Saya meminta izin atasan saya dulu sebelum memutuskan boleh atau tidaknya.",
+        "E": "Saya hanya menyebutkan secara lisan apakah nilai kinerja pegawai itu tergolong baik, cukup, atau kurang."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekan dari bagian lain minta data kepegawaian yang bukan haknya untuk dilihat. Yang diuji: cara menolak sambil tetap membantu kebutuhannya.\n\nPenyelesaian\n\nNilai kinerja pegawai adalah data kepegawaian pribadi, jadi tidak dibuka untuk pihak yang tidak berwenang. Tapi kebutuhan rekanmu masuk akal: ia ingin tahu kemampuan calon anggota timnya. Petunjuknya ada di kalimat terakhir. Skor 5 menolak membuka data sekaligus menunjukkan orang yang tepat untuk ditanya. Skor 2 terlihat aman karena cuma lisan, padahal isinya tetap membocorkan penilaian.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Penolakannya benar, tapi kebutuhan rekan dibiarkan tanpa jalan keluar.\n\nB | 1 | Seluruh berkas pribadi dibuka tanpa dasar. Status sesama pegawai bukan izin.\n\nC | 5 | Data terjaga, dan rekan tahu ke mana harus bertanya.\n\nD | 3 | Kamu pengelola arsipnya. Aturan ini seharusnya sudah kamu pahami tanpa bertanya dulu.\n\nE | 2 | Disampaikan lisan pun tetap membuka penilaian pribadi pegawai.\n\nUrutan skor: C, A, D, E, B",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-013",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Bagian Anda menunggu persetujuan teknis dari dinas lain untuk memulai sebuah program. Permohonan sudah dikirim tiga minggu lalu, tetapi belum dijawab. Program dijadwalkan mulai bulan depan. Anda mengenal pejabat yang menangani permohonan itu dari rapat koordinasi sebelumnya. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta atasan saya menghubungi pimpinan dinas itu agar permohonan segera diproses.",
+        "B": "Saya mengirim surat susulan untuk menanyakan perkembangan permohonan tersebut.",
+        "C": "Saya memberi tahu calon peserta bahwa program tertunda karena dinas itu lambat bekerja.",
+        "D": "Saya menunggu jawaban dinas itu sesuai prosedur yang sudah saya jalankan.",
+        "E": "Saya menghubungi pejabat itu, menanyakan kendalanya, dan melengkapi berkas yang masih kurang."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nUnit di luar instansimu lambat menjawab, dan programmu terancam mundur. Soal ini menguji cara kamu memakai jejaring yang sudah ada untuk membuka sumbatan.\n\nPenyelesaian\n\nPetunjuknya di kalimat terakhir: kamu kenal pejabat yang menangani permohonan. Hubungan dari rapat koordinasi itu bisa dipakai untuk bertanya langsung, tanpa melompati prosedur. Skor 5 mencari tahu kendalanya dan ikut membereskannya kalau ternyata berkasnya yang kurang. Surat susulan sah, tapi bisa ikut mengantre lagi selama berminggu-minggu.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Atasan dipakai untuk menekan, padahal kamu punya jalur bertanya sendiri.\n\nB | 4 | Langkahnya resmi, tapi lambat dan kendalanya tetap belum diketahui.\n\nC | 1 | Menyalahkan dinas lain di depan warga merusak nama baik pemerintah sendiri.\n\nD | 2 | Prosedur sudah dijalankan, tapi programmu bisa ikut tertunda.\n\nE | 5 | Kendala diketahui dan langsung dibereskan dari sisimu.\n\nUrutan skor: E, B, A, D, C",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-014",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Bagian Anda dan satu bagian lain sama- sama merasa tidak berwenang menangani sebuah jenis keluhan warga. Akibatnya, keluhan itu sudah dua minggu tidak ditangani. Staf kedua bagian mulai saling menyindir di grup pesan kantor. Kepala kedua bagian sama-sama sedang di kantor minggu ini. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengusulkan pertemuan kedua kepala bagian untuk menyepakati penanggung jawab keluhan itu.",
+        "B": "Saya meminta atasan memutuskan sendiri bagian mana yang wajib menangani keluhan itu.",
+        "C": "Saya menangani keluhan yang tertunda itu lebih dulu agar warga tidak menunggu lebih lama.",
+        "D": "Saya tidak menanggapi sindiran di grup dan menunggu ada pembagian tugas yang jelas.",
+        "E": "Saya membalas sindiran di grup dengan menegaskan bahwa keluhan itu urusan bagian lain."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nDua unit saling lempar tanggung jawab, dan warga yang dirugikan. Yang diuji: apakah kamu bisa membawa konflik antarunit ke penyelesaian yang jelas.\n\nPenyelesaian\n\nPetunjuknya: kepala kedua bagian sedang di kantor. Pertemuan bisa digelar minggu ini juga, dan keputusannya mengikat kedua bagian. Skor 5 menuntaskan sumber konfliknya, yaitu siapa yang berwenang. Begitu itu jelas, keluhan yang tertunda bisa langsung ditangani. Skor 4 menolong warga, tapi kalau keluhan serupa datang lagi, kedua bagian akan saling lempar lagi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kewenangannya diputuskan bersama, jadi keluhan sekarang dan berikutnya punya penanggung jawab.\n\nB | 3 | Keputusan diserahkan ke atasan tanpa melibatkan bagian lain.\n\nC | 4 | Warga tertolong hari ini, sementara sumber konfliknya belum selesai.\n\nD | 2 | Kamu tidak memperkeruh suasana, tapi juga tidak menggerakkan penyelesaian.\n\nE | 1 | Sindiran dibalas sindiran. Konfliknya makin panas dan warga tetap menunggu.\n\nUrutan skor: A, C, B, D, E",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-015",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda staf yang mahir mengolah data dengan aplikasi lembar kerja. Bagian lain meminta Anda membantu mengolah data survei untuk laporan mereka. Pekerjaan Anda sendiri cukup banyak, tetapi tenggatnya masih dua minggu lagi. Bagian itu juga akan mengolah data serupa setiap triwulan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengolah data survei itu untuk mereka di sela pekerjaan saya sendiri.",
+        "B": "Saya menolak permintaan itu karena pekerjaan saya sendiri masih banyak.",
+        "C": "Saya membantu mengolah datanya sambil mengajari staf bagian itu supaya triwulan depan bisa mandiri.",
+        "D": "Saya mengirimkan tautan video tutorial supaya mereka mengolah datanya sendiri.",
+        "E": "Saya bersedia membantu setelah pekerjaan saya sendiri selesai dua minggu lagi."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nUnit lain butuh keahlian yang kamu punya. Soal ini menguji apakah bantuanmu berhenti di satu pekerjaan atau ikut menguatkan unit itu.\n\nPenyelesaian\n\nKalimat petunjuknya: bagian itu akan mengolah data serupa setiap triwulan. Kalau kamu cuma mengerjakannya, mereka akan bergantung padamu tiap tiga bulan. Skor 5 membantu sekarang sambil membagi keahlian, dan tenggatmu sendiri masih cukup longgar untuk itu. Video tutorial memang berbagi ilmu, tapi mereka ditinggal belajar sendiri saat sedang dikejar laporan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Bantuannya nyata, tapi triwulan depan mereka akan bergantung lagi padamu.\n\nB | 1 | Tenggatmu masih dua minggu. Menolak di sini kurang beralasan.\n\nC | 5 | Laporan mereka selesai, dan triwulan berikutnya mereka bisa mengerjakan sendiri.\n\nD | 2 | Mereka ditinggal belajar sendiri saat sedang dikejar tenggat.\n\nE | 3 | Bantuan datang terlambat, padahal waktumu sebenarnya masih cukup.\n\nUrutan skor: C, A, E, D, B",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-016",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda panitia bakti sosial yang didukung sebuah perusahaan swasta. Menjelang acara, perwakilan perusahaan meminta spanduknya dipasang lebih besar daripada spanduk instansi dan meminta kepala dinas berfoto memegang produk mereka. Perjanjian kerja sama hanya mengatur penyebutan nama perusahaan dalam acara. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengabulkan semua permintaan itu agar perusahaan tidak menarik dukungannya.",
+        "B": "Saya menjelaskan isi perjanjian, lalu menawarkan penyebutan nama perusahaan dalam sambutan acara.",
+        "C": "Saya mengusulkan pembatalan kerja sama karena perusahaan itu hanya mencari keuntungan.",
+        "D": "Saya menolak permintaan itu dengan sopan karena tidak tercantum dalam perjanjian.",
+        "E": "Saya menyerahkan permintaan perusahaan itu kepada kepala dinas untuk diputuskan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nMitra swasta meminta lebih dari yang disepakati. Yang diuji: cara menjaga kerja sama tetap baik tanpa memberi keistimewaan di luar perjanjian.\n\nPenyelesaian\n\nPetunjuknya ada di kalimat terakhir: perjanjian hanya mengatur penyebutan nama perusahaan. Itu batasnya, sekaligus bahan untuk jalan tengah. Skor 5 tetap memberi apresiasi yang memang disepakati, jadi perusahaan merasa dihargai. Pejabat yang berfoto memegang produk swasta bisa terbaca sebagai promosi, dan itu tidak pantas untuk kegiatan dinas.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Mitra diberi keistimewaan di luar perjanjian, termasuk promosi produk oleh pejabat.\n\nB | 5 | Batas dijaga dan mitra tetap mendapat apresiasi yang wajar.\n\nC | 2 | Satu permintaan berlebih dijawab dengan memutus kerja sama. Terlalu jauh.\n\nD | 4 | Sopan dan sesuai aturan, tapi mitra pulang tanpa jalan tengah.\n\nE | 3 | Kamu panitianya, tapi keputusan kecil ini dilempar ke kepala dinas.\n\nUrutan skor: B, D, E, C, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-017",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Dalam rapat tim, seorang rekan junior menyampaikan ide yang menurut Anda bagus, tetapi langsung dipotong rekan senior. Rekan junior itu lalu diam sepanjang rapat. Di awal rapat, pemimpin rapat meminta semua anggota menyampaikan usulan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyebutkan kelebihan ide rekan junior itu saat giliran saya berbicara.",
+        "B": "Saya menyarankan rekan junior itu mengirim idenya secara tertulis setelah rapat.",
+        "C": "Saya mengajukan ide rekan junior itu sebagai usulan saya sendiri di rapat berikutnya.",
+        "D": "Saya meminta pemimpin rapat memberi waktu rekan junior itu menyelesaikan penjelasan idenya.",
+        "E": "Saya diam karena tidak ingin berselisih dengan rekan senior di depan forum."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nIde bagus dari anggota junior tenggelam karena dipotong senior. Soal ini menguji kesediaanmu memastikan setiap anggota tim mendapat kesempatan.\n\nPenyelesaian\n\nPetunjuknya: pemimpin rapat sudah meminta semua anggota menyampaikan usulan. Jadi meminta waktu untuk rekan junior bukan melawan senior, melainkan menjalankan aturan rapat itu sendiri. Skor 5 mengembalikan kesempatan bicara ke pemilik idenya. Skor 4 mendukung idenya, tapi yang bicara tetap kamu, bukan dia.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Idenya terangkat, sedangkan rekan junior tetap tidak bersuara.\n\nB | 3 | Idenya mungkin sampai, tapi di luar forum. Kesempatannya di rapat hilang.\n\nC | 1 | Ide orang lain diakui sebagai milik sendiri.\n\nD | 5 | Pemilik ide mendapat kembali kesempatannya, lewat pemimpin rapat.\n\nE | 2 | Rasa sungkan membuat ide bagus tenggelam.\n\nUrutan skor: D, A, B, E, C",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-018",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Atasan meminta Anda membuat aplikasi pendataan tamu kantor. Saat mulai bekerja, Anda mengetahui bahwa dinas kominfo di daerah Anda sudah menyediakan aplikasi serupa untuk semua instansi. Aplikasi itu masih bisa diatur sesuai kebutuhan tiap kantor. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengecek aplikasi itu bersama dinas kominfo, lalu mengusulkan kepada atasan agar kantor memakainya.",
+        "B": "Saya tetap membuat aplikasi baru sesuai perintah atasan tanpa menyampaikan temuan itu.",
+        "C": "Saya memberi tahu atasan tentang aplikasi itu dan menyarankan kantor memakainya.",
+        "D": "Saya bertanya kepada atasan apakah aplikasi baru tetap perlu dibuat.",
+        "E": "Saya membuat aplikasi baru dengan fitur yang lebih lengkap supaya kantor saya terlihat lebih unggul."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nTugas yang diberikan ternyata sudah dikerjakan unit lain. Yang diuji: apakah kamu mau memakai yang sudah ada, atau membuat ulang dan menghabiskan sumber daya.\n\nPenyelesaian\n\nPetunjuknya: aplikasi itu bisa diatur sesuai kebutuhan tiap kantor. Jadi alasan membuat aplikasi sendiri hampir tidak ada. Skor 5 memastikan dulu kecocokannya bersama pemilik aplikasi, baru mengusulkan ke atasan, sehingga usulannya kuat. Perpres 95/2018 tentang SPBE juga mendorong instansi memakai aplikasi bersama supaya tidak ada pembangunan aplikasi ganda.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Usulannya sudah diuji bersama pemilik aplikasi, jadi atasan mudah memutuskan.\n\nB | 2 | Perintah dijalankan apa adanya, walau hasilnya kerja ganda.\n\nC | 4 | Arahnya benar, tapi kecocokan aplikasi belum dicek.\n\nD | 3 | Bertanya itu wajar, hanya saja kamu datang tanpa informasi yang membantu atasan memutuskan.\n\nE | 1 | Kerja ganda dibuat dengan sengaja demi gengsi unit.\n\nUrutan skor: A, C, D, B, E",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-019",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda ketua tim kecil beranggotakan empat orang. Seorang anggota sering menolak tugas tambahan dengan alasan sibuk, sehingga pekerjaan menumpuk pada anggota lain. Beberapa anggota mulai mengeluh. Anda belum pernah menanyakan beban kerja anggota itu secara langsung. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya membagi tugas tambahan secara bergiliran supaya semua anggota tim mendapat bagian yang sama.",
+        "B": "Saya menanyakan beban kerja anggota itu, lalu membagi ulang tugas tim secara terbuka.",
+        "C": "Saya mengerjakan sendiri tugas- tugas yang ditolak anggota itu agar tidak ada keributan.",
+        "D": "Saya melaporkan anggota itu kepada atasan supaya ia ditegur.",
+        "E": "Saya meminta anggota lain memaklumi kesibukan rekannya dan tetap mengerjakan tugas tambahan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKamu ketua tim, dan bebannya tidak merata. Soal ini menguji apakah kamu mencari tahu penyebabnya sebelum mengambil tindakan.\n\nPenyelesaian\n\nPetunjuknya: kamu belum pernah bertanya langsung kepada anggota itu. Bisa jadi ia memang kewalahan oleh tugas lain, bisa juga tidak. Skor 5 mencari tahu dulu, lalu membagi ulang tugas secara terbuka supaya semua anggota melihat pembagiannya adil. Bergiliran terdengar adil, tapi mengabaikan beban tiap orang yang berbeda.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Kelihatan adil, padahal beban kerja tiap orang tidak dihitung.\n\nB | 5 | Keputusan diambil setelah tahu masalahnya, dan pembagiannya terbuka untuk semua.\n\nC | 1 | Masalahnya ditutup dengan menanggung sendiri. Pembagian tetap timpang.\n\nD | 3 | Kamu ketuanya, tapi langsung melapor tanpa bertanya dulu.\n\nE | 2 | Keluhan anggota diredam tanpa ada perubahan.\n\nUrutan skor: B, A, D, E, C",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-jejaring-kerja-paket-1-020",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Setiap ada kegiatan besar, bagian Anda dan bagian umum selalu berselisih soal peminjaman kendaraan dinas karena jadwalnya bentrok. Masalah ini sudah berulang beberapa kali dalam setahun terakhir. Hingga kini belum ada jadwal peminjaman yang bisa dilihat semua bagian. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyewa kendaraan lain setiap kali jadwalnya bentrok agar kedua bagian tidak perlu berselisih lagi.",
+        "B": "Saya mengusulkan kepada bagian umum jadwal peminjaman kendaraan bersama yang bisa dilihat semua bagian.",
+        "C": "Saya selalu memesan kendaraan jauh hari setiap kali bagian saya punya kegiatan.",
+        "D": "Saya memakai kendaraan yang tersedia tanpa izin karena bagian saya juga berhak.",
+        "E": "Saya meminta atasan membicarakan masalah ini dengan kepala bagian umum."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPerselisihan yang sama terjadi berulang kali. Yang diuji: apakah kamu menambal masalah setiap kali muncul, atau mengusulkan sistem supaya masalahnya berhenti.\n\nPenyelesaian\n\nPetunjuknya di kalimat terakhir: belum ada jadwal bersama. Itulah sumber bentroknya. Skor 5 mengusulkan jadwal yang bisa dilihat semua bagian, bersama bagian umum yang mengelola kendaraan. Memesan jauh hari membantu bagianmu, tapi bagian lain tetap bisa bentrok. Menyewa kendaraan menghindari keributan dengan biaya tambahan yang sebenarnya tidak perlu.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Keributan hilang, tapi biaya bertambah untuk masalah yang bisa dibereskan.\n\nB | 5 | Sumber masalahnya ditutup lewat sistem yang dipakai semua bagian.\n\nC | 4 | Bagianmu aman, tapi masalah antarbagian tetap ada.\n\nD | 1 | Memakai fasilitas tanpa izin justru memperparah perselisihan.\n\nE | 3 | Kamu bisa bicara langsung ke bagian umum, tapi memilih lewat atasan.\n\nUrutan skor: B, C, E, A, D",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Jejaring Kerja/TKP Jejaring Kerja Paket 1.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-20",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

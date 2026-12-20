@@ -1,0 +1,743 @@
+{
+  "schemaVersion": 1,
+  "batch": "tkp-sahatu-tkp-sosial-budaya-paket-3",
+  "generatedOn": "2026-12-20",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-tkp",
+    "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-001",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda baru ditempatkan sebagai perawat di puskesmas sebuah pulau kecil. Warga di sana terbiasa mengobrol lama soal keluarga sebelum menyampaikan keluhan, dan Anda merasa antrean jadi lambat. Kepala dusun menawarkan diri mengenalkan Anda kepada warga di pengajian dan arisan setiap pekan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menolak tawaran kepala dusun karena tugas saya hanya melayani pasien di puskesmas.",
+        "B": "Saya meluangkan waktu menanggapi obrolan warga sebentar sebelum menanyakan keluhannya.",
+        "C": "Saya meminta kepala puskesmas membuat aturan antrean yang membatasi lama pemeriksaan.",
+        "D": "Saya meminta warga langsung menyampaikan keluhan supaya pasien lain tidak menunggu lama.",
+        "E": "Saya ikut kepala dusun ke pengajian dan arisan untuk mengenal warga."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKamu pendatang di pulau yang warganya punya cara berbincang sendiri, dan cara itu terasa lambat buatmu. Soal ini menguji apakah kamu mau belajar kebiasaan setempat atau malah meminta warga yang menyesuaikan diri.\n\nPenyelesaian\n\nPetunjuknya kalimat terakhir: kepala dusun menawarkan diri mengenalkanmu kepada warga. Skor 5 memakai kesempatan itu untuk memahami kebiasaan setempat bersama orang lokal. Skor 4 sudah menghargai cara warga berbicara, tapi baru di ruang periksa, dan kamu belum benar-benar mengenal mereka. Nilai Adaptif di UU 20/2023 Pasal 4 meminta ASN cepat menyesuaikan diri dengan lingkungan baru.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kesempatan mengenal warga kamu tolak dengan alasan batas tugas.\n\nB | 4 | Sikapmu sudah menghargai warga, tapi kamu belum mengenal mereka di luar ruang periksa.\n\nC | 2 | Masalahnya kamu serahkan ke atasan, dan kebiasaan warga justru dibatasi.\n\nD | 3 | Kamu meminta warga yang menyesuaikan diri, padahal kamu yang pendatang.\n\nE | 5 | Kamu belajar kebiasaan warga bersama orang yang mereka percaya.\n\nUrutan skor: E, B, D, C, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-002",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda petugas dinas sosial yang mendata calon penerima bantuan di sebuah kampung adat. Jadwal pendataan jatuh pada tiga hari pantang, saat tamu dari luar tidak boleh masuk kampung. Tenggat pendataan masih seminggu lagi. Kepala adat bisa ditemui di balai desa sebelah. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya tetap masuk kampung sesuai jadwal yang sudah ditetapkan program pemerintah.",
+        "B": "Saya menunda pendataan sampai hari pantang selesai dan memberi tahu kepala desa.",
+        "C": "Saya meminta atasan memutuskan apakah pendataan di kampung itu ditunda atau tidak.",
+        "D": "Saya meminta warga kampung datang ke balai desa sebelah untuk didata di sana.",
+        "E": "Saya menemui kepala adat, lalu menyepakati jadwal pendataan setelah hari pantang selesai."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nProgram pendataan bantuan berbenturan dengan hari pantang adat. Soal ini menguji apakah kamu bisa menjalankan program tanpa melanggar adat, dan tanpa mengorbankan tujuannya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga dan keempat: tenggat masih seminggu, dan kepala adat bisa ditemui. Artinya ada waktu untuk menyesuaikan jadwal bersama pemangku adat. Skor 5 menyepakati jadwal bersama kepala adat, jadi warga merasa dihormati dan pendataan tetap selesai. Skor 4 menghormati pantang, tapi jadwal barunya ditentukan sendiri tanpa bicara dengan kepala adat. UUD 1945 Pasal 18B ayat (2) mengakui dan menghormati masyarakat hukum adat beserta hak tradisionalnya.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Pantang adat dilanggar dengan alasan program pemerintah.\n\nB | 4 | Hari pantang dihormati, tapi kepala adat tidak diajak bicara soal jadwal baru.\n\nC | 3 | Kamu punya cukup informasi untuk bertindak, tapi keputusannya dilempar ke atasan.\n\nD | 2 | Warga diminta menyesuaikan diri dengan programmu, padahal mereka sedang menjalani pantang.\n\nE | 5 | Jadwalnya disepakati bersama kepala adat, dan pendataan tetap selesai sebelum tenggat.\n\nUrutan skor: E, B, C, D, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-003",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda ketua panitia acara keakraban kantor yang dijadwalkan Minggu pagi di taman kota. Beberapa rekan Kristiani mengatakan bahwa mereka biasa ke gereja setiap Minggu pagi. Susunan acara masih bisa diubah, dan taman itu bisa dipakai sampai sore. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mempertahankan jadwal karena sebagian besar pegawai bisa hadir pada Minggu pagi.",
+        "B": "Saya memaklumi alasan mereka, tetapi tetap menjalankan susunan acara yang sudah dibuat.",
+        "C": "Saya memindahkan kegiatan utama ke siang hari supaya semua rekan bisa ikut setelah beribadah.",
+        "D": "Saya mempersilakan rekan Kristiani datang setelah ibadah dan menyisakan sebagian kegiatan untuk mereka.",
+        "E": "Saya membuat acara khusus pada hari lain untuk rekan yang tidak bisa datang Minggu pagi."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nJadwal acara kantor bertabrakan dengan waktu ibadah sebagian rekan. Soal ini menguji caramu mengatur kegiatan bersama supaya semua bisa ikut.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: susunan acara masih bisa diubah dan taman bisa dipakai sampai sore. Skor 5 menggeser kegiatan utama, jadi semua pegawai ikut bersama tanpa ada yang tertinggal. Skor 4 memberi ruang, tapi rekan Kristiani tetap ketinggalan sebagian acara. Acara terpisah di skor 3 terlihat adil, padahal justru memisahkan pegawai. UUD 1945 Pasal 29 ayat (2) menjamin kemerdekaan setiap orang untuk beribadah menurut agamanya.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Jadwal dipertahankan demi mayoritas, dan rekan yang beribadah ditinggalkan.\n\nB | 2 | Kamu memahami alasannya, tapi tidak berbuat apa pun padahal jadwal bisa diubah.\n\nC | 5 | Semua rekan bisa beribadah dan tetap ikut kegiatan utama bersama-sama.\n\nD | 4 | Rekan Kristiani diberi ruang, tapi mereka tetap ketinggalan sebagian acara.\n\nE | 3 | Acara terpisah membuat pegawai tidak berkumpul dalam satu kegiatan.\n\nUrutan skor: C, D, E, B, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-004",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda anggota tim humas yang meninjau video sosialisasi sebelum tayang. Di video itu, tokoh yang selalu salah paham dan ditertawakan berbicara dengan logat daerah tertentu. Tim masih punya waktu tiga hari untuk mengubah video. Salah satu rekan tim Anda berasal dari daerah tersebut. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengusulkan karakter itu diubah dan mengajak rekan dari daerah itu menilainya.",
+        "B": "Saya menyetujui video itu supaya penonton lebih tertarik dengan tokoh yang lucu.",
+        "C": "Saya menyampaikan keberatan kepada kepala bagian dan menunggu keputusannya.",
+        "D": "Saya bertanya kepada rekan itu apakah ia tersinggung, lalu membiarkan videonya tetap tayang.",
+        "E": "Saya mengusulkan agar logat tokoh yang ditertawakan itu diganti dengan bahasa Indonesia biasa."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nVideo resmi kantormu memakai logat satu daerah sebagai bahan tertawaan. Soal ini menguji caramu menghentikan stereotip sambil melibatkan orang yang jadi sasarannya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga dan keempat: masih ada waktu tiga hari, dan ada rekan dari daerah itu di tim. Skor 5 mengubah karakternya dan mengajak rekan itu menilai, jadi ia ikut menentukan cara daerahnya digambarkan. Skor 4 menghapus logatnya, tapi rekan yang paling paham tidak dilibatkan. UU 40/2008 tentang Penghapusan Diskriminasi Ras dan Etnis meminta kita tidak merendahkan kelompok etnis mana pun.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Stereotipnya dihapus, dan rekan dari daerah itu ikut menentukan hasilnya.\n\nB | 1 | Logat satu daerah dijadikan bahan tertawaan di video resmi.\n\nC | 3 | Keberatanmu tepat, tapi keputusannya kamu serahkan ke orang lain.\n\nD | 2 | Kamu menyadari masalahnya, tapi videonya tetap tayang.\n\nE | 4 | Stereotipnya hilang, tapi rekan dari daerah itu tidak dilibatkan.\n\nUrutan skor: A, E, C, D, B",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-005",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda panitia pelatihan pegawai yang mengadakan kunjungan lapangan ke kebun percontohan di lereng bukit dengan jalan berundak. Salah satu peserta memakai kursi roda. Ada kebun percontohan lain dengan materi yang sama dan jalan yang landai, hanya sedikit lebih jauh. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyarankan peserta itu tidak ikut kunjungan karena medannya berat.",
+        "B": "Saya meminta peserta itu menunggu di bus dan mengirimkan materi kunjungan kepadanya.",
+        "C": "Saya menanyakan kebutuhan peserta itu, lalu memindahkan kunjungan ke kebun yang jalannya landai.",
+        "D": "Saya menyiapkan beberapa petugas untuk membantu mengangkat kursi rodanya di jalan berundak.",
+        "E": "Saya tetap ke kebun di lereng bukit sesuai rencana awal yang disetujui sebagian besar peserta."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSatu peserta tidak bisa melewati lokasi kunjungan, padahal ada lokasi lain yang setara. Soal ini menguji caramu menyesuaikan kegiatan supaya semua peserta ikut setara.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ada kebun lain yang materinya sama dan jalannya landai. Skor 5 menanyakan kebutuhan peserta dan memilih lokasi yang bisa diakses semua. Skor 4 berniat membantu, tapi peserta itu harus diangkat di jalan berundak, yang tidak nyaman dan berisiko. UU 8/2016 tentang Penyandang Disabilitas menjamin hak mereka untuk ikut serta secara setara.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Peserta itu disarankan mundur, padahal ada lokasi yang bisa ia datangi.\n\nB | 3 | Peserta itu tetap tertinggal dari kegiatan yang diikuti peserta lain.\n\nC | 5 | Kamu bertanya dulu, lalu memilih lokasi yang bisa diakses semua peserta.\n\nD | 4 | Niatmu membantu, tapi diangkat di jalan berundak tidak nyaman dan berisiko.\n\nE | 1 | Kebutuhan satu peserta dikalahkan demi suara mayoritas.\n\nUrutan skor: C, D, B, A, E",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-006",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda penyuluh perikanan di sebuah desa pesisir. Kelompok nelayan jaring dan kelompok nelayan pancing sering bertengkar soal wilayah tangkap, dan kemarin perahu salah satu kelompok dirusak. Desa itu punya forum kelompok nelayan yang bertemu setiap bulan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengimbau kedua kelompok lewat grup nelayan agar menjaga kedamaian di laut.",
+        "B": "Saya mendatangi kedua kelompok satu per satu untuk mendengarkan keluhan masing-masing.",
+        "C": "Saya melaporkan pertengkaran itu kepada kepala desa dan menunggu langkah dari desa.",
+        "D": "Saya mendukung kelompok nelayan pancing karena cara menangkap ikan mereka lebih ramah lingkungan.",
+        "E": "Saya mempertemukan kedua kelompok di forum nelayan untuk menyepakati pembagian wilayah tangkap."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nDua kelompok nelayan bertikai sampai ada perahu yang dirusak. Soal ini menguji caramu menyelesaikan konflik antarkelompok tanpa memihak.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: desa punya forum kelompok nelayan. Skor 5 memakai forum itu untuk mempertemukan kedua pihak dan membuat aturan bersama. Skor 4 mendengarkan dengan adil, tapi kedua kelompok belum duduk bersama, jadi belum ada kesepakatan. Kerusakan perahu tetap bisa dilaporkan ke aparat, tapi akar masalahnya ada di pembagian wilayah tangkap.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Imbauan di grup tidak menyelesaikan rebutan wilayah tangkap.\n\nB | 4 | Kamu mendengarkan dengan adil, tapi kedua kelompok belum dipertemukan.\n\nC | 2 | Konfliknya kamu serahkan ke pihak lain, padahal ada forum yang bisa kamu pakai.\n\nD | 1 | Kamu memihak satu kelompok, jadi kelompok lain makin merasa tersudut.\n\nE | 5 | Kedua pihak duduk bersama di forum yang sah dan menyepakati aturan.\n\nUrutan skor: E, B, A, C, D",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-007",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Warga RT Anda bergotong royong membangun pos kamling pada hari Minggu dari pagi sampai sore. Anda mendapat tugas lembur di kantor sampai pukul sebelas siang hari itu. Ketua RT sudah membagi pekerjaan untuk setiap kelompok rumah. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya ikut membantu kalau tetangga di sebelah rumah saya juga ikut.",
+        "B": "Saya mengirim uang untuk membeli makanan para warga yang bekerja.",
+        "C": "Saya memberi tahu ketua RT, lalu ikut membangun pos kamling setelah lembur.",
+        "D": "Saya tidak ikut dan menganggap iuran keamanan bulanan sudah cukup sebagai bagian saya.",
+        "E": "Saya meminta anggota keluarga mewakili saya di kelompok rumah kami sampai saya pulang."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKegiatan gotong royong warga bertabrakan dengan sebagian jam kerjamu. Soal ini menguji apakah kamu tetap hadir walau hanya sebagian waktu.\n\nPenyelesaian\n\nPetunjuknya kalimat kedua: lembur hanya sampai pukul sebelas, sementara kegiatan berlangsung sampai sore. Skor 5 tetap datang setelah lembur dan memberi tahu ketua RT lebih dulu. Skor 4 mengirim wakil, tapi kamu sendiri tidak hadir padahal masih ada waktu. Uang dan iuran bukan pengganti kehadiran dalam gotong royong.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kehadiranmu bergantung pada tetangga, bukan pada kesadaranmu sendiri.\n\nB | 3 | Uang membantu, tapi tidak menggantikan tenaga dan kebersamaan.\n\nC | 5 | Kamu tetap hadir sebagian waktu dan memberi tahu pengurus.\n\nD | 1 | Iuran keamanan dijadikan alasan untuk tidak ikut bergotong royong.\n\nE | 4 | Keluargamu membantu, tapi kamu sendiri tidak datang padahal masih sempat.\n\nUrutan skor: C, E, B, A, D",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-008",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda memimpin rombongan studi banding kantor ke situs batu menhir yang disakralkan warga. Sebelum masuk, beberapa rekan bilang ingin naik ke atas batu untuk berfoto. Juru kunci situs ada di pintu masuk dan biasa menjelaskan aturan kunjungan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengingatkan rombongan di bus agar tidak naik ke atas batu menhir.",
+        "B": "Saya membiarkan rombongan masuk dan menegur rekan yang naik ke batu saat itu terjadi.",
+        "C": "Saya mengunggah imbauan menjaga sopan santun di grup rombongan sebelum turun dari bus.",
+        "D": "Saya meminta juru kunci menjelaskan aturan kunjungan kepada rombongan sebelum kami masuk.",
+        "E": "Saya mempersilakan mereka berfoto karena batu itu tidak dipagari dan tidak ada larangan tertulis."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekanmu ingin berfoto di atas benda yang disakralkan warga. Soal ini menguji caramu mencegah pelanggaran adat sejak awal dengan melibatkan pemangku adat.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: juru kunci ada di pintu masuk. Skor 5 mencegah pelanggaran sebelum terjadi dan membiarkan juru kunci menjelaskan alasannya, jadi rombongan paham, bukan sekadar dilarang. Skor 4 mencegah, tapi alasannya tidak datang dari orang yang menjaga situs. UU 5/2017 tentang Pemajuan Kebudayaan melindungi ritus dan adat istiadat sebagai objek kebudayaan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Kamu mencegah, tapi rombongan tidak mendengar alasannya dari juru kunci.\n\nB | 2 | Teguran datang setelah pelanggaran terjadi.\n\nC | 3 | Imbauan umum di grup belum tentu mencegah rekan naik ke batu.\n\nD | 5 | Pelanggaran dicegah sejak awal, dan alasannya dijelaskan langsung oleh penjaga situs.\n\nE | 1 | Tidak adanya larangan tertulis dijadikan alasan melanggar yang disakralkan.\n\nUrutan skor: D, A, C, B, E",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-009",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Saat jam istirahat siang, sebuah pohon besar tumbang menimpa rumah warga di samping kantor Anda. Pemilik rumah tidak terluka, dan beberapa tetangga mulai memindahkan dahan dari atap. Anda dan tiga rekan sedang makan siang di kantin kantor. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya melanjutkan makan siang dan membiarkan warga sekitar yang menolong.",
+        "B": "Saya mengajak rekan-rekan ikut membantu dan menanyakan kebutuhan pemilik rumah.",
+        "C": "Saya datang sendiri membantu warga memindahkan dahan dari atap rumah itu.",
+        "D": "Saya menelepon petugas pemadam kebakaran dan kembali melanjutkan makan siang.",
+        "E": "Saya mengunggah foto kejadian itu ke grup kantor supaya pegawai lain ikut prihatin."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nTetangga kantormu kena musibah, dan warga sudah mulai menolong. Soal ini menguji apakah kamu turun langsung dan mengajak orang lain peduli.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kamu bersama tiga rekan dan sedang istirahat. Skor 5 mengajak mereka membantu bersama warga sambil menanyakan kebutuhan pemilik rumah. Skor 4 membantu langsung, tapi rekan-rekanmu tidak diajak, padahal tenaga mereka berguna. Nilai Harmonis di UU 20/2023 Pasal 4 meminta kita suka menolong siapa pun.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Pertolongan warga lain dijadikan alasan untuk tidak peduli.\n\nB | 5 | Kamu membantu bersama rekan dan mencari tahu kebutuhan yang paling mendesak.\n\nC | 4 | Bantuanmu nyata, tapi rekan yang ada di dekatmu tidak diajak.\n\nD | 3 | Petugas dipanggil, tapi kamu sendiri tidak ikut membantu.\n\nE | 2 | Unggahan di grup hanya berupa rasa prihatin.\n\nUrutan skor: B, C, D, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-010",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Yosef, rekan baru dari Papua, sudah dua bulan bekerja di tim Anda. Setiap jam makan siang, rekan lain pergi bersama ke warung langganan tanpa mengajaknya, dan obrolan tim sering membahas hal yang tidak ia kenal. Tim Anda biasa memilih tempat makan siang lewat grup obrolan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyarankan Yosef lebih sering ikut mengobrol supaya cepat akrab dengan tim.",
+        "B": "Saya menemani Yosef makan siang di kantin supaya ia tidak sendirian.",
+        "C": "Saya mengajak Yosef ikut ke warung langganan kalau rekan lain tidak keberatan.",
+        "D": "Saya mengusulkan di grup agar tempat makan dipilih bergiliran dan Yosef selalu diajak.",
+        "E": "Saya tetap ikut rombongan karena kebiasaan makan siang itu sudah ada sebelum Yosef datang."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekan barumu dari luar daerah tidak dilibatkan dalam kebiasaan tim. Soal ini menguji apakah kamu mengubah cara tim berkumpul supaya ia ikut, bukan sekadar menemaninya sendiri.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: tim memilih tempat makan lewat grup. Skor 5 memakai kebiasaan itu untuk membuat Yosef ikut bersama seluruh tim. Skor 4 menemani Yosef, tapi ia tetap terpisah dari rekan lain. Skor 2 meminta Yosef yang menyesuaikan diri, padahal timnya yang belum membuka diri. UU 40/2008 meminta tidak ada perlakuan berbeda karena ras dan etnis.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Beban menyesuaikan diri diletakkan pada Yosef seorang.\n\nB | 4 | Yosef tidak sendirian, tapi tetap terpisah dari tim.\n\nC | 3 | Ajakanmu bergantung pada izin rekan lain.\n\nD | 5 | Cara tim berkumpul diubah, jadi Yosef ikut bersama semua rekan.\n\nE | 1 | Kebiasaan lama dijadikan alasan untuk tetap tidak melibatkan Yosef.\n\nUrutan skor: D, B, C, A, E",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-011",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda penyuluh pertanian yang bertugas bersama Rina, penyuluh perempuan yang ahli hama padi. Saat Rina menjelaskan cara mengatasi wereng, ketua kelompok tani memotongnya dan meminta Anda saja yang menjelaskan. Rina yang menyusun materi pertemuan itu. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya merasa ketua kelompok tani itu kurang menghargai Rina, tetapi tetap mengambil alih penjelasan.",
+        "B": "Saya menyampaikan dengan santun bahwa Rina ahlinya, lalu mempersilakan ia melanjutkan penjelasannya.",
+        "C": "Saya melanjutkan penjelasan, tetapi menyebut bahwa semua materinya disusun oleh Rina.",
+        "D": "Saya meminta ketua kelompok tani membicarakan keberatannya dengan kepala balai penyuluhan.",
+        "E": "Saya mengambil alih penjelasan karena petani di desa itu lebih percaya pada penyuluh laki-laki."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekan perempuanmu yang paling paham materi dipotong karena gendernya. Soal ini menguji caramu meluruskan anggapan keliru dan memberi kesempatan yang sama.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: Rina yang menyusun materi, jadi ia yang paling paham. Skor 5 meluruskan anggapan ketua kelompok tani dengan santun dan mengembalikan kesempatan kepada Rina. Skor 4 menghargai kerja Rina, tapi ketua kelompok tani tetap merasa permintaannya benar. UU 20/2023 meminta kesempatan diberikan berdasarkan kemampuan, bukan jenis kelamin.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kamu menyadari ketidakadilannya, tapi tetap ikut menjalankannya.\n\nB | 5 | Anggapan keliru diluruskan, dan Rina kembali memegang materinya.\n\nC | 4 | Kerja Rina disebut, tapi kesempatannya menjelaskan tetap hilang.\n\nD | 3 | Kamu melempar masalah ke atasan, padahal bisa meluruskannya di tempat.\n\nE | 1 | Anggapan keliru soal gender malah kamu benarkan.\n\nUrutan skor: B, C, D, A, E",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-012",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda guru baru di sebuah SD negeri di desa. Seorang orang tua murid menyampaikan bahwa warga merasa kurang dihargai karena Anda belum berkunjung ke rumah kepala kampung, seperti kebiasaan pendatang di sana. Pak Darto, guru senior yang lahir di desa itu, menawarkan diri menemani Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya berkunjung ke rumah kepala kampung bersama Pak Darto dan bertanya kebiasaan desa lainnya.",
+        "B": "Saya tidak berkunjung dan memusatkan perhatian pada tugas mengajar di sekolah.",
+        "C": "Saya menjelaskan kepada orang tua murid bahwa kebiasaan seperti itu tidak ada di daerah asal saya.",
+        "D": "Saya menanyakan kepada kepala sekolah apakah kunjungan itu termasuk kewajiban guru.",
+        "E": "Saya segera berkunjung sendiri ke rumah kepala kampung dan meminta maaf karena terlambat."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKamu pendatang yang belum menjalankan kebiasaan setempat, dan warga merasa kurang dihargai. Soal ini menguji apakah kamu mau belajar kebiasaan desa bersama orang lokal.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: Pak Darto menawarkan diri menemanimu. Skor 5 menjalankan kebiasaan itu bersama orang lokal sekaligus belajar kebiasaan lain supaya tidak terulang. Skor 4 sudah menjalankannya dan sopan, tapi kamu belum tahu kebiasaan desa yang lain. Nilai Adaptif di UU 20/2023 Pasal 4 meminta ASN cepat menyesuaikan diri.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kamu menjalankan kebiasaan itu dan belajar yang lain bersama orang lokal.\n\nB | 1 | Batas tugas dijadikan alasan untuk tidak mengenal warga.\n\nC | 2 | Kamu meminta warga memahami kebiasaanmu, padahal kamu yang pendatang.\n\nD | 3 | Kebiasaan warga kamu ukur dengan aturan kantor, bukan dengan rasa hormat.\n\nE | 4 | Kebiasaannya kamu jalankan, tapi kamu belum mengenal kebiasaan desa yang lain.\n\nUrutan skor: A, E, D, C, B",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-013",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda pengawas proyek pelebaran jalan desa dari dinas pekerjaan umum. Jalur pelebaran melewati beberapa makam tua, dan keluarga serta tetua desa meminta upacara adat dilakukan sebelum makam dipindahkan. Proyek masih punya waktu dua bulan sebelum tenggat. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya berembuk dengan keluarga dan tetua desa, lalu memasukkan upacara adat ke jadwal proyek.",
+        "B": "Saya menghentikan pekerjaan di sekitar makam sampai ada keputusan dari kepala dinas.",
+        "C": "Saya meminta keluarga mengadakan upacara itu sendiri setelah makam selesai dipindahkan.",
+        "D": "Saya mengizinkan upacara adat dilakukan, lalu meminta keluarga menyelesaikannya dalam satu minggu.",
+        "E": "Saya memindahkan makam sesuai jadwal karena proyek ini sudah disetujui oleh pemerintah desa setempat."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nProyek jalan berbenturan dengan permintaan upacara adat sebelum makam dipindahkan. Soal ini menguji apakah kamu bisa menyesuaikan program dengan adat tanpa menggagalkan proyeknya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: proyek masih punya waktu dua bulan. Ada ruang untuk memasukkan upacara adat tanpa melewati tenggat. Skor 5 menyusun jadwalnya bersama keluarga dan tetua desa. Skor 4 menghormati upacara, tapi batas waktunya kamu tentukan sendiri. UU 5/2017 tentang Pemajuan Kebudayaan melindungi ritus dan adat istiadat.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Jadwal disusun bersama, jadi adat dihormati dan proyek tetap sesuai tenggat.\n\nB | 3 | Proyek terhenti, padahal kamu punya cukup waktu dan wewenang untuk mengatur jadwal.\n\nC | 2 | Urutan yang diminta keluarga dibalik, jadi permintaan mereka tidak dihormati.\n\nD | 4 | Upacara diizinkan, tapi batas waktunya diputuskan sepihak.\n\nE | 1 | Persetujuan proyek dijadikan alasan mengabaikan permintaan adat.\n\nUrutan skor: A, D, B, C, E",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-014",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda sekretaris RT yang memimpin rapat soal iuran perbaikan saluran air. Seorang warga berkata bahwa warga keturunan Tionghoa di gang sebelah pasti sulit diminta iuran karena pelit, dan beberapa orang tertawa. Dua warga keturunan Tionghoa ikut duduk dalam rapat tersebut. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya merasa ucapan itu tidak pantas, tetapi tetap melanjutkan pembahasan iuran perbaikan saluran.",
+        "B": "Saya meminta ucapan itu tidak diulang dan mengajak dua warga itu menyampaikan usulan.",
+        "C": "Saya meminta ketua RT menegur warga yang berbicara itu setelah rapat selesai.",
+        "D": "Saya menyampaikan bahwa ucapan seperti itu tidak pantas, lalu melanjutkan rapat.",
+        "E": "Saya ikut tertawa bersama warga lain supaya suasana rapat tetap santai."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAda ucapan yang merendahkan satu suku di rapat warga, dan warga dari suku itu hadir. Soal ini menguji caramu menghentikan stereotip dan memastikan yang disasar tetap terlibat.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: dua warga keturunan Tionghoa hadir. Skor 5 menghentikan ucapannya dan langsung memberi ruang kepada mereka untuk ikut bicara. Skor 4 tegas, tapi dua warga itu tetap hanya jadi pendengar setelah dijadikan bahan candaan. UU 40/2008 tentang Penghapusan Diskriminasi Ras dan Etnis meminta kita tidak merendahkan kelompok etnis mana pun.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kamu menyadari masalahnya, tapi membiarkannya lewat.\n\nB | 5 | Stereotipnya dihentikan, dan warga yang disasar diajak ikut bicara.\n\nC | 3 | Tegurannya diserahkan ke orang lain dan baru datang setelah rapat.\n\nD | 4 | Ucapannya ditegur, tapi warga yang disasar belum dilibatkan.\n\nE | 1 | Kamu ikut merendahkan warga dari suku tertentu.\n\nUrutan skor: B, D, C, A, E",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-015",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda ketua panitia lomba tujuh belasan yang diadakan karang taruna. Seorang anak autis ingin ikut lomba, tetapi beberapa panitia mengusulkan ia cukup menonton. Ibunya menyampaikan bahwa anaknya bisa ikut lomba tertentu kalau petunjuknya dijelaskan pelan-pelan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya membuat lomba khusus untuk anak itu supaya tidak bersaing dengan anak lain.",
+        "B": "Saya meminta orang tuanya menemani anak itu sepanjang lomba supaya panitia tidak repot.",
+        "C": "Saya mengikuti usulan panitia karena lomba harus berjalan cepat dan tertib.",
+        "D": "Saya mendaftarkan anak itu di lomba yang paling mudah dan meminta panitia mendampinginya.",
+        "E": "Saya menanyakan lomba yang cocok kepada ibunya, lalu meminta panitia menjelaskan pelan-pelan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSeorang anak dengan kebutuhan khusus ingin ikut lomba, dan ibunya tahu caranya. Soal ini menguji caramu menyesuaikan kegiatan supaya ia ikut setara.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ibunya menyebut syarat yang sederhana, yaitu petunjuk dijelaskan pelan-pelan. Skor 5 menanyakan kebutuhannya dan menyesuaikan cara panitia bekerja. Skor 4 memasukkan anak itu ke lomba, tapi pilihannya ditentukan tanpa bertanya. Lomba khusus di skor 3 terlihat ramah, padahal justru memisahkan anak itu dari teman-temannya. UU 8/2016 menjamin akomodasi yang layak bagi penyandang disabilitas.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Lomba khusus memisahkan anak itu dari teman-temannya.\n\nB | 2 | Beban penyesuaian dilempar ke orang tua, padahal panitia yang perlu menyesuaikan diri.\n\nC | 1 | Kelancaran lomba dijadikan alasan menyingkirkan seorang anak.\n\nD | 4 | Anak itu ikut, tapi pilihannya ditentukan tanpa ditanya.\n\nE | 5 | Kamu bertanya, lalu menyesuaikan cara panitia supaya anak itu ikut setara.\n\nUrutan skor: E, D, A, B, C",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-016",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda staf kelurahan. Setiap Minggu pagi, kendaraan jemaat sebuah gereja diparkir di jalan kampung, dan warga RT sebelah kesal karena jalan menjadi sempit. Beberapa warga mulai menulis komentar kasar di media sosial. Kelurahan punya forum rapat RW yang bisa mengundang pengurus rumah ibadah. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya melaporkan keluhan warga kepada lurah dan menunggu arahan darinya.",
+        "B": "Saya mengajak pengurus gereja dan wakil warga menyepakati aturan parkir di rapat RW.",
+        "C": "Saya mengunggah imbauan di media sosial kelurahan agar warga saling menghargai.",
+        "D": "Saya mendukung keluhan warga karena jalan kampung itu milik warga yang tinggal di sana.",
+        "E": "Saya menemui pengurus gereja dan meminta mereka mengatur parkir jemaatnya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKeluhan soal parkir mulai berubah menjadi komentar kasar antarkelompok. Soal ini menguji caramu mempertemukan kedua pihak di forum yang sah tanpa memihak.\n\nPenyelesaian\n\nPetunjuknya kalimat keempat: ada forum rapat RW yang bisa mengundang pengurus rumah ibadah. Skor 5 mempertemukan kedua pihak di forum itu, jadi aturannya disepakati bersama. Skor 4 bergerak, tapi hanya satu pihak yang diminta berubah, dan warga tidak ikut menyepakati. UUD 1945 Pasal 29 ayat (2) menjamin kemerdekaan beribadah, dan kenyamanan warga juga perlu dijaga.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Masalahnya kamu serahkan ke atasan, padahal forum RW bisa kamu pakai.\n\nB | 5 | Kedua pihak duduk bersama dan menyepakati aturan parkir.\n\nC | 3 | Imbauan umum tidak menyelesaikan masalah parkirnya.\n\nD | 1 | Kamu memihak satu kelompok, dan jemaat makin tersudut.\n\nE | 4 | Kamu bertindak, tapi hanya satu pihak yang diminta menyesuaikan diri.\n\nUrutan skor: B, E, C, A, D",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-017",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Tetangga Anda akan menikahkan anaknya, dan warga terbiasa membantu memasak di rumahnya sehari sebelum acara. Sore itu Anda harus mengantar anak les pukul tiga. Kegiatan memasak berlangsung dari pukul tujuh pagi sampai malam. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengirim beberapa bahan masakan ke rumah tetangga sebagai pengganti kehadiran.",
+        "B": "Saya ikut membantu kalau tetangga lain di gang kami juga ikut membantu.",
+        "C": "Saya membantu memasak sejak pagi, lalu pamit sebelum mengantar anak les.",
+        "D": "Saya tidak datang dan menganggap jasa katering tuan rumah sudah cukup.",
+        "E": "Saya datang membantu memasak sebentar pada pagi hari tanpa pamit kepada tuan rumah."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKebiasaan membantu tetangga yang punya hajat bertabrakan dengan sebagian acaramu. Soal ini menguji apakah kamu tetap hadir walau hanya sebagian waktu.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kegiatan memasak berlangsung dari pagi sampai malam, sedangkan les baru sore hari. Skor 5 hadir selama waktunya ada dan pamit dengan sopan. Skor 4 hadir, tapi hanya sebentar padahal waktumu masih panjang, dan tuan rumah tidak tahu kamu pergi. Barang dan uang bukan pengganti kehadiran dalam kegiatan warga.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Bahan masakan membantu, tapi tidak menggantikan kebersamaan.\n\nB | 2 | Kehadiranmu bergantung pada tetangga lain.\n\nC | 5 | Kamu hadir selama waktumu ada dan pamit dengan sopan.\n\nD | 1 | Jasa katering dijadikan alasan untuk tidak datang.\n\nE | 4 | Kamu hadir, tapi lebih singkat dari waktu yang kamu punya, dan pergi tanpa pamit.\n\nUrutan skor: C, E, A, B, D",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-018",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Angin kencang merusak atap sebuah SD di desa tempat Anda bertugas sebagai pendamping desa. Kepala desa mengajak warga memperbaiki atap itu pada Sabtu pagi supaya murid bisa belajar lagi hari Senin. Anda tidak ada tugas kantor pada hari Sabtu. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengirim pesan dukungan kepada kepala sekolah di grup desa.",
+        "B": "Saya datang pada Sabtu pagi dan membantu mengangkut genteng baru ke sekolah.",
+        "C": "Saya ikut membantu kalau kepala desa meminta saya secara langsung.",
+        "D": "Saya datang Sabtu pagi, bertanya bagian yang perlu dibantu, lalu ikut bekerja.",
+        "E": "Saya tidak datang karena perbaikan sekolah bukan bagian dari tugas pendamping desa."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSekolah di desa tempatmu bertugas rusak, dan warga bergotong royong memperbaikinya. Soal ini menguji apakah kamu turun langsung dan membantu sesuai kebutuhan.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kamu tidak ada tugas pada hari Sabtu. Skor 5 datang, bertanya kebutuhan, lalu membantu di bagian yang paling diperlukan. Skor 4 sudah datang dan membantu, tapi belum tentu di bagian yang paling mendesak. Nilai Harmonis di UU 20/2023 Pasal 4 meminta kita suka menolong.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Pesan dukungan tidak memperbaiki atap sekolah.\n\nB | 4 | Kamu hadir dan membantu, tapi belum bertanya apa yang paling dibutuhkan.\n\nC | 3 | Kepedulianmu menunggu diminta.\n\nD | 5 | Kamu hadir dan membantu sesuai kebutuhan yang paling mendesak.\n\nE | 1 | Batas tugas dijadikan alasan untuk tidak peduli.\n\nUrutan skor: D, B, C, A, E",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-019",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda pengurus karang taruna. Dedi, warga yang baru bebas dari penjara, beberapa kali datang ke balai warga, tetapi pemuda lain menjauh dan tidak mengajaknya bicara. Karang taruna sedang membentuk panitia bazar untuk bulan depan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyempatkan diri mengobrol dengan Dedi setiap kali ia datang ke balai warga.",
+        "B": "Saya mengajak Dedi ikut kegiatan kalau pengurus lain setuju.",
+        "C": "Saya menyarankan Dedi menunjukkan perubahan sikapnya dulu supaya pemuda lain mau menerimanya.",
+        "D": "Saya mengajak Dedi masuk panitia bazar dan bekerja bersama pemuda lain.",
+        "E": "Saya ikut menjaga jarak seperti warga lain yang merasa khawatir."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSeorang warga dijauhi karena masa lalunya. Soal ini menguji apakah kamu mengubah cara kelompok bekerja supaya ia ikut terlibat.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: karang taruna sedang membentuk panitia bazar. Skor 5 memakai kegiatan itu supaya Dedi bekerja bersama pemuda lain. Skor 4 ramah, tapi Dedi tetap hanya akrab denganmu, bukan dengan kelompok. Skor 2 meminta Dedi yang membuktikan diri, padahal kelompoknya yang belum membuka diri.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Kamu ramah, tapi Dedi tetap terpisah dari kelompok.\n\nB | 3 | Ajakanmu bergantung pada izin orang lain.\n\nC | 2 | Beban diterima diletakkan sepenuhnya pada Dedi.\n\nD | 5 | Dedi ikut bekerja bersama pemuda lain lewat kegiatan nyata.\n\nE | 1 | Rasa khawatir orang lain dijadikan alasan ikut mengucilkan.\n\nUrutan skor: D, A, B, C, E",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-sosial-budaya-paket-3-020",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Arif, rekan satu bagian Anda, mengajukan cuti untuk mendampingi istrinya melahirkan. Di ruang kerja, beberapa rekan mengejeknya dengan sebutan suami takut istri, dan Arif terlihat tidak nyaman. Instansi Anda mengizinkan pegawai laki-laki mengambil cuti untuk mendampingi istri melahirkan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya bilang dengan santun bahwa cuti itu hak Arif, lalu menawarkan bantuan.",
+        "B": "Saya meminta kepala bagian menegur rekan-rekan yang mengejek Arif.",
+        "C": "Saya merasa ejekan itu tidak pantas, tetapi tidak menanggapinya.",
+        "D": "Saya ikut tertawa karena urusan melahirkan memang biasanya diurus pihak perempuan.",
+        "E": "Saya menawarkan diri kepada Arif untuk menangani sebagian tugasnya selama ia mengambil cuti."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekan laki-laki diejek karena mengambil cuti untuk keluarganya. Soal ini menguji caramu meluruskan anggapan keliru soal peran gender dengan santun.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: instansi mengizinkan cuti itu. Skor 5 meluruskan anggapan keliru secara santun dan membantu pekerjaan Arif. Skor 4 membantu Arif secara nyata, tapi ejekan rekan-rekan dibiarkan. UU 20/2023 menjamin hak ASN atas cuti, dan peran merawat keluarga tidak ditentukan oleh jenis kelamin.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Anggapan keliru diluruskan, dan Arif dibantu secara nyata.\n\nB | 3 | Teguran diserahkan ke atasan.\n\nC | 2 | Kamu menyadari masalahnya, tapi diam saja.\n\nD | 1 | Kamu ikut membenarkan anggapan keliru soal peran gender.\n\nE | 4 | Arif terbantu, tapi ejekan rekan dibiarkan.\n\nUrutan skor: A, E, B, C, D",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Sosial Budaya/TKP Sosial Budaya Paket 3.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-20",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

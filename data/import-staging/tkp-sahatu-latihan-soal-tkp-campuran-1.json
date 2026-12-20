@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "batch": "tkp-sahatu-latihan-soal-tkp-campuran-1",
+  "generatedOn": "2026-12-20",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-tkp",
+    "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-001",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda staf dinas sosial yang mengolah data calon penerima bantuan. Rekan Anda biasa memperkecil ukuran berkas PDF berisi NIK dan alamat warga lewat situs kompres gratis sebelum dikirim lewat surel. Kantor sudah menyediakan aplikasi pengolah PDF resmi yang terpasang di komputer setiap pegawai. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya ikut memakai situs itu karena hasilnya lebih kecil dan lebih cepat.",
+        "B": "Saya mengajaknya memakai aplikasi PDF kantor dan melaporkan unggahan sebelumnya ke tim TI.",
+        "C": "Saya menyarankan ia menghapus NIK dan alamat dulu dari berkas sebelum memakai situs itu.",
+        "D": "Saya meminta tim TI memblokir situs kompres gratis itu dari jaringan kantor.",
+        "E": "Saya menegurnya keras di depan rekan lain agar semua tahu bahayanya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nData pribadi warga diunggah ke situs luar yang tidak dikelola kantor. Soal ini menguji apakah kamu memakai alat resmi dan menangani data yang terlanjur keluar.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kantor sudah punya aplikasi PDF resmi di setiap komputer. Skor 5 memindahkan pekerjaan ke aplikasi itu dan melaporkan unggahan yang sudah terjadi, sebab berkas warga bisa tersimpan di server situs gratis. Skor 4 mencegah ke depan, tapi berkas yang sudah terunggah dibiarkan. Skor 3 mengurangi risiko, tapi data tetap dikirim ke layanan luar. Menegur di depan orang tidak memperbaiki apa pun, dan ikut memakai situs itu menambah kebocoran.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kamu ikut membocorkan data warga.\n\nB | 5 | Kamu memakai alat resmi dan melaporkan data yang terlanjur keluar.\n\nC | 3 | Risiko berkurang, tapi data tetap dikirim ke situs luar.\n\nD | 4 | Kamu mencegah ke depan, tapi unggahan lama dibiarkan.\n\nE | 2 | Teguran di depan umum tidak menyelesaikan masalah.\n\nUrutan skor: B, D, C, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-002",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda staf dinas pariwisata yang mendampingi rombongan pemengaruh media sosial ke kawasan Baduy. Saat memasuki wilayah Baduy Dalam, salah satu dari mereka mulai merekam video untuk kontennya. Pemandu dari warga setempat sudah memberi tahu sejak awal bahwa adat Baduy Dalam melarang pengambilan foto dan video. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menunggu kunjungan selesai, lalu mengingatkan rombongan soal larangan itu di bus.",
+        "B": "Saya memintanya berhenti merekam dan mengajak pemandu menjelaskan alasan larangan itu kepada rombongan.",
+        "C": "Saya memintanya merekam pemandangan alam saja tanpa menyorot wajah dan rumah warga setempat.",
+        "D": "Saya menghampirinya dan memintanya berhenti merekam dengan suara pelan.",
+        "E": "Saya ikut merekam suasana kampung untuk bahan promosi dinas pariwisata."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nTamu yang kamu dampingi melanggar aturan adat di depan matamu. Soal ini menguji apakah kamu menghentikannya saat itu dan melibatkan pemangku adat.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: pemandu dari warga setempat sudah menyampaikan larangan itu. Skor 5 menghentikan pelanggaran saat itu dan melibatkan pemandu, jadi rombongan mendengar alasannya langsung dari pemilik adat. Skor 4 menghentikan perekaman, tapi anggota rombongan lain bisa mengulanginya. Skor 3 baru bertindak setelah semuanya terekam, sedangkan skor 2 menawar aturan adat yang sudah jelas. Skor 1 ikut melanggar dengan alasan promosi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Teguran datang setelah pelanggaran selesai.\n\nB | 5 | Pelanggaran dihentikan, dan pemilik adat menjelaskan alasannya.\n\nC | 2 | Kamu menawar aturan adat, padahal larangannya jelas.\n\nD | 4 | Perekaman berhenti, tapi rombongan lain belum paham alasannya.\n\nE | 1 | Kamu ikut melanggar aturan adat.\n\nUrutan skor: B, D, A, C, E",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-003",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda staf bagian umum di kantor unit layanan PLN. Hampir setiap minggu bidang lain mengirim permintaan alat tulis tanpa tanda tangan atasan, sehingga Anda harus mengembalikannya dan barang terlambat sampai. Rapat koordinasi antarbagian diadakan setiap awal bulan di kantor itu. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminta pengirim mengurus tanda tangan sendiri, lalu memproses setelah lengkap.",
+        "B": "Saya mengeluhkan kebiasaan bidang itu di grup obrolan bagian umum.",
+        "C": "Saya menelepon atasan bidang itu untuk persetujuan, lalu membawa masalahnya ke rapat bulanan.",
+        "D": "Saya menahan semua permintaan dari bidang itu sampai mereka mau tertib sendiri.",
+        "E": "Saya mengirim contoh formulir permintaan yang benar beserta kolom tanda tangan ke semua bidang."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nMasalah antarbagian ini muncul setiap minggu. Soal ini menguji apakah kamu menyelesaikan kebutuhan hari itu sekaligus memperbaiki alurnya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ada rapat koordinasi antarbagian setiap awal bulan. Skor 5 menyelesaikan permintaan hari ini lewat persetujuan atasan pengirim, lalu membawa akar masalahnya ke forum itu. Skor 4 memberi contoh formulir, tapi permintaan hari ini masih tertahan. Skor 3 mengulang cara lama yang membuat barang terlambat. Mengeluh di grup atau menahan semua permintaan tidak menyelesaikan apa pun.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Kamu mengulang cara lama yang membuat barang terlambat.\n\nB | 2 | Keluhan di grup tidak menyelesaikan masalah.\n\nC | 5 | Kebutuhan hari ini selesai, dan akar masalahnya dibawa ke forum.\n\nD | 1 | Kamu menghukum bidang lain dan menghambat pekerjaan.\n\nE | 4 | Cara kirim diperbaiki, tapi permintaan hari ini tertahan.\n\nUrutan skor: C, E, A, B, D",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-004",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda petugas perizinan di dinas kesehatan kabupaten. Seorang ibu ingin mengurus izin produksi pangan industri rumah tangga untuk keripik buatannya, tetapi belum memiliki sertifikat penyuluhan keamanan pangan yang wajib. Dinas mengadakan penyuluhan itu setiap Kamis, dan pendaftarannya bisa dilakukan di loket Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menjelaskan bahwa sertifikat itu wajib dan memberi jadwal penyuluhan berikutnya kepadanya.",
+        "B": "Saya meloloskan izinnya sekarang karena sertifikat itu bisa ia serahkan setelah ikut penyuluhan.",
+        "C": "Saya memintanya bertanya ke puskesmas terdekat soal jadwal penyuluhan keamanan pangan.",
+        "D": "Saya menolak berkasnya dan mengatakan usaha sekecil itu boleh berjualan tanpa izin.",
+        "E": "Saya menjelaskan bahwa sertifikat itu wajib, lalu mendaftarkannya ke penyuluhan Kamis ini."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPemohon belum punya syarat wajib, padahal syarat itu bisa didapat dalam waktu dekat. Soal ini menguji caramu menjaga syarat sambil mempercepat jalannya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: penyuluhan ada setiap Kamis dan pendaftarannya bisa di loketmu. Skor 5 menjaga syarat dan langsung mendaftarkannya, jadi ia tidak perlu datang lagi hanya untuk mendaftar. Skor 4 benar, tapi ia masih harus mengurus pendaftaran sendiri. Skor 3 mengalihkan ke tempat lain padahal pendaftarannya ada di loketmu. Skor 2 memberi informasi keliru bahwa usahanya boleh berjalan tanpa izin. Skor 1 menerbitkan izin resmi tanpa syarat wajib, padahal sertifikat itu menjamin keamanan pangan yang dijual ke warga.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Syarat dijaga, tapi pemohon mengurus pendaftaran sendiri.\n\nB | 1 | Kamu menerbitkan izin tanpa syarat wajib.\n\nC | 3 | Kamu mengalihkan, padahal pendaftaran ada di loketmu.\n\nD | 2 | Kamu memberi informasi keliru dan menolak melayani.\n\nE | 5 | Syarat dijaga, dan pendaftarannya langsung diurus.\n\nUrutan skor: E, A, C, D, B",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-005",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda admin media sosial resmi dinas sosial provinsi. Warga melaporkan akun yang memakai logo dinas dan menawarkan pencairan bantuan dengan biaya administrasi Rp100 ribu. Platform media sosial menyediakan fitur pelaporan akun yang meniru instansi. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengunggah peringatan di akun resmi bahwa bantuan dinas tidak dipungut biaya.",
+        "B": "Saya membiarkan akun itu dan menunggu warga berhenti melapor dengan sendirinya.",
+        "C": "Saya meneruskan laporan warga itu ke atasan dan menunggu arahannya.",
+        "D": "Saya melaporkan akun itu lewat fitur peniruan dan mengunggah peringatan di akun resmi.",
+        "E": "Saya menulis komentar di unggahan akun palsu itu dan menyebut pemiliknya sebagai penipu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAkun palsu memakai nama instansimu untuk menipu warga. Soal ini menguji apakah kamu memakai jalur resmi platform dan melindungi warga.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: platform punya fitur pelaporan akun peniru. Skor 5 memakai fitur itu supaya akunnya ditindak, lalu memperingatkan warga lewat akun resmi. Skor 4 melindungi warga, tapi akun palsu tetap bisa menjerat korban baru. Skor 3 menunda tindakan padahal penipuan sedang berjalan. Berkomentar di akun palsu hanya meladeni penipunya, dan skor 1 tidak bertindak sama sekali.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Warga diperingatkan, tapi akun palsu tetap aktif.\n\nB | 1 | Kamu tidak bertindak.\n\nC | 3 | Kamu menunda saat penipuan sedang berjalan.\n\nD | 5 | Akun dilaporkan, dan warga diperingatkan.\n\nE | 2 | Kamu meladeni akun palsu, bukan melaporkannya.\n\nUrutan skor: D, A, C, E, B",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-006",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda bendahara pengeluaran di sebuah dinas. Menjelang akhir tahun, kepala bidang meminta Anda memakai sisa anggaran rapat untuk membeli ponsel baru bagi keperluan kerja bidangnya. Belanja ponsel tidak tercantum dalam dokumen pelaksanaan anggaran (DPA) tahun ini, tetapi bisa diusulkan pada perencanaan anggaran tahun depan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menjelaskan bahwa belanja itu di luar DPA dan menawarkan mengusulkannya tahun depan.",
+        "B": "Saya meminta perintah itu dibuat tertulis dulu sebelum memproses pembeliannya.",
+        "C": "Saya menolak dengan sopan sambil menunjukkan isi DPA yang tidak memuat belanja ponsel.",
+        "D": "Saya sebenarnya ragu, tetapi tetap memproses pembelian itu supaya hubungan dengan atasan tetap baik.",
+        "E": "Saya membeli ponselnya dan mencatatnya sebagai belanja konsumsi rapat."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAtasan memerintahkan belanja yang tidak ada dalam anggaran. Soal ini menguji apakah kamu menolak pelanggaran dengan sopan sambil menawarkan cara yang sah.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: belanja itu bisa diusulkan lewat perencanaan tahun depan. Skor 5 menolak bagian yang melanggar dan memberi jalan yang sah, jadi kebutuhan bidang tetap punya jalan keluar. Skor 4 menolak dengan benar tanpa menawarkan jalan lain. Skor 3 seolah taat aturan, padahal perintah tertulis tidak membuat belanja di luar DPA jadi sah. Skor 2 dan 1 sama-sama melanggar, dan skor 1 menambah pencatatan palsu.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kamu menolak pelanggaran dan menawarkan jalan yang sah.\n\nB | 3 | Perintah tertulis tidak membuat pelanggaran jadi sah.\n\nC | 4 | Kamu menolak dengan benar, tapi tanpa jalan keluar.\n\nD | 2 | Kamu tetap melanggar demi menjaga hubungan.\n\nE | 1 | Kamu melanggar dan memalsukan catatan belanja.\n\nUrutan skor: A, C, B, D, E",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-007",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda staf dinas perhubungan yang bertugas di terminal bus kabupaten. Tukang ojek pangkalan dan pengemudi ojek daring hampir bentrok saat berebut penumpang di pintu keluar terminal. Kepala terminal sudah mengizinkan aula kantor dipakai untuk pertemuan kedua kelompok. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya membela tukang ojek pangkalan yang sudah lebih lama mangkal di terminal.",
+        "B": "Saya menjauh dari lokasi karena urusan ojek bukan tugas staf terminal.",
+        "C": "Saya memasang papan larangan menjemput penumpang di pintu keluar terminal.",
+        "D": "Saya menenangkan kedua kelompok di lokasi dan meminta mereka bergantian mengambil penumpang hari itu.",
+        "E": "Saya mengundang perwakilan kedua kelompok ke aula untuk menyepakati titik jemput bersama."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nDua kelompok berebut sumber nafkah yang sama. Soal ini menguji apakah kamu mempertemukan mereka di forum yang sah tanpa memihak.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: aula sudah boleh dipakai untuk pertemuan. Skor 5 mempertemukan kedua pihak dan membuat aturan bersama, jadi keributan tidak berulang. Skor 4 meredakan keadaan hari itu, tapi belum ada kesepakatan. Skor 3 membuat aturan sepihak tanpa mendengar mereka. Skor 2 memihak satu kelompok, dan skor 1 lepas tangan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kamu memihak satu kelompok.\n\nB | 1 | Kamu lepas tangan.\n\nC | 3 | Aturanmu sepihak tanpa mendengar mereka.\n\nD | 4 | Keadaan tenang, tapi belum ada kesepakatan.\n\nE | 5 | Kedua pihak dipertemukan dan membuat aturan bersama.\n\nUrutan skor: E, D, C, A, B",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-008",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda pembimbing mahasiswa magang di kantor kecamatan. Seorang mahasiswa bimbingan Anda sering menonton video ajakan bergabung dengan kelompok bersenjata di luar negeri, lalu bertanya kepada Anda cara mengurus paspor dengan cepat. Kampusnya memiliki dosen pembimbing lapangan yang bisa dihubungi kapan saja. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengajaknya bicara, mengabari dosen pembimbingnya, dan melaporkan video itu ke polisi.",
+        "B": "Saya memintanya berhenti menonton video itu selama jam magang di kantor.",
+        "C": "Saya mengingatkan bahaya kelompok itu kepadanya, lalu meminta dosen pembimbingnya ikut mendampingi selama magang.",
+        "D": "Saya membantunya mengurus paspor karena itu hak setiap warga negara.",
+        "E": "Saya menceritakan rencananya di grup pegawai agar semua orang menjauhinya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nMahasiswa yang kamu bimbing menunjukkan tanda sedang direkrut kelompok bersenjata. Soal ini menguji apakah kamu melindunginya sekaligus melibatkan pembina dan aparat.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ada dosen pembimbing lapangan yang bisa dihubungi kapan saja. Ajakan bergabung dengan kelompok bersenjata di luar negeri adalah tanda perekrutan jaringan teror, jadi aparat perlu tahu. Skor 5 mengajaknya bicara, melibatkan pembinanya, dan melapor ke polisi. Skor 4 melindunginya lewat kampus, tapi aparat tidak tahu ada perekrutan. Skor 3 hanya menyentuh permukaan. Skor 2 mempermalukannya, dan skor 1 justru memudahkan keberangkatannya.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kamu melindunginya dan melibatkan pembina serta polisi.\n\nB | 3 | Masalah utamanya belum tersentuh.\n\nC | 4 | Pembina terlibat, tapi aparat tidak tahu.\n\nD | 1 | Kamu memudahkan ia bergabung dengan kelompok bersenjata.\n\nE | 2 | Kamu mempermalukannya di depan rekan kerja.\n\nUrutan skor: A, C, B, E, D",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-009",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda pegawai di bagian akademik sebuah kampus negeri. Setiap ada syukuran di kantor, petugas kebersihan tidak pernah diajak dan hanya diminta membereskan sisa acara. Bulan depan bagian Anda mengadakan syukuran akreditasi, dan Anda ditunjuk sebagai ketua panitia. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengajak petugas kebersihan makan bersama saya di pantri setelah seluruh acara selesai.",
+        "B": "Saya mengusulkan ke atasan agar petugas kebersihan diundang di setiap acara kantor.",
+        "C": "Saya meminta petugas kebersihan tetap bersiaga di dapur selama syukuran berlangsung.",
+        "D": "Saya mengundang petugas kebersihan sebagai tamu dan meminta panitia membereskan acara bergiliran.",
+        "E": "Saya mengikuti kebiasaan lama, tetapi berterima kasih kepada mereka setelah acara."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSatu kelompok di kantor selalu ditinggalkan dari kebersamaan. Soal ini menguji apakah kamu mengubah cara kelompok berkumpul supaya mereka ikut setara.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kamu ketua panitia, jadi kamu yang menentukan cara acara berjalan. Skor 5 mengubah kebiasaan itu, karena petugas kebersihan datang sebagai tamu dan beres-beres dibagi rata ke panitia. Skor 4 benar arahnya, tapi kamu tidak memakai wewenangmu sendiri. Skor 3 baik hati, tapi ia tetap terpisah dari acara. Skor 2 mempertahankan kebiasaan lama, dan skor 1 sengaja mengucilkan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Ia ditemani, tapi tetap terpisah dari acara.\n\nB | 4 | Arahnya benar, tapi wewenangmu sendiri tidak dipakai.\n\nC | 1 | Kamu sengaja mengucilkan mereka.\n\nD | 5 | Kamu mengubah kebiasaan acara supaya mereka ikut setara.\n\nE | 2 | Kebiasaan yang mengucilkan tetap berjalan.\n\nUrutan skor: D, B, A, E, C",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-010",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda anggota tim yang menyiapkan antrean daring di rumah sakit daerah. Dalam rapat, bagian TI ingin membuat aplikasi sendiri, sedangkan bagian pendaftaran ingin memakai aplikasi gratis dari kementerian. Ketua tim meminta semua usulan dibandingkan dengan data biaya, waktu pembuatan, dan kebutuhan pasien. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menolak usulan bagian pendaftaran karena menurut saya mereka tidak paham urusan teknologi.",
+        "B": "Saya mengusulkan aplikasi kementerian dipakai dulu sambil bagian TI menyiapkan aplikasi sendiri.",
+        "C": "Saya mendukung usulan yang paling banyak disetujui peserta rapat lewat pemungutan suara.",
+        "D": "Saya menyerahkan sepenuhnya keputusan kepada ketua tim agar tidak ikut berselisih.",
+        "E": "Saya menyusun tabel perbandingan kedua usulan, lalu mengajak tim memilih dan mencatat keputusannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nDua bagian punya usulan berbeda untuk tujuan yang sama. Soal ini menguji apakah kamu mencari titik temu dari data dan mencatat kesepakatannya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ketua tim meminta perbandingan berdasarkan data. Skor 5 menyediakan data itu dan memastikan keputusan tercatat, jadi pilihan tim tidak ditentukan oleh siapa yang paling keras bicara. Skor 4 mencari jalan tengah, tapi tanpa data. Skor 3 memakai suara terbanyak, padahal ketua tim meminta perbandingan. Skor 2 menghindar, dan skor 1 meremehkan rekan dari bagian lain.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kamu meremehkan rekan dari bagian lain.\n\nB | 4 | Ada jalan tengah, tapi tidak berdasar data.\n\nC | 3 | Suara terbanyak menggantikan perbandingan data.\n\nD | 2 | Kamu menghindari diskusi.\n\nE | 5 | Keputusan diambil dari data dan tercatat.\n\nUrutan skor: E, B, C, D, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-011",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda petugas loket di kantor imigrasi. Seorang ibu yang menggendong bayinya sudah menunggu dua jam untuk wawancara paspor, dan bayinya mulai menangis karena lapar. Kantor menyediakan ruang laktasi dan loket prioritas bagi pemohon yang membawa bayi. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya memintanya bersabar dan menunggu nomornya dipanggil seperti pemohon lain.",
+        "B": "Saya memintanya membawa bayinya keluar karena tangisannya mengganggu pemohon lain.",
+        "C": "Saya meminta petugas keamanan mencarikan kursi yang lebih nyaman untuknya.",
+        "D": "Saya mempersilakannya menyusui di ruang laktasi, lalu melayaninya lewat loket prioritas.",
+        "E": "Saya mengantarnya ke ruang laktasi dan memintanya kembali ke antrean setelah selesai."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nIbu dengan bayi berhak atas perlakuan khusus. Soal ini menguji apakah kamu memakai fasilitas yang sudah disediakan kantor.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kantor sudah punya ruang laktasi dan loket prioritas. Skor 5 memakai keduanya, jadi bayi bisa menyusu dan ibunya tidak menunggu lebih lama. Skor 4 memakai ruang laktasi, tapi ia tetap antre biasa. Skor 3 peduli, tapi tidak memakai fasilitas yang ada. Skor 2 mengabaikan hak perlakuan khusus, dan skor 1 mengusirnya. UU 25/2009 Pasal 29 menjamin perlakuan khusus bagi kelompok rentan, termasuk anak-anak.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Hak perlakuan khusus diabaikan.\n\nB | 1 | Kamu mengusir pemohon yang berhak didahulukan.\n\nC | 3 | Kamu peduli, tapi fasilitas yang ada tidak dipakai.\n\nD | 5 | Kamu memakai kedua fasilitas sampai ia terlayani.\n\nE | 4 | Bayi terurus, tapi ibunya tetap antre biasa.\n\nUrutan skor: D, E, C, A, B",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-012",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda guru berstatus ASN di SMA negeri. Saat upacara Senin, rekan guru yang baru pindah menolak hormat kepada bendera dan berkata kepada Anda bahwa perbuatan itu dilarang agama. Ia belum menyampaikan pendapat itu di media sosial atau kepada siswa. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menceritakan ucapannya di grup guru karena rekan lain perlu waspada.",
+        "B": "Saya membiarkannya saja dan menganggap itu urusan keyakinan pribadinya.",
+        "C": "Saya mengajaknya berbincang dan menjelaskan bahwa hormat bendera adalah penghormatan kepada negara.",
+        "D": "Saya mengajaknya berbincang dan menyarankan ia berkonsultasi dengan guru agama di sekolah.",
+        "E": "Saya langsung melaporkannya ke kepala sekolah sebagai guru yang menolak mengikuti tata upacara."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekan ASN menunjukkan tanda awal paham yang menolak simbol negara. Soal ini menguji apakah kamu meluruskannya lewat dialog sebelum pendapatnya menyebar.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ia baru menyampaikan pendapat itu kepadamu, belum ke siswa atau publik. Pada tahap ini langkah pertama adalah dialog. Skor 5 meluruskan langsung dengan menjelaskan bahwa hormat bendera adalah penghormatan kepada negara, bukan ibadah. Skor 4 tetap berdialog, tapi pelurusannya diserahkan ke orang lain. Skor 3 melompati dialog dan langsung melapor. Skor 2 membiarkan pandangan yang menolak simbol negara, dan skor 1 menyebarkan ucapannya sehingga ia dipermalukan tanpa pernah diajak bicara.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kamu menyebarkan ucapannya.\n\nB | 2 | Pandangan yang menolak simbol negara dibiarkan.\n\nC | 5 | Kamu meluruskan lewat dialog sebelum pendapatnya menyebar.\n\nD | 4 | Dialog berjalan, tapi pelurusannya kamu serahkan.\n\nE | 3 | Kamu melapor sebelum mencoba dialog.\n\nUrutan skor: C, D, E, B, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-013",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda anggota tim yang mendata bidang tanah untuk pelebaran jalan provinsi. Saat pembagian tugas, Anda mendapat bagian mendata ukuran tanah dan bangunan milik mertua Anda sendiri. Ketua tim bisa memindahkan berkas itu ke anggota tim lain. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mendata sendiri dan memastikan ukuran tanah mertua dicatat paling menguntungkan.",
+        "B": "Saya menyampaikan hubungan keluarga itu kepada ketua tim dan meminta berkasnya dipindahkan.",
+        "C": "Saya terus terang kepada ketua tim soal mertua saya, lalu tetap mendata dengan teliti.",
+        "D": "Saya menukar berkas itu dengan rekan satu tim tanpa menjelaskan alasannya.",
+        "E": "Saya tetap mendata sendiri dan mengajak rekan lain ikut memeriksa hasilnya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nTugasmu menyentuh kepentingan keluargamu sendiri. Soal ini menguji apakah kamu terbuka kepada atasan dan mundur dari tugas itu.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ketua tim bisa memindahkan berkas. Skor 5 terbuka soal hubungan keluarga dan mundur dari pendataan itu, jadi hasilnya tidak bisa dicurigai. Skor 4 terbuka, tapi tetap mengerjakan berkas keluarganya sendiri. Skor 3 menghindar diam-diam, jadi konflik kepentingannya tidak tercatat. Skor 2 tetap memegang berkas mertua, dan skor 1 memakai tugas itu untuk menguntungkan keluarga.\n\nCek opsi\n\nOpsi Skor Alasan\n\nA | 1 | Kamu memakai tugas untuk keuntungan keluarga.\n\nB | 5 | Kamu terbuka dan mundur dari tugas itu.\n\nC | 4 | Kamu terbuka, tapi tetap mengerjakannya.\n\nD | 3 | Kamu menghindar tanpa keterbukaan.\n\nE | 2 | Konflik kepentingan tetap berjalan.\n\nUrutan skor: B, C, D, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-014",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda petugas pendaftaran di puskesmas. Seorang warga menolak dilayani oleh rekan Anda yang berbeda agama dan meminta dipindahkan ke petugas yang seagama dengannya. Standar pelayanan puskesmas menetapkan pasien dilayani sesuai nomor antrean oleh petugas yang bertugas. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya melayaninya sendiri supaya tidak terjadi keributan di ruang tunggu.",
+        "B": "Saya menukar loket dengan rekan saya setiap kali warga itu datang berobat ke puskesmas.",
+        "C": "Saya meminta kepala puskesmas yang menjelaskan aturan pelayanan kepada warga itu.",
+        "D": "Saya memaklumi permintaannya karena pasien berhak memilih petugas yang seagama.",
+        "E": "Saya menjelaskan dengan sopan bahwa semua pasien dilayani petugas loket sesuai nomor antrean."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nWarga meminta layanan dibeda-bedakan berdasarkan agama petugas. Soal ini menguji apakah kamu tetap memakai aturan yang sama untuk semua dengan cara yang sopan.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: pasien dilayani sesuai nomor antrean oleh petugas yang bertugas. Skor 5 menjelaskan aturan itu dengan sopan, jadi semua orang diperlakukan sama tanpa ada yang dipermalukan. Skor 4 benar, tapi masalah kecil di loket dibawa ke pimpinan. Skor 3 menghindari keributan dengan mengalah pada permintaan yang membeda-bedakan. Skor 2 menjadikan perlakuan berbeda itu kebiasaan, dan skor 1 membenarkannya. UU 25/2009 Pasal 4 menyebut persamaan perlakuan sebagai asas pelayanan publik.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Kamu mengalah pada permintaan yang membeda-bedakan.\n\nB | 2 | Perlakuan berbeda jadi kebiasaan.\n\nC | 4 | Benar, tapi masalah kecil dibawa ke pimpinan.\n\nD | 1 | Kamu membenarkan pembedaan berdasarkan agama.\n\nE | 5 | Aturan yang sama berlaku untuk semua, disampaikan dengan sopan.\n\nUrutan skor: E, C, A, B, D",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-015",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda petugas layanan penumpang di pelabuhan penyeberangan milik BUMN. Kapal sore ini batal berangkat akibat gelombang tinggi, dan seorang penumpang marah karena harus menghadiri pernikahan adiknya besok. Ketentuan perusahaan membolehkan penumpang menjadwal ulang tiket tanpa biaya atau meminta pengembalian uang penuh saat keberangkatan batal akibat cuaca. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyarankan ia mencari kapal perusahaan lain yang mungkin masih berangkat sore ini.",
+        "B": "Saya meminta maaf, menjelaskan alasan pembatalan, lalu menawarkan jadwal ulang tanpa biaya.",
+        "C": "Saya memintanya menunggu pengumuman berikutnya di ruang tunggu pelabuhan.",
+        "D": "Saya memintanya tidak membentak petugas karena pembatalan bukan keputusan saya.",
+        "E": "Saya meminta maaf dan menjelaskan bahwa keselamatan penumpang lebih penting daripada jadwal."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPenumpang marah karena rencananya batal, padahal pembatalan itu demi keselamatan. Soal ini menguji caramu meminta maaf, menjelaskan, dan memberi jalan keluar.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: perusahaan membolehkan jadwal ulang tanpa biaya atau pengembalian uang. Skor 5 meminta maaf, menjelaskan alasannya, lalu memberi jalan keluar yang sah, jadi ia bisa mengejar kapal paling awal berikutnya. Skor 4 ramah dan benar, tapi penumpang belum mendapat jalan keluar. Skor 3 menyuruh menunggu tanpa kepastian. Skor 2 menyarankan kapal lain di tengah gelombang tinggi tanpa kepastian, dan skor 1 membela diri di depan penumpang yang marah.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kamu menyarankan kapal lain yang berisiko saat cuaca buruk.\n\nB | 5 | Kamu meminta maaf dan memberi jalan keluar yang sah.\n\nC | 3 | Penumpang disuruh menunggu tanpa kepastian.\n\nD | 1 | Kamu membela diri.\n\nE | 4 | Kamu ramah, tapi belum ada jalan keluar.\n\nUrutan skor: B, E, C, A, D",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-016",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda pemeriksa barang di bagian pengadaan sebuah dinas. Penyedia barang mentransfer Rp2 juta ke rekening Anda sebagai uang terima kasih, sehari setelah berita acara pemeriksaan Anda tandatangani. Kantor memiliki Unit Pengendalian Gratifikasi (UPG) yang menerima laporan pegawai. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya memakai uang itu karena pemeriksaan sudah selesai dan tidak memengaruhi hasilnya.",
+        "B": "Saya sadar itu gratifikasi, tetapi memakainya untuk kegiatan sosial di kantor.",
+        "C": "Saya menyimpan uang itu dulu sambil bertanya kepada beberapa rekan apakah transfer itu perlu dilaporkan.",
+        "D": "Saya melaporkan transfer itu ke UPG dan tidak memakai uangnya sampai ada keputusan.",
+        "E": "Saya mengembalikan uang itu ke rekening penyedia disertai pesan penolakan tertulis."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nGratifikasi sudah terlanjur diterima lewat transfer. Soal ini menguji apakah kamu tahu jalur pelaporannya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kantor punya UPG. Uang itu sudah masuk ke rekeningmu, jadi menolak di tempat tidak mungkin lagi. Skor 5 melaporkannya ke UPG, paling lambat 10 hari kerja sejak diterima, atau langsung ke KPK paling lambat 30 hari kerja. Skor 4 berniat baik, tapi pengembalian tanpa laporan tidak tercatat. Skor 3 menunda, padahal tenggat laporan berjalan. Skor 2 dan 1 sama-sama memakai uang gratifikasi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kamu menerima dan memakai gratifikasi.\n\nB | 2 | Uang gratifikasi tetap kamu pakai.\n\nC | 3 | Kamu menunda saat tenggat laporan berjalan.\n\nD | 5 | Kamu melapor lewat jalur resmi dan tidak memakai uangnya.\n\nE | 4 | Uang dikembalikan, tapi tidak dilaporkan.\n\nUrutan skor: D, E, C, B, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-017",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda staf bidang perencanaan di BKD. Panitia seleksi PPPK di bidang lain kekurangan pengawas ujian untuk hari Sabtu dan meminta bantuan bidang Anda. Kepala bidang Anda mengizinkan siapa pun yang bersedia, asalkan laporan triwulan tetap selesai Senin pagi. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mendaftar sebagai pengawas dan menyelesaikan laporan triwulan pada Jumat sore.",
+        "B": "Saya menunggu dulu apakah ada rekan lain yang mendaftar sebelum memutuskan.",
+        "C": "Saya menolak permintaan itu dan tetap fokus pada laporan bidang saya.",
+        "D": "Saya bersedia menjadi pengawas asalkan diberi honor tambahan oleh panitia.",
+        "E": "Saya membantu mencarikan rekan lain di bidang saya yang bisa menjadi pengawas."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nUnit lain butuh bantuan, dan atasanmu sudah memberi izin. Soal ini menguji apakah kamu membantu tanpa menelantarkan tugasmu sendiri.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: atasan mengizinkan, asalkan laporan triwulan tetap selesai. Skor 5 membantu bidang lain dan menyelesaikan tugasnya sendiri lebih awal, jadi keduanya beres. Skor 4 tetap membantu, tapi lewat orang lain. Skor 3 menunggu orang lain bergerak dulu. Skor 2 menolak padahal atasan sudah memberi izin, dan skor 1 menjadikan bantuan untuk sesama unit sebagai urusan imbalan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kamu membantu dan tugasmu sendiri tetap beres.\n\nB | 3 | Kamu menunggu orang lain bergerak.\n\nC | 2 | Kamu menolak membantu unit lain.\n\nD | 1 | Bantuanmu bersyarat imbalan.\n\nE | 4 | Bantuan datang lewat orang lain.\n\nUrutan skor: A, E, B, C, D",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-018",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda pegawai dinas pendidikan yang baru diterima di program magister dengan biaya sendiri. Dua mata kuliah dijadwalkan pada Kamis pukul 13.00, saat jam kerja masih berlangsung. Kampus juga membuka kelas yang sama pada hari Sabtu, dan kantor mensyaratkan izin belajar bagi pegawai yang kuliah. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengurus izin belajar dan memilih kelas Sabtu supaya jam kerja tidak terganggu.",
+        "B": "Saya mengambil kelas Kamis dan meminta rekan menggantikan tugas saya.",
+        "C": "Saya mengurus izin belajar, lalu meminta izin keluar kantor setiap Kamis siang kepada atasan.",
+        "D": "Saya mengambil kelas Kamis karena kuliah juga meningkatkan kemampuan kerja saya.",
+        "E": "Saya memilih kelas Sabtu dan memberi tahu atasan bahwa saya mulai kuliah."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKepentingan pribadi yang baik bentrok dengan jam kerja. Soal ini menguji apakah kamu tetap disiplin waktu dan menempuh izin resmi.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ada kelas Sabtu, dan kantor mensyaratkan izin belajar. Skor 5 memenuhi syarat izin dan memilih jadwal di luar jam kerja. Skor 4 memilih jadwal yang tepat, tapi syarat izin belajar dilewati. Skor 3 mengurus izin, tapi tetap memotong jam kerja padahal ada kelas lain. Skor 2 dan 1 sama-sama meninggalkan jam kerja, dan skor 1 membenarkannya dengan alasan pengembangan diri.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kamu menempuh izin resmi dan menjaga jam kerja.\n\nB | 2 | Tugasmu dilimpahkan demi kuliah.\n\nC | 3 | Izin ada, tapi jam kerja terpotong.\n\nD | 1 | Kamu meninggalkan jam kerja dengan pembenaran.\n\nE | 4 | Jam kerja terjaga, tapi izin belajar dilewati.\n\nUrutan skor: A, E, C, B, D",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-019",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda operator data di Disdukcapil kabupaten. Seseorang menelepon, mengaku penyidik kepolisian, dan meminta alamat terbaru seorang warga untuk keperluan penyelidikan. Aturan kantor menetapkan bahwa instansi lain hanya bisa memperoleh data kependudukan lewat surat permintaan resmi dari pimpinannya. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menolak menyebutkan alamat itu di telepon dan menyarankan ia datang langsung ke kantor.",
+        "B": "Saya meminta ia mengirim foto kartu anggotanya sebelum memberikan alamat itu.",
+        "C": "Saya tidak memberikan alamat lewat telepon dan menjelaskan prosedur surat permintaan resmi.",
+        "D": "Saya meneruskan permintaannya ke atasan dan menunggu apakah data boleh diberikan.",
+        "E": "Saya memberikan alamat itu karena permintaan polisi tidak boleh dihalangi."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPenelepon yang mengaku aparat meminta data pribadi warga. Soal ini menguji apakah kamu tetap memakai prosedur resmi walaupun yang meminta mengaku pejabat.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: data kependudukan untuk instansi lain hanya diberikan lewat surat resmi. Skor 5 menjaga data dan memberi tahu jalur yang sah, jadi penyidik yang sungguhan tetap bisa mendapatkannya. Skor 4 menjaga data, tapi tidak menjelaskan prosedur yang benar. Skor 3 menunda keputusan yang sebenarnya sudah diatur. Skor 2 melonggarkan prosedur dengan bukti yang mudah dipalsukan, dan skor 1 memberikan data tanpa dasar apa pun.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Data dijaga, tapi prosedurnya tidak dijelaskan.\n\nB | 2 | Kamu melonggarkan prosedur dengan bukti yang mudah dipalsukan.\n\nC | 5 | Data dijaga, dan jalur resminya dijelaskan.\n\nD | 3 | Kamu menunda keputusan yang sudah diatur.\n\nE | 1 | Kamu memberikan data pribadi tanpa dasar.\n\nUrutan skor: C, A, D, B, E",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-latihan-soal-tkp-campuran-1-020",
+      "kategori": "TKP",
+      "subkategori": "Campuran",
+      "pertanyaan": "Anda staf balai latihan kerja milik pemerintah daerah. Pendaftaran pelatihan masih memakai formulir kertas yang harus diantar langsung, sehingga banyak calon peserta dari desa jauh batal mendaftar. Kantor sudah berlangganan layanan formulir daring resmi yang belum dipakai bagian Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menunggu ada perintah dari atasan sebelum mengubah cara pendaftaran.",
+        "B": "Saya membuat formulir daring sendiri dan langsung menyebarkannya ke warga tanpa persetujuan atasan.",
+        "C": "Saya membuat contoh formulir daring untuk atasan dan tetap menyediakan formulir kertas.",
+        "D": "Saya mengusulkan pendaftaran daring kepada atasan dalam rapat bagian bulan depan.",
+        "E": "Saya menyarankan atasan menghentikan langganan formulir daring yang belum terpakai itu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nCara kerja lama membuat warga kehilangan kesempatan, padahal alatnya sudah ada. Soal ini menguji apakah kamu mengambil prakarsa digitalisasi tanpa meninggalkan yang belum terbiasa.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kantor sudah berlangganan formulir daring resmi. Skor 5 membuat contohnya dengan layanan itu, meminta persetujuan atasan, dan tetap menyediakan kertas bagi yang belum terbiasa. Skor 4 mengusulkan ide yang benar, tapi tanpa contoh dan baru sebulan lagi. Skor 3 bergerak cepat, tapi melewati atasan. Skor 2 menunggu perintah, dan skor 1 malah menutup peluang perbaikan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kamu menunggu perintah.\n\nB | 3 | Kamu bergerak tanpa persetujuan atasan.\n\nC | 5 | Kamu membuat contoh, melibatkan atasan, dan tetap menyediakan kertas.\n\nD | 4 | Idenya benar, tapi tanpa contoh dan lambat.\n\nE | 1 | Kamu menutup peluang perbaikan.\n\nUrutan skor: C, D, B, A, E Penutup Modul TKP: Pelayanan Publik, Jejaring Kerja, Sosial Budaya, Adaptasi TIK, Profesionalisme, Anti Radikalisme Catatan versi & ralat: v1.0, rilis awal Desember 2026",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/# Campuran/Latihan Soal TKP Campuran #1.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-20",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

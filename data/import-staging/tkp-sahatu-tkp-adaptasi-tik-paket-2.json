@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 1,
+  "batch": "tkp-sahatu-tkp-adaptasi-tik-paket-2",
+  "generatedOn": "2026-12-20",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-tkp",
+    "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-001",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Mulai bulan depan, kantor Anda mengganti mesin sidik jari dengan presensi lewat aplikasi ponsel yang membaca lokasi. Panduan pemakaian sudah dibagikan, dan ada masa uji coba dua minggu. Beberapa rekan mengeluh aplikasinya merepotkan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya tetap memakai mesin sidik jari selama mesin itu masih bisa dipakai.",
+        "B": "Saya memasang aplikasinya, mencobanya selama masa uji coba, dan melaporkan kendala ke admin.",
+        "C": "Saya memasang aplikasi itu dan mempelajari panduannya agar siap dipakai bulan depan.",
+        "D": "Saya menunggu sampai masa uji coba selesai sebelum memasang aplikasi presensi itu.",
+        "E": "Saya meminta rekan yang paham teknologi memasangkan aplikasi itu di ponsel saya nanti."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKantor mengganti cara kerja dengan teknologi baru, dan sebagian rekan menolak. Soal ini menguji kesediaanmu menyesuaikan diri dan ikut memperbaiki sistem barunya.\n\nPenyelesaian\n\nPetunjuknya: ada masa uji coba dua minggu. Masa itu dibuat supaya kendala ketahuan sebelum aplikasi dipakai penuh. Skor 5 memakai masa uji coba untuk mencoba dan memberi masukan kepada admin. Skor 4 sudah siap berubah, tapi masukan yang dibutuhkan selama uji coba tidak ikut ia berikan. Nilai Adaptif dalam UU 20/2023 Pasal 4 ayat (2) huruf f meminta ASN cepat menyesuaikan diri dengan perubahan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Teknologi baru dihindari selama cara lama masih bisa dipakai.\n\nB | 5 | Kamu cepat beradaptasi dan ikut membantu sistem baru jadi lebih baik.\n\nC | 4 | Kamu siap memakai aplikasi baru, tapi masa uji coba belum dimanfaatkan.\n\nD | 2 | Perubahan ditunda, padahal uji coba justru waktunya mencoba.\n\nE | 3 | Kamu bergantung pada orang lain untuk hal yang bisa dipelajari sendiri.\n\nUrutan skor: B, C, E, D, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-002",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Anda menerima surel yang mengaku dari badan kepegawaian. Isinya meminta Anda memverifikasi akun kepegawaian lewat tautan dalam dua puluh empat jam agar data tidak dinonaktifkan. Alamat pengirimnya bukan alamat resmi instansi pemerintah. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menghapus surel itu dan tidak menceritakannya kepada siapa pun.",
+        "B": "Saya membuka tautannya dan mengisi data supaya akun saya tidak dinonaktifkan.",
+        "C": "Saya meneruskan surel itu ke atasan dan menanyakan apakah perlu ditindaklanjuti.",
+        "D": "Saya tidak membuka tautannya, melapor ke tim TI, dan mengingatkan rekan.",
+        "E": "Saya tidak membuka tautannya dan melaporkan surel itu sebagai spam ke tim TI."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPesan palsu memakai nama lembaga resmi dan memberi tenggat yang menakutkan. Yang diuji: kewaspadaan terhadap tautan mencurigakan dan cara melaporkannya.\n\nPenyelesaian\n\nPetunjuknya: alamat pengirimnya bukan alamat resmi, dan ada ancaman tenggat. Dua hal itu ciri khas pesan penipuan. Skor 5 tidak membuka tautan, melapor ke tim TI, dan mengingatkan rekan yang bisa menerima surel serupa. Skor 4 sudah aman dan melapor, tapi rekan lain belum terlindungi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kamu aman sendiri, tapi tidak ada yang tahu ada serangan.\n\nB | 1 | Tautan mencurigakan dibuka karena panik oleh ancaman tenggat.\n\nC | 3 | Atasan bukan pihak yang menangani surel mencurigakan, dan kamu tidak ikut bertindak.\n\nD | 5 | Kamu aman, tim TI tahu, dan rekan terhindar dari jebakan yang sama.\n\nE | 4 | Kamu aman dan melapor, tapi rekan lain tidak diingatkan.\n\nUrutan skor: D, E, C, A, B",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-003",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Atasan Anda sedang dinas luar dan sulit mendapat sinyal. Ia mengirim nama pengguna dan kata sandi aplikasi kinerjanya lewat pesan, lalu meminta Anda menyetujui laporan kinerja bawahannya atas nama dia. Tenggat persetujuan jatuh besok. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya memakai akun itu jika atasan mengirim perintah tertulis lebih dulu.",
+        "B": "Saya masuk ke akun atasan karena ia sendiri yang memberikan kata sandinya.",
+        "C": "Saya tidak membalas pesan itu dan membiarkan atasan mengurusnya sendiri sepulang dinas.",
+        "D": "Saya tidak memakai akun atasan dan menyarankan ia meminta delegasi resmi dari admin.",
+        "E": "Saya menolak memakai akun atasan dan menyarankan ia segera mengganti kata sandi yang sudah terkirim."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAtasan sendiri yang membagikan kata sandinya dengan alasan darurat. Soal ini menguji pemahamanmu soal keamanan akun walau perintahnya datang dari atasan.\n\nPenyelesaian\n\nPetunjuknya: masalah sebenarnya adalah tenggat, bukan akses. Tenggat bisa diurus lewat admin atau delegasi resmi tanpa ada yang memakai akun orang lain. Skor 5 menolak dan memberi jalan keluar yang sah. Skor 4 menolak dan peduli pada keamanan akun, tapi tenggatnya tetap tidak terurus.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Perintah tertulis tidak membuat pemakaian akun orang lain menjadi aman.\n\nB | 1 | Akun orang lain dipakai hanya karena kata sandinya diberikan.\n\nC | 3 | Kamu menghindar tanpa membantu atasan atau menjelaskan risikonya.\n\nD | 5 | Akun tetap aman, dan tenggat atasan tetap bisa dikejar lewat jalur resmi.\n\nE | 4 | Keamanan akun terjaga, tapi masalah tenggat atasan belum terselesaikan.\n\nUrutan skor: D, E, C, A, B",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-004",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Panitia lomba antarinstansi meminta Anda mengisi nama, NIK, dan nomor HP seluruh pegawai unit Anda di lembar isian daring. Tautan lembar itu dibagikan di grup panitia dan bisa dibuka siapa saja yang memegang tautannya. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya tidak mengisi lembar itu dan membiarkan panitia menghubungi pegawai satu per satu.",
+        "B": "Saya hanya mengisi nama pegawai dan tidak mencantumkan NIK maupun nomor HP mereka.",
+        "C": "Saya mengisi semua data yang diminta di lembar isian itu sesuai permintaan panitia.",
+        "D": "Saya mengisi lembar itu jika atasan menyetujui data pegawai dikirim ke panitia.",
+        "E": "Saya memastikan data yang perlu ke panitia, lalu mengirimnya lewat jalur tertutup."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nData pribadi pegawai diminta untuk kegiatan resmi, tapi tempatnya terbuka. Soal ini menguji cara kamu melindungi data pribadi orang lain.\n\nPenyelesaian\n\nPetunjuknya: lembar itu bisa dibuka siapa saja yang memegang tautan. NIK dan nomor HP di tempat seperti itu mudah disalahgunakan. UU 27/2022 tentang Pelindungan Data Pribadi meminta data dipakai seperlunya. Skor 5 memastikan data yang diminta memang perlu dan mengirimnya dengan aman. Skor 4 sudah berhati-hati, tapi panitia bisa saja tetap butuh data lain untuk pendaftaran.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kamu menghindar dan membuat urusan panitia jadi lebih rumit.\n\nB | 4 | Data sensitif terlindungi, tapi kebutuhan panitia belum dipastikan.\n\nC | 1 | Data pribadi pegawai dibuka di tempat yang bisa diakses siapa saja.\n\nD | 3 | Persetujuan atasan tidak membuat lembar terbuka itu menjadi aman.\n\nE | 5 | Data pegawai dikirim seperlunya lewat jalan yang aman.\n\nUrutan skor: E, B, D, A, C",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-005",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Di grup alumni sekolah, beredar pesan tentang penerimaan CPNS jalur khusus dengan biaya pendaftaran yang ditransfer ke rekening pribadi. Pesannya mencantumkan nama instansi Anda. Beberapa anggota grup bertanya kepada Anda apakah info itu benar. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meneruskan pesan itu ke grup lain karena mungkin ada yang berminat mendaftar.",
+        "B": "Saya menyarankan anggota grup menanyakan langsung ke bagian kepegawaian instansi saya.",
+        "C": "Saya mengecek kanal resmi instansi, lalu meluruskannya di grup beserta sumbernya.",
+        "D": "Saya menjawab di grup bahwa penerimaan CPNS tidak pernah memungut biaya pendaftaran.",
+        "E": "Saya tidak menjawab pertanyaan itu supaya tidak ikut terseret urusan di grup alumni."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKabar yang belum jelas memakai nama instansimu, dan orang bertanya kepadamu. Yang diuji: cara kamu meluruskan kabar dengan sumber yang bisa dicek.\n\nPenyelesaian\n\nPetunjuknya: biaya ditransfer ke rekening pribadi, ciri yang sangat mencurigakan. Karena nama instansimu dipakai, jawabanmu akan dipercaya. Skor 5 mengecek dulu di kanal resmi dan menjawab dengan sumber. Skor 4 jawabannya benar, tapi tanpa sumber yang bisa dicek anggota grup. Nilai Loyal dalam UU 20/2023 Pasal 4 ayat (2) huruf e meminta ASN menjaga nama baik instansi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kabar yang belum jelas justru ikut disebarkan.\n\nB | 3 | Kamu melempar pertanyaan ke pihak lain padahal bisa membantu langsung.\n\nC | 5 | Kabar palsu diluruskan dengan sumber resmi yang bisa dicek siapa pun.\n\nD | 4 | Jawabanmu benar, tapi tidak disertai sumber resmi.\n\nE | 2 | Kamu diam saat kabar palsu bisa merugikan orang lain.\n\nUrutan skor: C, D, B, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-006",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Anda bertugas di loket layanan perizinan. Pukul sepuluh pagi, aplikasi antrean tiba- tiba tidak bisa dibuka, padahal ruang tunggu sedang penuh. Kantor punya prosedur antrean manual dengan nomor kertas untuk keadaan darurat. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya melaporkan gangguan itu kepada atasan dan menunggu arahan sebelum melayani lagi.",
+        "B": "Saya segera menjalankan antrean manual dengan nomor kertas sambil menunggu aplikasi pulih.",
+        "C": "Saya menutup layanan sementara sampai aplikasi antrean bisa dipakai lagi.",
+        "D": "Saya melapor ke helpdesk, menjalankan antrean manual, dan memberi tahu warga.",
+        "E": "Saya melayani warga berdasarkan siapa yang paling dekat dengan loket supaya cepat."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nSistem kerja mati di saat paling sibuk. Soal ini menguji cara kamu menjaga layanan tetap jalan sambil memastikan masalahnya ditangani.\n\nPenyelesaian\n\nPetunjuknya: kantor sudah punya prosedur manual untuk keadaan darurat. Jadi layanan tidak perlu berhenti. Skor 5 menjalankan cara cadangan, melapor supaya aplikasi diperbaiki, dan memberi kabar kepada warga. Skor 4 menjaga layanan tetap jalan, tapi tim yang bisa memperbaiki aplikasi belum tentu tahu ada gangguan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Kamu menunggu arahan, padahal prosedur cadangannya sudah ada.\n\nB | 4 | Layanan tetap jalan, tapi gangguannya belum dilaporkan ke yang bisa memperbaiki.\n\nC | 1 | Layanan dihentikan padahal ada cara cadangan.\n\nD | 5 | Layanan tetap jalan, gangguan dilaporkan, dan warga tahu apa yang terjadi.\n\nE | 2 | Kamu cepat bertindak, tapi urutan antrean jadi tidak adil.\n\nUrutan skor: D, B, A, E, C",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-007",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Kantor Anda mulai memakai tablet untuk mencatat data pemohon di loket. Rekan senior yang bertugas bersama Anda masih mencatat di buku, lalu meminta Anda memindahkan catatannya ke tablet setiap sore. Ia bilang tidak terbiasa mengetik di layar sentuh. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mendampinginya memakai tablet di sela layanan sampai ia bisa sendiri.",
+        "B": "Saya menyampaikan kepada atasan bahwa rekan senior itu perlu diikutkan pelatihan tablet.",
+        "C": "Saya memindahkan catatannya ke tablet setiap sore supaya data pemohon tetap lengkap.",
+        "D": "Saya menolak memindahkan catatannya karena itu bukan tugas saya.",
+        "E": "Saya membuatkan panduan langkah demi langkah memakai tablet dan menyerahkannya kepada rekan itu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekan belum siap memakai teknologi baru dan memilih membebanimu. Yang diuji: cara kamu membantu rekan sampai ia bisa beradaptasi sendiri.\n\nPenyelesaian\n\nPetunjuknya: masalahnya bukan malas, tapi belum terbiasa. Hal seperti itu paling cepat diatasi dengan praktik langsung. Skor 5 mendampingi sampai rekan bisa sendiri. Skor 4 sudah membantu, tapi panduan tertulis belum tentu cukup bagi orang yang canggung dengan layar sentuh. Skor 2 tampak membantu, padahal rekan jadi tidak pernah belajar.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Rekan dibantu sampai mandiri, dan data tercatat langsung di tablet.\n\nB | 3 | Kamu menyerahkan urusannya ke atasan tanpa ikut membantu.\n\nC | 2 | Data tetap lengkap, tapi rekan tidak pernah belajar memakai tablet.\n\nD | 1 | Kamu menolak dan tidak peduli pada kesulitan rekan.\n\nE | 4 | Bantuanmu nyata, tapi belum tentu cukup tanpa pendampingan.\n\nUrutan skor: A, E, B, C, D",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-008",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Setiap akhir bulan, Anda mengetik ulang data surat masuk dari buku agenda ke lembar kerja untuk laporan. Pekerjaan ini memakan dua hari dan sering salah ketik. Kantor sudah punya akun penyimpanan dan formulir daring resmi yang belum dipakai untuk urusan ini. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mencatat surat masuk di aplikasi catatan ponsel pribadi supaya rekap lebih cepat.",
+        "B": "Saya mau beralih ke formulir daring kalau bagian lain sudah lebih dulu memakainya.",
+        "C": "Saya tetap mengetik ulang karena cara itu sudah biasa dipakai di kantor.",
+        "D": "Saya mengusulkan kepada atasan agar pencatatan surat masuk memakai formulir daring kantor.",
+        "E": "Saya membuat formulir daring resmi untuk pencatatan surat, mencobanya sebulan, lalu menunjukkan hasilnya kepada atasan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPekerjaan rutin makan waktu, sementara alat resminya sudah tersedia. Soal ini menguji inisiatifmu memakai teknologi untuk memperbaiki cara kerja.\n\nPenyelesaian\n\nPetunjuknya: kantor sudah punya formulir daring resmi. Jadi kamu bisa mulai tanpa izin pengadaan aplikasi baru. Skor 5 membuat contohnya, mencobanya, lalu membawa bukti kepada atasan. Skor 4 idenya sama, tapi baru berupa usulan tanpa contoh. Skor 1 tampak cepat, tapi memakai aplikasi pribadi untuk data kantor. Perpres 95/2018 tentang SPBE meminta instansi memakai aplikasi yang terpadu dan aman.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kamu ingin cepat, tapi data kantor dipindah ke aplikasi pribadi.\n\nB | 3 | Kamu mau berubah, tapi menunggu orang lain memulai.\n\nC | 2 | Cara lama dipertahankan hanya karena sudah biasa.\n\nD | 4 | Idenya baik, tapi belum ada contoh nyata yang meyakinkan atasan.\n\nE | 5 | Kamu berinovasi dengan alat resmi dan membawa bukti manfaatnya.\n\nUrutan skor: E, D, B, C, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-009",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Wi-Fi di ruang kerja Anda sering lambat sejak pegawai bertambah. Seorang rekan mengusulkan patungan membeli router sendiri lalu memasangnya ke jaringan kantor tanpa melapor, supaya lebih cepat. Tim TI kantor punya layanan permintaan perbaikan jaringan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mau ikut patungan asalkan tim TI nanti yang memasang router tersebut.",
+        "B": "Saya ikut patungan dan membantu memasang router itu supaya pekerjaan lebih lancar.",
+        "C": "Saya tidak ikut patungan dan melaporkan keluhan Wi-Fi lambat itu ke tim TI.",
+        "D": "Saya melapor ke tim TI disertai jam lambatnya dan mengajak rekan menunggu.",
+        "E": "Saya tidak ikut patungan dan memakai paket data ponsel sendiri untuk bekerja."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAda jalan pintas yang tampak praktis untuk masalah jaringan. Yang diuji: kesadaranmu bahwa perangkat jaringan kantor harus lewat tim TI.\n\nPenyelesaian\n\nPetunjuknya: router yang dipasang tanpa sepengetahuan tim TI bisa membuka celah keamanan jaringan kantor. Skor 5 melapor dengan keterangan yang membantu perbaikan dan meredam ajakan rekan. Skor 4 sudah memilih jalur resmi, tapi rekan bisa tetap jalan sendiri memasang router.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Kesediaanmu bersyarat, dan perangkatnya tetap dibeli tanpa rencana tim TI.\n\nB | 1 | Perangkat asing dipasang ke jaringan kantor tanpa sepengetahuan tim TI.\n\nC | 4 | Jalurmu benar, tapi rencana rekan tidak kamu cegah.\n\nD | 5 | Masalah dilaporkan dengan jelas, dan rekan tidak jadi memasang perangkat asing.\n\nE | 2 | Kamu menghindar tanpa membuat masalah jaringannya selesai.\n\nUrutan skor: D, C, A, E, B",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-010",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Anda admin media sosial instansi. Seorang warga menandai akun instansi pada video yang memperlihatkan pegawai loket sibuk dengan ponselnya saat antrean panjang. Video itu ramai dikomentari dan banyak yang meminta penjelasan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya membalas bahwa pegawai itu mungkin sedang mengurus pekerjaan lewat ponselnya.",
+        "B": "Saya menunggu arahan pimpinan sebelum menanggapi video itu di media sosial.",
+        "C": "Saya membalas komentar warga dengan permintaan maaf dan janji bahwa layanan akan segera diperbaiki.",
+        "D": "Saya menghapus tanda akun instansi di video itu supaya tidak makin ramai.",
+        "E": "Saya membalas dengan sopan bahwa keluhan diterima dan meneruskannya ke pimpinan unit."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKeluhan warga tersebar di media sosial dan menyangkut nama instansi. Soal ini menguji cara kamu menanggapi dengan sopan dan meneruskan masalahnya ke yang berwenang.\n\nPenyelesaian\n\nPetunjuknya: kamu belum tahu apa yang dilakukan pegawai itu, jadi jangan membela atau menyalahkan dulu. Skor 5 mengakui keluhan dengan sopan dan meneruskannya ke pimpinan unit supaya ditindaklanjuti. Skor 4 sopan, tapi menjanjikan perbaikan tanpa memastikan ada yang menindaklanjuti. Skor 2 membela pegawai dengan dugaan yang belum tentu benar.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Kamu membela pegawai dengan dugaan yang belum tentu benar.\n\nB | 3 | Kamu menunggu, padahal warga sedang menanti tanggapan resmi.\n\nC | 4 | Tanggapanmu sopan, tapi belum ada yang menindaklanjuti keluhannya.\n\nD | 1 | Keluhan warga disembunyikan alih-alih ditanggapi.\n\nE | 5 | Warga ditanggapi dengan sopan, dan masalahnya sampai ke yang berwenang.\n\nUrutan skor: E, C, B, A, D",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-011",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Anda diminta menerjemahkan draf naskah kerja sama dengan lembaga luar negeri yang belum ditandatangani. Naskah itu memuat nilai anggaran dan nama pejabat. Kantor punya penerjemah tersumpah dan aplikasi kantor yang sudah disetujui tim TI. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menerjemahkan dengan aplikasi resmi kantor dan meminta penerjemah tersumpah memeriksa hasilnya.",
+        "B": "Saya menerjemahkan sendiri secara manual tanpa memakai aplikasi apa pun supaya isinya aman.",
+        "C": "Saya memasukkan naskah itu ke aplikasi AI umum setelah menghapus nama pejabatnya.",
+        "D": "Saya memasukkan seluruh naskah ke aplikasi AI umum karena hasilnya lebih cepat dan rapi.",
+        "E": "Saya menanyakan kepada atasan apakah naskah itu boleh dimasukkan ke aplikasi AI umum."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAda alat cepat di luar kantor dan dokumen yang belum boleh beredar. Yang diuji: kebiasaanmu mengolah dokumen kantor hanya di aplikasi resmi.\n\nPenyelesaian\n\nPetunjuknya: naskahnya belum ditandatangani dan memuat nilai anggaran. Dokumen seperti ini tidak boleh keluar dari sistem kantor. Skor 5 memakai alat resmi dan tetap menjaga mutu lewat pemeriksaan penerjemah tersumpah. Skor 4 aman, tapi lambat dan belum tentu akurat. Skor 2 tampak berhati-hati, padahal nilai anggaran tetap ikut terunggah.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Dokumen tetap di sistem resmi, dan mutu terjemahannya diperiksa ahli.\n\nB | 4 | Isinya aman, tapi alat dan ahli yang tersedia tidak kamu pakai.\n\nC | 2 | Sebagian isi rahasia tetap keluar ke aplikasi umum.\n\nD | 1 | Dokumen kantor yang belum boleh beredar diunggah ke layanan luar.\n\nE | 3 | Kamu masih menimbang jalan yang berisiko dan melempar keputusannya ke atasan.\n\nUrutan skor: A, B, E, C, D",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-012",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Anda bertugas di loket pembayaran retribusi. Pagi ini Anda melihat stiker kode QR baru menempel di atas kode QR pembayaran resmi di meja loket. Tidak ada pemberitahuan dari bagian keuangan soal pergantian kode QR. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menutup stiker itu dengan kertas tanpa melaporkannya kepada siapa pun.",
+        "B": "Saya melepas stiker itu dan meminta warga hanya membayar lewat kode QR resmi.",
+        "C": "Saya membiarkan stiker itu dan menganggap bagian keuangan baru saja menggantinya.",
+        "D": "Saya menanyakan stiker itu kepada bagian keuangan dan membiarkannya sampai ada jawaban.",
+        "E": "Saya melepas stiker, melapor ke bagian keuangan, dan mengecek pembayaran pagi ini."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAda tanda penipuan di tempat pembayaran yang kamu jaga. Soal ini menguji kewaspadaanmu dan langkah mencegah kerugian warga.\n\nPenyelesaian\n\nPetunjuknya: tidak ada pemberitahuan pergantian, jadi stiker itu harus dianggap palsu. Bisa jadi sudah ada warga yang membayar ke rekening lain. Skor 5 menghentikan penipuannya, melapor, dan mengecek warga yang mungkin terlanjur membayar. Skor 4 menghentikan penipuan, tapi kerugian yang sudah terjadi belum tertangani.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Stiker tertutup, tapi tidak ada yang tahu ada percobaan penipuan.\n\nB | 4 | Penipuannya berhenti, tapi pembayaran yang terlanjur masuk belum dicek.\n\nC | 1 | Tanda penipuan dibiarkan dengan dugaan yang tidak dicek.\n\nD | 3 | Kamu bertanya ke tempat yang tepat, tapi warga tetap bisa tertipu selama menunggu.\n\nE | 5 | Penipuan dihentikan, dilaporkan, dan warga yang mungkin dirugikan ikut dicek.\n\nUrutan skor: E, B, D, A, C",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-013",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Kantor Anda mewajibkan kata sandi aplikasi keuangan diganti setiap tiga bulan. Seorang rekan menulis kata sandi barunya di kertas tempel dan menempelkannya di bingkai monitor. Ruang kerja itu sering dimasuki tamu dan petugas kebersihan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengingatkan rekan itu agar melepas kertas tempelnya dan menghafal kata sandinya.",
+        "B": "Saya mengingatkan rekan, memintanya mengganti kata sandi, dan mengenalkan cara menyimpannya.",
+        "C": "Saya melepas kertas tempel itu diam- diam saat rekan tidak ada di mejanya.",
+        "D": "Saya melaporkan kebiasaan rekan itu kepada tim TI tanpa berbicara dengannya lebih dulu.",
+        "E": "Saya membiarkannya karena itu akun milik rekan dan bukan tanggung jawab saya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKata sandi rekan terpajang di tempat yang mudah dilihat orang. Yang diuji: kepedulianmu pada keamanan akun di lingkungan kerja.\n\nPenyelesaian\n\nPetunjuknya: kata sandi itu sudah terpajang di ruang yang dimasuki tamu, jadi bisa saja sudah terbaca orang. Skor 5 mengingatkan, meminta kata sandi diganti, dan membantu rekan menyimpan kata sandi dengan aman. Skor 4 sudah mengingatkan, tapi kata sandi yang mungkin sudah terbaca tetap dipakai.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Rekan diingatkan, tapi kata sandi yang mungkin terbaca tidak diganti.\n\nB | 5 | Akun rekan diamankan, dan kebiasaannya ikut diperbaiki.\n\nC | 2 | Kertasnya hilang, tapi rekan tidak tahu ada yang salah dan bisa mengulanginya.\n\nD | 3 | Kamu melapor tanpa memberi rekan kesempatan memperbaiki lebih dulu.\n\nE | 1 | Risiko keamanan akun kantor dianggap bukan urusanmu.\n\nUrutan skor: B, A, D, C, E",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-014",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Anda staf bagian keuangan. Seseorang menelepon dan mengaku petugas bank mitra kantor. Ia meminta daftar gaji dan nomor rekening seluruh pegawai untuk menawarkan program kredit khusus ASN. Ia bilang sudah bicara dengan atasan Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menutup telepon tanpa menjelaskan apa pun dan melanjutkan pekerjaan.",
+        "B": "Saya memberikan data itu jika atasan nanti membenarkan pernyataan penelepon tersebut.",
+        "C": "Saya tidak memberikan data apa pun dan mengonfirmasi kepada atasan lewat jalur yang biasa kami pakai.",
+        "D": "Saya menolak memberikan data lewat telepon dan meminta penelepon mengirim surat resmi.",
+        "E": "Saya mengirim data itu karena penelepon menyebut sudah mendapat izin atasan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPenelepon memakai nama atasan supaya permintaannya terdengar sah. Soal ini menguji cara kamu melindungi data pribadi pegawai dari permintaan yang tidak jelas.\n\nPenyelesaian\n\nPetunjuknya: data gaji dan nomor rekening termasuk data pribadi, dan program kredit bukan tugas bagian keuangan. UU 27/2022 Pasal 65 melarang mengungkapkan data pribadi orang lain tanpa hak. Skor 5 tidak memberi apa pun dan mengecek klaim penelepon langsung ke atasan. Skor 4 aman, tapi belum memastikan atasan tahu ada percobaan seperti ini.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Data aman, tapi kamu tidak mengecek atau melaporkan apa pun.\n\nB | 2 | Data pribadi pegawai tetap siap dibuka untuk keperluan di luar tugas.\n\nC | 5 | Data pegawai aman, dan klaim penelepon dicek lewat jalur yang kamu kenal.\n\nD | 4 | Data aman, tapi atasan tidak tahu namanya dipakai penelepon.\n\nE | 1 | Data pribadi pegawai diserahkan hanya karena nama atasan disebut.\n\nUrutan skor: C, D, A, B, E",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-015",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Sepulang kerja, Anda sadar ponsel dinas tertinggal di angkutan umum. Ponsel itu tersambung ke surel kantor dan grup koordinasi yang memuat data kegiatan. Layar ponsel memakai kunci pola sederhana. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya melapor ke tim TI agar akun di ponsel itu diputus, lalu memberi tahu atasan.",
+        "B": "Saya segera mengganti kata sandi surel kantor dari laptop dan keluar dari grup koordinasi.",
+        "C": "Saya menelepon nomor ponsel itu berkali-kali sambil berharap ada yang mengangkat.",
+        "D": "Saya diam saja dan berharap ponsel itu dikembalikan orang yang menemukannya.",
+        "E": "Saya memberi tahu atasan bahwa ponsel hilang dan menunggu arahannya besok pagi."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPerangkat kerja yang hilang bisa membuka akses ke data kantor. Yang diuji: kecepatanmu mengamankan akun dan memberi tahu pihak yang tepat.\n\nPenyelesaian\n\nPetunjuknya: kunci pola sederhana mudah ditebak, jadi akses ke surel dan grup harus diputus secepatnya. Skor 5 meminta tim TI memutus semua akun di ponsel itu dan memberi tahu atasan. Skor 4 bertindak cepat, tapi akun lain di ponsel itu bisa saja masih terbuka dan atasan tidak tahu.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Semua akses di ponsel diputus lewat tim TI, dan atasan tahu kejadiannya.\n\nB | 4 | Kamu cepat mengamankan sebagian akun, tapi belum semuanya.\n\nC | 2 | Kamu berusaha, tapi akun di ponsel itu masih bisa dibuka orang lain.\n\nD | 1 | Kehilangan perangkat kerja didiamkan dan data kantor dibiarkan terbuka.\n\nE | 3 | Kamu jujur, tapi akses ke data kantor tetap terbuka sampai besok.\n\nUrutan skor: A, B, E, C, D",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-016",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Anda perlu membuka situs jurnal untuk menyusun kajian, tetapi jaringan kantor memblokirnya. Rekan menyarankan Anda memasang aplikasi VPN gratis di laptop kantor supaya blokirnya terlewati. Tim TI menerima permintaan membuka akses situs tertentu. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya memasang VPN gratis itu karena saya hanya butuh membuka situs jurnal sebentar.",
+        "B": "Saya membuka situs jurnal lewat ponsel pribadi, lalu menyalin filenya ke laptop kantor.",
+        "C": "Saya mengajukan permintaan membuka akses situs jurnal itu ke tim TI.",
+        "D": "Saya tidak memasang VPN dan membuka situs jurnal itu di rumah dengan perangkat pribadi.",
+        "E": "Saya memasang VPN itu asalkan rekan yang menyarankan mau membantu menghapusnya setelah selesai."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAda aplikasi gratis untuk melewati aturan jaringan kantor. Soal ini menguji kepatuhanmu pada pengaturan perangkat dan jaringan kantor.\n\nPenyelesaian\n\nPetunjuknya: tim TI menerima permintaan membuka akses situs. Jadi kebutuhanmu bisa dipenuhi lewat jalur resmi. VPN gratis di laptop kantor bisa membuka celah keamanan. Skor 5 memakai jalur resmi dengan alasan yang jelas. Skor 4 aman, tapi kerja kantor dipindah ke rumah tanpa perlu.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Aplikasi tidak resmi dipasang untuk melewati aturan jaringan kantor.\n\nB | 3 | Kamu ingin cepat, tapi file dari perangkat pribadi masuk ke laptop kantor.\n\nC | 5 | Kebutuhan kerja dipenuhi lewat jalur resmi tim TI.\n\nD | 4 | Laptop kantor aman, tapi jalur resmi yang tersedia tidak kamu pakai.\n\nE | 2 | Kamu tetap memasang aplikasi berisiko, hanya ditambah syarat.\n\nUrutan skor: C, D, B, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-017",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Malam ini beredar tangkapan layar surat edaran yang menyebut kantor libur tambahan hari Jumat. Kepala surat dan tanda tangannya tampak agak berbeda dari biasanya. Rekan satu unit mulai merencanakan cuti panjang dan bertanya kepada Anda di grup kantor. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meneruskan tangkapan layar itu ke grup lain supaya rekan di sana ikut tahu.",
+        "B": "Saya mengecek ke bagian umum, lalu menyampaikan hasilnya di grup beserta sumbernya.",
+        "C": "Saya menyampaikan di grup bahwa surat itu belum tentu asli dan sebaiknya ditunggu kepastiannya.",
+        "D": "Saya menyarankan rekan bertanya langsung kepada atasan tentang kebenaran surat edaran itu.",
+        "E": "Saya tidak menanggapi pertanyaan di grup sampai ada pengumuman resmi dari kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKabar yang menyenangkan beredar tanpa kepastian, dan rekan mulai bertindak berdasarkan kabar itu. Yang diuji: cara kamu memastikan kebenaran kabar sebelum ikut menanggapi.\n\nPenyelesaian\n\nPetunjuknya: kepala surat dan tanda tangannya tampak berbeda, dan rekan sudah mulai merencanakan cuti. Skor 5 mengecek ke sumber resmi dan menyampaikan hasilnya dengan sumber, jadi rekan tidak salah langkah. Skor 4 sudah mengingatkan agar berhati-hati, tapi belum memberi kepastian.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kabar yang belum jelas justru ikut disebarkan.\n\nB | 5 | Kebenaran kabar dicek, dan rekan mendapat kepastian beserta sumbernya.\n\nC | 4 | Rekan diingatkan, tapi belum mendapat kepastian.\n\nD | 3 | Pertanyaan rekan dilempar ke atasan tanpa kamu bantu cek.\n\nE | 2 | Kamu diam saat rekan mulai bertindak berdasarkan kabar yang belum jelas.\n\nUrutan skor: B, C, D, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-018",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Di unit Anda, berkas fisik pemohon izin sering terselip sehingga warga diminta menyerahkan ulang. Kantor punya pemindai dan penyimpanan arsip daring resmi, tetapi belum ada yang memakainya untuk berkas pemohon. Atasan pernah meminta ide perbaikan layanan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya memindai berkas pemohon minggu ini ke arsip resmi, lalu menunjukkannya kepada atasan.",
+        "B": "Saya memotret berkas pemohon dengan ponsel pribadi sebagai cadangan kalau berkas fisiknya terselip.",
+        "C": "Saya mengusulkan kepada atasan agar berkas pemohon dipindai ke penyimpanan arsip resmi kantor.",
+        "D": "Saya bersedia memindai berkas pemohon kalau atasan menambahkan tugas itu ke uraian tugas saya.",
+        "E": "Saya meminta warga selalu membawa salinan berkas karena berkas fisik memang mudah terselip."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nMasalah layanan berulang, sementara alat resminya sudah ada dan atasan terbuka pada ide. Soal ini menguji inisiatifmu memakai teknologi untuk memperbaiki layanan.\n\nPenyelesaian\n\nPetunjuknya: pemindai dan arsip daring resmi sudah tersedia, dan atasan meminta ide. Skor 5 langsung membuat contoh dengan alat resmi dan menunjukkan hasilnya. Skor 4 idenya tepat, tapi belum dicoba. Skor 1 tampak cepat, tapi data pemohon jadi tersimpan di ponsel pribadi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kamu berinovasi dengan alat resmi dan membawa contoh nyata.\n\nB | 1 | Kamu cepat, tapi data pemohon tersimpan di perangkat pribadi.\n\nC | 4 | Idenya tepat, tapi belum ada contoh untuk meyakinkan atasan.\n\nD | 3 | Kamu mau membantu, tapi dengan syarat yang menunda perbaikan.\n\nE | 2 | Beban masalah kantor dipindahkan ke warga.\n\nUrutan skor: A, C, D, E, B",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-019",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Anda admin media sosial instansi. Unggahan tentang perayaan hari besar keagamaan di kantor Anda dibanjiri komentar yang saling menghina suku dan agama. Pedoman pengelolaan akun mengizinkan admin menyembunyikan komentar yang melanggar aturan komunitas. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menghapus unggahan itu supaya keributan di kolom komentar berhenti.",
+        "B": "Saya melaporkan keramaian di kolom komentar itu kepada atasan dan menunggu arahan sebelum bertindak.",
+        "C": "Saya menyembunyikan komentar menghina, mengajak berkomentar santun, dan melapor ke atasan.",
+        "D": "Saya menyembunyikan komentar yang saling menghina sesuai pedoman pengelolaan akun.",
+        "E": "Saya membalas para pengomentar dengan keras karena komentar mereka tidak beradab."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKolom komentar akun instansi berubah menjadi ajang saling menghina. Yang diuji: cara kamu menjaga akun instansi tetap santun sesuai pedoman.\n\nPenyelesaian\n\nPetunjuknya: pedoman sudah mengizinkan admin menyembunyikan komentar yang melanggar. Jadi kamu tidak perlu menunggu. Skor 5 bertindak sesuai pedoman, mengajak warganet santun, dan memberi tahu atasan. Skor 4 bertindak benar, tapi keributannya bisa muncul lagi tanpa ajakan atau laporan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Unggahan resmi dihapus hanya karena kolom komentarnya ribut.\n\nB | 3 | Kamu menunggu, padahal pedomannya sudah memberi wewenang.\n\nC | 5 | Komentar menghina ditangani sesuai pedoman, dan atasan tahu kejadiannya.\n\nD | 4 | Tindakanmu sesuai pedoman, tapi belum mencegah keributan berulang.\n\nE | 1 | Kamu tegas, tapi caranya memperkeruh suasana.\n\nUrutan skor: C, D, B, A, E",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-adaptasi-tik-paket-2-020",
+      "kategori": "TKP",
+      "subkategori": "Adaptasi TIK",
+      "pertanyaan": "Semua pegawai wajib menyelesaikan pelatihan daring tentang keamanan informasi dalam dua minggu. Pelatihannya terdiri dari enam modul video dan kuis singkat. Minggu ini pekerjaan Anda sedang padat karena ada pemeriksaan dari inspektorat. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyelesaikan semua modul sekaligus pada akhir pekan sebelum tenggat berakhir.",
+        "B": "Saya mencicil satu modul setiap hari di luar jam sibuk.",
+        "C": "Saya memutar video modul sambil mengerjakan tugas lain supaya cepat selesai.",
+        "D": "Saya melewatkan pelatihan itu dan cukup mengerjakan kuisnya di hari terakhir.",
+        "E": "Saya meminta atasan memundurkan tenggat pelatihan saya sampai pemeriksaan inspektorat selesai."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKewajiban belajar teknologi datang saat pekerjaan sedang padat. Soal ini menguji kemauanmu tetap belajar dengan mengatur waktu.\n\nPenyelesaian\n\nPetunjuknya: modulnya enam dan tenggatnya dua minggu. Kalau dicicil, beban per harinya ringan. Skor 5 mengatur jadwal belajar yang realistis di tengah pekerjaan. Skor 4 tetap menyelesaikan, tapi menumpuk semuanya di akhir sehingga pemahamannya kurang. Skor 2 mengejar selesai tanpa benar-benar belajar.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Pelatihannya selesai, tapi menumpuk di akhir membuat pemahaman kurang.\n\nB | 5 | Kamu tetap belajar dengan jadwal yang masuk akal.\n\nC | 2 | Pelatihannya diselesaikan tanpa benar-benar dipelajari.\n\nD | 1 | Kewajiban belajar dilewatkan, dan hanya kuisnya yang dikejar.\n\nE | 3 | Kamu menunda kewajiban belajar dengan meminta pengecualian.\n\nUrutan skor: B, A, E, C, D",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Adaptasi TIK/TKP Adaptasi TIK Paket 2.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-20",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

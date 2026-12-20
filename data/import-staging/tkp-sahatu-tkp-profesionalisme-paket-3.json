@@ -1,0 +1,742 @@
+{
+  "schemaVersion": 1,
+  "batch": "tkp-sahatu-tkp-profesionalisme-paket-3",
+  "generatedOn": "2026-12-20",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-tkp",
+    "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-001",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Atasan melimpahkan tugas pengelolaan arsip dari rekan yang cuti melahirkan kepada Anda selama tiga bulan. Pada minggu yang sama, Anda harus menyerahkan laporan pertanggungjawaban kegiatan paling lambat Jumat. Dari catatan rekan itu, arsip yang mendesak minggu ini hanya dua berkas. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyusun jadwal, menyelesaikan dua berkas mendesak dulu, lalu memberi tahu atasan rencananya.",
+        "B": "Saya meminta atasan memberikan tugas arsip itu kepada rekan lain saja.",
+        "C": "Saya menolak tugas tambahan itu dengan alasan pekerjaan saya sendiri sudah banyak.",
+        "D": "Saya mengerjakan laporan dan arsip sekaligus dengan lembur setiap malam tanpa memberi tahu atasan.",
+        "E": "Saya mendahulukan laporan dan membiarkan semua berkas arsip menunggu sampai minggu depan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nTugas tambahan datang saat kamu punya tenggat sendiri. Soal ini menguji caramu menyusun prioritas tanpa menelantarkan salah satu tugas.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: arsip yang mendesak minggu ini hanya dua berkas. Jadi kedua tugas bisa berjalan kalau kamu mengatur urutannya. Skor 5 menyusun jadwal, mendahulukan yang mendesak, dan memberi tahu atasan. Skor 4 sanggup, tapi atasan tidak tahu bebanmu, dan lembur setiap malam berisiko membuat hasilnya kurang teliti.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kamu mengatur prioritas, dan atasan tahu rencanamu.\n\nB | 2 | Tugas dari atasan kamu lempar ke rekan lain.\n\nC | 1 | Tugas dari atasan ditolak dengan alasan beban kerja.\n\nD | 4 | Kamu sanggup, tapi atasan tidak diberi kabar, dan lembur terus berisiko pada ketelitian.\n\nE | 3 | Dua berkas yang mendesak ikut tertunda.\n\nUrutan skor: A, D, E, B, C",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-002",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda bendahara kegiatan di puskesmas. Sehari setelah honor dua belas kader posyandu dibagikan, Anda sadar rumus di lembar hitungan salah, sehingga setiap kader menerima kurang lima puluh ribu rupiah. Kekurangan pembayaran bisa diajukan lewat bagian keuangan dengan berita acara. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya melaporkan kesalahan itu kepada kepala puskesmas dan meminta arahan langkah berikutnya.",
+        "B": "Saya mengajukan kekurangan pembayaran lewat berita acara tanpa memberi tahu para kader lebih dulu.",
+        "C": "Saya mengajukan kekurangannya lewat berita acara, memberi tahu para kader, dan memperbaiki rumusnya.",
+        "D": "Saya mendiamkan kesalahan itu karena selisihnya kecil dan para kader tidak menghitung ulang.",
+        "E": "Saya menunggu ada kader yang menanyakan kekurangan honornya sebelum mengurusnya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKamu membuat kesalahan yang merugikan orang lain. Soal ini menguji keberanianmu mengakui, memperbaiki, dan mencegahnya terulang.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kekurangan pembayaran bisa diajukan lewat berita acara. Skor 5 memperbaiki hak para kader lewat jalur itu, memberi kabar kepada mereka, dan memperbaiki rumus supaya tidak terulang. Skor 4 jujur, tapi kamu belum bergerak memperbaiki. Nilai Akuntabel di UU 20/2023 Pasal 4 meminta ASN jujur dan cermat.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Kamu jujur, tapi baru melapor dan belum memperbaiki.\n\nB | 3 | Hak kader dipulihkan, tapi mereka tidak diberi kabar.\n\nC | 5 | Kesalahan diakui, hak kader dipulihkan, dan penyebabnya diperbaiki.\n\nD | 1 | Kesalahan ditutupi dengan alasan selisihnya kecil.\n\nE | 2 | Kamu pasif menunggu ditanya.\n\nUrutan skor: C, A, B, E, D",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-003",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda dosen ASN di sebuah universitas negeri. Sehari setelah ujian skripsi, mahasiswa yang Anda uji mengantar sebuah jam tangan ke ruangan Anda sebagai tanda terima kasih, lalu langsung pergi. Kampus Anda memiliki Unit Pengendalian Gratifikasi. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menerima dan memakai jam tangan itu sebagai kenang-kenangan dari mahasiswa.",
+        "B": "Saya mengembalikan jam tangan itu kepada mahasiswa dan menjelaskan bahwa dosen tidak boleh menerimanya.",
+        "C": "Saya menitipkan jam tangan itu kepada ketua jurusan dan menyerahkan urusannya kepadanya.",
+        "D": "Saya menyimpan jam tangan itu di laci tanpa memakainya sampai ada yang menanyakan.",
+        "E": "Saya mengembalikan jam tangan itu dengan sopan dan melaporkannya ke Unit Pengendalian Gratifikasi."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKamu menerima hadiah yang berhubungan dengan tugasmu menilai. Soal ini menguji sikapmu terhadap gratifikasi dan jalur pelaporannya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kampus punya Unit Pengendalian Gratifikasi. Skor 5 menolak hadiahnya dan memakai jalur itu, jadi ada catatan resmi. Skor 4 sudah menolak dengan benar, tapi tidak ada catatan resmi. UU 31/1999 jo. UU 20/2001 Pasal 12B menganggap pemberian yang berhubungan dengan jabatan sebagai suap, dan pelaporan ke UPG paling lambat 10 hari kerja.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kamu menerima gratifikasi yang berhubungan dengan tugasmu menilai.\n\nB | 4 | Hadiah ditolak, tapi tidak ada catatan resmi.\n\nC | 3 | Urusannya kamu serahkan ke orang lain.\n\nD | 2 | Hadiah dibiarkan tersimpan tanpa kejelasan.\n\nE | 5 | Hadiah ditolak, dan ada catatan resmi di UPG.\n\nUrutan skor: E, B, C, D, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-004",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda anggota tim penilai lomba kebersihan lingkungan tingkat kecamatan. Di daftar peserta, ada RW tempat Anda tinggal, dan Anda menjadi sekretaris pengurus RW itu. Tim penilai terdiri dari lima orang dan diketuai kepala seksi. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyampaikan kepada ketua tim bahwa rumah saya berada di wilayah RW tersebut.",
+        "B": "Saya ikut menilai dan berusaha seobjektif mungkin tanpa memberi tahu siapa pun.",
+        "C": "Saya memberi nilai tinggi untuk RW itu karena lingkungan kami memang paling bersih.",
+        "D": "Saya ikut menilai RW itu, tetapi memberi nilai yang sama dengan rata-rata penilai lain.",
+        "E": "Saya menyampaikan jabatan saya di RW itu kepada ketua tim dan mundur menilainya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKamu diminta menilai pihak yang berhubungan dengan dirimu. Soal ini menguji keterbukaanmu soal konflik kepentingan.\n\nPenyelesaian\n\nPetunjuknya kalimat kedua: kamu pengurus RW yang dinilai. Skor 5 terbuka soal hubungan itu dan mundur dari penilaiannya. Skor 4 terbuka, tapi hanya menyebut tempat tinggal, padahal jabatanmu di RW itulah yang membuatnya konflik kepentingan, dan kamu tetap ikut menilai. UU 30/2014 Pasal 42 melarang pejabat yang berkonflik kepentingan ikut memutuskan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Kamu terbuka, tapi tidak lengkap dan tetap ikut menilai.\n\nB | 3 | Hubunganmu disembunyikan dari tim.\n\nC | 1 | Kamu memakai posisi penilai untuk menguntungkan lingkunganmu.\n\nD | 2 | Kamu tetap ikut menilai pihak yang berhubungan denganmu.\n\nE | 5 | Kamu terbuka soal hubunganmu dan mundur dari penilaian.\n\nUrutan skor: E, A, B, D, C",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-005",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Atasan Anda sedang mengurus keperluan keluarga di luar kota tanpa mengajukan cuti. Ia menelepon dan meminta Anda memakai akunnya untuk mengisi presensi setiap pagi selama tiga hari. Sistem presensi kantor mencatat siapa yang masuk dan dari mana. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menolak dengan sopan dan menyarankan atasan mengajukan cuti lewat aplikasi.",
+        "B": "Saya mengisi presensi atasan setiap pagi karena perintah itu datang langsung dari atasan.",
+        "C": "Saya menolak dengan sopan karena saya tidak boleh mengisi presensi pegawai lain.",
+        "D": "Saya mengisi presensi untuk hari pertama saja dan menolak untuk hari berikutnya.",
+        "E": "Saya meminta pendapat rekan senior sebelum memutuskan apakah akan mengisi presensi itu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAtasanmu meminta sesuatu yang melanggar aturan disiplin. Soal ini menguji caramu menolak dengan sopan dan menawarkan cara yang sah.\n\nPenyelesaian\n\nPetunjuknya kalimat pertama: atasanmu belum mengajukan cuti. Ada cara sah yang bisa ia pakai. Skor 5 menolak dan menunjukkan jalan keluar yang benar. Skor 4 menolak dengan benar, tapi atasan tidak diberi jalan keluar. PP 94/2021 tentang Disiplin PNS mewajibkan PNS menaati jam kerja.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kamu menolak bagian yang melanggar dan menawarkan cara yang sah.\n\nB | 1 | Perintah atasan dijadikan alasan memalsukan presensi.\n\nC | 4 | Kamu menolak dengan benar, tapi tidak memberi jalan keluar.\n\nD | 2 | Kamu tetap melanggar walau hanya sekali.\n\nE | 3 | Keputusan soal aturan yang jelas kamu tanyakan ke orang lain.\n\nUrutan skor: A, C, E, D, B",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-006",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Atasan menugasi Anda menyusun analisis beban kerja seluruh jabatan di bidang Anda untuk pertama kali, dengan tenggat satu bulan. Anda belum pernah membuatnya. Badan kepegawaian daerah membuka bimbingan teknis daring pekan depan, dan panduan resminya bisa diunduh dari situs mereka. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya baru akan mulai menyusun setelah mengikuti bimbingan teknis pekan depan.",
+        "B": "Saya menolak tugas itu dan meminta atasan menugaskan orang lain yang sudah pernah membuatnya.",
+        "C": "Saya mempelajari panduan resmi itu sendiri dan langsung mulai menyusun analisisnya.",
+        "D": "Saya mempelajari panduan resmi, ikut bimbingan teknis, dan langsung menerapkannya pada data bidang.",
+        "E": "Saya langsung menyusun analisisnya dengan perkiraan sendiri tanpa membuka panduan resminya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKamu mendapat tugas yang butuh kemampuan baru. Soal ini menguji kemauanmu belajar lewat jalur yang tersedia dan langsung mempraktikkannya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ada bimbingan teknis dan panduan resmi. Skor 5 memakai keduanya dan langsung menerapkan ilmunya. Skor 4 sudah belajar dan mulai bekerja, tapi melewatkan bimbingan teknis yang bisa mencegah salah langkah. PP 11/2017 jo. PP 17/2020 memberi setiap PNS hak pengembangan kompetensi paling sedikit 20 jam pelajaran setahun.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Kamu menunda pekerjaan sampai ada pelatihan.\n\nB | 1 | Tugas kamu tolak karena belum bisa.\n\nC | 4 | Kamu belajar mandiri, tapi melewatkan pelatihan yang tersedia.\n\nD | 5 | Kamu memakai panduan dan pelatihan, lalu langsung menerapkannya.\n\nE | 2 | Kamu bekerja dengan perkiraan dan mengabaikan panduan yang tersedia.\n\nUrutan skor: D, C, A, E, B",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-007",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda harus menjalani pemeriksaan kesehatan rutin di rumah sakit, dan dokternya hanya praktik pukul sembilan sampai sebelas pagi pada hari kerja. Hari itu Anda dijadwalkan jaga loket layanan. Kantor menyediakan izin keluar kantor lewat aplikasi kepegawaian, dan pengajuannya paling lambat sehari sebelumnya. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya tidak masuk kerja pada hari itu karena pemeriksaan kesehatan adalah hak saya.",
+        "B": "Saya meminta izin kepada atasan secara lisan pada pagi hari pemeriksaan.",
+        "C": "Saya meminta rekan menggantikan jaga loket tanpa mengajukan izin keluar kantor.",
+        "D": "Saya mengajukan izin lewat aplikasi sehari sebelumnya dan meminta rekan menggantikan loket sementara.",
+        "E": "Saya pergi diam-diam setelah mengisi presensi pagi dan kembali ke kantor sebelum jam makan siang."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nUrusan pribadimu jatuh pada jam kerja. Soal ini menguji disiplinmu memakai jalur izin dan memastikan layanan tetap berjalan.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: izin diajukan lewat aplikasi paling lambat sehari sebelumnya. Skor 5 memakai jalur itu tepat waktu dan memastikan loket tetap terisi. Skor 4 jujur meminta izin, tapi mendadak dan di luar jalur yang ditetapkan. PP 94/2021 tentang Disiplin PNS mewajibkan PNS menaati ketentuan jam kerja.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Hak pribadi dijadikan alasan meninggalkan tugas tanpa izin.\n\nB | 4 | Kamu jujur meminta izin, tapi mendadak dan tanpa jalur resmi.\n\nC | 3 | Layanan terisi, tapi kepergianmu tidak tercatat.\n\nD | 5 | Izin diajukan sesuai aturan, dan layanan tetap berjalan.\n\nE | 1 | Kamu meninggalkan tugas diam-diam.\n\nUrutan skor: D, B, C, A, E",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-008",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda pengelola aula di kantor kecamatan. Tetangga Anda ingin memakai aula itu untuk syukuran keluarga hari Minggu dan berharap gratis karena sudah kenal dekat dengan Anda. Pemerintah kabupaten punya prosedur sewa aula untuk masyarakat dengan tarif retribusi resmi. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya meminjamkan aula itu asalkan tetangga membersihkannya sendiri setelah acara selesai.",
+        "B": "Saya menjelaskan kepada tetangga bahwa aula kantor tidak bisa dipinjam secara gratis.",
+        "C": "Saya memberikan kunci aula kepada tetangga untuk dipakai hari Minggu tanpa biaya.",
+        "D": "Saya meminta tetangga menanyakan langsung kepada camat apakah aula itu boleh dipakai.",
+        "E": "Saya menjelaskan prosedur sewa resminya dan membantu tetangga mengisi formulir pemesanannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKenalanmu ingin memakai fasilitas negara secara cuma-cuma. Soal ini menguji caramu menjaga barang milik negara sambil tetap membantu lewat jalur yang sah.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ada prosedur sewa dengan tarif resmi. Skor 5 menunjukkan jalur sah itu dan membantu tetanggamu memakainya. Skor 4 menjaga aturan, tapi tetanggamu tidak diberi jalan keluar. PP 94/2021 mewajibkan PNS memakai barang milik negara dengan benar.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Fasilitas negara tetap dipinjamkan tanpa prosedur.\n\nB | 4 | Aturan dijaga, tapi tetangga tidak diberi jalan keluar.\n\nC | 1 | Fasilitas negara dipakai gratis untuk kepentingan kenalan.\n\nD | 3 | Kamu melempar urusan yang sebenarnya bisa kamu jelaskan sendiri.\n\nE | 5 | Aturan dijaga, dan tetangga dibantu lewat jalur yang sah.\n\nUrutan skor: E, B, D, A, C",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-009",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Rekan satu ruangan Anda menunjukkan aplikasi pengubah lokasi yang ia pakai untuk mengisi presensi dari rumah, lalu menawarkan diri memasangnya di ponsel Anda. Ia sudah memakainya hampir sebulan. Kantor Anda memiliki saluran pengaduan pelanggaran atau whistleblowing system. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menolak tawarannya dan menjelaskan kepada rekan bahwa presensi dengan lokasi palsu melanggar disiplin.",
+        "B": "Saya memasang aplikasi itu karena jarak rumah saya ke kantor memang jauh.",
+        "C": "Saya menolak, mengingatkannya, dan melapor lewat whistleblowing system jika ia terus memakainya.",
+        "D": "Saya menolak tawaran itu dan membiarkan rekan memakai aplikasinya sendiri.",
+        "E": "Saya menceritakan kebiasaan rekan itu kepada rekan-rekan lain di ruangan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekanmu berbuat curang dan mengajakmu ikut. Soal ini menguji sikapmu menolak, mengingatkan, dan memakai jalur resmi.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kantor punya whistleblowing system. Skor 5 menolak, mengingatkan rekan lebih dulu, dan menyiapkan jalur resmi bila ia tidak berhenti. Skor 4 menolak dan mengingatkan, tapi tidak ada tindak lanjut bila kecurangan berlanjut. Bercerita ke rekan lain seperti di skor 2 tegas, tapi lewat jalur yang salah.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Kamu menolak dan mengingatkan, tapi tidak ada tindak lanjut.\n\nB | 1 | Jarak rumah dijadikan alasan ikut curang.\n\nC | 5 | Kamu menolak, mengingatkan, dan memakai jalur resmi bila perlu.\n\nD | 3 | Kamu menolak ikut, tapi membiarkan kecurangan berjalan.\n\nE | 2 | Kamu membicarakan rekan di belakangnya, bukan lewat jalur resmi.\n\nUrutan skor: C, A, D, E, B",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-010",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Hasil survei kepuasan masyarakat semester ini menunjukkan loket Anda mendapat nilai paling rendah di kantor, dan banyak komentar menyebut petugasnya kurang ramah. Atasan membagikan hasil survei itu beserta seluruh komentar warga kepada setiap petugas loket. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menganggap komentar itu tidak mewakili karena hanya ditulis sebagian kecil warga.",
+        "B": "Saya mempelajari komentar warga, mencari bagian yang perlu diperbaiki, lalu menyusun rencana perbaikan.",
+        "C": "Saya menyalahkan rekan di loket sebelah karena ia yang sering membuat warga kesal.",
+        "D": "Saya menunggu arahan atasan tentang bagian layanan mana saja yang harus saya perbaiki lebih dulu.",
+        "E": "Saya meminta maaf kepada atasan dan berjanji akan lebih ramah melayani warga."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nHasil kerjamu dinilai kurang oleh warga. Soal ini menguji caramu menerima masukan dan memperbaikinya dengan rencana yang jelas.\n\nPenyelesaian\n\nPetunjuknya kalimat kedua: seluruh komentar warga dibagikan. Artinya bahan perbaikan sudah ada di tanganmu. Skor 5 memakai bahan itu untuk menemukan bagian yang kurang dan merencanakan perbaikan. Skor 4 menerima kritik dengan baik, tapi janji lebih ramah belum menjawab keluhan yang spesifik. Nilai Kompeten di UU 20/2023 Pasal 4 meminta ASN terus meningkatkan kualitas kerjanya.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Masukan warga kamu abaikan.\n\nB | 5 | Masukan dipelajari dan diubah menjadi rencana perbaikan.\n\nC | 1 | Kesalahan dilempar ke rekan.\n\nD | 3 | Kamu menunggu disuruh, padahal bahannya sudah ada.\n\nE | 4 | Kamu menerima kritik, tapi belum tahu bagian mana yang harus diperbaiki.\n\nUrutan skor: B, E, D, A, C",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-011",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda staf badan perencanaan daerah yang ikut menyusun rencana jalur jalan lingkar baru. Rencana itu belum diumumkan. Seorang saudara yang punya tanah di sekitar lokasi bertanya apakah tanahnya akan dilewati jalan, karena ia ingin menjualnya. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya tidak menjawab dan hanya menyarankan ia jangan menjual tanahnya dulu.",
+        "B": "Saya menunjukkan peta rencana itu kepada saudara saya supaya ia bisa mengambil keputusan.",
+        "C": "Saya menjelaskan bahwa rencana itu belum boleh dibuka dan memintanya menunggu pengumuman resmi.",
+        "D": "Saya mengatakan kepada saudara saya bahwa saya tidak tahu apa pun soal rencana itu.",
+        "E": "Saya menyarankan saudara saya bertanya langsung kepada kepala badan perencanaan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKeluargamu meminta informasi rahasia yang bisa menguntungkannya. Soal ini menguji caramu menjaga rahasia jabatan dengan jujur.\n\nPenyelesaian\n\nPetunjuknya kalimat kedua: rencana itu belum diumumkan. Skor 5 menjaga rahasia dengan jujur dan memberi tahu kapan informasi itu bisa diketahui. Skor 4 menjaga rahasia, tapi melempar penjelasannya ke atasan. Skor 3 juga menjaga rahasia, tapi dengan berbohong. Saran di skor 2 terlihat aman, padahal tetap memberi petunjuk tentang isi rencana. PP 94/2021 mewajibkan PNS menyimpan rahasia jabatan.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Saranmu tetap membocorkan petunjuk tentang rencana itu.\n\nB | 1 | Rahasia jabatan dibocorkan untuk keluarga.\n\nC | 5 | Rahasia terjaga, dan kamu tetap jujur kepada saudaramu.\n\nD | 3 | Rahasia terjaga, tapi dengan berbohong.\n\nE | 4 | Urusan rahasia kamu lempar ke atasan.\n\nUrutan skor: C, E, D, A, B",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-012",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Teman lama Anda mencalonkan diri sebagai anggota DPRD dan meminta Anda menjadi admin akun media sosial kampanyenya, karena Anda pandai membuat desain. Ia berjanji pekerjaan itu dilakukan di luar jam kerja dan tanpa menyebut nama Anda. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menolak dengan sopan dan menjelaskan bahwa PNS dilarang ikut mendukung kampanye calon.",
+        "B": "Saya menerima tawaran itu karena pekerjaannya dilakukan di luar jam kerja.",
+        "C": "Saya bersedia membuat desain asalkan nama saya tidak dicantumkan di mana pun.",
+        "D": "Saya menolak menjadi admin akun itu tanpa menjelaskan alasannya kepada teman saya.",
+        "E": "Saya menolak menjadi admin, tetapi bersedia memberi masukan desain secara pribadi di luar jam kerja."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKenalanmu meminta bantuan untuk kampanye pemilu. Soal ini menguji netralitasmu sebagai ASN, termasuk di luar jam kerja.\n\nPenyelesaian\n\nPetunjuknya ada di kalimat kedua: tawaran itu dibuat seolah aman karena di luar jam kerja dan tanpa nama. Netralitas tidak mengenal jam kerja. Skor 5 menolak dan menjelaskan aturannya, jadi temanmu paham. Skor 4 menolak, tapi temanmu tidak tahu alasannya. PP 94/2021 melarang PNS memberikan dukungan kepada calon dalam pemilu.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Kamu tetap netral dan menjelaskan aturannya dengan sopan.\n\nB | 1 | Jam kerja dijadikan alasan melanggar netralitas.\n\nC | 2 | Kamu ikut berkampanye dengan syarat namamu disembunyikan.\n\nD | 4 | Kamu netral, tapi temanmu tidak diberi penjelasan.\n\nE | 3 | Masukan desain tetap berarti ikut membantu kampanye.\n\nUrutan skor: A, D, E, C, B",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-013",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda petugas sambungan baru di sebuah PDAM. Seorang pelanggan menyelipkan amplop di map berkasnya dan meminta pemasangan meterannya didahulukan dari antrean. PDAM Anda punya aturan larangan menerima imbalan dari pelanggan dan unit kepatuhan yang menerima laporan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengembalikan amplop itu, menjelaskan aturan antrean, dan melaporkannya ke unit kepatuhan.",
+        "B": "Saya mengembalikan amplopnya kepada pelanggan dan menjelaskan bahwa pemasangan meteran mengikuti antrean.",
+        "C": "Saya mengembalikan amplop itu tanpa berkata apa pun dan memproses berkasnya seperti biasa.",
+        "D": "Saya menerima amplop itu dan memasang meteran pelanggan tersebut lebih dulu.",
+        "E": "Saya menyerahkan amplop itu kepada atasan dan memintanya menyelesaikan urusan dengan pelanggan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nPelanggan mencoba memberi imbalan agar urusannya didahulukan. Soal ini menguji sikapmu menolak imbalan dan memakai jalur pelaporan yang ada.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ada larangan menerima imbalan dan unit kepatuhan. Skor 5 menolak, menjelaskan aturan kepada pelanggan, dan mencatatkannya ke unit kepatuhan. Skor 4 menolak dan menjelaskan, tapi tidak ada catatan resmi bila pelanggan mencoba lagi. Pemberian yang tidak diminta tetap tidak boleh diterima.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 5 | Imbalan ditolak, pelanggan paham aturannya, dan ada catatan resmi.\n\nB | 4 | Imbalan ditolak dan dijelaskan, tapi tidak ada catatan resmi.\n\nC | 3 | Imbalan ditolak, tapi pelanggan tidak diberi penjelasan.\n\nD | 1 | Kamu menerima imbalan dan mendahulukan pelanggan dari antrean.\n\nE | 2 | Urusan yang bisa kamu selesaikan sendiri dilempar ke atasan.\n\nUrutan skor: A, B, C, E, D",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-014",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda staf yang menyusun jadwal kunjungan lapangan. Pagi ini Anda sadar jadwal yang Anda kirim kemarin membuat dua tim datang ke desa yang sama, sementara satu desa terlewat. Kedua tim belum berangkat, dan ketua tim bisa dihubungi lewat grup kerja. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mengatakan bahwa jadwal itu berubah karena ada data desa yang salah dari kecamatan.",
+        "B": "Saya mengirim jadwal perbaikan, mengabari ketua tim, dan memeriksa ulang jadwal berikutnya.",
+        "C": "Saya melaporkan kesalahan jadwal itu kepada atasan dan menunggu keputusannya.",
+        "D": "Saya mengirim jadwal perbaikan ke grup kerja sebelum kedua tim berangkat.",
+        "E": "Saya membiarkan jadwal itu dan mengunjungi desa yang terlewat sendiri minggu depan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKamu membuat kesalahan yang bisa membuang waktu dua tim. Soal ini menguji kecepatanmu mengakui, memperbaiki, dan mencegahnya terulang.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kedua tim belum berangkat. Masih ada waktu memperbaiki sebelum kerugiannya terjadi. Skor 5 memperbaiki, memberi tahu pihak yang terdampak, dan memeriksa jadwal berikutnya. Skor 4 memperbaiki dengan cepat, tapi tidak ada langkah agar kesalahan yang sama tidak terulang. Menyalahkan pihak lain seperti di skor 1 menutupi kesalahan sendiri.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kesalahan ditutupi dengan menyalahkan pihak lain.\n\nB | 5 | Kesalahan diperbaiki, pihak terdampak tahu, dan jadwal lain diperiksa.\n\nC | 3 | Kamu melapor, tapi menunggu padahal bisa memperbaiki sendiri.\n\nD | 4 | Kesalahan diperbaiki cepat, tapi belum ada pencegahan.\n\nE | 2 | Kesalahan dibiarkan, dan waktu dua tim terbuang.\n\nUrutan skor: B, D, C, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-015",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda pengawas lapangan proyek pembangunan gedung sekolah. Kepala bidang meminta Anda menghapus foto dinding retak dari laporan kemajuan proyek, supaya pencairan termin berikutnya tidak tertunda. Kontrak mewajibkan kontraktor memperbaiki kerusakan sebelum termin dicairkan. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menghapus foto itu karena kepala bidang yang bertanggung jawab atas laporan ini.",
+        "B": "Saya memindahkan foto itu ke lampiran paling belakang supaya tidak mencolok.",
+        "C": "Saya tetap memuat foto itu dan mengusulkan perbaikan oleh kontraktor sesuai kontrak.",
+        "D": "Saya meminta kepala bidang memberikan perintah itu secara tertulis lebih dulu.",
+        "E": "Saya menolak menghapus foto itu karena laporan harus sesuai keadaan lapangan."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nAtasanmu meminta laporan diubah agar tidak sesuai kenyataan. Soal ini menguji caramu menolak perintah yang melanggar dan menawarkan jalan yang sah.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: kontrak mewajibkan perbaikan sebelum termin dicairkan. Skor 5 menolak memanipulasi laporan dan menunjukkan jalan keluar yang sesuai kontrak. Skor 4 menolak dengan benar, tapi tidak ada jalan keluar. Meminta perintah tertulis di skor 3 tidak membuat manipulasi laporan menjadi boleh. UU 30/2014 Pasal 17 melarang penyalahgunaan wewenang.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Tanggung jawab atasan dijadikan alasan memanipulasi laporan.\n\nB | 2 | Kamu tetap ikut menyamarkan kerusakan.\n\nC | 5 | Kamu menolak manipulasi dan menawarkan jalan keluar sesuai kontrak.\n\nD | 3 | Perintah yang melanggar tidak menjadi sah karena tertulis.\n\nE | 4 | Kamu menolak dengan benar, tapi tidak memberi jalan keluar.\n\nUrutan skor: C, E, D, B, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-016",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda dan Fajar sama-sama menyusun laporan kegiatan penyuluhan. Anda melihat Fajar memasukkan foto penyuluhan tahun lalu untuk kegiatan di dua desa yang batal dilaksanakan bulan ini. Laporan itu akan diserahkan ke bagian keuangan besok, dan instansi punya whistleblowing system. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya membiarkan foto itu karena kegiatan serupa sudah pernah dilakukan tahun lalu.",
+        "B": "Saya menegur Fajar, meminta foto itu dihapus, dan melapor lewat whistleblowing system kalau ia menolak.",
+        "C": "Saya mengingatkan Fajar bahwa foto lama tidak boleh dipakai untuk kegiatan yang batal.",
+        "D": "Saya menghapus foto itu dari bagian laporan saya dan membiarkan bagian Fajar.",
+        "E": "Saya mengunggah tangkapan layar laporan Fajar ke grup kantor supaya semua orang tahu."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nRekanmu menyusun laporan fiktif. Soal ini menguji sikapmu menolak ikut, mengingatkan, dan memakai jalur resmi.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: laporan diserahkan besok, dan ada whistleblowing system. Skor 5 mengingatkan Fajar lebih dulu, meminta laporannya diperbaiki, dan menyiapkan jalur resmi bila ia menolak. Skor 4 mengingatkan, tapi laporan fiktif masih bisa terkirim. Mengunggah ke grup kantor seperti di skor 2 tegas, tapi lewat jalur yang salah.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 1 | Kegiatan tahun lalu dijadikan alasan membiarkan laporan fiktif.\n\nB | 5 | Rekan diingatkan, laporan diperbaiki, dan jalur resmi disiapkan.\n\nC | 4 | Rekan diingatkan, tapi laporan fiktif masih bisa terkirim.\n\nD | 3 | Kamu hanya membersihkan bagianmu sendiri.\n\nE | 2 | Kecurangan diumbar di grup, bukan dilaporkan lewat jalur resmi.\n\nUrutan skor: B, C, D, E, A",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-017",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda petugas di kantor cabang BPJS Ketenagakerjaan. Senin pagi antrean klaim jaminan hari tua sangat panjang, satu rekan cuti, dan Anda juga harus menyerahkan laporan verifikasi pukul tiga sore. Sebagian berkas klaim bisa diperiksa cepat karena sudah lengkap. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menutup loket lebih awal supaya laporan verifikasi selesai sebelum pukul tiga sore.",
+        "B": "Saya mendahulukan berkas lengkap, mencicil laporan saat istirahat, dan mengabari atasan.",
+        "C": "Saya meminta atasan memundurkan tenggat laporan verifikasi ke hari berikutnya.",
+        "D": "Saya memeriksa semua berkas klaim dengan cepat tanpa mencocokkan dokumennya.",
+        "E": "Saya melayani antrean sampai selesai dan mengerjakan laporan verifikasi setelah jam layanan tutup."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nDua tugas penting bersaing di hari yang sama. Soal ini menguji caramu menyusun prioritas tanpa mengorbankan layanan atau ketelitian.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: sebagian berkas sudah lengkap. Antrean bisa berkurang cepat tanpa mengorbankan ketelitian. Skor 5 mengatur urutan kerja dan memberi kabar kepada atasan. Skor 4 melayani dengan sungguh-sungguh, tapi laporan berisiko terlambat dan atasan tidak tahu. Memeriksa tanpa mencocokkan dokumen seperti di skor 1 mengejar cepat, tapi bisa membuat klaim yang salah ikut cair.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 2 | Layanan dikorbankan dengan alasan tenggat laporan.\n\nB | 5 | Prioritas diatur, layanan tetap teliti, dan atasan tahu keadaannya.\n\nC | 3 | Kamu langsung meminta penundaan tanpa mencoba mengatur waktu.\n\nD | 1 | Kamu mengejar cepat dan mengorbankan ketelitian.\n\nE | 4 | Layanan berjalan, tapi laporan berisiko terlambat dan atasan tidak tahu.\n\nUrutan skor: B, E, C, A, D",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-018",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Kantor Anda berlangganan perangkat lunak desain berbayar, dan Anda memegang akun lisensinya. Seorang teman yang membuka usaha sablon meminta dipinjami akun itu selama sebulan. Di internet ada perangkat lunak desain gratis yang cukup untuk kebutuhan usaha kecil. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya menyarankan teman menanyakan izin pemakaian akun kepada atasan saya.",
+        "B": "Saya meminjamkan akun itu hanya pada akhir pekan saat kantor tidak memakainya.",
+        "C": "Saya meminjamkan akun itu karena kantor tetap membayar biaya langganan yang sama.",
+        "D": "Saya menolak meminjamkan akun kantor dan membantu teman memasang perangkat lunak desain yang gratis.",
+        "E": "Saya menolak meminjamkan akun itu karena lisensinya hanya untuk pekerjaan kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKenalanmu ingin memakai fasilitas kantor untuk usaha pribadi. Soal ini menguji caramu menjaga fasilitas negara sambil membantu lewat jalan lain.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ada perangkat lunak gratis yang cukup untuk usaha kecil. Skor 5 menjaga akun kantor dan memberi temanmu jalan keluar lain. Skor 4 menjaga aturan, tapi temanmu tidak dibantu. Meminjamkan hanya pada akhir pekan di skor 2 tetap memakai fasilitas kantor untuk kepentingan pribadi.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 3 | Urusan yang jelas aturannya kamu lempar ke atasan.\n\nB | 2 | Fasilitas kantor tetap dipakai untuk usaha pribadi.\n\nC | 1 | Biaya yang tetap sama dijadikan alasan memakai fasilitas untuk pribadi.\n\nD | 5 | Fasilitas kantor dijaga, dan temanmu dibantu dengan jalan lain.\n\nE | 4 | Fasilitas kantor dijaga, tapi temanmu tidak dibantu.\n\nUrutan skor: D, E, A, B, C",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-019",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Besok adalah hari pertama anak Anda masuk SD, dan Anda ingin mengantarnya pukul tujuh. Jam masuk kantor pukul setengah delapan, dan Anda dijadwalkan piket loket pagi. Rekan satu tim biasa bertukar jadwal piket dengan sepengetahuan koordinator loket. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya memberi tahu koordinator loket hari ini bahwa besok saya akan datang terlambat.",
+        "B": "Saya meminta rekan menjaga loket sebentar besok pagi tanpa memberi tahu koordinator.",
+        "C": "Saya tidak masuk kerja besok tanpa memberi kabar supaya bisa menemani anak seharian.",
+        "D": "Saya bertukar jadwal piket dengan rekan hari ini, lalu memberi tahu koordinator loket.",
+        "E": "Saya mengantar anak dulu dan datang terlambat tanpa memberi kabar siapa pun."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nUrusan keluarga bertabrakan dengan jadwal piketmu. Soal ini menguji caramu tetap disiplin dan memastikan tugas berjalan.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: tukar jadwal piket biasa dilakukan dengan sepengetahuan koordinator. Skor 5 memakai cara itu sejak hari ini, jadi loket tetap terisi tepat waktu. Skor 4 jujur memberi kabar lebih awal, tapi loket tetap kosong di awal jam layanan. PP 94/2021 mewajibkan PNS menaati jam kerja.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Kamu memberi kabar lebih awal, tapi loket tetap kosong di awal jam layanan.\n\nB | 3 | Pengganti ada, tapi koordinator tidak tahu.\n\nC | 1 | Kamu meninggalkan tugas seharian tanpa izin dan tanpa kabar.\n\nD | 5 | Kamu mengatur penggantinya lewat cara yang berlaku, jadi loket tetap terisi.\n\nE | 2 | Kamu terlambat tanpa kabar.\n\nUrutan skor: D, A, B, E, C",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "tkp-sahatu-tkp-profesionalisme-paket-3-020",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda staf di kantor wilayah sebuah BUMN logistik. Manajer menunjuk Anda menjadi petugas pertolongan pertama di lantai Anda, padahal Anda belum pernah belajar P3K. Perusahaan menyediakan pelatihan P3K bersertifikat bulan depan, dan buku panduan P3K tersedia di ruang SDM. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Saya mendaftar pelatihan P3K bulan depan dan mempelajari buku panduannya sementara itu.",
+        "B": "Saya menerima penunjukan itu dan menonton beberapa video P3K di internet saja.",
+        "C": "Saya menolak penunjukan itu dan meminta manajer memilih orang lain saja.",
+        "D": "Saya menerima penunjukan itu, tetapi baru akan belajar setelah pelatihan bulan depan.",
+        "E": "Saya mendaftar pelatihan, mempelajari buku panduannya sekarang, lalu berbagi ilmunya dengan rekan selantai."
+      },
+      "jawaban": null,
+      "pembahasan": "Maksud soal\n\nKamu mendapat tugas baru yang butuh kemampuan yang belum kamu punya. Soal ini menguji kemauanmu belajar lewat jalur resmi dan membagikan ilmunya.\n\nPenyelesaian\n\nPetunjuknya kalimat ketiga: ada pelatihan bersertifikat dan buku panduan. Skor 5 memakai keduanya dan membagikan ilmunya, jadi rekan selantai juga lebih siap. Skor 4 belajar dengan benar, tapi ilmunya berhenti padamu. Video internet di skor 3 belum tentu sesuai panduan resmi, tapi kamu setidaknya mulai belajar.\n\nCek opsi\n\nOpsi | Skor | Alasan\n\nA | 4 | Kamu belajar dengan benar, tapi ilmunya tidak dibagikan.\n\nB | 3 | Sumber belajarmu belum tentu sesuai panduan resmi.\n\nC | 1 | Tugas baru dari manajer kamu tolak.\n\nD | 2 | Kamu menunda belajar sampai ada pelatihan.\n\nE | 5 | Kamu belajar lewat jalur resmi dan membagikan ilmunya.\n\nUrutan skor: E, A, B, D, C",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "Latihan Soal/Profesionalisme/TKP Profesionalisme Paket 3.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tkp",
+        "collectionName": "TKP Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-20",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}
