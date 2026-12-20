@@ -7,6 +7,8 @@ import { isLite3dMode } from '@/lib/displayPrefs';
 export default function PwaRegister() {
   useEffect(() => {
     if (typeof window === 'undefined') return;
+    let registration: ServiceWorkerRegistration | null = null;
+    let registrationPending = false;
 
     const warmDesktopModels = async () => {
       if (isLite3dMode()) return;
@@ -38,14 +40,20 @@ export default function PwaRegister() {
     };
 
     const register = () => {
-      if ('serviceWorker' in navigator) {
-        navigator.serviceWorker
-          .register('/sw.js', { updateViaCache: 'none' })
-          .then((registration) => registration.update())
-          .catch(() => {
-            // Ignore registration errors in unsupported environments.
-          });
-      }
+      if (!('serviceWorker' in navigator) || registration || registrationPending) return;
+      registrationPending = true;
+      void navigator.serviceWorker
+        .register('/sw.js', { updateViaCache: 'none' })
+        .then((activeRegistration) => {
+          registration = activeRegistration;
+          return activeRegistration.update();
+        })
+        .catch(() => {
+          // Ignore registration errors in unsupported environments.
+        })
+        .finally(() => {
+          registrationPending = false;
+        });
       if ('requestIdleCallback' in window) {
         (window as Window & { requestIdleCallback: (cb: () => void, opts?: { timeout: number }) => number })
           .requestIdleCallback(() => {
@@ -58,11 +66,30 @@ export default function PwaRegister() {
       }
     };
 
+    const updateServiceWorker = () => {
+      if (document.visibilityState !== 'visible' || !('serviceWorker' in navigator)) return;
+      if (registration) {
+        void registration.update().catch(() => {});
+      } else {
+        register();
+      }
+    };
+
+    document.addEventListener('visibilitychange', updateServiceWorker);
+    window.addEventListener('pageshow', updateServiceWorker);
+    window.addEventListener('focus', updateServiceWorker);
+
     if (document.readyState === 'complete') {
       register();
     } else {
       window.addEventListener('load', register, { once: true });
     }
+
+    return () => {
+      document.removeEventListener('visibilitychange', updateServiceWorker);
+      window.removeEventListener('pageshow', updateServiceWorker);
+      window.removeEventListener('focus', updateServiceWorker);
+    };
   }, []);
 
   return null;

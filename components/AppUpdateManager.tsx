@@ -78,12 +78,14 @@ export default function AppUpdateManager({ view }: AppUpdateManagerProps) {
       if (document.visibilityState === 'visible') void checkForUpdate();
     };
     document.addEventListener('visibilitychange', onVisible);
+    window.addEventListener('pageshow', onVisible);
     window.addEventListener('focus', onVisible);
 
     return () => {
       active = false;
       window.clearInterval(timer);
       document.removeEventListener('visibilitychange', onVisible);
+      window.removeEventListener('pageshow', onVisible);
       window.removeEventListener('focus', onVisible);
     };
   }, [view]);
