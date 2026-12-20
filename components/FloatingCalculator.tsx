@@ -143,9 +143,9 @@ function renderMathNode(node: CalculatorExpressionNode, caretIndex: number): Rea
   const symbol = node.operator === '*' ? '×' : node.operator === '-' ? '−' : node.operator === '÷' ? '÷' : '+';
   return selectable([
     renderMathNode(node.left, caretIndex),
-    createElement('span', { key: 'operator', className: 'mx-1', 'data-expression-start': node.left.end, 'data-expression-end': node.right.start }, renderTextAtCaret(symbol, node.left.end, caretIndex)),
+    createElement('span', { key: 'operator', className: 'px-1', 'data-expression-start': node.left.end, 'data-expression-end': node.right.start }, renderTextAtCaret(symbol, node.left.end, caretIndex)),
     renderMathNode(node.right, caretIndex),
-  ]);
+  ], node.start, node.end, 'inline-flex items-center align-middle');
 }
 
 export default function FloatingCalculator({ onDisable, fullscreen = false }: FloatingCalculatorProps) {
@@ -195,6 +195,19 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     if (!expression.trim()) return null;
     try {
       return parseCalculatorExpression(expression);
+    } catch {
+      return null;
+    }
+  }, [expression]);
+  const pendingOperatorExpression = useMemo(() => {
+    const match = expression.match(/^(.*?)([×x*÷+−/^])\s*$/);
+    if (!match?.[1]) return null;
+    try {
+      return {
+        tree: parseCalculatorExpression(match[1]),
+        operator: match[2] === '*' || match[2] === 'x' ? '×' : match[2],
+        index: match[1].length,
+      };
     } catch {
       return null;
     }
@@ -492,6 +505,16 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                 >
                   {mathExpression ? (
                     renderMathNode(mathExpression, caretIndex)
+                  ) : pendingOperatorExpression ? (
+                    createElement('span', { className: 'inline-flex items-center align-middle' }, [
+                      renderMathNode(pendingOperatorExpression.tree, caretIndex),
+                      createElement('span', {
+                        key: 'pending-operator',
+                        className: 'px-1',
+                        'data-expression-start': pendingOperatorExpression.index,
+                        'data-expression-end': pendingOperatorExpression.index + 1,
+                      }, renderTextAtCaret(pendingOperatorExpression.operator, pendingOperatorExpression.index, caretIndex)),
+                    ])
                   ) : expression.trim() ? (
                     createElement('span', null, renderTextAtCaret(expression, 0, caretIndex))
                   ) : (
