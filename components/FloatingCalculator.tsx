@@ -14,10 +14,15 @@ import {
 } from 'lucide-react';
 import {
   calculatePercentage,
+  explainCalculatorExpression,
+  explainLinearSystem,
+  explainQuadratic,
+  explainThreeVariableSystem,
   evaluateCalculatorExpression,
   formatCalculatorNumber,
   parseCalculatorExpression,
-  solveLinearSystem,
+  solveQuadratic,
+  solveThreeVariableSystem,
   type CalculatorExpressionNode,
   type PercentageMode,
 } from '@/lib/calculator';
@@ -216,6 +221,8 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
   const [caretIndex, setCaretIndex] = useState(0);
   const [lastResult, setLastResult] = useState('');
   const [error, setError] = useState('');
+  const [calculationSteps, setCalculationSteps] = useState<string[]>([]);
+  const [exactResult, setExactResult] = useState<string | null>(null);
   const [minimized, setMinimized] = useState(false);
   const [sizePreset, setSizePreset] = useState<SizePreset>('medium');
   const [customSize, setCustomSize] = useState<Dimensions | null>(null);
@@ -229,12 +236,25 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
   const [linearEquationOne, setLinearEquationOne] = useState('6x - 4y = 18');
   const [linearEquationTwo, setLinearEquationTwo] = useState('3x + 2y = 15');
   const [linearSolution, setLinearSolution] = useState<{ x: number; y: number } | null>(null);
+  const [linearSteps, setLinearSteps] = useState<string[]>([]);
   const [linearError, setLinearError] = useState('');
   const [showPQComparison, setShowPQComparison] = useState(false);
   const [pExpression, setPExpression] = useState('√225 + 3^3');
   const [qExpression, setQExpression] = useState('7^2 - √64');
   const [pqResult, setPqResult] = useState<{ p: number; q: number } | null>(null);
+  const [pqSteps, setPqSteps] = useState<{ p: string[]; q: string[]; pExact: string | null; qExact: string | null } | null>(null);
   const [pqError, setPqError] = useState('');
+  const [pqCannotDetermine, setPqCannotDetermine] = useState(false);
+  const [showQuadraticSolver, setShowQuadraticSolver] = useState(false);
+  const [quadraticCoefficients, setQuadraticCoefficients] = useState(['1', '-5', '6']);
+  const [quadraticSolution, setQuadraticSolution] = useState<ReturnType<typeof solveQuadratic> | null>(null);
+  const [quadraticSteps, setQuadraticSteps] = useState<string[]>([]);
+  const [quadraticError, setQuadraticError] = useState('');
+  const [showThreeVariableSolver, setShowThreeVariableSolver] = useState(false);
+  const [threeEquations, setThreeEquations] = useState(['x + y + z = 6', '2x - y + z = 3', 'x + 2y - z = 2']);
+  const [threeSolution, setThreeSolution] = useState<ReturnType<typeof solveThreeVariableSystem> | null>(null);
+  const [threeSteps, setThreeSteps] = useState<string[]>([]);
+  const [threeError, setThreeError] = useState('');
   const [angleMode, setAngleMode] = useState<'deg' | 'rad'>('deg');
   const [memory, setMemory] = useState(0);
   const [percentMode, setPercentMode] = useState<PercentageMode>('of');
@@ -326,11 +346,16 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     try {
       const value = evaluateCalculatorExpression(expression, angleMode);
       const result = formatCalculatorNumber(value);
+      const explanation = explainCalculatorExpression(expression, angleMode);
       setLastResult(result);
+      setCalculationSteps(explanation.steps);
+      setExactResult(explanation.exactFraction);
       setHistory((current) => [{ expression, result }, ...current].slice(0, 12));
       setError('');
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : 'Ekspresi tidak valid');
+      setCalculationSteps([]);
+      setExactResult(null);
     }
   }, [angleMode, expression]);
 
@@ -357,7 +382,11 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
 
   const pressKey = useCallback((key: string) => {
     setError('');
-    if (key !== 'equals') setLastResult('');
+    if (key !== 'equals') {
+      setLastResult('');
+      setCalculationSteps([]);
+      setExactResult(null);
+    }
     if (key === 'clear') {
       setExpression('');
       editRangeRef.current = { start: 0, end: 0 };
@@ -600,6 +629,8 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                     setExpression(input.value);
                     setError('');
                     setLastResult('');
+                    setCalculationSteps([]);
+                    setExactResult(null);
                   }}
                   onSelect={(event) => {
                     const input = event.currentTarget;
@@ -631,6 +662,21 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                   {lastResult || preview || ' '}
                 </span>
               </div>
+              {lastResult && (exactResult || calculationSteps.length > 0) && (
+                <div className="mt-2 border-t border-amber-200/70 pt-2">
+                  {exactResult && exactResult !== lastResult && (
+                    <p className="mb-1 text-[11px] font-bold text-slate-700">Bentuk pecahan tepat: <span className="font-black text-amber-950">{exactResult}</span></p>
+                  )}
+                  {calculationSteps.length > 0 && (
+                    <details className="text-[11px] text-slate-700">
+                      <summary className="cursor-pointer font-extrabold text-amber-950">Lihat langkah hitung</summary>
+                      <ol className="mt-1 list-decimal space-y-1 pl-5">
+                        {calculationSteps.map((step, index) => <li key={`${step}-${index}`}>{step}</li>)}
+                      </ol>
+                    </details>
+                  )}
+                </div>
+              )}
             </div>
 
             {showLinearSolver && (
@@ -663,10 +709,13 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                   type="button"
                   onClick={() => {
                     try {
-                      setLinearSolution(solveLinearSystem(linearEquationOne, linearEquationTwo));
+                      const result = explainLinearSystem(linearEquationOne, linearEquationTwo);
+                      setLinearSolution(result.solution);
+                      setLinearSteps(result.steps);
                       setLinearError('');
                     } catch (reason) {
                       setLinearSolution(null);
+                      setLinearSteps([]);
                       setLinearError(reason instanceof Error ? reason.message : 'Persamaan tidak valid');
                     }
                   }}
@@ -676,9 +725,12 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                 </button>
                 {linearError && <p role="alert" className="mt-2 text-xs font-bold text-rose-700">{linearError}</p>}
                 {linearSolution && (
-                  <div aria-live="polite" className="mt-2 grid grid-cols-2 gap-2 rounded-xl bg-amber-50 p-2 text-center">
-                    <p className="text-sm font-black text-slate-900">x = {formatCalculatorNumber(linearSolution.x)}</p>
-                    <p className="text-sm font-black text-slate-900">y = {formatCalculatorNumber(linearSolution.y)}</p>
+                  <div aria-live="polite" className="mt-2 rounded-xl bg-amber-50 p-2 text-center">
+                    <div className="grid grid-cols-2 gap-2">
+                      <p className="text-sm font-black text-slate-900">x = {formatCalculatorNumber(linearSolution.x)}</p>
+                      <p className="text-sm font-black text-slate-900">y = {formatCalculatorNumber(linearSolution.y)}</p>
+                    </div>
+                    {linearSteps.length > 0 && <details className="mt-2 text-left text-[11px] text-slate-700"><summary className="cursor-pointer font-extrabold text-amber-950">Langkah penyelesaian</summary><ol className="mt-1 list-decimal space-y-1 pl-5">{linearSteps.map((step, index) => <li key={`linear-${index}`}>{step}</li>)}</ol></details>}
                   </div>
                 )}
               </div>
@@ -714,12 +766,14 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                   type="button"
                   onClick={() => {
                     try {
-                      const p = evaluateCalculatorExpression(pExpression, angleMode);
-                      const q = evaluateCalculatorExpression(qExpression, angleMode);
-                      setPqResult({ p, q });
+                      const p = explainCalculatorExpression(pExpression, angleMode);
+                      const q = explainCalculatorExpression(qExpression, angleMode);
+                      setPqResult({ p: p.result, q: q.result });
+                      setPqSteps({ p: p.steps, q: q.steps, pExact: p.exactFraction, qExact: q.exactFraction });
                       setPqError('');
                     } catch (reason) {
                       setPqResult(null);
+                      setPqSteps(null);
                       setPqError(reason instanceof Error ? reason.message : 'Rumus tidak valid');
                     }
                   }}
@@ -727,14 +781,140 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                 >
                   Hitung dan bandingkan
                 </button>
+                <label className="mt-2 flex items-start gap-2 text-[11px] font-semibold text-slate-700">
+                  <input
+                    type="checkbox"
+                    checked={pqCannotDetermine}
+                    onChange={(event) => setPqCannotDetermine(event.target.checked)}
+                    className="mt-0.5 accent-amber-600"
+                  />
+                  Informasi soal tidak cukup untuk menentukan hubungan P dan Q
+                </label>
                 {pqError && <p role="alert" className="mt-2 text-xs font-bold text-rose-700">{pqError}</p>}
                 {pqResult && (
-                  <div aria-live="polite" className="mt-2 grid grid-cols-3 items-center gap-1 rounded-xl bg-amber-50 p-2 text-center">
-                    <p className="text-xs font-black text-slate-900">P = {formatCalculatorNumber(pqResult.p)}</p>
-                    <p className="text-lg font-black text-amber-900">
-                      {Math.abs(pqResult.p - pqResult.q) < 1e-10 ? 'P = Q' : pqResult.p > pqResult.q ? 'P > Q' : 'P < Q'}
-                    </p>
-                    <p className="text-xs font-black text-slate-900">Q = {formatCalculatorNumber(pqResult.q)}</p>
+                  <div aria-live="polite" className="mt-2 rounded-xl bg-amber-50 p-2 text-center">
+                    {pqCannotDetermine ? (
+                      <p className="text-sm font-black text-amber-950">Hubungan P dan Q belum dapat ditentukan</p>
+                    ) : (
+                      <>
+                        <div className="grid grid-cols-3 items-center gap-1">
+                          <div className="min-w-0 text-xs font-black text-slate-900">
+                            <p>P = {formatCalculatorNumber(pqResult.p)}</p>
+                            {pqSteps?.pExact && pqSteps.pExact !== formatCalculatorNumber(pqResult.p) && <p className="text-[10px] text-slate-600">{pqSteps.pExact}</p>}
+                          </div>
+                          <p className="text-base font-black text-amber-900">
+                            {Math.abs(pqResult.p - pqResult.q) < 1e-10 ? 'P = Q' : pqResult.p > pqResult.q ? 'P > Q' : 'P < Q'}
+                          </p>
+                          <div className="min-w-0 text-xs font-black text-slate-900">
+                            <p>Q = {formatCalculatorNumber(pqResult.q)}</p>
+                            {pqSteps?.qExact && pqSteps.qExact !== formatCalculatorNumber(pqResult.q) && <p className="text-[10px] text-slate-600">{pqSteps.qExact}</p>}
+                          </div>
+                        </div>
+                        {pqSteps && (pqSteps.p.length > 0 || pqSteps.q.length > 0) && (
+                          <details className="mt-2 text-left text-[11px] text-slate-700">
+                            <summary className="cursor-pointer font-extrabold text-amber-950">Lihat langkah P dan Q</summary>
+                            <p className="mt-1 font-black">P</p>
+                            <ol className="list-decimal space-y-1 pl-5">{pqSteps.p.map((step, index) => <li key={`p-${index}`}>{step}</li>)}</ol>
+                            <p className="mt-2 font-black">Q</p>
+                            <ol className="list-decimal space-y-1 pl-5">{pqSteps.q.map((step, index) => <li key={`q-${index}`}>{step}</li>)}</ol>
+                          </details>
+                        )}
+                      </>
+                    )}
+                  </div>
+                )}
+              </div>
+            )}
+
+            {showQuadraticSolver && (
+              <div className="rounded-2xl border border-amber-200 bg-white/75 p-3 pointer-events-auto">
+                <p className="mb-2 text-xs font-black text-slate-800">Persamaan kuadrat: ax² + bx + c = 0</p>
+                <div className="grid grid-cols-3 gap-2">
+                  {quadraticCoefficients.map((coefficient, index) => (
+                    <label key={`coefficient-${index}`} className="min-w-0 text-[10px] font-bold text-slate-600">
+                      {['a', 'b', 'c'][index]}
+                      <input
+                        value={coefficient}
+                        onChange={(event) => setQuadraticCoefficients((current) => current.map((value, position) => position === index ? event.target.value : value))}
+                        aria-label={`Koefisien ${['a', 'b', 'c'][index]}`}
+                        inputMode="decimal"
+                        className="mt-1 min-h-10 w-full rounded-xl border border-amber-200 bg-white px-2 text-center text-sm font-bold text-slate-900 outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+                      />
+                    </label>
+                  ))}
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    try {
+                      const coefficients = quadraticCoefficients.map(Number);
+                      const result = explainQuadratic(coefficients[0], coefficients[1], coefficients[2]);
+                      setQuadraticSolution(result.solution);
+                      setQuadraticSteps(result.steps);
+                      setQuadraticError('');
+                    } catch (reason) {
+                      setQuadraticSolution(null);
+                      setQuadraticSteps([]);
+                      setQuadraticError(reason instanceof Error ? reason.message : 'Koefisien tidak valid');
+                    }
+                  }}
+                  className="mt-2 min-h-10 w-full rounded-xl border border-amber-700 bg-amber-500 px-3 text-sm font-black text-slate-950 hover:bg-amber-400"
+                >
+                  Cari akar persamaan
+                </button>
+                {quadraticError && <p role="alert" className="mt-2 text-xs font-bold text-rose-700">{quadraticError}</p>}
+                {quadraticSolution && (
+                  <div aria-live="polite" className="mt-2 rounded-xl bg-amber-50 p-2 text-center">
+                    <p className="text-sm font-black text-slate-900">Δ = {formatCalculatorNumber(quadraticSolution.discriminant)}</p>
+                    <p className="mt-1 text-xs font-bold text-slate-800">{quadraticSolution.roots.length ? quadraticSolution.roots.map((root, index) => `x${index + 1} = ${formatCalculatorNumber(root)}`).join(' · ') : 'Tidak ada akar real'}</p>
+                    <details className="mt-2 text-left text-[11px] text-slate-700"><summary className="cursor-pointer font-extrabold text-amber-950">Langkah penyelesaian</summary><ol className="mt-1 list-decimal space-y-1 pl-5">{quadraticSteps.map((step, index) => <li key={`quadratic-${index}`}>{step}</li>)}</ol></details>
+                  </div>
+                )}
+              </div>
+            )}
+
+            {showThreeVariableSolver && (
+              <div className="rounded-2xl border border-amber-200 bg-white/75 p-3 pointer-events-auto">
+                <p className="mb-2 text-xs font-black text-slate-800">Sistem tiga variabel linear</p>
+                {threeEquations.map((equation, index) => (
+                  <label key={`equation-${index}`} className="mb-2 block text-[10px] font-bold text-slate-600">
+                    Persamaan {index + 1}
+                    <input
+                      value={equation}
+                      onChange={(event) => setThreeEquations((current) => current.map((value, position) => position === index ? event.target.value : value))}
+                      aria-label={`Persamaan linear ${index + 1}`}
+                      placeholder="x + y + z = 6"
+                      className="mt-1 min-h-10 w-full rounded-xl border border-amber-200 bg-white px-3 text-sm font-semibold text-slate-900 outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+                    />
+                  </label>
+                ))}
+                <button
+                  type="button"
+                  onClick={() => {
+                    try {
+                      const result = explainThreeVariableSystem(threeEquations as [string, string, string]);
+                      setThreeSolution(result.solution);
+                      setThreeSteps(result.steps);
+                      setThreeError('');
+                    } catch (reason) {
+                      setThreeSolution(null);
+                      setThreeSteps([]);
+                      setThreeError(reason instanceof Error ? reason.message : 'Persamaan tidak valid');
+                    }
+                  }}
+                  className="min-h-10 w-full rounded-xl border border-amber-700 bg-amber-500 px-3 text-sm font-black text-slate-950 hover:bg-amber-400"
+                >
+                  Cari nilai x, y, dan z
+                </button>
+                {threeError && <p role="alert" className="mt-2 text-xs font-bold text-rose-700">{threeError}</p>}
+                {threeSolution && (
+                  <div aria-live="polite" className="mt-2 rounded-xl bg-amber-50 p-2 text-center">
+                    <div className="grid grid-cols-3 gap-1 text-xs font-black text-slate-900">
+                      <p>x = {formatCalculatorNumber(threeSolution.x)}</p>
+                      <p>y = {formatCalculatorNumber(threeSolution.y)}</p>
+                      <p>z = {formatCalculatorNumber(threeSolution.z)}</p>
+                    </div>
+                    <details className="mt-2 text-left text-[11px] text-slate-700"><summary className="cursor-pointer font-extrabold text-amber-950">Langkah penyelesaian</summary><ol className="mt-1 list-decimal space-y-1 pl-5">{threeSteps.map((step, index) => <li key={`three-${index}`}>{step}</li>)}</ol></details>
                   </div>
                 )}
               </div>
@@ -808,6 +988,22 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                 className="inline-flex min-h-9 items-center gap-1.5 rounded-xl px-2 text-xs font-bold text-amber-900 transition hover:bg-amber-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
               >
                 P, Q
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowQuadraticSolver((current) => !current)}
+                aria-expanded={showQuadraticSolver}
+                className="inline-flex min-h-9 items-center gap-1.5 rounded-xl px-2 text-xs font-bold text-amber-900 transition hover:bg-amber-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+              >
+                Kuadrat
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowThreeVariableSolver((current) => !current)}
+                aria-expanded={showThreeVariableSolver}
+                className="inline-flex min-h-9 items-center gap-1.5 rounded-xl px-2 text-xs font-bold text-amber-900 transition hover:bg-amber-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+              >
+                x, y, z
               </button>
               <label className="flex min-h-9 items-center gap-2 text-[11px] font-bold text-slate-700">
                 <span>Ukuran</span>
@@ -920,6 +1116,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                       editRangeRef.current = { start: item.expression.length, end: item.expression.length };
                       setLastResult(item.result);
                     }}
+                    title="Klik untuk membuka dan mengedit perhitungan ini"
                     className="flex w-full items-center justify-between gap-2 rounded-lg px-2 py-1.5 text-left text-[11px] font-semibold text-slate-700 hover:bg-amber-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
                   >
                     <span className="truncate">{item.expression}</span>
