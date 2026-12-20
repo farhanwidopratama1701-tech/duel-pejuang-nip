@@ -337,8 +337,8 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     setExpression((current) => {
       const input = expressionInputRef.current;
       const range = editRangeRef.current;
-      const start = range?.end ?? input?.selectionStart ?? current.length;
-      const end = input?.selectionEnd ?? start;
+      const start = range?.start ?? input?.selectionStart ?? current.length;
+      const end = range?.end ?? input?.selectionEnd ?? start;
       const next = current.slice(0, start) + key + current.slice(Math.max(start, end));
       const caret = start + key.length;
       editRangeRef.current = { start: caret, end: caret };
@@ -470,7 +470,22 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                   ref={expressionInputRef}
                   aria-label="Ekspresi kalkulator"
                   value={expression}
-                  readOnly
+                  onChange={(event) => {
+                    const input = event.currentTarget;
+                    const start = input.selectionStart ?? input.value.length;
+                    const end = input.selectionEnd ?? start;
+                    editRangeRef.current = { start, end };
+                    setExpression(input.value);
+                    setError('');
+                    setLastResult('');
+                  }}
+                  onSelect={(event) => {
+                    const input = event.currentTarget;
+                    editRangeRef.current = {
+                      start: input.selectionStart ?? input.value.length,
+                      end: input.selectionEnd ?? input.value.length,
+                    };
+                  }}
                   onKeyDown={(event) => {
                     if (event.key === 'Enter') {
                       event.preventDefault();
