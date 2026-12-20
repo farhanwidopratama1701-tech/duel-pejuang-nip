@@ -77,46 +77,75 @@ function clamp(value: number, min: number, max: number) {
   return Math.max(min, Math.min(max, value));
 }
 
-function renderMathNode(node: CalculatorExpressionNode): React.ReactNode {
+function renderCaret() {
+  return createElement('span', {
+    'aria-hidden': true,
+    className: 'mx-px inline-block h-[1.05em] w-[2px] rounded-sm bg-amber-700 align-middle',
+  });
+}
+
+function renderTextAtCaret(text: string, start: number, caretIndex: number): React.ReactNode[] {
+  const nodes: React.ReactNode[] = [];
+  for (let index = 0; index <= text.length; index += 1) {
+    if (caretIndex === start + index) nodes.push(createElement('span', { key: `caret-${start + index}` }, renderCaret()));
+    if (index < text.length) nodes.push(createElement('span', { key: `char-${start + index}` }, text[index]));
+  }
+  return nodes;
+}
+
+function renderMathNode(node: CalculatorExpressionNode, caretIndex: number): React.ReactNode {
   const selectable = (children: React.ReactNode, start = node.start, end = node.end, className = '', kind = '') => createElement('span', {
     'data-expression-start': start,
     'data-expression-end': end,
     ...(kind ? { 'data-expression-kind': kind } : {}),
     className: `cursor-text ${className}`,
   }, children);
-  if (node.kind === 'number') return selectable(node.value.replace('.', ','));
-  if (node.kind === 'constant') return selectable(node.value);
+  if (node.kind === 'number') return selectable(renderTextAtCaret(node.value.replace('.', ','), node.start, caretIndex));
+  if (node.kind === 'constant') return selectable(renderTextAtCaret(node.value, node.start, caretIndex));
   if (node.kind === 'function') {
-    if (node.name === 'factorial') return selectable([renderMathNode(node.value), createElement('span', { key: 'factorial' }, '!')]);
-    return selectable([createElement('span', { key: 'name' }, `${node.name}(`), renderMathNode(node.value), createElement('span', { key: 'close' }, ')')]);
+    if (node.name === 'factorial') return selectable([renderMathNode(node.value, caretIndex), ...renderTextAtCaret('!', node.end - 1, caretIndex)]);
+    const prefix = `${node.name}(`;
+    return selectable([
+      ...renderTextAtCaret(prefix, node.start, caretIndex),
+      renderMathNode(node.value, caretIndex),
+      ...renderTextAtCaret(')', node.end - 1, caretIndex),
+    ]);
   }
-  if (node.kind === 'group') return selectable([createElement('span', { key: 'open' }, '('), renderMathNode(node.value), createElement('span', { key: 'close' }, ')')]);
-  if (node.kind === 'percent') return selectable([renderMathNode(node.value), createElement('span', { key: 'percent' }, '%')]);
+  if (node.kind === 'group') return selectable([
+    ...renderTextAtCaret('(', node.start, caretIndex),
+    renderMathNode(node.value, caretIndex),
+    ...renderTextAtCaret(')', node.end - 1, caretIndex),
+  ]);
+  if (node.kind === 'percent') return selectable([renderMathNode(node.value, caretIndex), ...renderTextAtCaret('%', node.end - 1, caretIndex)]);
   if (node.kind === 'unary') {
     if (node.operator === '√') {
       return selectable([
         createElement('span', { key: 'root', className: 'self-end text-[1.15em] leading-none' }, '√'),
-        createElement('span', { key: 'radicand', className: 'border-t border-current px-0.5 pt-px' }, renderMathNode(node.value)),
+        createElement('span', { key: 'radicand', className: 'border-t border-current px-0.5 pt-px' }, renderMathNode(node.value, caretIndex)),
       ], node.start, node.end, 'inline-flex items-center align-middle', 'sqrt');
     }
-    if (node.operator === '+') return selectable([createElement('span', { key: 'sign' }, '+'), renderMathNode(node.value)]);
-    return selectable([createElement('span', { key: 'sign' }, '−'), renderMathNode(node.value)]);
+    const sign = node.operator === '+' ? '+' : '−';
+    return selectable([...renderTextAtCaret(sign, node.start, caretIndex), renderMathNode(node.value, caretIndex)]);
   }
 
   if (node.operator === '/') {
     return selectable([
-      createElement('span', { key: 'numerator', className: 'border-b border-current px-1 pb-px leading-tight' }, renderMathNode(node.left)),
-      createElement('span', { key: 'denominator', className: 'px-1 pt-px leading-tight' }, renderMathNode(node.right)),
+      createElement('span', { key: 'numerator', className: 'border-b border-current px-1 pb-px leading-tight' }, renderMathNode(node.left, caretIndex)),
+      createElement('span', { key: 'denominator', className: 'px-1 pt-px leading-tight' }, renderMathNode(node.right, caretIndex)),
     ], node.start, node.end, 'mx-0.5 inline-flex flex-col items-stretch text-center align-middle text-[0.72em]', 'fraction');
   }
   if (node.operator === '^') {
     return selectable([
-      renderMathNode(node.left),
-      createElement('sup', { key: 'exponent', className: 'relative -top-[0.12em] ml-px self-start text-[0.62em] leading-none' }, renderMathNode(node.right)),
+      renderMathNode(node.left, caretIndex),
+      createElement('sup', { key: 'exponent', className: 'relative -top-[0.12em] ml-px self-start text-[0.62em] leading-none' }, renderMathNode(node.right, caretIndex)),
     ], node.start, node.end, 'inline-flex items-start align-top', 'power');
   }
   const symbol = node.operator === '*' ? '×' : node.operator === '-' ? '−' : node.operator === '÷' ? '÷' : '+';
-  return selectable([renderMathNode(node.left), createElement('span', { key: 'operator', className: 'mx-1', 'data-expression-start': node.left.end, 'data-expression-end': node.right.start }, symbol), renderMathNode(node.right)]);
+  return selectable([
+    renderMathNode(node.left, caretIndex),
+    createElement('span', { key: 'operator', className: 'mx-1', 'data-expression-start': node.left.end, 'data-expression-end': node.right.start }, renderTextAtCaret(symbol, node.left.end, caretIndex)),
+    renderMathNode(node.right, caretIndex),
+  ]);
 }
 
 export default function FloatingCalculator({ onDisable, fullscreen = false }: FloatingCalculatorProps) {
@@ -124,6 +153,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
   const dragStartRef = useRef<{ pointer: Point; origin: Point } | null>(null);
   const resizeStartRef = useRef<{ pointer: Point; size: Dimensions } | null>(null);
   const [expression, setExpression] = useState('');
+  const [caretIndex, setCaretIndex] = useState(0);
   const [lastResult, setLastResult] = useState('');
   const [error, setError] = useState('');
   const [minimized, setMinimized] = useState(false);
@@ -148,6 +178,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     const caret = editRangeRef.current?.end;
     const input = expressionInputRef.current;
     if (caret === undefined || !input) return;
+    setCaretIndex(caret);
     input.focus({ preventScroll: true });
     input.setSelectionRange(caret, caret);
   }, [expression]);
@@ -229,6 +260,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     const cursor = start === end ? start : Math.round(start + (end - start) * ratio);
     const range = { start: cursor, end: cursor };
     editRangeRef.current = range;
+    setCaretIndex(cursor);
     const input = expressionInputRef.current;
     input?.focus();
     input?.setSelectionRange(cursor, cursor);
@@ -459,9 +491,9 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                   onClick={onMathDisplayClick}
                 >
                   {mathExpression ? (
-                    renderMathNode(mathExpression)
+                    renderMathNode(mathExpression, caretIndex)
                   ) : expression.trim() ? (
-                    createElement('span', null, expression)
+                    createElement('span', null, renderTextAtCaret(expression, 0, caretIndex))
                   ) : (
                     createElement('span', null, '0')
                   )}
@@ -481,10 +513,10 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                   }}
                   onSelect={(event) => {
                     const input = event.currentTarget;
-                    editRangeRef.current = {
-                      start: input.selectionStart ?? input.value.length,
-                      end: input.selectionEnd ?? input.value.length,
-                    };
+                    const start = input.selectionStart ?? input.value.length;
+                    const end = input.selectionEnd ?? input.value.length;
+                    editRangeRef.current = { start, end };
+                    setCaretIndex(end);
                   }}
                   onKeyDown={(event) => {
                     if (event.key === 'Enter') {
@@ -496,7 +528,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                   inputMode="decimal"
                   autoComplete="off"
                   spellCheck={false}
-                  className="pointer-events-none absolute inset-0 z-10 h-full w-full cursor-text rounded-lg bg-transparent px-1 text-right text-[1.1rem] font-semibold text-transparent caret-amber-700 outline-none selection:bg-transparent"
+                  className="pointer-events-none absolute inset-0 z-10 h-full w-full cursor-text rounded-lg bg-transparent px-1 text-right text-[1.1rem] font-semibold text-transparent caret-transparent outline-none selection:bg-transparent"
                 />
               </div>
               <div className="mt-1 flex min-h-5 items-center justify-between gap-2">
