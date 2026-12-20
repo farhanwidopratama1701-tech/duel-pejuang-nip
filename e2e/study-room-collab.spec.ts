@@ -3,8 +3,14 @@ import { seedTestProfile } from './helpers';
 
 test('a friend joining by code appears in the host lobby in realtime', async ({ browser }) => {
   test.setTimeout(90_000);
-  const hostContext = await browser.newContext();
-  const friendContext = await browser.newContext();
+  const hostContext = await browser.newContext({
+    viewport: { width: 1365, height: 768 },
+  });
+  const friendContext = await browser.newContext({
+    viewport: { width: 390, height: 844 },
+    isMobile: true,
+    hasTouch: true,
+  });
   const host = await hostContext.newPage();
   const friend = await friendContext.newPage();
   await seedTestProfile(host, 'HostRoomUji');
@@ -19,7 +25,10 @@ test('a friend joining by code appears in the host lobby in realtime', async ({ 
     expect(code).toBeTruthy();
 
     await friend.goto('/');
-    await friend.getByRole('button', { name: 'Teman & Ruang' }).click();
+    await friend.getByRole('button', { name: 'Lainnya' }).click();
+    await friend.getByRole('menu', { name: 'Menu lainnya' })
+      .getByRole('menuitem', { name: 'Teman & Ruang' })
+      .click();
     await friend.getByPlaceholder('KODE ROOM').fill(code!);
     await friend.getByPlaceholder('KODE ROOM').press('Enter');
 
