@@ -1873,6 +1873,19 @@ export default function StudySpaceView({
         : (loadedModulePacks[activeScope.pilar.toLowerCase()] ??
           playableQuestions.filter((q) => q.kategori === activeScope.pilar));
 
+  // Source packages can contain only one or two SKD categories. Derive their
+  // material filters from the questions in the selected source/model so a TIU
+  // package never inherits TWK/TKP guides from the global catalog.
+  const sourceCategories = activeScope.sourceCollectionId
+    ? new Set(scopedQuestions.map((question) => question.kategori))
+    : null;
+  const effectivePilarFilter = sourceCategories && pilarFilter !== 'ALL' && !sourceCategories.has(pilarFilter)
+    ? 'ALL'
+    : pilarFilter;
+  const availableMaterialCategories = (['TWK', 'TIU', 'TKP'] as const).filter((category) =>
+    sourceCategories ? sourceCategories.has(category) : true
+  );
+
   const scopedWrongQuestions = activeScope.sourceCollectionId
     ? wrongIds
         .map((id) => questionById.get(id))
@@ -1895,20 +1908,15 @@ export default function StudySpaceView({
 
   const filteredModules = activeScope.sourceCollectionId === 'irit-tech-id-skb-prakom'
     ? STUDY_MATERIALS.filter((m) => m.moduleSlug === 'skb-komputer')
-    : activeScope.sourceCollectionId === 'cpns-by-yudi'
+    : activeScope.sourceCollectionId
       ? STUDY_MATERIALS.filter(
-          (m) => !m.moduleSlug && (pilarFilter === 'ALL' || m.kategori === pilarFilter)
+          (m) => !m.moduleSlug && sourceCategories?.has(m.kategori) &&
+            (effectivePilarFilter === 'ALL' || m.kategori === effectivePilarFilter)
         )
-      : activeScope.sourceCollectionId
-        ? STUDY_MATERIALS.filter(
-            (m) => !m.moduleSlug && (activeScope.pilar !== 'ALL'
-              ? m.kategori === activeScope.pilar
-              : pilarFilter === 'ALL' || m.kategori === pilarFilter)
-          )
         : activeScope.moduleSlug
           ? STUDY_MATERIALS.filter((m) => m.moduleSlug === activeScope.moduleSlug)
           : STUDY_MATERIALS.filter(
-              (m) => !m.moduleSlug && (activeScope.pilar !== 'ALL' ? m.kategori === activeScope.pilar : pilarFilter === 'ALL' || m.kategori === pilarFilter)
+              (m) => !m.moduleSlug && (activeScope.pilar !== 'ALL' ? m.kategori === activeScope.pilar : effectivePilarFilter === 'ALL' || m.kategori === effectivePilarFilter)
             );
 
   const scopedMasteryList = activeScope.sourceCollectionId
@@ -2145,7 +2153,7 @@ export default function StudySpaceView({
 
           {activeScope.pilar === 'ALL' && !activeScope.moduleSlug && activeScope.sourceCollectionId !== 'irit-tech-id-skb-prakom' && (
             <div className="flex flex-wrap gap-1.5">
-              {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((kat) => (
+              {(['ALL', ...availableMaterialCategories] as const).map((kat) => (
                 <button
                   key={kat}
                   type="button"
@@ -2154,12 +2162,14 @@ export default function StudySpaceView({
                     setPilarFilter(kat);
                   }}
                   className={`px-3 py-1.5 rounded-xl border text-xs font-display font-black cursor-pointer transition-colors ${
-                    pilarFilter === kat
+                    effectivePilarFilter === kat
                       ? 'bg-emerald-500/20 border-emerald-400 text-emerald-800'
                       : 'bg-surface border-line text-ink-2 hover:text-ink'
                   }`}
                 >
-                  {kat === 'ALL' ? `Semua (${STUDY_MATERIALS.filter((m) => !m.moduleSlug).length})` : kat}
+                  {kat === 'ALL' ? `Semua (${activeScope.sourceCollectionId
+                    ? STUDY_MATERIALS.filter((m) => !m.moduleSlug && sourceCategories?.has(m.kategori)).length
+                    : STUDY_MATERIALS.filter((m) => !m.moduleSlug).length})` : kat}
                 </button>
               ))}
             </div>
@@ -2167,7 +2177,10 @@ export default function StudySpaceView({
 
           <div className="flex flex-col gap-2.5">
             {filteredModules.map((mod) => {
-              const count = matchModuleQuestions(mod, allCatalogQuestions).length;
+              const count = matchModuleQuestions(
+                mod,
+                activeScope.sourceCollectionId ? scopedQuestions : allCatalogQuestions
+              ).length;
               return (
                 <button
                   key={mod.id}
