@@ -17,6 +17,7 @@ import {
   evaluateCalculatorExpression,
   formatCalculatorNumber,
   parseCalculatorExpression,
+  solveLinearSystem,
   type CalculatorExpressionNode,
   type PercentageMode,
 } from '@/lib/calculator';
@@ -224,6 +225,11 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
   const [showHistory, setShowHistory] = useState(false);
   const [showPercent, setShowPercent] = useState(false);
   const [showScientific, setShowScientific] = useState(true);
+  const [showLinearSolver, setShowLinearSolver] = useState(false);
+  const [linearEquationOne, setLinearEquationOne] = useState('6x - 4y = 18');
+  const [linearEquationTwo, setLinearEquationTwo] = useState('3x + 2y = 15');
+  const [linearSolution, setLinearSolution] = useState<{ x: number; y: number } | null>(null);
+  const [linearError, setLinearError] = useState('');
   const [angleMode, setAngleMode] = useState<'deg' | 'rad'>('deg');
   const [memory, setMemory] = useState(0);
   const [percentMode, setPercentMode] = useState<PercentageMode>('of');
@@ -622,6 +628,57 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
               </div>
             </div>
 
+            {showLinearSolver && (
+              <div className="rounded-2xl border border-amber-200 bg-white/75 p-3 pointer-events-auto">
+                <div className="mb-2 flex items-center justify-between gap-2">
+                  <p className="text-xs font-black text-slate-800">Sistem persamaan x dan y</p>
+                  <span className="text-[10px] font-semibold text-slate-500">Bentuk linear</span>
+                </div>
+                <label className="mb-2 block text-[10px] font-bold text-slate-600">
+                  Persamaan 1
+                  <input
+                    value={linearEquationOne}
+                    onChange={(event) => { setLinearEquationOne(event.target.value); setLinearSolution(null); setLinearError(''); }}
+                    aria-label="Persamaan linear pertama"
+                    placeholder="6x - 4y = 18"
+                    className="mt-1 min-h-10 w-full rounded-xl border border-amber-200 bg-white px-3 text-sm font-semibold text-slate-900 outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+                  />
+                </label>
+                <label className="mb-2 block text-[10px] font-bold text-slate-600">
+                  Persamaan 2
+                  <input
+                    value={linearEquationTwo}
+                    onChange={(event) => { setLinearEquationTwo(event.target.value); setLinearSolution(null); setLinearError(''); }}
+                    aria-label="Persamaan linear kedua"
+                    placeholder="3x + 2y = 15"
+                    className="mt-1 min-h-10 w-full rounded-xl border border-amber-200 bg-white px-3 text-sm font-semibold text-slate-900 outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+                  />
+                </label>
+                <button
+                  type="button"
+                  onClick={() => {
+                    try {
+                      setLinearSolution(solveLinearSystem(linearEquationOne, linearEquationTwo));
+                      setLinearError('');
+                    } catch (reason) {
+                      setLinearSolution(null);
+                      setLinearError(reason instanceof Error ? reason.message : 'Persamaan tidak valid');
+                    }
+                  }}
+                  className="min-h-10 w-full rounded-xl border border-amber-700 bg-amber-500 px-3 text-sm font-black text-slate-950 hover:bg-amber-400"
+                >
+                  Cari nilai x dan y
+                </button>
+                {linearError && <p role="alert" className="mt-2 text-xs font-bold text-rose-700">{linearError}</p>}
+                {linearSolution && (
+                  <div aria-live="polite" className="mt-2 grid grid-cols-2 gap-2 rounded-xl bg-amber-50 p-2 text-center">
+                    <p className="text-sm font-black text-slate-900">x = {formatCalculatorNumber(linearSolution.x)}</p>
+                    <p className="text-sm font-black text-slate-900">y = {formatCalculatorNumber(linearSolution.y)}</p>
+                  </div>
+                )}
+              </div>
+            )}
+
             <div className="grid grid-cols-4 gap-1.5 pointer-events-auto">
               <div className="col-span-4 grid grid-cols-4 gap-1 rounded-xl border border-amber-200/80 bg-white/25 p-1">
                 <button type="button" onClick={() => setShowScientific((value) => !value)} aria-expanded={showScientific} className="min-h-9 rounded-lg border border-amber-200 bg-amber-50 text-[11px] font-black">{showScientific ? 'Sci −' : 'Sci +'}</button>
@@ -674,6 +731,14 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                 className="inline-flex min-h-9 items-center gap-1.5 rounded-xl px-2 text-xs font-bold text-amber-900 transition hover:bg-amber-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
               >
                 % Persen
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowLinearSolver((current) => !current)}
+                aria-expanded={showLinearSolver}
+                className="inline-flex min-h-9 items-center gap-1.5 rounded-xl px-2 text-xs font-bold text-amber-900 transition hover:bg-amber-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+              >
+                x, y
               </button>
               <label className="flex min-h-9 items-center gap-2 text-[11px] font-bold text-slate-700">
                 <span>Ukuran</span>

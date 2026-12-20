@@ -165,6 +165,48 @@ export function evaluateCalculatorExpression(expression: string, angleMode: 'deg
   return result;
 }
 
+export interface LinearSystemSolution {
+  x: number;
+  y: number;
+}
+
+function parseLinearEquationSide(side: string): { x: number; y: number; constant: number } {
+  const compact = side.replace(/\s/g, '').replace(/−/g, '-');
+  if (!compact) throw new Error('Persamaan belum lengkap');
+  const terms = compact.match(/[+-]?[^+-]+/g);
+  if (!terms || terms.join('') !== compact) throw new Error('Format persamaan linear tidak valid');
+  const result = { x: 0, y: 0, constant: 0 };
+  for (const term of terms) {
+    const match = term.match(/^([+-]?)(?:(\d*(?:\.\d+)?)?([xy])|(\d+(?:\.\d*)?|\.\d+))$/i);
+    if (!match) throw new Error('Gunakan persamaan linear dengan x dan y');
+    const sign = match[1] === '-' ? -1 : 1;
+    if (match[3]?.toLowerCase() === 'x') result.x += sign * (match[2] ? Number(match[2]) : 1);
+    else if (match[3]?.toLowerCase() === 'y') result.y += sign * (match[2] ? Number(match[2]) : 1);
+    else result.constant += sign * Number(match[4]);
+  }
+  return result;
+}
+
+function parseLinearEquation(equation: string): { x: number; y: number; value: number } {
+  const sides = equation.split('=');
+  if (sides.length !== 2) throw new Error('Tulis satu tanda = pada setiap persamaan');
+  const left = parseLinearEquationSide(sides[0]);
+  const right = parseLinearEquationSide(sides[1]);
+  return { x: left.x - right.x, y: left.y - right.y, value: right.constant - left.constant };
+}
+
+/** Solve two linear equations in two variables with Cramer's rule. */
+export function solveLinearSystem(firstEquation: string, secondEquation: string): LinearSystemSolution {
+  const first = parseLinearEquation(firstEquation);
+  const second = parseLinearEquation(secondEquation);
+  const determinant = first.x * second.y - second.x * first.y;
+  if (Math.abs(determinant) < 1e-12) throw new Error('Persamaan tidak memiliki satu solusi unik');
+  const x = (first.value * second.y - second.value * first.y) / determinant;
+  const y = (first.x * second.value - second.x * first.value) / determinant;
+  if (!Number.isFinite(x) || !Number.isFinite(y)) throw new Error('Hasil di luar jangkauan');
+  return { x, y };
+}
+
 export function formatCalculatorNumber(value: number): string {
   if (!Number.isFinite(value)) return 'Error';
   const rounded = Number(value.toPrecision(12));
