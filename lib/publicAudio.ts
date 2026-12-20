@@ -447,13 +447,41 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
   notifyState();
 
   try {
-    const rawStream = await navigator.mediaDevices.getUserMedia({
-      audio: {
-        echoCancellation: true,
-        noiseSuppression: true,
-        autoGainControl: true,
-      },
-    });
+    let rawStream: MediaStream;
+    try {
+      rawStream = await navigator.mediaDevices.getUserMedia({
+        audio: {
+          echoCancellation: { ideal: true },
+          noiseSuppression: { ideal: true },
+          autoGainControl: { ideal: true },
+          channelCount: { ideal: 1 },
+        },
+      });
+    } catch (constraintErr) {
+      const name = constraintErr instanceof Error ? constraintErr.name : '';
+      if (name !== 'OverconstrainedError' && name !== 'TypeError') throw constraintErr;
+      rawStream = await navigator.mediaDevices.getUserMedia({
+        audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+      });
+    }
+    const micTrack = rawStream.getAudioTracks()[0];
+    if (!micTrack) {
+      rawStream.getTracks().forEach((track) => track.stop());
+      throw new Error('Perangkat tidak mengirim track audio.');
+    }
+    if (micTrack.getSettings().echoCancellation === false) {
+      try {
+        await micTrack.applyConstraints({ echoCancellation: { exact: true } });
+      } catch {
+        rawStream.getTracks().forEach((track) => track.stop());
+        throw new Error('Peredam gema tidak tersedia. Gunakan headset atau aktifkan echo cancellation di perangkat agar mic tidak berdengung.');
+      }
+      if (micTrack.getSettings().echoCancellation === false) {
+        rawStream.getTracks().forEach((track) => track.stop());
+        throw new Error('Peredam gema tidak tersedia. Gunakan headset atau aktifkan echo cancellation di perangkat agar mic tidak berdengung.');
+      }
+    }
+    micTrack.contentHint = 'speech';
     cleanMic = createCleanMicStream(rawStream);
     state.micOn = true;
     trackMyPresence();
@@ -467,6 +495,8 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
       state.error = 'Izin mikrofon ditolak browser. Izinkan di pengaturan situs lalu coba lagi.';
     } else if (name === 'NotFoundError') {
       state.error = 'Perangkat mikrofon tidak ditemukan.';
+    } else if (err instanceof Error && /peredam gema/i.test(err.message)) {
+      state.error = err.message;
     } else {
       state.error = 'Gagal membuka mic public.';
     }
