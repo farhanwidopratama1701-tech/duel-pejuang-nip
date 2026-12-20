@@ -279,7 +279,19 @@ function ensureChannel() {
   });
 
   ch.on('presence', { event: 'sync' }, syncOnlineUsersFromPresence)
-    .on('presence', { event: 'join' }, syncOnlineUsersFromPresence)
+    .on('presence', { event: 'join' }, () => {
+      syncOnlineUsersFromPresence();
+      // Presence is the fallback for a speaker announcement sent while a
+      // mobile browser was still joining the Realtime channel.
+      if (state.speakerOn) {
+        const raw = ch.presenceState() as Record<string, Array<Partial<OnlineUser>>>;
+        Object.values(raw).flat().forEach((user) => {
+          if (user.userId && user.userId !== uid && user.micOn) {
+            sendSignal('pub_listener_join', { userId: uid, nickname: myNickname });
+          }
+        });
+      }
+    })
     .on('presence', { event: 'leave' }, syncOnlineUsersFromPresence)
     .on('broadcast', { event: 'pub_listener_join' }, ({ payload }) => {
       const p = payload as { userId?: string };
@@ -352,8 +364,18 @@ function ensureChannel() {
       if (status === 'SUBSCRIBED') {
         subscribed = true;
         trackMyPresence();
-        if (state.speakerOn) {
+        if (state.micOn || sharedAudioStream) {
+          sendSignal('pub_speaker_join', { userId: uid, nickname: myNickname });
+        } else if (state.speakerOn) {
           sendSignal('pub_listener_join', { userId: uid, nickname: myNickname });
+        }
+      } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
+        subscribed = false;
+        state.error = 'Koneksi audio realtime terputus. Buka kembali Sound Public untuk menyambungkan lagi.';
+        notifyState();
+        if (status === 'CLOSED' && channel === ch) {
+          channel = null;
+          initialized = false;
         }
       }
     });
@@ -427,7 +449,7 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
     state.micOn = false;
     cleanMic?.cleanup();
     cleanMic = null;
-    sendSignal('pub_speaker_leave', { userId: getPeerId() });
+    if (!sharedAudioStream) sendSignal('pub_speaker_leave', { userId: getPeerId() });
     if (!state.speakerOn) {
       cleanupAllPeers();
     }

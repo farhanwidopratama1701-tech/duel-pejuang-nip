@@ -985,6 +985,15 @@ export default function StudyRoomLobby({
         window.setTimeout(() => {
           const presence = channel.presenceState() as Record<string, Array<Record<string, unknown>>>;
           const onlineIds = new Set(Object.values(presence).flatMap((metas) => metas.map((meta) => meta.userId).filter((id): id is string => typeof id === 'string')));
+          if (hostIdRef.current && !onlineIds.has(hostIdRef.current)) {
+            setError('Host terputus dari room. Room ditutup agar peserta tidak tertahan di lobby.');
+            cleanupMedia();
+            leaveParty(false);
+            if (channelRef.current === channel) channelRef.current = null;
+            void channel.unsubscribe();
+            setMode('choose');
+            return;
+          }
           participantsRef.current = participantsRef.current.filter((participant) => onlineIds.has(participant.userId));
           setParticipants(participantsRef.current);
           peerConnectionsRef.current.forEach((_pc, peerId) => {
@@ -1387,14 +1396,33 @@ export default function StudyRoomLobby({
     attachRoomEvents(channel, uid);
     channel.subscribe((status) => {
       if (status === 'SUBSCRIBED') {
-        setRoomRealtimeStatus('connected');
-        void channel.track(me).catch(() => setError('Room tersambung, tetapi daftar peserta gagal disinkronkan. Coba keluar lalu masuk lagi.'));
-        send('room_state', {
-          hostId: uid,
-          participants: [me],
-          currentIndex: 0,
-          revealed: false,
-        });
+        setRoomRealtimeStatus('connecting');
+        void (async () => {
+          try {
+            const trackStatus = await channel.track(me);
+            if (channelRef.current !== channel) return;
+            if (trackStatus !== 'ok') {
+              setRoomRealtimeStatus('error');
+              setError(`Room tersambung, tetapi daftar peserta gagal disinkronkan (${trackStatus}). Coba keluar lalu masuk lagi.`);
+              return;
+            }
+            setRoomRealtimeStatus('connected');
+            await channel.send({
+              type: 'broadcast',
+              event: 'room_state',
+              payload: {
+                hostId: uid,
+                participants: [me],
+                currentIndex: 0,
+                revealed: false,
+              },
+            });
+          } catch {
+            if (channelRef.current !== channel) return;
+            setRoomRealtimeStatus('error');
+            setError('Room tersambung, tetapi daftar peserta gagal disinkronkan. Coba keluar lalu masuk lagi.');
+          }
+        })();
       } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
         setRoomRealtimeStatus('error');
         setError(`Koneksi realtime room terputus (${status}). Periksa koneksi internet lalu coba masuk lagi.`);
@@ -1448,10 +1476,33 @@ export default function StudyRoomLobby({
       attachRoomEvents(channel, uid);
       channel.subscribe((status) => {
         if (status === 'SUBSCRIBED') {
-          setRoomRealtimeStatus('connected');
-          void channel.track(me).catch(() => setError('Room tersambung, tetapi daftar peserta gagal disinkronkan. Coba keluar lalu masuk lagi.'));
-          send('participant_join', me);
-          send('room_sync_request', { userId: uid, micEnabled: micEnabledRef.current, roomAudioSharing: Boolean(roomAudioStreamRef.current) });
+          setRoomRealtimeStatus('connecting');
+          void (async () => {
+            try {
+              const trackStatus = await channel.track(me);
+              if (channelRef.current !== channel) return;
+              if (trackStatus !== 'ok') {
+                setRoomRealtimeStatus('error');
+                setError(`Room tersambung, tetapi daftar peserta gagal disinkronkan (${trackStatus}). Coba keluar lalu masuk lagi.`);
+                return;
+              }
+              setRoomRealtimeStatus('connected');
+              await channel.send({ type: 'broadcast', event: 'participant_join', payload: me });
+              await channel.send({
+                type: 'broadcast',
+                event: 'room_sync_request',
+                payload: {
+                  userId: uid,
+                  micEnabled: micEnabledRef.current,
+                  roomAudioSharing: Boolean(roomAudioStreamRef.current),
+                },
+              });
+            } catch {
+              if (channelRef.current !== channel) return;
+              setRoomRealtimeStatus('error');
+              setError('Room tersambung, tetapi daftar peserta gagal disinkronkan. Coba keluar lalu masuk lagi.');
+            }
+          })();
         } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
           setRoomRealtimeStatus('error');
           setError(`Gagal tersambung ke room (${status}). Periksa kode room dan koneksi internet, lalu coba lagi.`);
@@ -1594,22 +1645,42 @@ export default function StudyRoomLobby({
     send('study_next', { currentIndex: nextIndex, revealed: false });
   };
 
-  const handleCloseRoom = () => {
+  const handleCloseRoom = async () => {
     if (!isHost) return;
-    send('room_closed', { hostId: userIdRef.current });
+    const activeChannel = channelRef.current;
+    try {
+      await activeChannel?.send({
+        type: 'broadcast',
+        event: 'room_closed',
+        payload: { hostId: userIdRef.current },
+      });
+    } catch {
+      // Presence leave below still tells connected clients that the host is gone.
+    }
     publisherRef.current?.stop();
     cleanupMedia();
     leaveParty(true);
-    channelRef.current?.unsubscribe();
+    if (channelRef.current === activeChannel) channelRef.current = null;
+    await activeChannel?.unsubscribe();
     setMode('choose');
   };
 
-  const handleLeave = () => {
-    send('voice_left', { userId: userIdRef.current });
-    send('participant_leave', { userId: userIdRef.current });
+  const handleLeave = async () => {
+    const activeChannel = channelRef.current;
+    if (activeChannel) {
+      try {
+        await Promise.all([
+          activeChannel.send({ type: 'broadcast', event: 'voice_left', payload: { userId: userIdRef.current } }),
+          activeChannel.send({ type: 'broadcast', event: 'participant_leave', payload: { userId: userIdRef.current } }),
+        ]);
+      } catch {
+        // Presence leave still removes this participant when broadcasts fail.
+      }
+    }
     cleanupMedia();
     leaveParty(false);
-    channelRef.current?.unsubscribe();
+    if (channelRef.current === activeChannel) channelRef.current = null;
+    await activeChannel?.unsubscribe();
     setMode('choose');
   };
 
