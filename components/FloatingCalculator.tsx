@@ -85,6 +85,11 @@ function renderMathNode(node: CalculatorExpressionNode): React.ReactNode {
     className: `cursor-text ${className}`,
   }, children);
   if (node.kind === 'number') return selectable(node.value.replace('.', ','));
+  if (node.kind === 'constant') return selectable(node.value);
+  if (node.kind === 'function') {
+    if (node.name === 'factorial') return selectable([renderMathNode(node.value), createElement('span', { key: 'factorial' }, '!')]);
+    return selectable([createElement('span', { key: 'name' }, `${node.name}(`), renderMathNode(node.value), createElement('span', { key: 'close' }, ')')]);
+  }
   if (node.kind === 'group') return selectable([createElement('span', { key: 'open' }, '('), renderMathNode(node.value), createElement('span', { key: 'close' }, ')')]);
   if (node.kind === 'percent') return selectable([renderMathNode(node.value), createElement('span', { key: 'percent' }, '%')]);
   if (node.kind === 'unary') {
@@ -111,7 +116,7 @@ function renderMathNode(node: CalculatorExpressionNode): React.ReactNode {
     ], node.start, node.end, 'inline-flex items-start align-top', 'power');
   }
   const symbol = node.operator === '*' ? '×' : node.operator === '-' ? '−' : node.operator === '÷' ? '÷' : '+';
-  return selectable([renderMathNode(node.left), createElement('span', { key: 'operator', className: 'mx-1' }, symbol), renderMathNode(node.right)]);
+  return selectable([renderMathNode(node.left), createElement('span', { key: 'operator', className: 'mx-1', 'data-expression-start': node.left.end, 'data-expression-end': node.right.start }, symbol), renderMathNode(node.right)]);
 }
 
 export default function FloatingCalculator({ onDisable, fullscreen = false }: FloatingCalculatorProps) {
@@ -129,6 +134,9 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
   const [history, setHistory] = useState<Array<{ expression: string; result: string }>>([]);
   const [showHistory, setShowHistory] = useState(false);
   const [showPercent, setShowPercent] = useState(false);
+  const [showScientific, setShowScientific] = useState(true);
+  const [angleMode, setAngleMode] = useState<'deg' | 'rad'>('deg');
+  const [memory, setMemory] = useState(0);
   const [percentMode, setPercentMode] = useState<PercentageMode>('of');
   const [percentA, setPercentA] = useState('');
   const [percentB, setPercentB] = useState('');
@@ -136,14 +144,22 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
   const expressionInputRef = useRef<HTMLInputElement>(null);
   const editRangeRef = useRef<{ start: number; end: number } | null>(null);
 
+  useEffect(() => {
+    const caret = editRangeRef.current?.end;
+    const input = expressionInputRef.current;
+    if (caret === undefined || !input) return;
+    input.focus({ preventScroll: true });
+    input.setSelectionRange(caret, caret);
+  }, [expression]);
+
   const preview = useMemo(() => {
     if (!expression.trim()) return '';
     try {
-      return formatCalculatorNumber(evaluateCalculatorExpression(expression));
+      return formatCalculatorNumber(evaluateCalculatorExpression(expression, angleMode));
     } catch {
       return '';
     }
-  }, [expression]);
+  }, [angleMode, expression]);
   const mathExpression = useMemo(() => {
     if (!expression.trim()) return null;
     try {
@@ -197,7 +213,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
   const calculate = useCallback(() => {
     if (!expression.trim()) return;
     try {
-      const value = evaluateCalculatorExpression(expression);
+      const value = evaluateCalculatorExpression(expression, angleMode);
       const result = formatCalculatorNumber(value);
       setLastResult(result);
       setHistory((current) => [{ expression, result }, ...current].slice(0, 12));
@@ -205,14 +221,17 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : 'Ekspresi tidak valid');
     }
-  }, [expression]);
+  }, [angleMode, expression]);
 
-  const selectMathRange = useCallback((start: number, end: number, event: React.MouseEvent) => {
-    const range = { start, end };
+  const selectMathRange = useCallback((start: number, end: number, event: React.MouseEvent, clickedNode: HTMLElement) => {
+    const rect = clickedNode.getBoundingClientRect();
+    const ratio = rect.width ? clamp((event.clientX - rect.left) / rect.width, 0, 1) : 0.5;
+    const cursor = start === end ? start : Math.round(start + (end - start) * ratio);
+    const range = { start: cursor, end: cursor };
     editRangeRef.current = range;
     const input = expressionInputRef.current;
     input?.focus();
-    input?.setSelectionRange(event.clientX > event.currentTarget.getBoundingClientRect().left + event.currentTarget.getBoundingClientRect().width / 2 ? end : start, event.clientX > event.currentTarget.getBoundingClientRect().left + event.currentTarget.getBoundingClientRect().width / 2 ? end : start);
+    input?.setSelectionRange(cursor, cursor);
   }, []);
 
   const onMathDisplayClick = (event: React.MouseEvent<HTMLDivElement>) => {
@@ -221,7 +240,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
       expressionInputRef.current?.focus();
       return;
     }
-    selectMathRange(Number(target.dataset.expressionStart), Number(target.dataset.expressionEnd), event);
+    selectMathRange(Number(target.dataset.expressionStart), Number(target.dataset.expressionEnd), event, target);
   };
 
   const pressKey = useCallback((key: string) => {
@@ -229,6 +248,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     if (key !== 'equals') setLastResult('');
     if (key === 'clear') {
       setExpression('');
+      editRangeRef.current = { start: 0, end: 0 };
       setLastResult('');
       return;
     }
@@ -243,6 +263,18 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     }
     if (key === 'equals') {
       calculate();
+      return;
+    }
+    if (key === 'memory-recall') {
+      setExpression((current) => {
+        const input = expressionInputRef.current;
+        const range = editRangeRef.current;
+        const start = range?.end ?? input?.selectionStart ?? current.length;
+        const end = input?.selectionEnd ?? start;
+        const value = String(memory);
+        editRangeRef.current = { start: start + value.length, end: start + value.length };
+        return current.slice(0, start) + value + current.slice(end);
+      });
       return;
     }
     if (key === 'fraction') {
@@ -264,11 +296,17 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
       setExpression((current) => {
         if (!current) return '-';
         const match = current.match(/(-?\d*\.?\d+)$/);
-        if (!match || match.index === undefined) return current.startsWith('-') ? current.slice(1) : `-${current}`;
+        if (!match || match.index === undefined) {
+          const next = current.startsWith('-') ? current.slice(1) : `-${current}`;
+          editRangeRef.current = { start: next.length, end: next.length };
+          return next;
+        }
         const start = match.index;
         const before = current.slice(0, start);
         const number = match[0];
-        return `${before}${number.startsWith('-') ? number.slice(1) : `-${number}`}`;
+        const next = `${before}${number.startsWith('-') ? number.slice(1) : `-${number}`}`;
+        editRangeRef.current = { start: next.length, end: next.length };
+        return next;
       });
       return;
     }
@@ -289,21 +327,24 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
       return;
     }
     if (key === 'reciprocal') {
-      setExpression((current) => current ? `1/(${current})` : '1/');
+      setExpression((current) => {
+        const next = current ? `1/(${current})` : '1/';
+        editRangeRef.current = { start: next.length, end: next.length };
+        return next;
+      });
       return;
     }
     setExpression((current) => {
       const input = expressionInputRef.current;
       const range = editRangeRef.current;
-      const replacesSelection = Boolean(range && range.end > range.start && /^[\d.]$/.test(key));
-      const start = replacesSelection ? range!.start : range?.end ?? input?.selectionStart ?? current.length;
-      const end = replacesSelection ? range!.end : input?.selectionEnd ?? start;
+      const start = range?.end ?? input?.selectionStart ?? current.length;
+      const end = input?.selectionEnd ?? start;
       const next = current.slice(0, start) + key + current.slice(Math.max(start, end));
       const caret = start + key.length;
       editRangeRef.current = { start: caret, end: caret };
       return next;
     });
-  }, [calculate]);
+  }, [calculate, memory]);
 
   const onDragStart = (event: React.PointerEvent<HTMLDivElement>) => {
     if (event.button !== 0) return;
@@ -410,7 +451,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
           </button>
         ) : (
           <div className={`min-h-0 flex-1 overflow-y-auto ${minimized ? 'hidden' : 'flex max-h-[min(76dvh,760px)] flex-col gap-3 p-3'} ${clickThrough ? 'pointer-events-none' : 'pointer-events-auto'}`}>
-            <div className="relative rounded-2xl border border-amber-200 bg-white/75 p-3 shadow-inner shadow-amber-900/5 transition-shadow focus-within:ring-2 focus-within:ring-amber-700 pointer-events-auto">
+            <div className="relative rounded-2xl border border-amber-200 p-3 shadow-inner shadow-amber-900/5 transition-shadow focus-within:ring-2 focus-within:ring-amber-700 pointer-events-auto" style={{ backgroundColor: `rgba(255,255,255,${(100 - opacity) / 100})` }}>
               <div className="relative min-h-10">
                 <div
                   aria-hidden="true"
@@ -424,21 +465,12 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                   ) : (
                     createElement('span', null, '0')
                   )}
-                  <span className="ml-0.5 inline-block h-6 w-px shrink-0 animate-pulse bg-amber-700" />
                 </div>
                 <input
                   ref={expressionInputRef}
                   aria-label="Ekspresi kalkulator"
                   value={expression}
-                  onChange={(event) => {
-                    const next = event.target.value;
-                    if (/^[\d\s.+\-−×÷*/%^()√]*$/.test(next)) {
-                      setExpression(next);
-                      editRangeRef.current = null;
-                      setLastResult('');
-                      setError('');
-                    }
-                  }}
+                  readOnly
                   onKeyDown={(event) => {
                     if (event.key === 'Enter') {
                       event.preventDefault();
@@ -446,13 +478,10 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                     }
                     if (event.key === 'Escape') onDisable();
                   }}
-                  onKeyUp={(event) => {
-                    editRangeRef.current = { start: event.currentTarget.selectionStart ?? 0, end: event.currentTarget.selectionEnd ?? 0 };
-                  }}
                   inputMode="decimal"
                   autoComplete="off"
                   spellCheck={false}
-                  className="pointer-events-none absolute inset-0 z-10 h-full w-full cursor-text rounded-lg bg-transparent px-1 text-right font-mono-tabular text-2xl font-black text-transparent caret-transparent outline-none selection:bg-transparent"
+                  className="pointer-events-none absolute inset-0 z-10 h-full w-full cursor-text rounded-lg bg-transparent px-1 text-right text-[1.1rem] font-semibold text-transparent caret-amber-700 outline-none selection:bg-transparent"
                 />
               </div>
               <div className="mt-1 flex min-h-5 items-center justify-between gap-2">
@@ -468,6 +497,20 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
             </div>
 
             <div className="grid grid-cols-4 gap-1.5 pointer-events-auto">
+              <div className="col-span-4 grid grid-cols-4 gap-1 rounded-xl border border-amber-200/80 bg-white/25 p-1">
+                <button type="button" onClick={() => setShowScientific((value) => !value)} aria-expanded={showScientific} className="min-h-9 rounded-lg border border-amber-200 bg-amber-50 text-[11px] font-black">{showScientific ? 'Sci −' : 'Sci +'}</button>
+                <button type="button" onClick={() => setAngleMode((value) => value === 'deg' ? 'rad' : 'deg')} aria-label="Ubah mode sudut" className="min-h-9 rounded-lg border border-amber-200 bg-white/75 text-[11px] font-black">{angleMode.toUpperCase()}</button>
+                <button type="button" onClick={() => setMemory(0)} className="min-h-9 rounded-lg border border-amber-200 bg-white/75 text-[11px] font-black">MC</button>
+                <button type="button" onClick={() => pressKey('memory-recall')} className="min-h-9 rounded-lg border border-amber-200 bg-white/75 text-[11px] font-black" title={`Memori: ${memory}`}>MR</button>
+                <button type="button" onClick={() => setMemory((value) => value + (Number(preview.replace(/\./g, '').replace(',', '.')) || 0))} className="min-h-9 rounded-lg border border-amber-200 bg-white/75 text-[11px] font-black">M+</button>
+                <button type="button" onClick={() => setMemory((value) => value - (Number(preview.replace(/\./g, '').replace(',', '.')) || 0))} className="min-h-9 rounded-lg border border-amber-200 bg-white/75 text-[11px] font-black">M−</button>
+                <span className="col-span-2 flex items-center justify-center text-[10px] font-bold text-slate-600">Sudut: {angleMode.toUpperCase()}</span>
+                {showScientific && [
+                  ['sin', 'sin('], ['cos', 'cos('], ['tan', 'tan('], ['log', 'log('],
+                  ['sin⁻¹', 'sin⁻¹('], ['cos⁻¹', 'cos⁻¹('], ['tan⁻¹', 'tan⁻¹('], ['ln', 'ln('],
+                  ['π', 'π'], ['e', 'e'], ['!', '!'], ['1/x', 'reciprocal'],
+                ].map(([label, value]) => <button key={label} type="button" onClick={() => pressKey(value)} className="min-h-9 rounded-lg border border-amber-200 bg-white/75 text-[11px] font-black">{label}</button>)}
+              </div>
               {KEYS.map(({ label, value, kind }) => (
                 <button
                   key={`${label}-${value}`}
@@ -614,6 +657,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                     type="button"
                     onClick={() => {
                       setExpression(item.expression);
+                      editRangeRef.current = { start: item.expression.length, end: item.expression.length };
                       setLastResult(item.result);
                     }}
                     className="flex w-full items-center justify-between gap-2 rounded-lg px-2 py-1.5 text-left text-[11px] font-semibold text-slate-700 hover:bg-amber-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"

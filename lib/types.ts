@@ -181,6 +181,8 @@ export interface Question {
   pilihan: { A: string; B: string; C: string; D: string; E: string };
   jawaban: string | null;
   pembahasan: string;
+  sourceNote?: string;
+  langkahHitung?: string;
   tkpScores: { A: number; B: number; C: number; D: number; E: number } | null;
   imageSrc?: string;
   imageAlt?: string;

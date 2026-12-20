@@ -1,7 +1,9 @@
-const TOKEN_PATTERN = /(?:\d+(?:\.\d*)?|\.\d+)|[()+\-*/÷%^√]/g;
+const TOKEN_PATTERN = /(?:\d+(?:\.\d*)?|\.\d+)|sin⁻¹|cos⁻¹|tan⁻¹|sin|cos|tan|log|ln|π|e|[()+\-*/÷%^√!]/g;
 
 export type CalculatorExpressionNode =
   | { kind: 'number'; value: string; start: number; end: number }
+  | { kind: 'constant'; value: 'π' | 'e'; start: number; end: number }
+  | { kind: 'function'; name: 'sin' | 'cos' | 'tan' | 'sin⁻¹' | 'cos⁻¹' | 'tan⁻¹' | 'log' | 'ln' | 'factorial'; value: CalculatorExpressionNode; start: number; end: number }
   | { kind: 'group'; value: CalculatorExpressionNode; start: number; end: number }
   | { kind: 'unary'; operator: '+' | '-' | '√'; value: CalculatorExpressionNode; start: number; end: number }
   | { kind: 'percent'; value: CalculatorExpressionNode; start: number; end: number }
@@ -35,6 +37,16 @@ export function parseCalculatorExpression(expression: string): CalculatorExpress
       const close = take();
       if (close.token !== ')') throw new Error('Kurung belum lengkap');
       return { kind: 'group', value, start: item.start, end: close.end };
+    }
+
+    if (token === 'π' || token === 'e') return { kind: 'constant', value: token, start: item.start, end: item.end };
+    if (['sin', 'cos', 'tan', 'sin⁻¹', 'cos⁻¹', 'tan⁻¹', 'log', 'ln'].includes(token)) {
+      const open = take();
+      if (open.token !== '(') throw new Error(`Gunakan ${token}(angka)`);
+      const value = parseAddSub();
+      const close = take();
+      if (close.token !== ')') throw new Error('Kurung fungsi belum lengkap');
+      return { kind: 'function', name: token as Extract<CalculatorExpressionNode, {kind:'function'}>['name'], value, start: item.start, end: close.end };
     }
 
     if (!Number.isFinite(Number(token))) throw new Error('Angka tidak valid');
@@ -72,6 +84,10 @@ export function parseCalculatorExpression(expression: string): CalculatorExpress
       const op = take();
       value = { kind: 'percent', value, start: value.start, end: op.end };
     }
+    if (peek() === '!') {
+      const op = take();
+      value = { kind: 'function', name: 'factorial', value, start: value.start, end: op.end };
+    }
     return value;
   };
 
@@ -100,19 +116,40 @@ export function parseCalculatorExpression(expression: string): CalculatorExpress
   return tree;
 }
 
-function evaluateNode(node: CalculatorExpressionNode): number {
+function evaluateNode(node: CalculatorExpressionNode, angleMode: 'deg' | 'rad'): number {
   if (node.kind === 'number') return Number(node.value);
-  if (node.kind === 'group') return evaluateNode(node.value);
-  if (node.kind === 'percent') return evaluateNode(node.value) / 100;
+  if (node.kind === 'constant') return node.value === 'π' ? Math.PI : Math.E;
+  if (node.kind === 'group') return evaluateNode(node.value, angleMode);
+  if (node.kind === 'percent') return evaluateNode(node.value, angleMode) / 100;
+  if (node.kind === 'function') {
+    const value = evaluateNode(node.value, angleMode);
+    const radians = angleMode === 'deg' ? value * Math.PI / 180 : value;
+    if ((node.name === 'sin' || node.name === 'cos' || node.name === 'tan') && angleMode === 'deg') {
+      const normalized = Math.abs(radians) < 1e-12 ? 0 : radians;
+      return node.name === 'sin' ? Math.sin(normalized) : node.name === 'cos' ? Math.cos(normalized) : Math.tan(normalized);
+    }
+    if (node.name === 'sin') return Math.sin(value);
+    if (node.name === 'cos') return Math.cos(value);
+    if (node.name === 'tan') return Math.tan(value);
+    if (node.name === 'sin⁻¹') return Math.asin(value) * (angleMode === 'deg' ? 180 / Math.PI : 1);
+    if (node.name === 'cos⁻¹') return Math.acos(value) * (angleMode === 'deg' ? 180 / Math.PI : 1);
+    if (node.name === 'tan⁻¹') return Math.atan(value) * (angleMode === 'deg' ? 180 / Math.PI : 1);
+    if (node.name === 'log') return Math.log10(value);
+    if (node.name === 'ln') return Math.log(value);
+    if (value < 0 || value > 170 || !Number.isInteger(value)) throw new Error('Faktorial hanya untuk bilangan bulat 0–170');
+    let result = 1;
+    for (let i = 2; i <= value; i += 1) result *= i;
+    return result;
+  }
   if (node.kind === 'unary') {
-    const value = evaluateNode(node.value);
+    const value = evaluateNode(node.value, angleMode);
     if (node.operator === '-') return -value;
     if (node.operator === '√') return Math.sqrt(value);
     return value;
   }
 
-  const left = evaluateNode(node.left);
-  const right = evaluateNode(node.right);
+  const left = evaluateNode(node.left, angleMode);
+  const right = evaluateNode(node.right, angleMode);
   if ((node.operator === '/' || node.operator === '÷') && right === 0) throw new Error('Tidak bisa membagi dengan nol');
   if (node.operator === '+') return left + right;
   if (node.operator === '-') return left - right;
@@ -122,8 +159,8 @@ function evaluateNode(node: CalculatorExpressionNode): number {
 }
 
 /** Evaluate arithmetic without executing JavaScript. */
-export function evaluateCalculatorExpression(expression: string): number {
-  const result = evaluateNode(parseCalculatorExpression(expression));
+export function evaluateCalculatorExpression(expression: string, angleMode: 'deg' | 'rad' = 'deg'): number {
+  const result = evaluateNode(parseCalculatorExpression(expression), angleMode);
   if (!Number.isFinite(result)) throw new Error('Hasil di luar jangkauan');
   return result;
 }

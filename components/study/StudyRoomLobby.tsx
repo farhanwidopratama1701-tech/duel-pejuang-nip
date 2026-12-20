@@ -39,6 +39,8 @@ import { getAudioIceServers } from '@/lib/audioRtc';
 import { claimAudioShareRoute, releaseAudioShareRoute } from '@/lib/audioShareRoute';
 import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
 import { parseExplanationSections } from '@/lib/studyReview';
+import QuestionExplanationExtras from '../QuestionExplanationExtras';
+import QuestionSourceStatus from '../QuestionSourceStatus';
 import {
   subscribeOpenRooms,
   startOpenRoomPublisher,
@@ -2976,6 +2978,7 @@ export default function StudyRoomLobby({
               <div className="min-w-0 rounded-[16px] border border-success/30 bg-success-soft/60 p-3.5 sm:p-4 text-sm text-on-success-soft break-words [overflow-wrap:anywhere]">
                 <span className="font-bold block mb-2">Pembahasan:</span>
                 <div className="flex min-w-0 flex-col gap-2.5">
+                  <QuestionSourceStatus question={currentQuestion} />
                   {currentExplanationSections.map((section, index) => (
                     <section key={`${section.title}-${index}`} className="min-w-0 rounded-xl border border-success/20 bg-background/45 px-3 py-2.5 sm:px-3.5">
                       <h3 className="mb-1 text-xs font-bold leading-5">{section.title}</h3>
@@ -2984,6 +2987,7 @@ export default function StudyRoomLobby({
                       </div>
                     </section>
                   ))}
+                  <QuestionExplanationExtras sourceNote={currentQuestion.sourceNote} langkahHitung={currentQuestion.langkahHitung} />
                 </div>
               </div>
             )}

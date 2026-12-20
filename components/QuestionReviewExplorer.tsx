@@ -23,6 +23,8 @@ import type { Kategori } from '@/lib/types';
 import { formatSubkategori, getQuestionBadgeLabel, hasWeightedOptionScores } from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 import RichMathText from './RichMathText';
+import QuestionExplanationExtras from './QuestionExplanationExtras';
+import QuestionSourceStatus from './QuestionSourceStatus';
 import {
   OPTION_KEYS,
   type ReviewEntry,
@@ -328,6 +330,7 @@ function QuestionStudyCard({
                         </div>
                       </div>
                     ))}
+                    <QuestionExplanationExtras sourceNote={question.sourceNote} langkahHitung={question.langkahHitung} />
                   </div>
                 ) : (
                   <p className="text-xs text-slate-300 bg-[#0b1120]/80 border border-slate-800 rounded-lg px-3 py-2 leading-relaxed">
@@ -364,6 +367,7 @@ function QuestionStudyCard({
                     </div>
                   </div>
                 )}
+                <QuestionSourceStatus question={question} />
               </div>
             </div>
           </motion.div>

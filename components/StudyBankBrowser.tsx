@@ -17,6 +17,8 @@ import type { Kategori, Question } from '@/lib/types';
 import { formatSubkategori, getQuestionBadgeLabel, hasWeightedOptionScores } from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 import RichMathText, { renderMathInline } from './RichMathText';
+import QuestionExplanationExtras from './QuestionExplanationExtras';
+import QuestionSourceStatus from './QuestionSourceStatus';
 import {
   OPTION_KEYS,
   evaluateReviewEntry,
@@ -344,6 +346,7 @@ export default function StudyBankBrowser({
                           {subLabel}
                         </span>
                       </div>
+                      <QuestionSourceStatus question={q} />
                       {isOpen ? (
                         <div className="text-xs sm:text-sm font-medium text-ink leading-snug">
                           <RichMathText text={q.pertanyaan} />
@@ -459,6 +462,7 @@ export default function StudyBankBrowser({
                             </div>
                           </div>
                         ))}
+                        <QuestionExplanationExtras sourceNote={q.sourceNote} langkahHitung={q.langkahHitung} />
                       </div>
                     )}
                   </div>

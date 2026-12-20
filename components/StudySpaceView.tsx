@@ -81,6 +81,8 @@ import StudyBankBrowser from './StudyBankBrowser';
 import YudiSummaryGallery from './study/YudiSummaryGallery';
 import IritTechModules from './study/IritTechModules';
 import RichMathText from './RichMathText';
+import QuestionExplanationExtras from './QuestionExplanationExtras';
+import QuestionSourceStatus from './QuestionSourceStatus';
 import { playSound } from '@/lib/soundEffects';
 
 export interface StudyResumeLocation {
@@ -470,6 +472,7 @@ function StudyPracticeRunner({
               <Lightbulb className="w-3.5 h-3.5 text-amber-400" />
               Pembahasan Langsung
             </span>
+            <QuestionSourceStatus question={current} />
           </div>
 
           <div className="flex flex-col gap-2">
@@ -483,6 +486,7 @@ function StudyPracticeRunner({
                 </div>
               </div>
             ))}
+            <QuestionExplanationExtras sourceNote={current.sourceNote} langkahHitung={current.langkahHitung} />
           </div>
 
           <div className="flex flex-wrap gap-2 mt-1">
