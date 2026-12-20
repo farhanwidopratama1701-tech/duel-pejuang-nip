@@ -21,6 +21,17 @@ export async function createCleanMicStream(rawStream: MediaStream): Promise<Clea
     return { stream: rawStream, cleanup: noop };
   }
 
+  // Mobile browser audio stacks already apply platform AEC/AGC to the captured
+  // microphone. Routing that signal through a second AudioContext + RMS gate can
+  // leave an active WebRTC track carrying silence (especially on mobile resume).
+  // Keep the browser's processed microphone stream intact on phones and tablets.
+  const isMobileAudioDevice =
+    /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isMobileAudioDevice) {
+    return { stream: rawStream, cleanup: noop };
+  }
+
   const AudioCtx =
     window.AudioContext ||
     (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;

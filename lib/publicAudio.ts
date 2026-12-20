@@ -41,6 +41,8 @@ let cleanMic: CleanMicResult | null = null;
 let sharedAudioStream: MediaStream | null = null;
 const peerConnections = new Map<string, RTCPeerConnection>();
 const pendingIceCandidates = new Map<string, RTCIceCandidateInit[]>();
+const pendingOffers = new Set<string>();
+const offersInFlight = new Set<string>();
 const audioEls = new Map<string, HTMLAudioElement>();
 const sharedAudioTracks = new Set<MediaStreamTrack>();
 const remoteSpeakerIds = new Set<string>();
@@ -166,6 +168,8 @@ function cleanupPeer(peerId: string) {
   }
   remoteSpeakerIds.delete(peerId);
   pendingIceCandidates.delete(peerId);
+  pendingOffers.delete(peerId);
+  offersInFlight.delete(peerId);
   notifyState();
 }
 
@@ -268,16 +272,33 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
     }
   };
 
+  // A mic can be enabled while an offer/answer exchange is still in progress.
+  // Remember that negotiation and retry as soon as the connection is stable.
+  pc.onsignalingstatechange = () => {
+    if (pc.signalingState === 'stable' && pendingOffers.has(remoteId)) {
+      pendingOffers.delete(remoteId);
+      void sendOfferTo(remoteId);
+    }
+  };
+
   peerConnections.set(remoteId, pc);
   return pc;
 }
 
 async function sendOfferTo(remoteId: string) {
   if ((!cleanMic?.stream && !sharedAudioStream) || remoteId === getPeerId()) return;
+  const pc = getOrCreatePeerConnection(remoteId);
+  if (offersInFlight.has(remoteId) || pc.signalingState !== 'stable') {
+    pendingOffers.add(remoteId);
+    return;
+  }
+  offersInFlight.add(remoteId);
   try {
-    const pc = getOrCreatePeerConnection(remoteId);
     await applyRelayConfiguration(pc);
-    if (pc.signalingState !== 'stable') return;
+    if (pc.signalingState !== 'stable') {
+      pendingOffers.add(remoteId);
+      return;
+    }
     const senders = pc.getSenders();
     cleanMic?.stream.getTracks().forEach((track) => {
       if (!senders.some((sender) => sender.track?.id === track.id)) pc.addTrack(track, cleanMic!.stream);
@@ -293,7 +314,13 @@ async function sendOfferTo(remoteId: string) {
       sdp: offer,
     });
   } catch {
-    // ignore transient negotiation errors
+    if (pc.signalingState !== 'stable') pendingOffers.add(remoteId);
+  } finally {
+    offersInFlight.delete(remoteId);
+    if (pendingOffers.has(remoteId) && pc.signalingState === 'stable') {
+      pendingOffers.delete(remoteId);
+      window.setTimeout(() => void sendOfferTo(remoteId), 0);
+    }
   }
 }
 
@@ -576,9 +603,11 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
     state.micOn = true;
     trackMyPresence();
     sendSignal('pub_speaker_join', { userId: getPeerId(), nickname: myNickname });
-    peerConnections.forEach((_pc, remoteId) => {
-      void sendOfferTo(remoteId);
-    });
+    const listeningPeers = new Set([
+      ...peerConnections.keys(),
+      ...state.onlineUsers.filter((user) => user.userId !== getPeerId() && user.speakerOn).map((user) => user.userId),
+    ]);
+    listeningPeers.forEach((remoteId) => void sendOfferTo(remoteId));
   } catch (err) {
     const name = err instanceof Error ? err.name : '';
     if (name === 'NotAllowedError' || name === 'PermissionDeniedError') {

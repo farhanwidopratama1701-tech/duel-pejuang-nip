@@ -25,6 +25,20 @@ let sharedChannelRefCount = 0;
 const syncListeners = new Set<() => void>();
 const subscribeListeners = new Set<() => void>();
 
+function handleOpenRoomsChannelStatus(
+  channel: OpenRoomsChannel,
+  status: string
+): void {
+  if (channel !== sharedChannel) return;
+  if (status === 'SUBSCRIBED') {
+    sharedChannelSubscribed = true;
+    subscribeListeners.forEach((fn) => fn());
+    syncListeners.forEach((fn) => fn());
+  } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
+    sharedChannelSubscribed = false;
+  }
+}
+
 function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
   if (!supabase) return null;
   sharedChannelRefCount += 1;
@@ -38,13 +52,7 @@ function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
     ch.on('presence', { event: 'sync' }, notify)
       .on('presence', { event: 'join' }, notify)
       .on('presence', { event: 'leave' }, notify)
-      .subscribe((status) => {
-        if (status === 'SUBSCRIBED') {
-          sharedChannelSubscribed = true;
-          subscribeListeners.forEach((fn) => fn());
-          notify();
-        }
-      });
+      .subscribe((status) => handleOpenRoomsChannelStatus(ch, status));
     sharedChannel = ch;
   } else if (sharedChannelSubscribed) {
     // Emit immediately to newly attached listener
@@ -141,9 +149,24 @@ export function subscribeOpenRooms(
   }
 
   const pruneTimer = setInterval(emitRooms, 10_000);
+  const recoverOnResume = () => {
+    if (document.visibilityState !== 'visible') return;
+    const channel = sharedChannel;
+    if (channel && sharedChannelRefCount > 0 && !sharedChannelSubscribed) {
+      const channelState = channel.state;
+      if (channelState !== 'joined' && channelState !== 'joining') {
+        channel.subscribe((status) => handleOpenRoomsChannelStatus(channel, status));
+      }
+    }
+    emitRooms();
+  };
+  document.addEventListener('visibilitychange', recoverOnResume);
+  window.addEventListener('pageshow', recoverOnResume);
 
   return () => {
     clearInterval(pruneTimer);
+    document.removeEventListener('visibilitychange', recoverOnResume);
+    window.removeEventListener('pageshow', recoverOnResume);
     syncListeners.delete(emitRooms);
     releaseOpenRoomsChannel();
   };

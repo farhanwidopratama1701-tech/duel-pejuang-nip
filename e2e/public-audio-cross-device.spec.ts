@@ -38,12 +38,9 @@ test('public audio negotiates between desktop and mobile browsers', async () => 
       host.getByRole('button', { name: 'Sound Public', exact: true }).first().click(),
       listener.getByRole('button', { name: 'Sound Public', exact: true }).first().click(),
     ]);
-    await Promise.all([
-      host.getByRole('button', { name: 'Mic Public', exact: true }).first().click(),
-      listener.getByRole('button', { name: 'Mic Public', exact: true }).first().click(),
-    ]);
-
-    await expect(listener.locator('p').filter({ hasText: 'AudioHostUji' }).last()).toBeVisible({ timeout: 20_000 });
+    // Reproduce the common real-device order: laptop mic starts first, then the
+    // phone enables its mic after its remote audio connection is active.
+    await host.getByRole('button', { name: 'Mic Public', exact: true }).first().click();
     if (process.env.PLAYWRIGHT_BASE_URL) {
       const hasLiveRemoteAudio = (page: typeof host) => page.locator('audio[data-dpn-public-audio]').evaluateAll((audios) =>
         audios.some((audio) => {
@@ -52,8 +49,18 @@ test('public audio negotiates between desktop and mobile browsers', async () => 
         })
       );
       await expect.poll(() => hasLiveRemoteAudio(listener), { timeout: 40_000 }).toBe(true);
+    }
+    await listener.getByRole('button', { name: 'Mic Public', exact: true }).first().click();
+    if (process.env.PLAYWRIGHT_BASE_URL) {
+      const hasLiveRemoteAudio = (page: typeof host) => page.locator('audio[data-dpn-public-audio]').evaluateAll((audios) =>
+        audios.some((audio) => {
+          const stream = (audio as HTMLAudioElement).srcObject as MediaStream | null;
+          return stream?.getAudioTracks().some((track) => track.readyState === 'live') ?? false;
+        })
+      );
       await expect.poll(() => hasLiveRemoteAudio(host), { timeout: 40_000 }).toBe(true);
     }
+    await expect(listener.locator('p').filter({ hasText: 'AudioHostUji' }).last()).toBeVisible({ timeout: 20_000 });
   } finally {
     await hostContext.close();
     await listenerContext.close();
