@@ -230,6 +230,11 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
   const [linearEquationTwo, setLinearEquationTwo] = useState('3x + 2y = 15');
   const [linearSolution, setLinearSolution] = useState<{ x: number; y: number } | null>(null);
   const [linearError, setLinearError] = useState('');
+  const [showPQComparison, setShowPQComparison] = useState(false);
+  const [pExpression, setPExpression] = useState('√225 + 3^3');
+  const [qExpression, setQExpression] = useState('7^2 - √64');
+  const [pqResult, setPqResult] = useState<{ p: number; q: number } | null>(null);
+  const [pqError, setPqError] = useState('');
   const [angleMode, setAngleMode] = useState<'deg' | 'rad'>('deg');
   const [memory, setMemory] = useState(0);
   const [percentMode, setPercentMode] = useState<PercentageMode>('of');
@@ -679,6 +684,62 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
               </div>
             )}
 
+            {showPQComparison && (
+              <div className="rounded-2xl border border-amber-200 bg-white/75 p-3 pointer-events-auto">
+                <div className="mb-2 flex items-center justify-between gap-2">
+                  <p className="text-xs font-black text-slate-800">Bandingkan nilai P dan Q</p>
+                  <span className="text-[10px] font-semibold text-slate-500">Akar dan pangkat didukung</span>
+                </div>
+                <label className="mb-2 block text-[10px] font-bold text-slate-600">
+                  Rumus P
+                  <input
+                    value={pExpression}
+                    onChange={(event) => { setPExpression(event.target.value); setPqResult(null); setPqError(''); }}
+                    aria-label="Rumus P"
+                    placeholder="√225 + 3^3"
+                    className="mt-1 min-h-10 w-full rounded-xl border border-amber-200 bg-white px-3 text-sm font-semibold text-slate-900 outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+                  />
+                </label>
+                <label className="mb-2 block text-[10px] font-bold text-slate-600">
+                  Rumus Q
+                  <input
+                    value={qExpression}
+                    onChange={(event) => { setQExpression(event.target.value); setPqResult(null); setPqError(''); }}
+                    aria-label="Rumus Q"
+                    placeholder="7^2 - √64"
+                    className="mt-1 min-h-10 w-full rounded-xl border border-amber-200 bg-white px-3 text-sm font-semibold text-slate-900 outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+                  />
+                </label>
+                <button
+                  type="button"
+                  onClick={() => {
+                    try {
+                      const p = evaluateCalculatorExpression(pExpression, angleMode);
+                      const q = evaluateCalculatorExpression(qExpression, angleMode);
+                      setPqResult({ p, q });
+                      setPqError('');
+                    } catch (reason) {
+                      setPqResult(null);
+                      setPqError(reason instanceof Error ? reason.message : 'Rumus tidak valid');
+                    }
+                  }}
+                  className="min-h-10 w-full rounded-xl border border-amber-700 bg-amber-500 px-3 text-sm font-black text-slate-950 hover:bg-amber-400"
+                >
+                  Hitung dan bandingkan
+                </button>
+                {pqError && <p role="alert" className="mt-2 text-xs font-bold text-rose-700">{pqError}</p>}
+                {pqResult && (
+                  <div aria-live="polite" className="mt-2 grid grid-cols-3 items-center gap-1 rounded-xl bg-amber-50 p-2 text-center">
+                    <p className="text-xs font-black text-slate-900">P = {formatCalculatorNumber(pqResult.p)}</p>
+                    <p className="text-lg font-black text-amber-900">
+                      {Math.abs(pqResult.p - pqResult.q) < 1e-10 ? 'P = Q' : pqResult.p > pqResult.q ? 'P > Q' : 'P < Q'}
+                    </p>
+                    <p className="text-xs font-black text-slate-900">Q = {formatCalculatorNumber(pqResult.q)}</p>
+                  </div>
+                )}
+              </div>
+            )}
+
             <div className="grid grid-cols-4 gap-1.5 pointer-events-auto">
               <div className="col-span-4 grid grid-cols-4 gap-1 rounded-xl border border-amber-200/80 bg-white/25 p-1">
                 <button type="button" onClick={() => setShowScientific((value) => !value)} aria-expanded={showScientific} className="min-h-9 rounded-lg border border-amber-200 bg-amber-50 text-[11px] font-black">{showScientific ? 'Sci −' : 'Sci +'}</button>
@@ -739,6 +800,14 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                 className="inline-flex min-h-9 items-center gap-1.5 rounded-xl px-2 text-xs font-bold text-amber-900 transition hover:bg-amber-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
               >
                 x, y
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowPQComparison((current) => !current)}
+                aria-expanded={showPQComparison}
+                className="inline-flex min-h-9 items-center gap-1.5 rounded-xl px-2 text-xs font-bold text-amber-900 transition hover:bg-amber-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+              >
+                P, Q
               </button>
               <label className="flex min-h-9 items-center gap-2 text-[11px] font-bold text-slate-700">
                 <span>Ukuran</span>
