@@ -93,6 +93,65 @@ function renderTextAtCaret(text: string, start: number, caretIndex: number): Rea
   return nodes;
 }
 
+function shiftExpressionNode(node: CalculatorExpressionNode, offset: number): CalculatorExpressionNode {
+  if (node.kind === 'number' || node.kind === 'constant') {
+    return { ...node, start: node.start + offset, end: node.end + offset };
+  }
+  if (node.kind === 'binary') {
+    return {
+      ...node,
+      start: node.start + offset,
+      end: node.end + offset,
+      left: shiftExpressionNode(node.left, offset),
+      right: shiftExpressionNode(node.right, offset),
+    };
+  }
+  return {
+    ...node,
+    start: node.start + offset,
+    end: node.end + offset,
+    value: shiftExpressionNode(node.value, offset),
+  };
+}
+
+function renderCalculationExpression(expression: string, caretIndex: number): React.ReactNode {
+  const parts: Array<{ value: string; start: number; operatorIndex?: number }> = [];
+  let depth = 0;
+  let partStart = 0;
+  let operatorIndex: number | undefined;
+  for (let index = 0; index < expression.length; index += 1) {
+    const char = expression[index];
+    if (char === '(') depth += 1;
+    else if (char === ')') depth = Math.max(0, depth - 1);
+    else if (depth === 0 && (char === '×' || char === '*' || char === 'x')) {
+      parts.push({ value: expression.slice(partStart, index), start: partStart, operatorIndex });
+      operatorIndex = index;
+      partStart = index + 1;
+    }
+  }
+  if (parts.length === 0) return renderMathNode(parseCalculatorExpression(expression), caretIndex);
+  parts.push({ value: expression.slice(partStart), start: partStart, operatorIndex });
+
+  return createElement('span', { className: 'inline-flex items-center align-middle' }, parts.flatMap((part, index) => {
+    const nodes: React.ReactNode[] = [];
+    if (index > 0 && part.operatorIndex !== undefined) {
+      nodes.push(createElement('span', {
+        key: `operator-${part.operatorIndex}`,
+        className: 'px-1',
+        'data-expression-start': part.operatorIndex,
+        'data-expression-end': part.operatorIndex + 1,
+      }, renderTextAtCaret('×', part.operatorIndex, caretIndex)));
+    }
+    if (part.value.trim()) {
+      nodes.push(createElement('span', { key: `term-${part.start}` }, renderMathNode(
+        shiftExpressionNode(parseCalculatorExpression(part.value), part.start),
+        caretIndex
+      )));
+    }
+    return nodes;
+  }));
+}
+
 function renderMathNode(node: CalculatorExpressionNode, caretIndex: number): React.ReactNode {
   const selectable = (children: React.ReactNode, start = node.start, end = node.end, className = '', kind = '') => createElement('span', {
     'data-expression-start': start,
@@ -203,11 +262,8 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     const match = expression.match(/^(.*?)([×x*÷+−/^])\s*$/);
     if (!match?.[1]) return null;
     try {
-      return {
-        tree: parseCalculatorExpression(match[1]),
-        operator: match[2] === '*' || match[2] === 'x' ? '×' : match[2],
-        index: match[1].length,
-      };
+      parseCalculatorExpression(match[1]);
+      return { operator: match[2] === '*' || match[2] === 'x' ? '×' : match[2], index: match[1].length };
     } catch {
       return null;
     }
@@ -504,10 +560,10 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                   onClick={onMathDisplayClick}
                 >
                   {mathExpression ? (
-                    renderMathNode(mathExpression, caretIndex)
+                    renderCalculationExpression(expression, caretIndex)
                   ) : pendingOperatorExpression ? (
                     createElement('span', { className: 'inline-flex items-center align-middle' }, [
-                      renderMathNode(pendingOperatorExpression.tree, caretIndex),
+                      renderCalculationExpression(expression.slice(0, pendingOperatorExpression.index), caretIndex),
                       createElement('span', {
                         key: 'pending-operator',
                         className: 'px-1',
