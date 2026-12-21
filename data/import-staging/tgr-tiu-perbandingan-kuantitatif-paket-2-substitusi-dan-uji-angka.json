@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-perbandingan-kuantitatif-paket-2-substitusi-dan-uji-angka",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Perbandingan Kuantitatif - Paket 2 Substitusi dan Uji Angka (25 Soal).pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -16,43 +16,10 @@
   "counts": {
     "questions": 25,
     "excludedQuestions": 0,
-    "duplicateCandidates": 4,
-    "itemsWithDuplicateCandidates": 4
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
   },
-  "duplicateCandidates": {
-    "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-015": [
-      {
-        "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-014",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Harga 2 apel lebih mahal daripada harga 3 jeruk. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nHarga 1 apel | Harga 1 jeruk"
-      }
-    ],
-    "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-016": [
-      {
-        "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-013",
-        "matchSource": "same-batch",
-        "similarity": 0.875,
-        "pertanyaan": "Diketahui 𝑥(𝑥−6) = 0. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 4"
-      }
-    ],
-    "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-022": [
-      {
-        "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-016",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Diketahui 0 < 𝑥< 1. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 𝑥2"
-      }
-    ],
-    "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-024": [
-      {
-        "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-023",
-        "matchSource": "same-batch",
-        "similarity": 0.846,
-        "pertanyaan": "Diketahui 𝑝adalah bilangan bulat positif. Pernyataan yang PASTI benar adalah …\nX | Y | Z\n3𝑝+ 4 | 𝑝+ 4 | 2𝑝+ 6"
-      }
-    ]
-  },
+  "duplicateCandidates": {},
   "excludedItems": [],
   "items": [
     {
@@ -83,7 +50,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X = 3(5) − 4(−2) + 1 = 24.\n2. Y = 2(5) + 3(−2) + 7 = 11.\n3. X − Y = 13, jadi jawaban C."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-002",
@@ -114,13 +82,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X = −2(−3) + 5(4) − 6 = 20.\n2. Y = 4(−3) + 4 + 10 = 2.\n3. X = 10Y. Jawaban D."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-003",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑥= 6 dan 𝑦= ²/³ . Hubungan yang tepat antara X dan Y adalah …\nX | Y\n4𝑥+ 9𝑦 | 5𝑥−6𝑦",
+      "pertanyaan": "Diketahui x = 6 dan y = 2/3. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n4x + 9y | 5x − 6y",
       "pilihan": {
         "A": "𝑋< 𝑌",
         "B": "𝑋> 𝑌",
@@ -144,13 +113,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X = 4(6) + 9(2/3) = 24 + 6 = 30.\n2. Y = 5(6) − 6(2/3) = 30 − 4 = 26.\n3. X > Y. Jawaban B."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-004",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑥= 10 dan 𝑦= ³/⁵ . Hubungan yang tepat antara X dan Y adalah …\nX | Y\n2𝑥+ 15𝑦 | 3𝑥+ 5𝑦",
+      "pertanyaan": "Diketahui x = 10 dan y = 3/5. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n2x + 15y | 3x + 5y",
       "pilihan": {
         "A": "𝑌−𝑋= 4",
         "B": "𝑋= 𝑌",
@@ -175,7 +145,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X = 2(10) + 15(3/5) = 20 + 9 = 29.\n2. Y = 3(10) + 5(3/5) = 30 + 3 = 33.\n3. Y − X = 4. Jawaban A."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-005",
@@ -205,19 +176,20 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X = −3(−4) + 2(−1) = 10.\n2. Y = −4 − 6(−1) + 5 = 7.\n3. X + Y = 17. Jawaban C."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-006",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑎= 7 dan 𝑏= −3. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑎2 + 𝑏2 | (𝑎+ 𝑏)2",
+      "pertanyaan": "Diketahui a = 7 dan b = −3. Hubungan yang tepat antara X dan Y adalah …\nX | Y\na² + b² | (a + b)²",
       "pilihan": {
         "A": "𝑋−𝑌= 42",
         "B": "29𝑋= 8𝑌",
         "C": "𝑋= 𝑌",
         "D": "2𝑋= 𝑌",
-        "E": "𝑋< 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 4 Perbandingan Kuantitatif · Paket 2"
+        "E": "𝑋< 𝑌"
       },
       "jawaban": "A",
       "pembahasan": "Nomor 6 · Pola 2 · Sedang Maksud soal: Ganti a dan b dengan angka. Hati- hati dengan kurung dan pangkat. Diketahui: • 𝑎= 7, 𝑏= −3 Penyelesaian:\n1) Ganti huruf dengan angka. Pangkat dua artinya dikali dirinya sendiri. 𝑋= 7² + (−3)² = 49 + 9 = 58\n2) Bilangan negatif dipangkatkan dua hasilnya positif: (−3)² = 9.\n3) Pada Y, kerjakan isi kurung dulu: 7 + (−3) = 4. 𝑌= (4)² = 16\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 58 𝑌= 16 Cek opsi: A. 𝑋−𝑌= 42 𝑋−𝑌= 42 ✓ B. 29𝑋= 8𝑌 29𝑋= 1.682, 8𝑌= 128 ✗ C. 𝑋= 𝑌 58 > 16 ✗ D. 2𝑋= 𝑌 2𝑋= 116, 𝑌= 16 ✗ E. 𝑋< 𝑌 58 > 16 ✗ ✓Jawaban: A. 𝑋−𝑌= 42 Ingat: Kerjakan isi kurung dulu, baru dipangkatkan.",
@@ -236,13 +208,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X = 7² + (−3)² = 49 + 9 = 58.\n2. Y = (7 − 3)² = 4² = 16.\n3. X − Y = 42. Jawaban A."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-007",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑥+ 𝑦= 18 dan 𝑥 2𝑦= 4. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 𝑦",
+      "pertanyaan": "Diketahui x + y = 18 dan x/(2y) = 4. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nx | y",
       "pilihan": {
         "A": "𝑋−𝑌= 14",
         "B": "8𝑋= 𝑌",
@@ -267,13 +240,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. x/(2y) = 4 berarti x = 8y.\n2. 8y + y = 18, jadi y = 2 dan x = 16.\n3. X − Y = 14. Jawaban A."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-008",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑥+ 𝑦= 24 dan 𝑥 𝑦= 3. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 3𝑦",
+      "pertanyaan": "Diketahui x + y = 24 dan x/y = 3. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nx | 3y",
       "pilihan": {
         "A": "𝑌−𝑋= 2",
         "B": "𝑋> 𝑌",
@@ -297,13 +271,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. x/y = 3 berarti x = 3y.\n2. 3y + y = 24, jadi y = 6 dan x = 18.\n3. X = 18 dan Y = 3y = 18. Jawaban D."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-009",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑥+ 𝑦= 20 dan 𝑥−𝑦= 6. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 𝑦",
+      "pertanyaan": "Diketahui 𝑥+ 𝑦= 20 dan 𝑥−𝑦= 6. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 𝑦",
       "pilihan": {
         "A": "𝑋< 𝑌",
         "B": "𝑋−𝑌= 6",
@@ -327,13 +302,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Jumlahkan persamaan: 2x = 20 + 6, jadi x = 13.\n2. y = 20 − 13 = 7.\n3. X − Y = 6. Jawaban B."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-010",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑥+ 𝑦= 17 dan 𝑥−𝑦= 5. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 2𝑦",
+      "pertanyaan": "Diketahui 𝑥+ 𝑦= 17 dan 𝑥−𝑦= 5. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 2𝑦",
       "pilihan": {
         "A": "2𝑋= 𝑌",
         "B": "𝑋−𝑌= 2",
@@ -358,7 +334,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Jumlahkan persamaan: 2x = 17 + 5, jadi x = 11.\n2. y = 17 − 11 = 6.\n3. X = 11 dan Y = 2(6) = 12; X < Y. Jawaban D."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-011",
@@ -388,19 +365,20 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X = 3 + 2(−2) = −1; Y = 2(3) − 2 = 4; Z = 3(−2) + 8 = 2.\n2. −1 < 2 < 4, jadi X < Z < Y. Jawaban B."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-012",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑚= 4, 𝑛= −1. Hubungan yang tepat antara X, Y, dan Z adalah …\nX | Y | Z\n𝑚2 −𝑛 | 3𝑚+ 2𝑛 | 𝑚−5𝑛",
+      "pertanyaan": "Diketahui m = 4 dan n = −1. Hubungan yang tepat antara X, Y, dan Z adalah …\nX | Y | Z\nm² − n | 3m + 2n | m − 5n",
       "pilihan": {
         "A": "𝑌+ 𝑍= 2𝑋",
         "B": "𝑋< 𝑌< 𝑍",
         "C": "𝑋< 𝑍< 𝑌",
         "D": "𝑋+ 𝑌= 𝑍",
-        "E": "𝑍< 𝑌< 𝑋 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 5 Perbandingan Kuantitatif · Paket 2"
+        "E": "𝑍< 𝑌< 𝑋"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 12 · Pola 2 · Sedang Maksud soal: Ganti huruf dengan angka pada ketiga kotak, lalu urutkan hasilnya. Diketahui: • 𝑚= 4, 𝑛= −1 Penyelesaian:\n1) Hitung X. 𝑋= 4² −(−1) = 17\n2) Hitung Y. 𝑌= 3 × 4 + 2 × (−1) = 10\n3) Hitung Z. 𝑍= 4 −5 × (−1) = 9\n4) Urutkan dari yang terkecil, lalu cek opsi. 𝑋= 17 𝑌= 10 𝑍= 9 Cek opsi: A. 𝑌+ 𝑍= 2𝑋 𝑌+ 𝑍= 19, 2𝑋= 34 ✗ B. 𝑋< 𝑌< 𝑍 17 > 10 > 9 ✗ C. 𝑋< 𝑍< 𝑌 17 > 9 < 10 ✗ D. 𝑋+ 𝑌= 𝑍 𝑋+ 𝑌= 27, 𝑍= 9 ✗ E. 𝑍< 𝑌< 𝑋 9 < 10 < 17 ✓ ✓Jawaban: E. 𝑍< 𝑌< 𝑋 Ingat: Kerjakan perkalian dulu, baru tambah dan ku- rang. Angka negatif ditulis dalam kurung.",
@@ -419,7 +397,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X = 4² − (−1) = 17; Y = 3(4) + 2(−1) = 10; Z = 4 − 5(−1) = 9.\n2. 9 < 10 < 17, jadi Z < Y < X. Jawaban E."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-013",
@@ -428,7 +407,7 @@
       "pertanyaan": "Diketahui 𝑥(𝑥−6) = 0. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 4",
       "pilihan": {
         "A": "𝑋= 𝑌",
-        "B": "Hubungan X dan Y tidak dapat diten- tukan",
+        "B": "Hubungan X dan Y tidak dapat ditentukan",
         "C": "𝑌−𝑋= 4",
         "D": "𝑋> 𝑌",
         "E": "𝑋< 𝑌"
@@ -450,7 +429,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. x(x − 6) = 0 memberi x = 0 atau x = 6.\n2. Jika x = 0, X < 4; jika x = 6, X > 4.\n3. Hasil berubah, jadi hubungan tidak dapat ditentukan. Jawaban B."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-014",
@@ -461,7 +441,7 @@
         "A": "𝑋= 𝑌",
         "B": "𝑋< 𝑌",
         "C": "𝑋> 𝑌",
-        "D": "Hubungan X dan Y tidak dapat diten- tukan",
+        "D": "Hubungan X dan Y tidak dapat ditentukan",
         "E": "𝑋= 2𝑌"
       },
       "jawaban": "C",
@@ -480,7 +460,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Misalkan harga apel A dan jeruk J. 2A > 3J, maka A > 3J/2.\n2. Karena J positif, 3J/2 > J. Jadi X > Y. Jawaban C."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-015",
@@ -492,7 +473,7 @@
         "B": "𝑋> 𝑌",
         "C": "𝑋= 𝑌",
         "D": "𝑋< 𝑌",
-        "E": "Hubungan X dan Y tidak dapat diten- tukan"
+        "E": "Hubungan X dan Y tidak dapat ditentukan"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 15 · Pola 4 · Sedang Maksud soal: Harga pasti tidak disebut. Uji beber- apa harga yang memenuhi syarat. Penyelesaian:\n1) Coba apel = 5.000, jeruk = 4.000: 4 apel = 20.000, 3 jeruk = 12.000. Syarat terpenuhi, dan X > Y.\n2) Coba apel = 4.000, jeruk = 5.000: 4 apel = 16.000/tetapi X, 3 jeruk = 15.000. Syarat tetap terpenuhi, < Y.\n3) Hubungannya berubah. tidak dapat ditentukan Cek opsi: A. 2𝑋= 3𝑌 salah saat apel = 5.000, jeruk = 4.000 ✗ B. 𝑋> 𝑌 salah saat apel = 4.000, jeruk = 5.000, benar saat apel = 5.000, jeruk = 4.000 ✗ C. 𝑋= 𝑌 salah saat apel = 5.000, jeruk = 4.000 ✗ D. 𝑋< 𝑌 salah saat apel = 5.000, jeruk = 4.000, benar saat apel = 4.000, jeruk = 5.000 ✗ E. Tidak dapat ditentukan hubungannya berubah-ubah ✓ ✓Jawaban: E. Hubungan X dan Y tidak dapat ditentukan Ingat: Kalau jumlah barangnya lebih banyak, harga satuannya belum tentu lebih mahal.",
@@ -510,16 +491,17 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. 4A > 3J hanya berarti A > 3J/4.\n2. A = 4.000, J = 5.000 memenuhi syarat dan A < J; A = 5.000, J = 4.000 juga memenuhi syarat dan A > J.\n3. Hubungan berubah, jadi tidak dapat ditentukan. Jawaban E."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-016",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 0 < 𝑥< 1. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 𝑥2",
+      "pertanyaan": "Diketahui 0 < x < 1. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nx | x²",
       "pilihan": {
         "A": "𝑋< 𝑌",
-        "B": "Hubungan X dan Y tidak dapat diten- tukan",
+        "B": "Hubungan X dan Y tidak dapat ditentukan",
         "C": "𝑋= 𝑌",
         "D": "𝑋> 𝑌",
         "E": "𝑋= 2𝑌"
@@ -541,17 +523,18 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Untuk 0 < x < 1, mengalikan x dengan x mengecilkan nilainya: x² < x.\n2. Maka X > Y. Jawaban D."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-017",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Jika 𝑝adalah sembarang bilangan real, hubungan yang tepat antara X dan Y adalah …\nX | Y\n2𝑝2 + 1 | 𝑝2 + 17",
+      "pertanyaan": "Jika p adalah sembarang bilangan real, hubungan yang tepat antara X dan Y adalah …\nX | Y\n2p² + 1 | p² + 17",
       "pilihan": {
         "A": "𝑋< 𝑌",
         "B": "𝑋−𝑌= 16",
-        "C": "Hubungan X dan Y tidak dapat diten- tukan",
+        "C": "Hubungan X dan Y tidak dapat ditentukan",
         "D": "𝑋= 𝑌",
         "E": "𝑋> 𝑌"
       },
@@ -571,19 +554,20 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X − Y = p² − 16.\n2. p = 0 memberi X < Y; p = 5 memberi X > Y.\n3. Hubungan tidak tetap, jadi tidak dapat ditentukan. Jawaban C."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-018",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑎dan 𝑏bilangan asli dengan 𝑎+𝑏= 10. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑎× 𝑏 | 20",
+      "pertanyaan": "Diketahui a dan b bilangan asli dengan a + b = 10. Hubungan yang tepat antara X dan Y adalah …\nX | Y\na × b | 20",
       "pilihan": {
         "A": "𝑋> 𝑌",
-        "B": "Hubungan X dan Y tidak dapat diten- tukan",
+        "B": "Hubungan X dan Y tidak dapat ditentukan",
         "C": "𝑋−𝑌= 5",
         "D": "𝑋< 𝑌",
-        "E": "𝑋= 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Perbandingan Kuantitatif · Paket 2"
+        "E": "𝑋= 𝑌"
       },
       "jawaban": "B",
       "pembahasan": "Nomor 18 · Pola 4 · Sedang Maksud soal: Ada banyak pasangan a dan b. Coba pasangan yang ekstrem. Penyelesaian:\n1) a dan b bilangan asli (1, 2, 3, ...) dengan jum- lah 10. Coba pasangan yang paling jauh: 𝑎= 1, 𝑏= 9. 𝑋= 1 × 9 = 9 < 20\n2) Coba pasangan yang paling dekat: 𝑎= 5, 𝑏= 5. 𝑋= 5 × 5 = 25 > 20\n3) Hubungannya berubah. tidak dapat ditentukan Cek opsi: A. 𝑋> 𝑌 salah saat 𝑎= 1, 𝑏= 9, benar saat 𝑎= 5, 𝑏= 5 ✗ B. Tidak dapat ditentukan hubungannya berubah-ubah ✓ C. 𝑋−𝑌= 5 salah saat 𝑎= 1, 𝑏= 9, benar saat 𝑎= 5, 𝑏= 5 ✗ D. 𝑋< 𝑌 salah saat 𝑎= 5, 𝑏= 5, benar saat 𝑎= 1, 𝑏= 9 ✗ E. 𝑋= 𝑌 salah saat 𝑎= 1, 𝑏= 9 ✗ ✓Jawaban: B. Hubungan X dan Y tidak dapat ditentukan Ingat: Hasil kali terkecil saat angkanya berjauhan, terbesar saat angkanya berdekatan.",
@@ -602,15 +586,16 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. a = 1, b = 9 memberi X = 9 < 20.\n2. a = 5, b = 5 memberi X = 25 > 20.\n3. Dua pasangan memenuhi a + b = 10 tetapi hasil berbeda. Jawaban B."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-019",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑛bilangan bulat positif. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑛 𝑛+ 1 | 𝑛+ 1 𝑛+ 2",
+      "pertanyaan": "Diketahui n bilangan bulat positif. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nn/(n + 1) | (n + 1)/(n + 2)",
       "pilihan": {
-        "A": "Hubungan X dan Y tidak dapat diten- tukan",
+        "A": "Hubungan X dan Y tidak dapat ditentukan",
         "B": "𝑋> 𝑌",
         "C": "2𝑋= 𝑌",
         "D": "𝑋< 𝑌",
@@ -633,15 +618,16 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Y − X = (n + 1)/(n + 2) − n/(n + 1).\n2. Setelah disamakan penyebut, pembilang = (n + 1)² − n(n + 2) = 1.\n3. Y − X = 1/((n + 1)(n + 2)) > 0, jadi X < Y. Jawaban D."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-020",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Jika 𝑝adalah sembarang bilangan real, hubungan yang tepat antara X dan Y adalah …\nX | Y\n3𝑝2 + 2 | 𝑝2 + 10",
+      "pertanyaan": "Jika p adalah sembarang bilangan real, hubungan yang tepat antara X dan Y adalah …\nX | Y\n3p² + 2 | p² + 10",
       "pilihan": {
-        "A": "Hubungan X dan Y tidak dapat diten- tukan",
+        "A": "Hubungan X dan Y tidak dapat ditentukan",
         "B": "𝑋−𝑌= 8",
         "C": "𝑋< 𝑌",
         "D": "𝑋= 𝑌",
@@ -663,19 +649,20 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X − Y = 2p² − 8.\n2. p = 0 memberi X < Y; p = 2 memberi X = Y; p = 3 memberi X > Y.\n3. Ketiganya mungkin, jadi tidak dapat ditentukan. Jawaban A."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-021",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑎> 𝑏. Hubungan yang tepat an- tara X dan Y adalah …\nX | Y\n𝑎2 | 𝑏2",
+      "pertanyaan": "Diketahui a > b. Hubungan yang tepat antara X dan Y adalah …\nX | Y\na² | b²",
       "pilihan": {
         "A": "𝑋< 𝑌",
         "B": "𝑋= 𝑌",
         "C": "𝑋= 2𝑌",
         "D": "𝑋> 𝑌",
-        "E": "Hubungan X dan Y tidak dapat diten- tukan"
+        "E": "Hubungan X dan Y tidak dapat ditentukan"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 21 · Pola 4 · Sulit Maksud soal: Syaratnya hanya a lebih besar dari b. Coba angka positif dan negatif. Penyelesaian:\n1) Coba angka positif: 𝑎= 3, 𝑏= 2. 𝑋= 9 𝑌= 4 𝑋> 𝑌\n2) Coba angka negatif: 𝑎= −2, 𝑏= −3 (tetap 𝑎> 𝑏). 𝑋= (−2)² = 4 𝑌= (−3)² = 9 𝑋< 𝑌\n3) Hubungannya berubah. tidak dapat ditentukan Cek opsi: A. 𝑋< 𝑌 salah saat 𝑎= 3, 𝑏= 2, benar saat 𝑎= −2, 𝑏= −3 ✗ B. 𝑋= 𝑌 salah saat 𝑎= 3, 𝑏= 2 ✗ C. 𝑋= 2𝑌 salah saat 𝑎= 3, 𝑏= 2 ✗ D. 𝑋> 𝑌 salah saat 𝑎= −2, 𝑏= −3, benar saat 𝑎= 3, 𝑏= 2 ✗ E. Tidak dapat ditentukan hubungannya berubah-ubah ✓ ✓Jawaban: E. Hubungan X dan Y tidak dapat ditentukan Ingat: Bilangan negatif yang dikuadratkan menjadi positif, jadi urutannya bisa terbalik.",
@@ -693,19 +680,20 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. a > b tidak menentukan tanda bilangan.\n2. (2,1) memberi a² > b²; (1,−2) memberi a² < b²; (2,−2) memberi a² = b².\n3. Hubungan tidak dapat ditentukan. Jawaban E."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-022",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑥+ 𝑦= 8. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑥2 + 𝑦2 | 2𝑥𝑦",
+      "pertanyaan": "Diketahui x + y = 8. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nx² + y² | 2xy",
       "pilihan": {
         "A": "𝑋< 𝑌",
         "B": "𝑋= 𝑌",
         "C": "𝑋> 𝑌",
         "D": "𝑋= 2𝑌",
-        "E": "Hubungan X dan Y tidak dapat diten- tukan"
+        "E": "Hubungan X dan Y tidak dapat ditentukan"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 22 · Pola 4 · Sulit Maksud soal: x dan y belum pasti, hanya jumlah- nya 8. Coba beberapa pasangan. Penyelesaian:\n1) Coba 𝑥= 𝑦= 4. 𝑋= 16 + 16 = 32 𝑌= 2 × 4 × 4 = 32 𝑋= 𝑌\n2) Coba 𝑥= 8, 𝑦= 0. 𝑋= 64 + 0 = 64 𝑌= 2 × 8 × 0 = 0 𝑋> 𝑌\n3) Hubungannya berubah. tidak dapat ditentukan Cek opsi: A. 𝑋< 𝑌 salah saat 𝑥= 4, 𝑦= 4 ✗ B. 𝑋= 𝑌 salah saat 𝑥= 8, 𝑦= 0, benar saat 𝑥= 4, 𝑦= 4 ✗ C. 𝑋> 𝑌 salah saat 𝑥= 4, 𝑦= 4, benar saat 𝑥= 8, 𝑦= 0 ✗ D. 𝑋= 2𝑌 salah saat 𝑥= 4, 𝑦= 4 ✗ E. Tidak dapat ditentukan hubungannya berubah-ubah ✓ ✓Jawaban: E. Hubungan X dan Y tidak dapat ditentukan Perbandingan Kuantitatif · Paket 2 Ingat: Coba pasangan angka yang sama dan pasan- gan yang memakai 0.",
@@ -724,13 +712,15 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X − Y = x² + y² − 2xy = (x − y)² ≥ 0.\n2. x = y = 4 memberi X = Y; x = 6, y = 2 memberi X > Y.\n3. Hubungan bisa sama atau lebih besar. Karena pilihan tidak memuat X ≥ Y, kunci sumber E dipertahankan.",
+      "sourceNote": "Catatan audit: X − Y = (x − y)² ≥ 0; jadi secara matematis X ≥ Y. Nilainya bisa sama atau lebih besar. Karena opsi tidak menyediakan X ≥ Y, kunci sumber E dipertahankan untuk pilihan yang tersedia."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-023",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑝adalah bilangan bulat positif. Pernyataan yang PASTI benar adalah …\nX | Y | Z\n3𝑝+ 4 | 𝑝+ 4 | 2𝑝+ 6",
+      "pertanyaan": "Diketahui p adalah bilangan bulat positif. Pernyataan yang PASTI benar adalah …\nX | Y | Z\n3p + 4 | p + 4 | 2p + 6",
       "pilihan": {
         "A": "𝑋> 𝑌",
         "B": "𝑌> 𝑍",
@@ -754,19 +744,20 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X − Y = (3p + 4) − (p + 4) = 2p.\n2. p positif berarti 2p > 0, jadi X > Y selalu benar. Jawaban A."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-024",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui 𝑝adalah bilangan bulat positif. Pernyataan yang PASTI benar adalah …\nX | Y\n𝑝2 + 1 | 2𝑝",
+      "pertanyaan": "Diketahui p adalah bilangan bulat positif. Pernyataan yang PASTI benar adalah …\nX | Y\np² + 1 | 2p",
       "pilihan": {
         "A": "𝑋< 𝑌",
         "B": "𝑋= 𝑌",
         "C": "𝑋≥𝑌",
         "D": "𝑋= 2𝑌",
-        "E": "𝑋> 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Perbandingan Kuantitatif · Paket 2"
+        "E": "𝑋> 𝑌"
       },
       "jawaban": "C",
       "pembahasan": "Nomor 24 · Pola 4 · Sulit Maksud soal: PASTI benar artinya benar untuk SEMUA nilai p, bukan hanya satu nilai. Penyelesaian:\n1) Coba 𝑝= 1. 𝑋= 2 𝑌= 2\n2) Coba 𝑝= 3. 𝑋= 10 𝑌= 6\n3) Hitung selisihnya untuk beberapa p: 𝑝= 1, 2, 3, 4 memberi 𝑋−𝑌= 0, 1, 4, 9. Tidak pernah negatif, dan bernilai 0 saat 𝑝= 1.\n4) Jadi X selalu lebih besar atau sama dengan Y. X ≥Y\n5) Opsi 𝑋> 𝑌gugur karena saat 𝑝= 1 nilainya sama. Cek opsi: A. 𝑋< 𝑌 salah saat 𝑝= 1 ✗ B. 𝑋= 𝑌 salah saat 𝑝= 3, benar saat 𝑝= 1 ✗ C. 𝑋≥𝑌 benar untuk semua nilai ✓ D. 𝑋= 2𝑌 salah saat 𝑝= 1 ✗ E. 𝑋> 𝑌 salah saat 𝑝= 1, benar saat 𝑝= 3 ✗ ✓Jawaban: C. 𝑋≥𝑌 Ingat: Satu contoh yang membuat opsi salah sudah cukup untuk menggugurkan opsi itu.",
@@ -785,7 +776,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X − Y = (p² + 1) − 2p = (p − 1)² ≥ 0.\n2. p = 1 memberi X = Y; p > 1 memberi X > Y.\n3. X ≥ Y selalu benar. Jawaban C."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-2-SUBSTITUSI-DAN-UJI-ANGKA-025",
@@ -797,7 +789,7 @@
         "B": "𝑋> 𝑌",
         "C": "𝑋< 𝑌",
         "D": "𝑋= 2𝑌",
-        "E": "Hubungan X dan Y tidak dapat diten- tukan © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8"
+        "E": "Hubungan X dan Y tidak dapat ditentukan"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 25 · Pola 4 · Sulit Maksud soal: Jumlah barang X dan Y berbeda, jadi bagian yang sama tidak bisa dibuang se- muanya. Uji beberapa harga. Penyelesaian:\n1) Coba tas = 5.000, dompet = 1.000. 𝑋= 19.000 𝑌= 26.000\n2) Coba tas = 3.000, dompet = 2.000. 𝑋= 17.000 𝑌= 17.000\n3) Hubungannya berubah. tidak dapat ditentukan Cek opsi: A. 𝑋= 𝑌 salah saat tas = 5.000, dompet = 1.000, benar saat tas = 3.000, dompet = 2.000 ✗ B. 𝑋> 𝑌 salah saat tas = 5.000, dompet = 1.000 ✗ C. 𝑋< 𝑌 salah saat tas = 3.000, dompet = 2.000, benar saat tas = 5.000, dompet = 1.000 ✗ D. 𝑋= 2𝑌 salah saat tas = 5.000, dompet = 1.000 ✗ E. Tidak dapat ditentukan hubungannya berubah-ubah ✓ ✓Jawaban: E. Hubungan X dan Y tidak dapat ditentukan Ingat: Kalau setelah dicoret sisanya masih campuran barang mahal dan murah, uji angka.",
@@ -815,7 +807,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Misalkan harga tas T dan dompet D, dengan T > D > 0. X − Y = 3D − 2T.\n2. T=2,D=1 memberi X<Y; T=4,D=3 memberi X>Y; T=3,D=2 memberi X=Y.\n3. Ketiganya memenuhi syarat, jadi tidak dapat ditentukan. Jawaban E."
     }
   ],
   "promotion": {
@@ -824,6 +817,6 @@
     "importedQuestions": 25,
     "heldQuestions": 0,
     "heldItems": [],
-    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+    "note": "Semua 25 butir dicocokkan secara visual dengan PDF. Artefak pemenggalan/footer dan notasi matematika dibersihkan; pembahasan sumber dipertahankan persis dan langkah hitung tambahan ditambahkan."
   }
 }

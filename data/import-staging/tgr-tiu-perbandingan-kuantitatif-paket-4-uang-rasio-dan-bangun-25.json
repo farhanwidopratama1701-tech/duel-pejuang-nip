@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-perbandingan-kuantitatif-paket-4-uang-rasio-dan-bangun-25",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Perbandingan Kuantitatif - Paket 4 Uang Rasio dan Bangun (25 Soal)).pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -50,13 +50,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Kerugian 15% berarti harga jual 85% dari harga beli. X = 0,85 × Rp2.400.000 = Rp2.040.000.\n2. Y = Rp2.000.000.\n3. X − Y = Rp40.000. Jawaban A."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-002",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Perbandingan uang Rani dan Sinta adalah 2 ∶3, sedangkan perbandingan uang Sinta dan Tono adalah 4 ∶5. Jumlah uang keti- ganya Rp700.000. Hubungan yang tepat an- tara X dan Y adalah …\nX | Y\nUang Rani | Uang Tono",
+      "pertanyaan": "Perbandingan uang Rani dan Sinta adalah 2 : 3, sedangkan perbandingan uang Sinta dan Tono adalah 4 : 5. Jumlah uang ketiganya Rp700.000. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nUang Rani | Uang Tono",
       "pilihan": {
         "A": "𝑋−𝑌= 280.000",
         "B": "𝑌−𝑋= 140.000",
@@ -80,7 +81,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Samakan bagian Sinta: Rani : Sinta = 8 : 12 dan Sinta : Tono = 12 : 15.\n2. Total bagian = 8 + 12 + 15 = 35, jadi 1 bagian = Rp700.000 ÷ 35 = Rp20.000.\n3. Rani Rp160.000 dan Tono Rp300.000. Maka Y − X = Rp140.000. Jawaban B."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-003",
@@ -111,7 +113,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Luas persegi = sisi × sisi = 144 m², jadi sisinya √144 = 12 m.\n2. Ubah ke satuan cm: 12 m = 1.200 cm. Y = 15 cm.\n3. 1.200 = 80 × 15, jadi X = 80Y. Jawaban E."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-004",
@@ -141,19 +144,20 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Rata-rata 80 untuk 5 latihan berarti total nilai harus 5 × 80 = 400.\n2. Jumlah empat nilai = 78 + 85 + 70 + 81 = 314. Jadi X = 400 − 314 = 86.\n3. Y = 84, sehingga X − Y = 2. Jawaban A."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-005",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Harga sebuah sepatu Rp320.000. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\nHarga sepatu setelah diskon 30% | Harga sepatu setelah diskon 20% dilanjutkan diskon 10%",
+      "pertanyaan": "Harga sebuah sepatu Rp320.000. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nHarga sepatu setelah diskon 30% | Harga sepatu setelah diskon 20% dilanjutkan diskon 10%",
       "pilihan": {
         "A": "𝑌−𝑋= 6.400",
         "B": "𝑋= 𝑌",
         "C": "35𝑋= 36𝑌",
         "D": "𝑋> 𝑌",
-        "E": "𝑋= 3𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 4 Perbandingan Kuantitatif · Paket 4"
+        "E": "𝑋= 3𝑌"
       },
       "jawaban": "A",
       "pembahasan": "Nomor 5 · Pola 7 · Sedang Maksud soal: Diskon 20% lalu 10% TIDAK sama dengan diskon 30%. Hitung keduanya. Diketahui: • Harga awal Rp320.000 Penyelesaian:\n1) X: diskon 30%, yang dibayar 70%. 𝑋= 70 × 320.0/1\u001a\u001a 00 \u001a\u001a 00 (coret 2 nol) = 70 × 3.200 = 224.000\n2) Y tahap 1: diskon 20%, yang dibayar 80%. tahap 1 = 80 × 320.0/1\u001a\u001a 00 \u001a\u001a 00 (coret 2 nol) = 80 × 3.200 = 256.000\n3) Y tahap 2: diskon 10% dari harga BARU 256.000, yang dibayar 90%. 𝑌= 90 × 256.0/1\u001a\u001a 00 \u001a\u001a 00 (coret 2 nol) = 90 × 2.560 = 230.400\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 224.000 𝑌= 230.400 Cek opsi: A. 𝑌−𝑋= 6.400 𝑌−𝑋= 6.400 ✓ B. 𝑋= 𝑌 224.000 < 230.400 ✗ C. 35𝑋= 36𝑌 35𝑋= 7.840.000, 36𝑌= 8.294.400 ✗ D. 𝑋> 𝑌 224.000 < 230.400 ✗ E. 𝑋= 3𝑌 𝑋= 224.000, 3𝑌= 691.200 ✗ ✓Jawaban: A. 𝑌−𝑋= 6.400 Ingat: Diskon kedua dihitung dari harga yang sudah turun, bukan dari harga awal. Perbandingan Kuantitatif · Paket 4",
@@ -173,7 +177,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Diskon 30%: X = 70% × Rp320.000 = Rp224.000.\n2. Diskon bertingkat: setelah diskon 20%, harga Rp256.000; lalu diskon 10% dari harga itu, jadi Y = Rp230.400.\n3. Y − X = Rp6.400. Jawaban A."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-006",
@@ -203,13 +208,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X setelah diskon 40% = 60% × Rp180.000 = Rp108.000.\n2. Y setelah diskon berurutan = 75% × 85% × Rp180.000 = Rp114.750.\n3. Y − X = Rp6.750. Jawaban B."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-007",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Harga sebuah kompor Rp500.000. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\nHarga kompor setelah diskon 25% | Harga kompor setelah diskon 15% dilanjutkan diskon 10%",
+      "pertanyaan": "Harga sebuah kompor Rp500.000. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nHarga kompor setelah diskon 25% | Harga kompor setelah diskon 15% dilanjutkan diskon 10%",
       "pilihan": {
         "A": "𝑋= 3𝑌",
         "B": "𝑋> 𝑌",
@@ -234,13 +240,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. X setelah diskon 25% = 75% × Rp500.000 = Rp375.000.\n2. Y setelah diskon 15% lalu 10% = 85% × 90% × Rp500.000 = Rp382.500.\n3. Y − X = Rp7.500. Jawaban E."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-008",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Sebuah tas dijual seharga Rp345.000 den- gan keuntungan 15% dari harga beli. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\nHarga beli | Besar keuntungan",
+      "pertanyaan": "Sebuah tas dijual seharga Rp345.000 dengan keuntungan 15% dari harga beli. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nHarga beli | Besar keuntungan",
       "pilihan": {
         "A": "𝑋= 𝑌",
         "B": "3𝑋= 20𝑌",
@@ -264,7 +271,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Untung 15% membuat harga jual 115% dari modal. Modal X = Rp345.000 ÷ 1,15 = Rp300.000.\n2. Untung Y = Rp345.000 − Rp300.000 = Rp45.000.\n3. 3X = Rp900.000 dan 20Y = Rp900.000. Jawaban B."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-009",
@@ -294,13 +302,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Untung 20% berarti harga jual 120% dari modal. X = Rp264.000 ÷ 1,2 = Rp220.000.\n2. Untung Y = Rp264.000 − Rp220.000 = Rp44.000.\n3. X = 5Y. Jawaban E."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-010",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Seorang pedagang membeli 50 kg beras se- harga Rp600.000, lalu menjual seluruhnya dengan harga Rp15.000 per kg. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nPersentase keuntungan pedagang | 22%",
+      "pertanyaan": "Seorang pedagang membeli 50 kg beras seharga Rp600.000, lalu menjual seluruhnya dengan harga Rp15.000 per kg. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nPersentase keuntungan pedagang | 22%",
       "pilihan": {
         "A": "𝑋= 𝑌",
         "B": "𝑋−𝑌= 6%",
@@ -325,7 +334,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Modal per kg = Rp600.000 ÷ 50 = Rp12.000.\n2. Untung per kg = Rp15.000 − Rp12.000 = Rp3.000.\n3. Persentase untung = 3.000 ÷ 12.000 × 100% = 25%. Selisih dari 22% adalah 3%. Jawaban D."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-011",
@@ -337,7 +347,7 @@
         "B": "𝑋< 𝑌",
         "C": "𝑋> 𝑌",
         "D": "𝑋= 𝑌",
-        "E": "10𝑋= 9𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 5 Perbandingan Kuantitatif · Paket 4"
+        "E": "10𝑋= 9𝑌"
       },
       "jawaban": "C",
       "pembahasan": "Nomor 11 · Pola 7 · Sedang Maksud soal: Hitung persen untung terhadap harga beli, lalu bandingkan. Diketahui: • Beli 25 kg seharga Rp450.000 • Jual Rp21.600 per kg Penyelesaian:\n1) Cari harga beli per kg. harga beli per kg = 18.000/450.000 \u0018\u0018\u0018\u0018 \u001a\u001a 25 1 (dibagi 25) = 18.000\n2) Untung per kg. 21.600 −18.000 = 3.600\n3) Persen untung = untung per harga beli, dikali 100%. 𝑋= 3.6\u001a\u001a 00 × 100 18.0\u001a\u001a 00 (coret 2 nol) = 36 × 10/18\u00010 \u00010 (coret satu nol) = 36 × 5 \u001a\u001a 10 \u001a\u001a 18 9 (dibagi 2) = 4 \u001a\u001a 36 × 5 \u00019 1 (dibagi 9) = 4 × 5 = 20\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 20 𝑌= 18 Cek opsi: A. 𝑋= 2𝑌 𝑋= 20, 2𝑌= 36 ✗ B. 𝑋< 𝑌 20 > 18 ✗ C. 𝑋> 𝑌 20 > 18 ✓ D. 𝑋= 𝑌 20 > 18 ✗ E. 10𝑋= 9𝑌 10𝑋= 200, 9𝑌= 162 ✗ ✓Jawaban: C. 𝑋> 𝑌 Ingat: Persen untung selalu dibagi harga BELI, bukan harga jual. Perbandingan Kuantitatif · Paket 4",
@@ -357,13 +367,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Modal per kg = Rp450.000 ÷ 25 = Rp18.000.\n2. Untung per kg = Rp21.600 − Rp18.000 = Rp3.600.\n3. Persentase untung = 3.600 ÷ 18.000 × 100% = 20%, lebih besar dari 18%. Jawaban C."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-012",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Bu Sari menabung Rp2.400.000 di koperasi dengan bunga tunggal 6% per tahun. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\nBesar bunga setelah 8 bulan | Rp100.000",
+      "pertanyaan": "Bu Sari menabung Rp2.400.000 di koperasi dengan bunga tunggal 6% per tahun. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBesar bunga setelah 8 bulan | Rp100.000",
       "pilihan": {
         "A": "2𝑋= 3𝑌",
         "B": "𝑋> 𝑌",
@@ -387,13 +398,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Bunga tunggal = modal × suku bunga per tahun × waktu dalam tahun.\n2. X = Rp2.400.000 × 6% × 8/12 = Rp96.000.\n3. Y − X = Rp100.000 − Rp96.000 = Rp4.000. Jawaban E."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-013",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Pak Joko menabung Rp1.500.000 di kop- erasi dengan bunga tunggal 8% per tahun. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBesar bunga setelah 9 bulan | Rp90.000",
+      "pertanyaan": "Pak Joko menabung Rp1.500.000 di koperasi dengan bunga tunggal 8% per tahun. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBesar bunga setelah 9 bulan | Rp90.000",
       "pilihan": {
         "A": "3𝑋= 𝑌",
         "B": "2𝑋= 3𝑌",
@@ -418,7 +430,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Waktu 9 bulan = 9/12 tahun.\n2. X = Rp1.500.000 × 8% × 9/12 = Rp90.000.\n3. Y = Rp90.000, jadi X = Y. Jawaban D."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-014",
@@ -448,13 +461,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Misalkan harga pensil p, maka harga spidol p + Rp2.000.\n2. 3(p + 2.000) + 5p = 38.000, jadi 8p = 32.000 dan p = Rp4.000. Spidol = Rp6.000.\n3. X = 3 × 6.000 = Rp18.000; Y = 4 × 4.000 = Rp16.000.\n4. 8X = 9Y = Rp144.000. Jawaban C."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-015",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Harga 2 roti dan 4 susu kotak adalah Rp26.000. Harga 1 roti Rp4.000 lebih ma- hal daripada 1 susu kotak. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nHarga 1 roti | Harga 2 susu kotak",
+      "pertanyaan": "Harga 2 roti dan 4 susu kotak adalah Rp26.000. Harga 1 roti Rp4.000 lebih mahal daripada 1 susu kotak. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nHarga 1 roti | Harga 2 susu kotak",
       "pilihan": {
         "A": "2𝑋= 3𝑌",
         "B": "𝑋> 𝑌",
@@ -478,7 +492,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Misalkan harga susu m, harga roti m + Rp4.000.\n2. 2(m + 4.000) + 4m = 26.000, sehingga 6m = 18.000 dan m = Rp3.000. Roti Rp7.000.\n3. X = Rp7.000, Y = 2 × Rp3.000 = Rp6.000. Jadi X > Y. Jawaban B."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-016",
@@ -490,7 +505,7 @@
         "B": "25𝑋= 24𝑌",
         "C": "𝑋= 𝑌",
         "D": "𝑋−𝑌= 200",
-        "E": "𝑌−𝑋= 300 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Perbandingan Kuantitatif · Paket 4"
+        "E": "𝑌−𝑋= 300"
       },
       "jawaban": "D",
       "pembahasan": "Nomor 16 · Pola 7 · Sedang Maksud soal: Bandingkan harga untuk berat yang sama, yaitu 100 gram. Diketahui: • 250 gram: Rp12.500 • 400 gram: Rp19.200 Penyelesaian:\n1) Harga per 100 gram = harga per berat, dikali 100. 𝑋= 12.50\u00010 × 100 25\u00010 (coret satu nol) = 50 \u0018\u0018\u0018 1.250 × 100 \u001a\u001a 25 1 (dibagi 25) = 50 × 100 = 5.000\n2) Hitung kemasan kedua. 𝑌= 19.2\u001a\u001a 00 × 100 4\u001a\u001a 00 (coret 2 nol) = 48 \b\b 192 × 100 \u00014 1 (dibagi 4) = 48 × 100 = 4.800\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 5.000 𝑌= 4.800 Perbandingan Kuantitatif · Paket 4 Cek opsi: A. 𝑋< 𝑌 5.000 > 4.800 ✗ B. 25𝑋= 24𝑌 25𝑋= 125.000, 24𝑌= 115.200 ✗ C. 𝑋= 𝑌 5.000 > 4.800 ✗ D. 𝑋−𝑌= 200 𝑋−𝑌= 200 ✓ E. 𝑌−𝑋= 300 𝑌−𝑋= −200 ✗ ✓Jawaban: D. 𝑋−𝑌= 200 Ingat: Kemasan besar belum tentu lebih murah. Samakan dulu beratnya.",
@@ -510,13 +525,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Harga per 100 gram kemasan 250 g = Rp12.500 ÷ 250 × 100 = Rp5.000.\n2. Harga per 100 gram kemasan 400 g = Rp19.200 ÷ 400 × 100 = Rp4.800.\n3. X − Y = Rp200. Jawaban D."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-017",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Uang Dewi, Eka, dan Fajar berbanding 3 ∶ 4 ∶5 dengan jumlah Rp480.000. Kemudian Dewi memberikan Rp30.000 kepada Eka. Hubungan yang tepat antara X, Y, dan Z adalah …\nDATA | KETERANGAN\nX | Uang Dewi sekarang\nY | Uang Eka sekarang\nZ | Uang Fajar sekarang",
+      "pertanyaan": "Uang Dewi, Eka, dan Fajar berbanding 3 : 4 : 5 dengan jumlah Rp480.000. Kemudian Dewi memberikan Rp30.000 kepada Eka. Hubungan yang tepat antara X, Y, dan Z adalah …\nDATA | KETERANGAN\nX | Uang Dewi sekarang\nY | Uang Eka sekarang\nZ | Uang Fajar sekarang",
       "pilihan": {
         "A": "𝑋+ 𝑌= 𝑍+ 80.000",
         "B": "𝑋+ 𝑌= 𝑍+ 130.000",
@@ -540,13 +556,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Total rasio = 3 + 4 + 5 = 12 bagian. Satu bagian = Rp480.000 ÷ 12 = Rp40.000.\n2. Awalnya Dewi Rp120.000, Eka Rp160.000, Fajar Rp200.000. Setelah transfer: X Rp90.000, Y Rp190.000, Z Rp200.000.\n3. X + Y = Rp280.000 = Z + Rp80.000. Jawaban A."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-018",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Uang Gilang, Hana, dan Intan berbanding 1 ∶2 ∶3 dengan jumlah Rp360.000. Kemu- dian Intan memberikan Rp50.000 kepada Gi- lang. Hubungan yang tepat antara X, Y, dan Z adalah …\nDATA | KETERANGAN\nX | Uang Gilang sekarang\nY | Uang Hana sekarang\nZ | Uang Intan sekarang",
+      "pertanyaan": "Uang Gilang, Hana, dan Intan berbanding 1 : 2 : 3 dengan jumlah Rp360.000. Kemudian Intan memberikan Rp50.000 kepada Gilang. Hubungan yang tepat antara X, Y, dan Z adalah …\nDATA | KETERANGAN\nX | Uang Gilang sekarang\nY | Uang Hana sekarang\nZ | Uang Intan sekarang",
       "pilihan": {
         "A": "𝑌+ 𝑍= 2𝑋",
         "B": "𝑌< 𝑍< 𝑋",
@@ -570,7 +587,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Total rasio = 1 + 2 + 3 = 6 bagian. Satu bagian = Rp360.000 ÷ 6 = Rp60.000.\n2. Setelah Intan memberi Rp50.000: Gilang X = Rp110.000, Hana Y = Rp120.000, Intan Z = Rp130.000.\n3. X < Y < Z. Jawaban E."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-019",
@@ -601,7 +619,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Samakan bagian Kiki: Joko : Kiki = 9 : 6 dan Kiki : Lala = 6 : 8.\n2. Total bagian = 23, satu bagian = Rp460.000 ÷ 23 = Rp20.000.\n3. Joko X = Rp180.000 dan Kiki Y = Rp120.000. Jadi 2X = 3Y. Jawaban C."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-020",
@@ -631,19 +650,20 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Keliling 52 m berarti panjang + lebar = 26 m. Panjang 4 m lebih besar.\n2. Lebar = (26 − 4) ÷ 2 = 11 m, panjang = 15 m.\n3. Luas X = 15 × 11 = 165 m² = Y. Jawaban C."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-021",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Kelas A terdiri atas 30 siswa dengan rata-rata nilai 80. Kelas B terdiri atas 20 siswa dengan rata-rata nilai 70. Hubungan yang tepat an- tara X dan Y adalah …\nX | Y\nRata-rata nilai gabungan kedua kelas | Rata-rata dari 80 dan 70",
+      "pertanyaan": "Kelas A terdiri atas 30 siswa dengan rata-rata nilai 80. Kelas B terdiri atas 20 siswa dengan rata-rata nilai 70. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nRata-rata nilai gabungan kedua kelas | Rata-rata dari 80 dan 70",
       "pilihan": {
         "A": "𝑋−𝑌= 1",
         "B": "𝑋= 𝑌",
         "C": "𝑌−𝑋= 2",
         "D": "𝑋= 2𝑌",
-        "E": "𝑋< 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Perbandingan Kuantitatif · Paket 4"
+        "E": "𝑋< 𝑌"
       },
       "jawaban": "A",
       "pembahasan": "Nomor 21 · Pola 8 · Sedang Maksud soal: Rata-rata gabungan harus memper- hitungkan banyak siswa tiap kelas. Diketahui: • Kelas A: 30 siswa, rata-rata 80 • Kelas B: 20 siswa, rata-rata 70 Penyelesaian:\n1) Ubah setiap rata-rata menjadi jumlah nilai (rata- rata × banyak siswa). 𝐴∶30 × 80 = 2400 𝐵∶20 × 70 = 1400\n2) Rata-rata gabungan = total nilai per total siswa. 𝑋= (2400 + 1400)/(30 + 20) = 3800/50 = 76\n3) Rata-rata biasa dua angka. 𝑌= (80 + 70)/2 = 75\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 76 𝑌= 75 Cek opsi: A. 𝑋−𝑌= 1 𝑋−𝑌= 1 ✓ B. 𝑋= 𝑌 76 > 75 ✗ C. 𝑌−𝑋= 2 𝑌−𝑋= −1 ✗ D. 𝑋= 2𝑌 𝑋= 76, 2𝑌= 150 ✗ E. 𝑋< 𝑌 76 > 75 ✗ ✓Jawaban: A. 𝑋−𝑌= 1 Ingat: Kelas yang siswanya lebih banyak lebih berpengaruh pada rata-rata gabungan. Perbandingan Kuantitatif · Paket 4",
@@ -663,7 +683,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Total nilai kelas A = 30 × 80 = 2.400; kelas B = 20 × 70 = 1.400.\n2. Rata-rata gabungan X = (2.400 + 1.400) ÷ 50 = 76.\n3. Y = (80 + 70) ÷ 2 = 75. Jadi X − Y = 1. Jawaban A."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-022",
@@ -693,13 +714,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Toko A: X = 70% × 400.000 = Rp280.000.\n2. Toko B: Y = 80% × 90% × 400.000 = Rp288.000.\n3. Toko C: Z = 75% × 400.000 + 15.000 = Rp315.000.\n4. X < Y < Z. Jawaban D."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-023",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Harga sebuah kemeja di tiga toko sama, yaitu Rp250.000. Hubungan yang tepat an- tara X, Y, dan Z adalah …\nDATA | KETERANGAN\nX | Harga di toko A setelah diskon 20%\nY | Harga di toko B setelah diskon 10% lalu diskon 10%\nZ | Harga di toko C setelah diskon 25% ditambah ongkos kirim Rp8.000",
+      "pertanyaan": "Harga sebuah kemeja di tiga toko sama, yaitu Rp250.000. Hubungan yang tepat antara X, Y, dan Z adalah …\nDATA | KETERANGAN\nX | Harga di toko A setelah diskon 20%\nY | Harga di toko B setelah diskon 10% lalu diskon 10%\nZ | Harga di toko C setelah diskon 25% ditambah ongkos kirim Rp8.000",
       "pilihan": {
         "A": "𝑋+ 𝑌= 𝑍+ 407.000",
         "B": "𝑌< 𝑍< 𝑋",
@@ -724,7 +746,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Toko A: X = 80% × Rp250.000 = Rp200.000.\n2. Toko B: Y = 90% × 90% × Rp250.000 = Rp202.500.\n3. Toko C: Z = 75% × Rp250.000 + Rp8.000 = Rp195.500.\n4. Z < X < Y. Jawaban C."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-024",
@@ -754,7 +777,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Misalkan umur anak sekarang a, jadi umur ayah 3a. Lima tahun lalu: 3a − 5 = 4(a − 5).\n2. 3a − 5 = 4a − 20, sehingga a = 15. Umur ayah X = 45 tahun.\n3. Y = 45 tahun, jadi X = Y. Jawaban B."
     },
     {
       "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-4-UANG-RASIO-DAN-BANGUN-25-025",
@@ -766,7 +790,7 @@
         "B": "𝑋< 𝑌",
         "C": "16𝑋= 15𝑌",
         "D": "𝑋> 𝑌",
-        "E": "2𝑋= 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8"
+        "E": "2𝑋= 𝑌"
       },
       "jawaban": "D",
       "pembahasan": "Nomor 25 · Pola 8 · Sulit Maksud soal: Cari umur anak dengan memisalkannya sebagai a, lalu cek dengan keterangan soal. Diketahui: • Ayah = 3 × anak (sekarang) • 8 tahun lalu: ayah = 5 × anak Penyelesaian:\n1) Misalkan umur anak sekarang = 𝑎. Umur ayah = 3𝑎.\n2) 8 tahun lalu: anak 𝑎−8, ayah 3𝑎−8. Saat itu ayah 5 kali anak. 3𝑎−8 = 5(𝑎−8) = 5𝑎−40\n3) Pindahkan 3𝑎ke kanan (menjadi −3𝑎) dan 40 ke kiri (menjadi +40). 40 −8 = 5𝑎−3𝑎⇒32 = 2𝑎⇒𝑎= 16\n4) Umur ayah dan isi kotak X. ayah = 3 × 16 = 48 𝑋= 48 + 16 = 64\n5) Cek: 8 tahun lalu anak 8, ayah 40. 40 = 5 × 8 ✓ Cek opsi: A. 𝑋= 𝑌 64 > 60 ✗ B. 𝑋< 𝑌 64 > 60 ✗ C. 16𝑋= 15𝑌 16𝑋= 1.024, 15𝑌= 900 ✗ D. 𝑋> 𝑌 64 > 60 ✓ E. 2𝑋= 𝑌 2𝑋= 128, 𝑌= 60 ✗ ✓Jawaban: D. 𝑋> 𝑌 Ingat: Selisih umur dua orang selalu tetap. Pakai un- tuk cek jawaban.",
@@ -784,7 +808,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "langkahHitung": "1. Misalkan umur anak sekarang a, umur ayah 3a. Delapan tahun lalu: 3a − 8 = 5(a − 8).\n2. 3a − 8 = 5a − 40, jadi 2a = 32 dan a = 16. Umur ayah 48 tahun.\n3. Jumlah umur X = 48 + 16 = 64 tahun > Y (60). Jawaban D."
     }
   ],
   "promotion": {
@@ -793,6 +818,6 @@
     "importedQuestions": 25,
     "heldQuestions": 0,
     "heldItems": [],
-    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+    "note": "25 butir dicocokkan secara visual dengan PDF. Pemenggalan/OCR dan footer dibersihkan; pembahasan sumber dipertahankan, langkah hitung tambahan ditambahkan."
   }
 }
