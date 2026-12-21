@@ -229,8 +229,7 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
   };
 
   pc.ontrack = (e) => {
-    const stream = e.streams[0];
-    if (!stream) return;
+    const stream = e.streams[0] ?? new MediaStream([e.track]);
     let el = audioEls.get(remoteId);
     if (!el) {
       el = document.createElement('audio');
@@ -288,6 +287,10 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
 
 async function sendOfferTo(remoteId: string) {
   if ((!cleanMic?.stream && !sharedAudioStream) || remoteId === getPeerId()) return;
+  const existingPc = peerConnections.get(remoteId);
+  if (existingPc && (existingPc.connectionState === 'failed' || existingPc.connectionState === 'closed' || existingPc.connectionState === 'disconnected')) {
+    cleanupPeer(remoteId);
+  }
   const pc = getOrCreatePeerConnection(remoteId);
   if (offersInFlight.has(remoteId) || pc.signalingState !== 'stable') {
     pendingOffers.add(remoteId);
@@ -301,22 +304,31 @@ async function sendOfferTo(remoteId: string) {
       return;
     }
     const senders = pc.getSenders();
-    const attachTrack = (track: MediaStreamTrack, stream: MediaStream) => {
+    const attachTrack = async (track: MediaStreamTrack, stream: MediaStream) => {
       if (senders.some((sender) => sender.track?.id === track.id)) return;
       const existingAudioTransceiver = pc
         .getTransceivers()
         .find((t) => t.receiver.track?.kind === 'audio' && (!t.sender.track || t.sender.track.readyState === 'ended'));
       if (existingAudioTransceiver) {
         existingAudioTransceiver.direction = 'sendrecv';
-        void existingAudioTransceiver.sender.replaceTrack(track).catch(() => {
+        try {
+          await existingAudioTransceiver.sender.replaceTrack(track);
+          if (typeof existingAudioTransceiver.sender.setStreams === 'function') {
+            existingAudioTransceiver.sender.setStreams(stream);
+          }
+        } catch {
           pc.addTrack(track, stream);
-        });
+        }
       } else {
         pc.addTrack(track, stream);
       }
     };
-    cleanMic?.stream.getTracks().forEach((track) => attachTrack(track, cleanMic!.stream));
-    sharedAudioStream?.getAudioTracks().forEach((track) => attachTrack(track, sharedAudioStream!));
+    for (const track of cleanMic?.stream.getTracks() ?? []) {
+      await attachTrack(track, cleanMic!.stream);
+    }
+    for (const track of sharedAudioStream?.getAudioTracks() ?? []) {
+      await attachTrack(track, sharedAudioStream!);
+    }
     const offer = await pc.createOffer();
     await pc.setLocalDescription(offer);
     sendSignal('pub_offer', {

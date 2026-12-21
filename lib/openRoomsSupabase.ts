@@ -120,7 +120,11 @@ function releaseOpenRoomsChannel(): void {
     sharedChannel = null;
     sharedChannelSubscribed = false;
     sharedChannelReconnecting = false;
-    ch.unsubscribe();
+    if (supabase) {
+      void supabase.removeChannel(ch);
+    } else {
+      void ch.unsubscribe();
+    }
   }
 }
 

@@ -565,28 +565,41 @@ export default function StudyRoomLobby({
     const existing = peerConnectionsRef.current.get(peerUserId);
     if (existing) {
       if (initiator) {
-        const senders = existing.getSenders();
-        const attachTrack = (track: MediaStreamTrack, stream: MediaStream) => {
-          if (senders.some((sender) => sender.track?.id === track.id)) return;
-          const existingTransceiver = existing
-            .getTransceivers()
-            .find((t) => t.receiver.track?.kind === 'audio' && (!t.sender.track || t.sender.track.readyState === 'ended'));
-          if (existingTransceiver) {
-            existingTransceiver.direction = 'sendrecv';
-            void existingTransceiver.sender.replaceTrack(track).catch(() => {
+        const attachAndNegotiate = async () => {
+          const senders = existing.getSenders();
+          const attachTrack = async (track: MediaStreamTrack, stream: MediaStream) => {
+            if (senders.some((sender) => sender.track?.id === track.id)) return;
+            const existingTransceiver = existing
+              .getTransceivers()
+              .find((t) => t.receiver.track?.kind === 'audio' && (!t.sender.track || t.sender.track.readyState === 'ended'));
+            if (existingTransceiver) {
+              existingTransceiver.direction = 'sendrecv';
+              try {
+                await existingTransceiver.sender.replaceTrack(track);
+                if (typeof existingTransceiver.sender.setStreams === 'function') {
+                  existingTransceiver.sender.setStreams(stream);
+                }
+              } catch {
+                existing.addTrack(track, stream);
+              }
+            } else {
               existing.addTrack(track, stream);
-            });
-          } else {
-            existing.addTrack(track, stream);
+            }
+          };
+          for (const track of localStreamRef.current?.getTracks() ?? []) {
+            await attachTrack(track, localStreamRef.current!);
+          }
+          for (const track of roomAudioStreamRef.current?.getAudioTracks() ?? []) {
+            await attachTrack(track, roomAudioStreamRef.current!);
+          }
+          if (existing.signalingState === 'stable') {
+            await configureVoiceRelay(existing);
+            const offer = await existing.createOffer();
+            await existing.setLocalDescription(offer);
+            send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
           }
         };
-        localStreamRef.current?.getTracks().forEach((track) => attachTrack(track, localStreamRef.current!));
-        roomAudioStreamRef.current?.getAudioTracks().forEach((track) => attachTrack(track, roomAudioStreamRef.current!));
-        if (existing.signalingState === 'stable') {
-          void configureVoiceRelay(existing).then(() => existing.createOffer()).then((offer) => existing.setLocalDescription(offer).then(() => {
-            send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
-          })).catch(() => undefined);
-        }
+        void attachAndNegotiate().catch(() => undefined);
       }
       return existing;
     }
@@ -603,8 +616,7 @@ export default function StudyRoomLobby({
     }
 
     pc.ontrack = (event) => {
-      const stream = event.streams[0];
-      if (!stream) return;
+      const stream = event.streams[0] ?? new MediaStream([event.track]);
       let audio = audioElementsRef.current.get(peerUserId);
       if (!audio) {
         audio = document.createElement('audio');
