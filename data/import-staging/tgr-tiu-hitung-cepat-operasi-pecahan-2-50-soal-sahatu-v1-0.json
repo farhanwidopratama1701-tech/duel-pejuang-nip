@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-hitung-cepat-operasi-pecahan-2-50-soal-sahatu-v1-0",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Hitung Cepat - Operasi Pecahan #2 (50 Soal) - SAHATU v1.0.pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -16,1869 +16,10 @@
   "counts": {
     "questions": 50,
     "excludedQuestions": 0,
-    "duplicateCandidates": 38,
-    "itemsWithDuplicateCandidates": 38
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
   },
-  "duplicateCandidates": {
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-008": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-004",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 3 8 × 16 −⁵ 6 × 12 + 7"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-014": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-009",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1, 25 × 8 −2 ¹ 2"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-015": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-002",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 2 + ² 5 − 3 10"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-018": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-008",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 12: ³ 4 −9"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-020": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-006",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 5 9 × 18 + ² 7 × 21"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-021": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-008",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 12: ³ 4 −9"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-009",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 1, 25 × 8 −2 ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-014",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 4 ¹ 2 −1, 25 + ³ 4"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-022": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-002",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 2 + ² 5 − 3 10"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-015",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 10 × 5 + ¹ 2 ÷ ¹ 4"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-023": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-005",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 0, 75 + 2 ¹ 4 −1, 5"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-027": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-008",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 12: ³ 4 −9"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-028": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-029": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-002",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 2 + ² 5 − 3 10"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-005",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 0, 75 + 2 ¹ 4 −1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-015",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 7 10 × 5 + ¹ 2 ÷ ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-022",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 9 10 ÷ ³ 5 × 1 ¹ 3 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-023",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 4, 5 × ² 9 + 1 ¹ 2 ÷ 0, 75 −¹ 2"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-030": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-028",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-032": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-028",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-030",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ² 5 × 5 −9, 6 ÷ 1 ³ 5"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-033": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-008",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 12: ³ 4 −9"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-034": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-005",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 0, 75 + 2 ¹ 4 −1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-023",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4, 5 × ² 9 + 1 ¹ 2 ÷ 0, 75 −¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-029",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 5 6 × 3 10 + 1, 75: 3, 5"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-035": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-028",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-030",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ² 5 × 5 −9, 6 ÷ 1 ³ 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-032",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ¹ 4 × 1 ¹ 3 −5 ¹ 2 ÷ 2 ³ 4 + ¹ 3"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-036": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-005",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 0, 75 + 2 ¹ 4 −1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-023",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4, 5 × ² 9 + 1 ¹ 2 ÷ 0, 75 −¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-029",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 5 6 × 3 10 + 1, 75: 3, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-034",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 7 × 3, 5 −1 ¹ 3 × 0, 75 + ³ 4"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-037": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-028",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-030",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ² 5 × 5 −9, 6 ÷ 1 ³ 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-032",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ¹ 4 × 1 ¹ 3 −5 ¹ 2 ÷ 2 ³ 4 + ¹ 3"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-035",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 6 ÷ 1 ¹ 2 × ⁵ 8 −1 ¹ 4"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-038": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-006",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 5 9 × 18 + ² 7 × 21"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-039": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-009",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1, 25 × 8 −2 ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-014",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 ¹ 2 −1, 25 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-021",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 5 12 + 1 ¹ 4 × ² 3 −0, 25"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-040": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-004",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 3 8 × 16 −⁵ 6 × 12 + 7"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-008",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 12: ³ 4 −9"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-018",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 36 × 5 12 −2, 4: ³ 5 + 0, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-021",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 5 12 + 1 ¹ 4 × ² 3 −0, 25"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-027",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 48 × ³ 8 −48 × ¹ 6 + 48 × 1 12"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-033",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 12, 5% × 56 + ² 3 ÷ ⁴ 9 −¹ 2"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-041": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-004",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 3 8 × 16 −⁵ 6 × 12 + 7"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-008",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 12: ³ 4 −9"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-018",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 36 × 5 12 −2, 4: ³ 5 + 0, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-021",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 5 12 + 1 ¹ 4 × ² 3 −0, 25"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-027",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 48 × ³ 8 −48 × ¹ 6 + 48 × 1 12"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-033",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 12, 5% × 56 + ² 3 ÷ ⁴ 9 −¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-040",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 8 ¹ 3 × 0, 12 + 4 ² 3 ÷ 1 ¹ 6 −3"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-042": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-028",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-030",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ² 5 × 5 −9, 6 ÷ 1 ³ 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-032",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ¹ 4 × 1 ¹ 3 −5 ¹ 2 ÷ 2 ³ 4 + ¹ 3"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-035",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 6 ÷ 1 ¹ 2 × ⁵ 8 −1 ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-037",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 8 −¹ 6 × ³ 4 + ¹ 2 ÷ 4"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-043": [
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-005",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 0, 75 + 2 ¹ 4 −1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-023",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4, 5 × ² 9 + 1 ¹ 2 ÷ 0, 75 −¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-029",
-        "matchSource": "same-batch",
-        "similarity": 0.8,
-        "pertanyaan": "Hasil dari adalah ... 5 6 × 3 10 + 1, 75: 3, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-034",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 7 × 3, 5 −1 ¹ 3 × 0, 75 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-036",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 75% × 2 ² 3 + 4, 2 ÷ 1 ² 5"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-044": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-028",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-030",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ² 5 × 5 −9, 6 ÷ 1 ³ 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-032",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ¹ 4 × 1 ¹ 3 −5 ¹ 2 ÷ 2 ³ 4 + ¹ 3"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-035",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 6 ÷ 1 ¹ 2 × ⁵ 8 −1 ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-037",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 8 −¹ 6 × ³ 4 + ¹ 2 ÷ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-042",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... (1 ¹ 2 −⁵ 6 ) × 4, 5 + 2 ÷ ² 3"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-045": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-028",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-030",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ² 5 × 5 −9, 6 ÷ 1 ³ 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-032",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ¹ 4 × 1 ¹ 3 −5 ¹ 2 ÷ 2 ³ 4 + ¹ 3"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-035",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 6 ÷ 1 ¹ 2 × ⁵ 8 −1 ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-037",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 8 −¹ 6 × ³ 4 + ¹ 2 ÷ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-042",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... (1 ¹ 2 −⁵ 6 ) × 4, 5 + 2 ÷ ² 3"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-044",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 −⁵ 6 × 3 ³ 5 + ¹ 2"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-046": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-028",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-030",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ² 5 × 5 −9, 6 ÷ 1 ³ 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-032",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ¹ 4 × 1 ¹ 3 −5 ¹ 2 ÷ 2 ³ 4 + ¹ 3"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-035",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 6 ÷ 1 ¹ 2 × ⁵ 8 −1 ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-037",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 8 −¹ 6 × ³ 4 + ¹ 2 ÷ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-042",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... (1 ¹ 2 −⁵ 6 ) × 4, 5 + 2 ÷ ² 3"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-044",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 −⁵ 6 × 3 ³ 5 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-045",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 4 −2 ¹ 2 ÷ ³ 4 + 1 ² 3"
-      }
-    ],
-    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-048": [
-      {
-        "id": "JAL-P1-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
-      },
-      {
-        "id": "JAL-P2-TIU-21",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
-      },
-      {
-        "id": "JAL-P7-TIU-23",
-        "matchSource": "bank",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-001",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-003",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-007",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-010",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-011",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-013",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-016",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-017",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-024",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-026",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-028",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-030",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 3 ² 5 × 5 −9, 6 ÷ 1 ³ 5"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-032",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 ¹ 4 × 1 ¹ 3 −5 ¹ 2 ÷ 2 ³ 4 + ¹ 3"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-035",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 6 ÷ 1 ¹ 2 × ⁵ 8 −1 ¹ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-037",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 5 8 −¹ 6 × ³ 4 + ¹ 2 ÷ 4"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-042",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... (1 ¹ 2 −⁵ 6 ) × 4, 5 + 2 ÷ ² 3"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-044",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 2 −⁵ 6 × 3 ³ 5 + ¹ 2"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-045",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... 1 4 −2 ¹ 2 ÷ ³ 4 + 1 ² 3"
-      },
-      {
-        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-2-50-SOAL-SAHATU-V1-0-046",
-        "matchSource": "same-batch",
-        "similarity": 1.0,
-        "pertanyaan": "Hasil dari adalah ... (0, 5 + ² 3 ) × 1, 2 −1 ³ 4 ÷ 2 ¹ 3"
-      }
-    ]
-  },
+  "duplicateCandidates": {},
   "excludedItems": [],
   "items": [
     {
@@ -1887,10 +28,10 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 2 3 + ¹ 4 −¹ 6",
       "pilihan": {
-        "A": "− 7 12",
-        "B": "1 2",
-        "C": "1 4",
-        "D": "3 4",
+        "A": "-7/12",
+        "B": "1/2",
+        "C": "1/4",
+        "D": "3/4",
         "E": "1"
       },
       "jawaban": "D",
@@ -1918,11 +59,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 1 ¹ 2 + ² 5 − 3 10",
       "pilihan": {
-        "A": "−1 ² 5",
-        "B": "1 ⁴ 5",
-        "C": "4 5",
-        "D": "1 ² 5",
-        "E": "1 ³ 5"
+        "A": "-1 2/5",
+        "B": "1 4/5",
+        "C": "4/5",
+        "D": "1 2/5",
+        "E": "1 3/5"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 2 Soal: Hasil dari adalah ... 1 ¹ 2 + ² 5 − 3 10 Tips dan Trik! Ubah 1½ ke pecahan biasa, lalu samakan penyebut. KPK 2, 5, dan 10 adalah 10. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ³ 5 ✓ Jawaban: E Operasi Pecahan #2",
@@ -1949,11 +90,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2",
       "pilihan": {
-        "A": "10 ¹ 2",
+        "A": "10 1/2",
         "B": "3",
-        "C": "6 ¹ 2",
-        "D": "2 ¹ 2",
-        "E": "2 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Operasi Pecahan #2"
+        "C": "6 1/2",
+        "D": "2 1/2",
+        "E": "2"
       },
       "jawaban": "D",
       "pembahasan": "Nomor 3 Soal: Hasil dari adalah ... 4 −² 3 × 3 + ¹ 2 Tips dan Trik! Kali dikerjakan lebih dulu daripada tambah/kurang. ⅔ × 3 bisa langsung dicoret. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 2 ¹ 2 ✓ Jawaban: D Operasi Pecahan #2",
@@ -1984,8 +125,8 @@
         "A": "3",
         "B": "2",
         "C": "4",
-        "D": "2 ¹ 2",
-        "E": "3 ¹ 2"
+        "D": "2 1/2",
+        "E": "3 1/2"
       },
       "jawaban": "A",
       "pembahasan": "Nomor 4 Soal: Hasil dari adalah ... 3 8 × 16 −⁵ 6 × 12 + 7 Tips dan Trik! Ada dua blok perkalian. Coret penyebut dengan bilangan bulat di sebelahnya. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 3 ✓ Jawaban: A",
@@ -2011,11 +152,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 0, 75 + 2 ¹ 4 −1, 5",
       "pilihan": {
-        "A": "4, 5",
+        "A": "4,5",
         "B": "0",
         "C": "2",
-        "D": "1, 5",
-        "E": "1, 25"
+        "D": "1,5",
+        "E": "1,25"
       },
       "jawaban": "D",
       "pembahasan": "Nomor 5 Soal: Hasil dari adalah ... 0, 75 + 2 ¹ 4 −1, 5 Tips dan Trik! Sudah ada desimal, jadi ubah 2¼ ke desimal (pecahan istimewa) lalu hitung dari kiri. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1, 5 ✓ Jawaban: D Operasi Pecahan #2",
@@ -2073,11 +214,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4",
       "pilihan": {
-        "A": "−¹ 4",
-        "B": "3 4",
-        "C": "1 4",
+        "A": "-1/4",
+        "B": "3/4",
+        "C": "1/4",
         "D": "1",
-        "E": "1 2 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Operasi Pecahan #2"
+        "E": "1/2"
       },
       "jawaban": "B",
       "pembahasan": "Nomor 7 Soal: Hasil dari adalah ... 3 ¹ 2 ÷ 7 + ¹ 4 Tips dan Trik! Ubah 3½ ke pecahan biasa. Dibagi 7 sama dengan dikali \u0000. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 3 4 ✓ Jawaban: B Operasi Pecahan #2",
@@ -2105,8 +246,8 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 12: ³ 4 −9",
       "pilihan": {
-        "A": "6 ¹ 2",
-        "B": "7 ¹ 2",
+        "A": "6 1/2",
+        "B": "7 1/2",
         "C": "25",
         "D": "7",
         "E": "8"
@@ -2137,10 +278,10 @@
       "pertanyaan": "Hasil dari adalah ... 1, 25 × 8 −2 ¹ 2",
       "pilihan": {
         "A": "7",
-        "B": "8 ¹ 2",
+        "B": "8 1/2",
         "C": "8",
-        "D": "12 ¹ 2",
-        "E": "7 ¹ 2"
+        "D": "12 1/2",
+        "E": "7 1/2"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 9 Soal: Hasil dari adalah ... 1, 25 × 8 −2 ¹ 2 Tips dan Trik! 1,25 adalah pecahan istimewa ⁵⁄₄. Setelah dikali 8, kurangi 2½. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 7 ¹ 2 ✓ Jawaban: E",
@@ -2166,11 +307,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 2 5 + 0, 3 −¹ 4",
       "pilihan": {
-        "A": "0, 45",
-        "B": "1, 45",
-        "C": "0, 7",
-        "D": "0, 95",
-        "E": "0, 2"
+        "A": "0,45",
+        "B": "1,45",
+        "C": "0,7",
+        "D": "0,95",
+        "E": "0,2"
       },
       "jawaban": "A",
       "pembahasan": "Nomor 10 Soal: Hasil dari adalah ... 2 5 + 0, 3 −¹ 4 Tips dan Trik! Ada desimal 0,3, jadi ubah ⅖ dan ¼ ke desimal lalu hitung dari kiri. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 0, 45 ✓ Jawaban: A Operasi Pecahan #2",
@@ -2197,13 +338,13 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 5 6 −¹ 3 + ³ 4",
       "pilihan": {
-        "A": "1 ¹ 4",
-        "B": "1 ¹¹ 12",
+        "A": "1 1/4",
+        "B": "1 11/12",
         "C": "1",
-        "D": "− 5 12",
-        "E": "1 ¹ 2 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Operasi Pecahan #2"
+        "D": "-5/12",
+        "E": "1 1/2"
       },
-      "jawaban": "E",
+      "jawaban": "A",
       "pembahasan": "Nomor 11 Soal: Hasil dari adalah ... 5 6 −¹ 3 + ³ 4 Tips dan Trik! Hanya tambah dan kurang. KPK dari 6, 3, dan 4 adalah 12. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ¹ 4 ✓ Jawaban: A",
       "tkpScores": null,
       "source": {
@@ -2259,11 +400,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 2 ² 3 × ³ 4 −1",
       "pilihan": {
-        "A": "1 ¹ 2",
-        "B": "1 2",
+        "A": "1 1/2",
+        "B": "1/2",
         "C": "1",
         "D": "3",
-        "E": "−3"
+        "E": "-3"
       },
       "jawaban": "C",
       "pembahasan": "Nomor 13 Soal: Hasil dari adalah ... 2 ² 3 × ³ 4 −1 Tips dan Trik! Ubah 2⅔ ke pecahan biasa, lalu coret sebelum dikali. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ✓ Jawaban: C",
@@ -2289,10 +430,10 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 4 ¹ 2 −1, 25 + ³ 4",
       "pilihan": {
-        "A": "4, 5",
-        "B": "2, 5",
-        "C": "6, 5",
-        "D": "3, 75",
+        "A": "4,5",
+        "B": "2,5",
+        "C": "6,5",
+        "D": "3,75",
         "E": "4"
       },
       "jawaban": "E",
@@ -2322,9 +463,9 @@
       "pilihan": {
         "A": "16",
         "B": "6",
-        "C": "3 ⁵ 8",
+        "C": "3 5/8",
         "D": "5",
-        "E": "5 ¹ 2 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Operasi Pecahan #2"
+        "E": "5 1/2"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 15 Soal: Hasil dari adalah ... 7 10 × 5 + ¹ 2 ÷ ¹ 4 Tips dan Trik! Dua blok: perkalian dan pembagian. Pecahan sesudah ÷ dibalik. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 5 ¹ 2 ✓ Jawaban: E Operasi Pecahan #2",
@@ -2353,10 +494,10 @@
       "pertanyaan": "Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1",
       "pilihan": {
         "A": "3",
-        "B": "1 ² 5",
-        "C": "1 ¹ 5",
-        "D": "1 ³ 5",
-        "E": "−1"
+        "B": "1 2/5",
+        "C": "1 1/5",
+        "D": "1 3/5",
+        "E": "-1"
       },
       "jawaban": "B",
       "pembahasan": "Nomor 16 Soal: Hasil dari adalah ... 3 4 × 1, 6 −² 3 ÷ ⁵ 6 + 1 Tips dan Trik! Ubah 1,6 ke pecahan (⁸⁄₅). Kerjakan kedua blok, baru gabungkan. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ² 5 ✓ Jawaban: B Operasi Pecahan #2",
@@ -2384,9 +525,9 @@
       "pertanyaan": "Hasil dari adalah ... 1 ¹ 5 × 2 ¹ 2 + 3 ³ 4 ÷ 1, 5",
       "pilihan": {
         "A": "5",
-        "B": "4 ¹ 2",
-        "C": "5 ¹ 2",
-        "D": "8 ⁵ 8",
+        "B": "4 1/2",
+        "C": "5 1/2",
+        "D": "8 5/8",
         "E": "6"
       },
       "jawaban": "C",
@@ -2415,10 +556,10 @@
       "pertanyaan": "Hasil dari adalah ... 36 × 5 12 −2, 4: ³ 5 + 0, 5",
       "pilihan": {
         "A": "11",
-        "B": "11 ¹ 2",
-        "C": "19 ¹ 2",
+        "B": "11 1/2",
+        "C": "19 1/2",
         "D": "12",
-        "E": "21 ¹ 2"
+        "E": "21 1/2"
       },
       "jawaban": "B",
       "pembahasan": "Nomor 18 Soal: Hasil dari adalah ... 36 × 5 12 −2, 4: ³ 5 + 0, 5 Tips dan Trik! Blok pertama tinggal coret 36 dengan 12. Di blok kedua 2,4 = ¹²⁄₅. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 11 ¹ 2 ✓ Jawaban: B Operasi Pecahan #2",
@@ -2445,11 +586,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 62, 5% × 32 + 4 ÷ ² 3 −5",
       "pilihan": {
-        "A": "17 ² 3",
+        "A": "17 2/3",
         "B": "21",
         "C": "20",
         "D": "22",
-        "E": "31 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Operasi Pecahan #2"
+        "E": "31"
       },
       "jawaban": "B",
       "pembahasan": "Nomor 19 Soal: Hasil dari adalah ... 62, 5% × 32 + 4 ÷ ² 3 −5 Tips dan Trik! 62,5% adalah pecahan istimewa ⅝. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 21 ✓ Jawaban: B Operasi Pecahan #2",
@@ -2477,11 +618,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 2 ¹ 3 −⁷ 8 × 4 21 + ¹ 6",
       "pilihan": {
-        "A": "3 ¹ 3",
-        "B": "4 9",
+        "A": "3 1/3",
+        "B": "4/9",
         "C": "2",
-        "D": "2 ² 3",
-        "E": "2 ¹ 3"
+        "D": "2 2/3",
+        "E": "2 1/3"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 20 Soal: Hasil dari adalah ... 2 ¹ 3 −⁷ 8 × 4 21 + ¹ 6 Tips dan Trik! Kerjakan perkaliannya dulu. Perhatikan hasilnya bisa saling menghapus dengan pecahan lain. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 2 ¹ 3 ✓ Jawaban: E Operasi Pecahan #2",
@@ -2509,10 +650,10 @@
       "pertanyaan": "Hasil dari adalah ... 5 12 + 1 ¹ 4 × ² 3 −0, 25",
       "pilihan": {
         "A": "1",
-        "B": "−² 3",
-        "C": "1 2",
-        "D": "1 ¹ 2",
-        "E": "1 6"
+        "B": "-2/3",
+        "C": "1/2",
+        "D": "1 1/2",
+        "E": "1/6"
       },
       "jawaban": "A",
       "pembahasan": "Nomor 21 Soal: Hasil dari adalah ... 5 12 + 1 ¹ 4 × ² 3 −0, 25 Tips dan Trik! Kerjakan perkalian dulu, ubah 0,25 menjadi ¼, lalu samakan penyebut. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ✓ Jawaban: A Operasi Pecahan #2",
@@ -2539,10 +680,10 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 9 10 ÷ ³ 5 × 1 ¹ 3 −1",
       "pilihan": {
-        "A": "1 ¹ 2",
+        "A": "1 1/2",
         "B": "1",
-        "C": "−3",
-        "D": "1 2",
+        "C": "-3",
+        "D": "1/2",
         "E": "3"
       },
       "jawaban": "B",
@@ -2571,10 +712,10 @@
       "pertanyaan": "Hasil dari adalah ... 4, 5 × ² 9 + 1 ¹ 2 ÷ 0, 75 −¹ 2",
       "pilihan": {
         "A": "2",
-        "B": "1 ⁵ 8",
+        "B": "1 5/8",
         "C": "3",
-        "D": "2 ¹ 2",
-        "E": "2 ⁵ 6 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Operasi Pecahan #2"
+        "D": "2 1/2",
+        "E": "2 5/6"
       },
       "jawaban": "D",
       "pembahasan": "Nomor 23 Soal: Hasil dari adalah ... 4, 5 × ² 9 + 1 ¹ 2 ÷ 0, 75 −¹ 2 Tips dan Trik! 4,5 = ⁹⁄₂ dan 0,75 = ¾. Setelah itu tinggal coret di tiap blok. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 2 ¹ 2 ✓ Jawaban: D Operasi Pecahan #2",
@@ -2602,10 +743,10 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 2 3 × 0, 6 −³ 4 ÷ 2 ¹ 2 + 1",
       "pilihan": {
-        "A": "1 ¹ 10",
-        "B": "1 ⁷ 10",
-        "C": "3 10",
-        "D": "1 ¹ 5",
+        "A": "1 1/10",
+        "B": "1 7/10",
+        "C": "3/10",
+        "D": "1 1/5",
         "E": "1"
       },
       "jawaban": "A",
@@ -2664,11 +805,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5",
       "pilihan": {
-        "A": "2 ² 5",
-        "B": "2 ¹ 5",
-        "C": "2 ³ 5",
-        "D": "5 ⁹ 10",
-        "E": "1 ³ 5"
+        "A": "2 2/5",
+        "B": "2 1/5",
+        "C": "2 3/5",
+        "D": "5 9/10",
+        "E": "1 3/5"
       },
       "jawaban": "A",
       "pembahasan": "Nomor 26 Soal: Hasil dari adalah ... 7 −3 ¹ 3 × 1, 5 + ² 5 Tips dan Trik! Ubah 3⅓ dan 1,5 ke pecahan biasa; hasil perkaliannya bilangan bulat. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 2 ² 5 ✓ Jawaban: A Operasi Pecahan #2",
@@ -2695,11 +836,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 48 × ³ 8 −48 × ¹ 6 + 48 × 1 12",
       "pilihan": {
-        "A": "3 ⁷ 12",
+        "A": "3 7/12",
         "B": "15",
         "C": "13",
         "D": "30",
-        "E": "14 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Operasi Pecahan #2"
+        "E": "14"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 27 Soal: Hasil dari adalah ... 48 × ³ 8 −48 × ¹ 6 + 48 × 1 12 Tips dan Trik! Tiga blok perkalian dengan 48. Tiap blok tinggal dicoret. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 14 ✓ Jawaban: E Operasi Pecahan #2",
@@ -2728,10 +869,10 @@
       "pertanyaan": "Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2",
       "pilihan": {
         "A": "3",
-        "B": "3 ¹ 2",
+        "B": "3 1/2",
         "C": "1",
         "D": "6",
-        "E": "2 ¹ 2"
+        "E": "2 1/2"
       },
       "jawaban": "A",
       "pembahasan": "Nomor 28 Soal: Hasil dari adalah ... 1 ³ 4 ÷ ⁷ 8 + 0, 4 × 2 ¹ 2 Tips dan Trik! Ubah semua ke pecahan biasa. Pembagian dibalik dulu, baru dicoret. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 3 ✓ Jawaban: A Operasi Pecahan #2",
@@ -2758,11 +899,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 5 6 × 3 10 + 1, 75: 3, 5",
       "pilihan": {
-        "A": "1 2",
-        "B": "4 7",
-        "C": "3 4",
+        "A": "1/2",
+        "B": "4/7",
+        "C": "3/4",
         "D": "1",
-        "E": "6 ³ 8"
+        "E": "6 3/8"
       },
       "jawaban": "C",
       "pembahasan": "Nomor 29 Soal: Hasil dari adalah ... 5 6 × 3 10 + 1, 75: 3, 5 Tips dan Trik! 1,75 = ⁷⁄₄ dan 3,5 = ⁷⁄₂. Coret 7 dengan 7. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 3 4 ✓ Jawaban: C Operasi Pecahan #2",
@@ -2792,7 +933,7 @@
         "A": "12",
         "B": "11",
         "C": "10",
-        "D": "4 ⁵ 8",
+        "D": "4 5/8",
         "E": "23"
       },
       "jawaban": "B",
@@ -2820,11 +961,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 0, 8 × 15 −³ 4 × 20 + 2, 5",
       "pilihan": {
-        "A": "−1",
+        "A": "-1",
         "B": "0",
-        "C": "−5 ¹ 2",
-        "D": "−¹ 2",
-        "E": "1 2 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Operasi Pecahan #2"
+        "C": "-5 1/2",
+        "D": "-1/2",
+        "E": "1/2"
       },
       "jawaban": "D",
       "pembahasan": "Nomor 31 Soal: Hasil dari adalah ... 0, 8 × 15 −³ 4 × 20 + 2, 5 Tips dan Trik! Hasil soal ini negatif. Kerjakan kedua blok, lalu hati-hati saat menggabungkan. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . −¹ 2 ✓ Jawaban: D Operasi Pecahan #2",
@@ -2853,10 +994,10 @@
       "pertanyaan": "Hasil dari adalah ... 2 ¹ 4 × 1 ¹ 3 −5 ¹ 2 ÷ 2 ³ 4 + ¹ 3",
       "pilihan": {
         "A": "1",
-        "B": "1 ² 3",
-        "C": "5 ¹ 3",
-        "D": "1 ¹ 3",
-        "E": "2 3"
+        "B": "1 2/3",
+        "C": "5 1/3",
+        "D": "1 1/3",
+        "E": "2/3"
       },
       "jawaban": "D",
       "pembahasan": "Nomor 32 Soal: Hasil dari adalah ... 2 ¹ 4 × 1 ¹ 3 −5 ¹ 2 ÷ 2 ³ 4 + ¹ 3 Tips dan Trik! Semua bilangan campuran diubah ke pecahan biasa dulu. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ¹ 3 ✓ Jawaban: D Operasi Pecahan #2",
@@ -2884,10 +1025,10 @@
       "pertanyaan": "Hasil dari adalah ... 12, 5% × 56 + ² 3 ÷ ⁴ 9 −¹ 2",
       "pilihan": {
         "A": "5",
-        "B": "8 ¹ 2",
+        "B": "8 1/2",
         "C": "8",
-        "D": "16 ³ 4",
-        "E": "7 ¹ 2"
+        "D": "16 3/4",
+        "E": "7 1/2"
       },
       "jawaban": "C",
       "pembahasan": "Nomor 33 Soal: Hasil dari adalah ... 12, 5% × 56 + ² 3 ÷ ⁴ 9 −¹ 2 Tips dan Trik! 12,5% = ⅛. Pecahan sesudah ÷ dibalik. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 8 ✓ Jawaban: C Operasi Pecahan #2",
@@ -2914,11 +1055,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 4 7 × 3, 5 −1 ¹ 3 × 0, 75 + ³ 4",
       "pilihan": {
-        "A": "1 ¹ 2",
-        "B": "1 ³ 4",
-        "C": "1 ¹ 4",
+        "A": "1 1/2",
+        "B": "1 3/4",
+        "C": "1 1/4",
         "D": "2",
-        "E": "−2 ¹ 4"
+        "E": "-2 1/4"
       },
       "jawaban": "B",
       "pembahasan": "Nomor 34 Soal: Hasil dari adalah ... 4 7 × 3, 5 −1 ¹ 3 × 0, 75 + ³ 4 Tips dan Trik! 3,5 = ⁷⁄₂ dan 0,75 = ¾. Keduanya bisa dicoret di bloknya. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ³ 4 ✓ Jawaban: B Operasi Pecahan #2",
@@ -2945,11 +1086,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 6 ÷ 1 ¹ 2 × ⁵ 8 −1 ¹ 4",
       "pilihan": {
-        "A": "3 ³ 4",
-        "B": "1 ¹ 2",
+        "A": "3 3/4",
+        "B": "1 1/2",
         "C": "1",
-        "D": "4 ³ 8",
-        "E": "1 ¹ 4 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19 Operasi Pecahan #2"
+        "D": "4 3/8",
+        "E": "1 1/4"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 35 Soal: Hasil dari adalah ... 6 ÷ 1 ¹ 2 × ⁵ 8 −1 ¹ 4 Tips dan Trik! Satu blok berisi ÷ lalu ×. Dikerjakan dari kiri: hanya 1½ yang dibalik. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ¹ 4 ✓ Jawaban: E Operasi Pecahan #2",
@@ -2977,11 +1118,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 75% × 2 ² 3 + 4, 2 ÷ 1 ² 5",
       "pilihan": {
-        "A": "5 ¹ 2",
+        "A": "5 1/2",
         "B": "5",
-        "C": "4 ¹ 2",
+        "C": "4 1/2",
         "D": "1",
-        "E": "4 ³ 7"
+        "E": "4 3/7"
       },
       "jawaban": "B",
       "pembahasan": "Nomor 36 Soal: Hasil dari adalah ... 75% × 2 ² 3 + 4, 2 ÷ 1 ² 5 Tips dan Trik! 75% = ¾ dan 4,2 = ²¹⁄₅. Ubah semuanya, lalu coret. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 5 ✓ Jawaban: B Operasi Pecahan #2",
@@ -3008,11 +1149,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 5 8 −¹ 6 × ³ 4 + ¹ 2 ÷ 4",
       "pilihan": {
-        "A": "−⁵ 8",
-        "B": "2 ¹ 2",
-        "C": "5 8",
-        "D": "3 4",
-        "E": "1 2"
+        "A": "-5/8",
+        "B": "2 1/2",
+        "C": "5/8",
+        "D": "3/4",
+        "E": "1/2"
       },
       "jawaban": "C",
       "pembahasan": "Nomor 37 Soal: Hasil dari adalah ... 5 8 −¹ 6 × ³ 4 + ¹ 2 ÷ 4 Tips dan Trik! Dua blok kecil. Dibagi 4 sama dengan dikali ¼. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 5 8 ✓ Jawaban: C Operasi Pecahan #2",
@@ -3039,11 +1180,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 2, 4 × 1 ¹ 4 −⁵ 6 : 5 18 + 1 ¹ 2",
       "pilihan": {
-        "A": "9 ³ 10",
-        "B": "7 ¹ 2",
+        "A": "9 3/10",
+        "B": "7 1/2",
         "C": "1",
         "D": "2",
-        "E": "1 ¹ 2"
+        "E": "1 1/2"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 38 Soal: Hasil dari adalah ... 2, 4 × 1 ¹ 4 −⁵ 6 : 5 18 + 1 ¹ 2 Tips dan Trik! 2,4 = ¹²⁄₅. Hasil dua blok ternyata sama, jadi saling menghapus. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ¹ 2 ✓ Jawaban: E Operasi Pecahan #2",
@@ -3070,11 +1211,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 3 5 × 25 −1, 2 × 7 ¹ 2 + 0, 25",
       "pilihan": {
-        "A": "6 ¹ 4",
+        "A": "6 1/4",
         "B": "6",
-        "C": "5 ³ 4",
-        "D": "6 ¹ 2",
-        "E": "7 ¹ 4 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 20 Operasi Pecahan #2"
+        "C": "5 3/4",
+        "D": "6 1/2",
+        "E": "7 1/4"
       },
       "jawaban": "A",
       "pembahasan": "Nomor 39 Soal: Hasil dari adalah ... 3 5 × 25 −1, 2 × 7 ¹ 2 + 0, 25 Tips dan Trik! 1,2 = ⁶⁄₅ dan 7½ = ¹⁵⁄₂. Kerjakan tiap blok lalu gabungkan. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 6 ¹ 4 ✓ Jawaban: A Operasi Pecahan #2",
@@ -3102,11 +1243,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 8 ¹ 3 × 0, 12 + 4 ² 3 ÷ 1 ¹ 6 −3",
       "pilihan": {
-        "A": "2 ¹ 2",
-        "B": "1 ¹ 2",
-        "C": "1 ⁶ 7",
+        "A": "2 1/2",
+        "B": "1 1/2",
+        "C": "1 6/7",
         "D": "2",
-        "E": "3 ⁴ 9"
+        "E": "3 4/9"
       },
       "jawaban": "D",
       "pembahasan": "Nomor 40 Soal: Hasil dari adalah ... 8 ¹ 3 × 0, 12 + 4 ² 3 ÷ 1 ¹ 6 −3 Tips dan Trik! 0,12 = ³⁄₂₅ sehingga bisa dicoret dengan ²⁵⁄₃. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 2 ✓ Jawaban: D Operasi Pecahan #2",
@@ -3134,10 +1275,10 @@
       "pertanyaan": "Hasil dari adalah ... ( ² 3 + ¹ 4 ) × 12 −3 ¹ 2 ÷ 7",
       "pilihan": {
         "A": "10",
-        "B": "11 ¹ 2",
-        "C": "1 ¹ 14",
+        "B": "11 1/2",
+        "C": "1 1/14",
         "D": "11",
-        "E": "10 ¹ 2"
+        "E": "10 1/2"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 41 Soal: Hasil dari adalah ... ( ² 3 + ¹ 4 ) × 12 −3 ¹ 2 ÷ 7 Tips dan Trik! Kurung dikerjakan paling awal. Hasil kurung lalu dikali 12. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 10 ¹ 2 ✓ Jawaban: E Operasi Pecahan #2",
@@ -3164,11 +1305,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... (1 ¹ 2 −⁵ 6 ) × 4, 5 + 2 ÷ ² 3",
       "pilihan": {
-        "A": "4 ¹ 3",
+        "A": "4 1/3",
         "B": "6",
-        "C": "6 ¹ 2",
-        "D": "7 ¹ 2",
-        "E": "5 ¹ 2"
+        "C": "6 1/2",
+        "D": "7 1/2",
+        "E": "5 1/2"
       },
       "jawaban": "B",
       "pembahasan": "Nomor 42 Soal: Hasil dari adalah ... (1 ¹ 2 −⁵ 6 ) × 4, 5 + 2 ÷ ² 3 Tips dan Trik! Isi kurung disamakan penyebutnya dulu. 4,5 = ⁹⁄₂. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 6 ✓ Jawaban: B Operasi Pecahan #2",
@@ -3195,11 +1336,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 3 4 ÷ ( ¹ 2 + ¹ 4 ) × 2 ¹ 2 −0, 75",
       "pilihan": {
-        "A": "1 ³ 4",
-        "B": "1 ¹ 2",
-        "C": "3 ¹ 4",
+        "A": "1 3/4",
+        "B": "1 1/2",
+        "C": "3 1/4",
         "D": "2",
-        "E": "2 ³ 4 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 21 Operasi Pecahan #2"
+        "E": "2 3/4"
       },
       "jawaban": "A",
       "pembahasan": "Nomor 43 Soal: Hasil dari adalah ... 3 4 ÷ ( ¹ 2 + ¹ 4 ) × 2 ¹ 2 −0, 75 Tips dan Trik! Hitung isi kurung dulu, baru bagi dan kali dari kiri. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ³ 4 ✓ Jawaban: A Operasi Pecahan #2",
@@ -3227,11 +1368,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 2 −⁵ 6 × 3 ³ 5 + ¹ 2",
       "pilihan": {
-        "A": "−4 ¹ 2",
+        "A": "-4 1/2",
         "B": "0",
-        "C": "4 ⁷ 10",
-        "D": "−1",
-        "E": "−¹ 2"
+        "C": "4 7/10",
+        "D": "-1",
+        "E": "-1/2"
       },
       "jawaban": "E",
       "pembahasan": "Nomor 44 Soal: Hasil dari adalah ... 2 −⁵ 6 × 3 ³ 5 + ¹ 2 Tips dan Trik! Hasil soal ini negatif. Kerjakan perkalian dulu. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . −¹ 2 ✓ Jawaban: E Operasi Pecahan #2",
@@ -3258,11 +1399,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 1 4 −2 ¹ 2 ÷ ³ 4 + 1 ² 3",
       "pilihan": {
-        "A": "−1 ¹ 3",
-        "B": "1 24",
-        "C": "−1 ⁵ 12",
-        "D": "− 5 12",
-        "E": "−1 ¹ 2"
+        "A": "-1 1/3",
+        "B": "1/24",
+        "C": "-1 5/12",
+        "D": "-5/12",
+        "E": "-1 1/2"
       },
       "jawaban": "C",
       "pembahasan": "Nomor 45 Soal: Hasil dari adalah ... 1 4 −2 ¹ 2 ÷ ³ 4 + 1 ² 3 Tips dan Trik! Hasil soal ini negatif. Setelah blok selesai, samakan penyebut semua pecahan. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . −1 ⁵ 12 ✓ Jawaban: C Operasi Pecahan #2",
@@ -3289,11 +1430,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... (0, 5 + ² 3 ) × 1, 2 −1 ³ 4 ÷ 2 ¹ 3",
       "pilihan": {
-        "A": "7 10",
-        "B": "13 20",
-        "C": "− 3 20",
-        "D": "3 5",
-        "E": "−2 ³ 20"
+        "A": "7/10",
+        "B": "13/20",
+        "C": "-3/20",
+        "D": "3/5",
+        "E": "-2 3/20"
       },
       "jawaban": "B",
       "pembahasan": "Nomor 46 Soal: Hasil dari adalah ... (0, 5 + ² 3 ) × 1, 2 −1 ³ 4 ÷ 2 ¹ 3 Tips dan Trik! Ubah 0,5 ke ½ di dalam kurung. 1,2 = ⁶⁄₅. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 13 20 ✓ Jawaban: B Operasi Pecahan #2",
@@ -3321,10 +1462,10 @@
       "pertanyaan": "Hasil dari adalah ... 37, 5% × 4 ⁴ 5 ÷ 0, 9 + ¹ 3",
       "pilihan": {
         "A": "2",
-        "B": "1 ² 3",
-        "C": "2 ² 3",
-        "D": "2 ¹ 3",
-        "E": "3 ¹ 3 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 22 Operasi Pecahan #2"
+        "B": "1 2/3",
+        "C": "2 2/3",
+        "D": "2 1/3",
+        "E": "3 1/3"
       },
       "jawaban": "D",
       "pembahasan": "Nomor 47 Soal: Hasil dari adalah ... 37, 5% × 4 ⁴ 5 ÷ 0, 9 + ¹ 3 Tips dan Trik! Satu blok berisi × lalu ÷. 37,5% = ⅜ dan 0,9 = ⁹⁄₁₀. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 2 ¹ 3 ✓ Jawaban: D Operasi Pecahan #2",
@@ -3352,11 +1493,11 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 4 ¹ 2 × ² 3 −( ³ 4 −¹ 6 ) × 2 ² 5",
       "pilihan": {
-        "A": "5 ⁴ 5",
-        "B": "1 ⁴ 5",
-        "C": "1 ³ 5",
-        "D": "1 ² 5",
-        "E": "4 ² 5"
+        "A": "5 4/5",
+        "B": "1 4/5",
+        "C": "1 3/5",
+        "D": "1 2/5",
+        "E": "4 2/5"
       },
       "jawaban": "C",
       "pembahasan": "Nomor 48 Soal: Hasil dari adalah ... 4 ¹ 2 × ² 3 −( ³ 4 −¹ 6 ) × 2 ² 5 Tips dan Trik! Kerjakan isi kurung dulu, lalu dua blok perkalian. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ³ 5 ✓ Jawaban: C Operasi Pecahan #2",
@@ -3386,7 +1527,7 @@
         "A": "17",
         "B": "18",
         "C": "16",
-        "D": "11 ⁴ 9",
+        "D": "11 4/9",
         "E": "19"
       },
       "jawaban": "A",
@@ -3414,13 +1555,13 @@
       "subkategori": "Operasi Pecahan",
       "pertanyaan": "Hasil dari adalah ... 5 ¹ 4 ÷ 0, 35 × ² 5 −( ¹ 2 + ¹ 3 )",
       "pilihan": {
-        "A": "6 ¹ 6",
+        "A": "6 1/6",
         "B": "5",
-        "C": "5 ¹ 3",
-        "D": "5 ¹ 6",
-        "E": "6 ⁵ 6 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 23"
+        "C": "5 1/3",
+        "D": "5 1/6",
+        "E": "6 5/6"
       },
-      "jawaban": "E",
+      "jawaban": "D",
       "pembahasan": "Nomor 50 Soal: Hasil dari adalah ... 5 ¹ 4 ÷ 0, 35 × ² 5 −( ¹ 2 + ¹ 3 ) Tips dan Trik! 0,35 = ⁷⁄₂₀. Kurung di akhir tetap dihitung lebih dulu sebelum dikurangkan. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 5 ¹ 6 ✓ Jawaban: D",
       "tkpScores": null,
       "source": {

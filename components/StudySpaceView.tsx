@@ -486,7 +486,7 @@ function StudyPracticeRunner({
                 </div>
               </div>
             ))}
-            <QuestionExplanationExtras sourceNote={current.sourceNote} langkahHitung={current.langkahHitung} />
+            <QuestionExplanationExtras sourceNote={current.sourceNote} langkahHitung={current.langkahHitung} legacyNote={current.legacyNote} />
           </div>
 
           <div className="flex flex-wrap gap-2 mt-1">

@@ -183,6 +183,7 @@ export interface Question {
   pembahasan: string;
   sourceNote?: string;
   langkahHitung?: string;
+  legacyNote?: string;
   tkpScores: { A: number; B: number; C: number; D: number; E: number } | null;
   imageSrc?: string;
   imageAlt?: string;

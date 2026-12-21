@@ -330,7 +330,7 @@ function QuestionStudyCard({
                         </div>
                       </div>
                     ))}
-                    <QuestionExplanationExtras sourceNote={question.sourceNote} langkahHitung={question.langkahHitung} />
+                    <QuestionExplanationExtras sourceNote={question.sourceNote} langkahHitung={question.langkahHitung} legacyNote={question.legacyNote} />
                   </div>
                 ) : (
                   <p className="text-xs text-slate-300 bg-[#0b1120]/80 border border-slate-800 rounded-lg px-3 py-2 leading-relaxed">

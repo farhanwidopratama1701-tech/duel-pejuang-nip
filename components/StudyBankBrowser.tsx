@@ -462,7 +462,7 @@ export default function StudyBankBrowser({
                             </div>
                           </div>
                         ))}
-                        <QuestionExplanationExtras sourceNote={q.sourceNote} langkahHitung={q.langkahHitung} />
+                        <QuestionExplanationExtras sourceNote={q.sourceNote} langkahHitung={q.langkahHitung} legacyNote={q.legacyNote} />
                       </div>
                     )}
                   </div>

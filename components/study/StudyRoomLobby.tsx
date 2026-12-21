@@ -3096,7 +3096,7 @@ export default function StudyRoomLobby({
                       </div>
                     </section>
                   ))}
-                  <QuestionExplanationExtras sourceNote={currentQuestion.sourceNote} langkahHitung={currentQuestion.langkahHitung} />
+                  <QuestionExplanationExtras sourceNote={currentQuestion.sourceNote} langkahHitung={currentQuestion.langkahHitung} legacyNote={currentQuestion.legacyNote} />
                 </div>
               </div>
             )}
