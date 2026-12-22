@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-penalaran-induktif-4-50-soal",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -35,7 +35,7 @@
         "E": "Banyak penjual yang pendapatannya turun memilih menutup toko mereka di aplikasi itu."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 1 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat klaim aplikasi tersebut paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: 95% penjual aktif merasa pendapatan naik → 95% penjual pendapatannya naik. Bisa salah kalau: penjual yang rugi sudah berhenti dan tidak ikut survei. Celah: sampel tidak mewakili Cek opsi ✗ A. “Survei itu diisi oleh lebih dari…” → TERUS KENAPA? Jumlah banyak tidak menjamin mewakili. ✗ B. “Survei dilakukan pada bulan Ramadan ketika…” → TERUS KENAPA? Klaimnya soal \"sejak bergabung\", bukan musim belanja. ✗ C. “Aplikasi itu sering mengadakan promo gratis…” → TERUS KENAPA? Kalau sering promo, tidak ada pengaruhnya ke pendapat. ✗ D. “Sebagian penjual mengeluh potongan biaya layanan…” → TERUS KENAPA? Mereka tetap bisa merasa pendapatannya naik. ✓ E. “Banyak penjual yang pendapatannya turun memilih…” → TAPI yang rugi sudah keluar dan tidak ikut survei. Pengecoh terkuat: A terlihat seperti bukti kuat karena jumlahnya besar. Tapi sampel besar tetap bias kalau penjual yang rugi tidak ikut. ✓ Jawaban: E Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 1 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat klaim aplikasi tersebut paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: 95% penjual aktif merasa pendapatan naik → 95% penjual pendapatannya naik. Bisa salah kalau: penjual yang rugi sudah berhenti dan tidak ikut survei. Celah: sampel tidak mewakili Cek opsi\n✗ A. “Survei itu diisi oleh lebih dari…” → TERUS KENAPA? Jumlah banyak tidak menjamin mewakili.\n✗ B. “Survei dilakukan pada bulan Ramadan ketika…” → TERUS KENAPA? Klaimnya soal \"sejak bergabung\", bukan musim belanja.\n✗ C. “Aplikasi itu sering mengadakan promo gratis…” → TERUS KENAPA? Kalau sering promo, tidak ada pengaruhnya ke pendapat.\n✗ D. “Sebagian penjual mengeluh potongan biaya layanan…” → TERUS KENAPA? Mereka tetap bisa merasa pendapatannya naik.\n✓ E. “Banyak penjual yang pendapatannya turun memilih…” → TAPI yang rugi sudah keluar dan tidak ikut survei. Pengecoh terkuat: A terlihat seperti bukti kuat karena jumlahnya besar. Tapi sampel besar tetap bias kalau penjual yang rugi tidak ikut.\n\n✓ Jawaban: E Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -51,7 +51,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-002",
@@ -66,7 +66,7 @@
         "E": "Jumlah pendaftar tahun ini lebih banyak daripada tiga tahun lalu. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 5 Penalaran Induktif · Paket 4"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 2 · Pola 2 · Mudah Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: pendaftar naik, kuota tetap + yang gugur kebanyakan tidak melengkapi berkas. Cek opsi ✗ A. “Kelengkapan berkas memengaruhi peluang pendaftar untuk…” → sesuai teks: sebagian besar yang gugur tidak melengkapi berkas. ✗ B. “Kuota penerima beasiswa tidak mengikuti kenaikan…” → sesuai teks: sesuai kalimat pertama. ✗ C. “Persaingan untuk mendapatkan beasiswa daerah semakin…” → sesuai teks: pendaftar naik dengan kuota tetap = persaingan makin ketat. ✓ D. “Peluang setiap pendaftar untuk diterima semakin…” → tidak sesuai teks: pendaftar naik, kuota tetap, berarti peluang tiap pendaftar justru turun. ✗ E. “Jumlah pendaftar tahun ini lebih banyak…” → sesuai teks: pendaftar naik setiap tahun. Pengecoh terkuat: D butuh sedikit hitungan. Kuota tetap dibagi pendaftar yang makin banyak, jadi peluang tiap orang mengecil. ✓ Jawaban: D Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 2 · Pola 2 · Mudah\n\nMaksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: pendaftar naik, kuota tetap + yang gugur kebanyakan tidak melengkapi berkas. Cek opsi\n✗ A. “Kelengkapan berkas memengaruhi peluang pendaftar untuk…” → sesuai teks: sebagian besar yang gugur tidak melengkapi berkas.\n✗ B. “Kuota penerima beasiswa tidak mengikuti kenaikan…” → sesuai teks: sesuai kalimat pertama.\n✗ C. “Persaingan untuk mendapatkan beasiswa daerah semakin…” → sesuai teks: pendaftar naik dengan kuota tetap = persaingan makin ketat.\n✓ D. “Peluang setiap pendaftar untuk diterima semakin…” → tidak sesuai teks: pendaftar naik, kuota tetap, berarti peluang tiap pendaftar justru turun.\n✗ E. “Jumlah pendaftar tahun ini lebih banyak…” → sesuai teks: pendaftar naik setiap tahun. Pengecoh terkuat: D butuh sedikit hitungan. Kuota tetap dibagi pendaftar yang makin banyak, jadi peluang tiap orang mengecil.\n\n✓ Jawaban: D Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -83,7 +83,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-003",
@@ -98,7 +98,7 @@
         "E": "Nilai kuis jam terakhir naik di kelas yang memakai peregangan, tetapi tetap di kelas lain dengan guru dan materi sama."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 3 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat pendapat kepala sekolah paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: peregangan → badan segar → siswa lebih fokus. Bisa salah kalau: siswa lebih fokus karena hal lain, atau peregangan justru mengganggu. Celah: penyebab lain disingkirkan Cek opsi ✗ A. “Selama program berjalan, sekolah juga mengurangi…” → TAPI ada penyebab lain yang membuat siswa lebih segar. ✗ B. “Gerakan peregangan dipandu langsung oleh guru…” → TERUS KENAPA? Siapa yang memandu tidak membuktikan siswa lebih fokus. ✗ C. “Sekolah itu memiliki 24 rombongan belajar…” → TERUS KENAPA? Hanya data jumlah kelas. ✗ D. “Guru melaporkan siswa justru sulit tenang…” → TAPI peregangan malah mengganggu fokus. ✓ E. “Nilai kuis jam terakhir naik di…” → BUKTINYA ada pembanding dengan guru dan materi yang sama. Pengecoh terkuat: B terdengar profesional sehingga dikira mendukung. Tapi siapa yang memandu tidak membuktikan siswa jadi lebih fokus. ✓ Jawaban: E Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 3 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat pendapat kepala sekolah paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: peregangan → badan segar → siswa lebih fokus. Bisa salah kalau: siswa lebih fokus karena hal lain, atau peregangan justru mengganggu. Celah: penyebab lain disingkirkan Cek opsi\n✗ A. “Selama program berjalan, sekolah juga mengurangi…” → TAPI ada penyebab lain yang membuat siswa lebih segar.\n✗ B. “Gerakan peregangan dipandu langsung oleh guru…” → TERUS KENAPA? Siapa yang memandu tidak membuktikan siswa lebih fokus.\n✗ C. “Sekolah itu memiliki 24 rombongan belajar…” → TERUS KENAPA? Hanya data jumlah kelas.\n✗ D. “Guru melaporkan siswa justru sulit tenang…” → TAPI peregangan malah mengganggu fokus.\n✓ E. “Nilai kuis jam terakhir naik di…” → BUKTINYA ada pembanding dengan guru dan materi yang sama. Pengecoh terkuat: B terdengar profesional sehingga dikira mendukung. Tapi siapa yang memandu tidak membuktikan siswa jadi lebih fokus.\n\n✓ Jawaban: E Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -114,7 +114,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-004",
@@ -129,7 +129,7 @@
         "E": "Banyak petani peserta tidak menerapkan materi sekolah lapang di sawahnya. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Penalaran Induktif · Paket 4"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 4 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat pendapat kepala dinas tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: sekolah lapang → petani paham pengendalian hama → serangan hama turun. Bisa salah kalau: hama turun karena hal lain, atau petani tidak menerapkan ilmunya. Celah: penyebab lain disingkirkan Cek opsi ✗ A. “Tahun lalu curah hujan di daerah…” → TAPI hama turun karena cuaca, bukan karena sekolah lapang. ✗ B. “Sekolah lapang diadakan di balai desa…” → TERUS KENAPA? Hanya jadwal kegiatan. ✓ C. “Di desa peserta sekolah lapang serangan…” → BUKTINYA ada pembanding: yang ikut turun, yang tidak ikut tetap tinggi. ✗ D. “Sebagian besar peserta sekolah lapang berusia…” → TERUS KENAPA? Usia peserta tidak menyentuh serangan hama. ✗ E. “Banyak petani peserta tidak menerapkan materi…” → TAPI ilmunya tidak dipakai. Pengecoh terkuat: A juga membahas hama yang berkurang, jadi terasa mendukung. Tapi penyebabnya cuaca, bukan sekolah lapang. Arahnya justru melemahkan. ✓ Jawaban: C Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 4 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat pendapat kepala dinas tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: sekolah lapang → petani paham pengendalian hama → serangan hama turun. Bisa salah kalau: hama turun karena hal lain, atau petani tidak menerapkan ilmunya. Celah: penyebab lain disingkirkan Cek opsi\n✗ A. “Tahun lalu curah hujan di daerah…” → TAPI hama turun karena cuaca, bukan karena sekolah lapang.\n✗ B. “Sekolah lapang diadakan di balai desa…” → TERUS KENAPA? Hanya jadwal kegiatan.\n✓ C. “Di desa peserta sekolah lapang serangan…” → BUKTINYA ada pembanding: yang ikut turun, yang tidak ikut tetap tinggi.\n✗ D. “Sebagian besar peserta sekolah lapang berusia…” → TERUS KENAPA? Usia peserta tidak menyentuh serangan hama.\n✗ E. “Banyak petani peserta tidak menerapkan materi…” → TAPI ilmunya tidak dipakai. Pengecoh terkuat: A juga membahas hama yang berkurang, jadi terasa mendukung. Tapi penyebabnya cuaca, bukan sekolah lapang. Arahnya justru melemahkan.\n\n✓ Jawaban: C Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -146,7 +146,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-005",
@@ -161,7 +161,7 @@
         "E": "Mahasiswa yang sejak semester awal sudah ber-IPK tinggi memang lebih betah belajar di perpustakaan."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 5 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat kesimpulan bagian akademik paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: rajin ke perpustakaan, IPK tinggi → perpustakaan menaikkan IPK. Bisa salah kalau: urutannya terbalik. Mahasiswa ber-IPK tinggi memang lebih rajin ke perpustakaan. Celah: sebab-akibat terbalik Cek opsi ✗ A. “Perpustakaan menyediakan koleksi buku digital yang…” → TERUS KENAPA? Buku digital tidak menjelaskan hubungan kunjungan dan IPK. ✗ B. “Jumlah pengunjung perpustakaan paling banyak terjadi…” → TERUS KENAPA? Hanya pola waktu kunjungan. ✗ C. “Sebagian mahasiswa mengeluh ruang baca perpustakaan…” → TERUS KENAPA? Keluhan kenyamanan tidak menyentuh IPK. ✗ D. “Perpustakaan kampus buka dari pukul 07.00…” → TERUS KENAPA? Kalau buka sampai malam, tidak ada pengaruhnya ke pendapat. ✓ E. “Mahasiswa yang sejak semester awal sudah…” → TAPI yang ber-IPK tinggi memang yang rajin ke sana. Pengecoh terkuat: C bernada negatif sehingga terasa memperlemah. Tapi kenyamanan ruang baca tidak membantah hubungan perpustakaan dengan IPK. ✓ Jawaban: E Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 5 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat kesimpulan bagian akademik paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: rajin ke perpustakaan, IPK tinggi → perpustakaan menaikkan IPK. Bisa salah kalau: urutannya terbalik. Mahasiswa ber-IPK tinggi memang lebih rajin ke perpustakaan. Celah: sebab-akibat terbalik Cek opsi\n✗ A. “Perpustakaan menyediakan koleksi buku digital yang…” → TERUS KENAPA? Buku digital tidak menjelaskan hubungan kunjungan dan IPK.\n✗ B. “Jumlah pengunjung perpustakaan paling banyak terjadi…” → TERUS KENAPA? Hanya pola waktu kunjungan.\n✗ C. “Sebagian mahasiswa mengeluh ruang baca perpustakaan…” → TERUS KENAPA? Keluhan kenyamanan tidak menyentuh IPK.\n✗ D. “Perpustakaan kampus buka dari pukul 07.00…” → TERUS KENAPA? Kalau buka sampai malam, tidak ada pengaruhnya ke pendapat.\n✓ E. “Mahasiswa yang sejak semester awal sudah…” → TAPI yang ber-IPK tinggi memang yang rajin ke sana. Pengecoh terkuat: C bernada negatif sehingga terasa memperlemah. Tapi kenyamanan ruang baca tidak membantah hubungan perpustakaan dengan IPK.\n\n✓ Jawaban: E Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -177,7 +177,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-006",
@@ -192,7 +192,7 @@
         "E": "Sebagian guru belum terbiasa mengajar dengan tablet di kelas. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Penalaran Induktif · Paket 4"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 6 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan kepala sekolah paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: buku digital → tidak beli buku cetak → hemat. Bisa salah kalau: biaya tablet dan lisensi lebih besar dari penghematan buku cetak. Celah: hasil lebih besar dari biaya Cek opsi ✗ A. “Buku cetak yang lama akan disumbangkan…” → TERUS KENAPA? Kalau disumbangkan, tidak ada pengaruhnya ke pendapat. ✗ B. “Sekolah itu memiliki sekitar 600 siswa…” → TERUS KENAPA? Hanya data jumlah siswa. ✓ C. “Biaya tablet dan lisensi selama lima…” → BUKTINYA biaya digital lebih murah. ✗ D. “Siswa dapat membaca buku digital kapan…” → TERUS KENAPA? Kemudahan membaca bukan soal hemat. ✗ E. “Sebagian guru belum terbiasa mengajar dengan…” → TERUS KENAPA? Kebiasaan guru tidak menghitung biaya. Pengecoh terkuat: D terdengar sebagai keunggulan buku digital sehingga dikira memperkuat. Tapi keyakinannya soal hemat biaya, bukan soal kemudahan. ✓ Jawaban: C Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 6 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan kepala sekolah paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: buku digital → tidak beli buku cetak → hemat. Bisa salah kalau: biaya tablet dan lisensi lebih besar dari penghematan buku cetak. Celah: hasil lebih besar dari biaya Cek opsi\n✗ A. “Buku cetak yang lama akan disumbangkan…” → TERUS KENAPA? Kalau disumbangkan, tidak ada pengaruhnya ke pendapat.\n✗ B. “Sekolah itu memiliki sekitar 600 siswa…” → TERUS KENAPA? Hanya data jumlah siswa.\n✓ C. “Biaya tablet dan lisensi selama lima…” → BUKTINYA biaya digital lebih murah.\n✗ D. “Siswa dapat membaca buku digital kapan…” → TERUS KENAPA? Kemudahan membaca bukan soal hemat.\n✗ E. “Sebagian guru belum terbiasa mengajar dengan…” → TERUS KENAPA? Kebiasaan guru tidak menghitung biaya. Pengecoh terkuat: D terdengar sebagai keunggulan buku digital sehingga dikira memperkuat. Tapi keyakinannya soal hemat biaya, bukan soal kemudahan.\n\n✓ Jawaban: C Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -209,7 +209,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-007",
@@ -224,7 +224,7 @@
         "E": "Aktivitas fisik yang semakin berat selalu memberikan manfaat yang semakin besar."
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 7 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: jalan kaki menjaga kebugaran + batasan (setelah \"asalkan\"): konsisten dan istirahat cukup. Cek opsi ✗ A. “Berjalan kaki lebih baik dilakukan pada…” → tidak dibahas: waktu berjalan kaki tidak dibahas. ✗ B. “Waktu istirahat tidak berpengaruh terhadap manfaat…” → berlawanan: teks menjadikan istirahat yang cukup sebagai syarat. ✗ C. “Berjalan kaki 30 menit setiap hari…” → kata mutlak: \"Satu-satunya\" melebihi teks. Teks hanya menyebut jalan kaki sebagai contoh. ✓ D. “Jalan kaki rutin bermanfaat bagi kebugaran…” → sesuai teks: memuat manfaat dan kedua syaratnya. ✗ E. “Aktivitas fisik yang semakin berat selalu…” → melebihi teks: teks hanya membahas aktivitas ringan. Pengecoh terkuat: C terasa sesuai karena angka 30 menit persis sama dengan teks. Kata \"satu-satunya\" yang membuatnya gugur. Perhatikan juga, batasan di soal ini muncul setelah kata \"asalkan\", bukan \"namun\". ✓ Jawaban: D Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 7 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: jalan kaki menjaga kebugaran + batasan (setelah \"asalkan\"): konsisten dan istirahat cukup. Cek opsi\n✗ A. “Berjalan kaki lebih baik dilakukan pada…” → tidak dibahas: waktu berjalan kaki tidak dibahas.\n✗ B. “Waktu istirahat tidak berpengaruh terhadap manfaat…” → berlawanan: teks menjadikan istirahat yang cukup sebagai syarat.\n✗ C. “Berjalan kaki 30 menit setiap hari…” → kata mutlak: \"Satu-satunya\" melebihi teks. Teks hanya menyebut jalan kaki sebagai contoh.\n✓ D. “Jalan kaki rutin bermanfaat bagi kebugaran…” → sesuai teks: memuat manfaat dan kedua syaratnya.\n✗ E. “Aktivitas fisik yang semakin berat selalu…” → melebihi teks: teks hanya membahas aktivitas ringan. Pengecoh terkuat: C terasa sesuai karena angka 30 menit persis sama dengan teks. Kata \"satu-satunya\" yang membuatnya gugur. Perhatikan juga, batasan di soal ini muncul setelah kata \"asalkan\", bukan \"namun\".\n\n✓ Jawaban: D Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -240,7 +240,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-008",
@@ -255,7 +255,7 @@
         "E": "Jajak pendapat itu kebanyakan diisi oleh pegawai pemerintah kabupaten sendiri. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Induktif · Paket 4"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 8 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat kesimpulan bupati paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: 85% responden jajak pendapat puas → sebagian besar warga puas. Bisa salah kalau: responden tidak mewakili warga kabupaten. Celah: sampel tidak mewakili Cek opsi ✗ A. “Pelayanan yang dinilai meliputi pembuatan KTP,…” → TERUS KENAPA? Hanya jenis pelayanan. ✗ B. “Survei lembaga independen terhadap warga yang…” → BUKTINYA hasilnya cocok dengan survei lain. ✗ C. “Responden berasal dari semua kecamatan dengan…” → BUKTINYA responden mewakili warga. ✗ D. “Situs resmi kabupaten itu baru diperbarui…” → TERUS KENAPA? Tampilan situs tidak menyentuh siapa respondennya. ✓ E. “Jajak pendapat itu kebanyakan diisi oleh…” → TAPI respondennya pegawai, bukan warga umum. Pengecoh terkuat: C dan B membahas responden survei, persis inti soal. Tapi keduanya membuat hasil survei makin bisa dipercaya, jadi arahnya memperkuat. ✓ Jawaban: E Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 8 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat kesimpulan bupati paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: 85% responden jajak pendapat puas → sebagian besar warga puas. Bisa salah kalau: responden tidak mewakili warga kabupaten. Celah: sampel tidak mewakili Cek opsi\n✗ A. “Pelayanan yang dinilai meliputi pembuatan KTP,…” → TERUS KENAPA? Hanya jenis pelayanan.\n✗ B. “Survei lembaga independen terhadap warga yang…” → BUKTINYA hasilnya cocok dengan survei lain.\n✗ C. “Responden berasal dari semua kecamatan dengan…” → BUKTINYA responden mewakili warga.\n✗ D. “Situs resmi kabupaten itu baru diperbarui…” → TERUS KENAPA? Tampilan situs tidak menyentuh siapa respondennya.\n✓ E. “Jajak pendapat itu kebanyakan diisi oleh…” → TAPI respondennya pegawai, bukan warga umum. Pengecoh terkuat: C dan B membahas responden survei, persis inti soal. Tapi keduanya membuat hasil survei makin bisa dipercaya, jadi arahnya memperkuat.\n\n✓ Jawaban: E Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -272,7 +272,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-009",
@@ -287,7 +287,7 @@
         "E": "Biaya pemasangan irigasi tetes dapat tertutup dalam beberapa tahun."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 9 · Pola 2 · Mudah Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: irigasi tetes hemat air + biaya awal tinggi, tertutup dalam beberapa tahun. Cek opsi ✗ A. “Penggunaan air pada irigasi tetes lebih…” → sesuai teks: sesuai kalimat pertama. ✓ B. “Irigasi tetes menguntungkan sejak tahun pertama…” → tidak sesuai teks: teks bilang biaya awalnya tinggi dan baru tertutup dalam beberapa tahun. ✗ C. “Irigasi tetes dapat mengurangi kebutuhan tenaga…” → sesuai teks: teks menyebut ada penghematan tenaga kerja. ✗ D. “Irigasi tetes menyalurkan air langsung ke…” → sesuai teks: sesuai kalimat pertama. ✗ E. “Biaya pemasangan irigasi tetes dapat tertutup…” → sesuai teks: sesuai kalimat kedua. Pengecoh terkuat: C tidak tertulis persis di teks sehingga terasa ragu-ragu. Tapi \"penghematan tenaga kerja\" sama artinya dengan mengurangi kebutuhan tenaga kerja. ✓ Jawaban: B Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 9 · Pola 2 · Mudah\n\nMaksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: irigasi tetes hemat air + biaya awal tinggi, tertutup dalam beberapa tahun. Cek opsi\n✗ A. “Penggunaan air pada irigasi tetes lebih…” → sesuai teks: sesuai kalimat pertama.\n✓ B. “Irigasi tetes menguntungkan sejak tahun pertama…” → tidak sesuai teks: teks bilang biaya awalnya tinggi dan baru tertutup dalam beberapa tahun.\n✗ C. “Irigasi tetes dapat mengurangi kebutuhan tenaga…” → sesuai teks: teks menyebut ada penghematan tenaga kerja.\n✗ D. “Irigasi tetes menyalurkan air langsung ke…” → sesuai teks: sesuai kalimat pertama.\n✗ E. “Biaya pemasangan irigasi tetes dapat tertutup…” → sesuai teks: sesuai kalimat kedua. Pengecoh terkuat: C tidak tertulis persis di teks sehingga terasa ragu-ragu. Tapi \"penghematan tenaga kerja\" sama artinya dengan mengurangi kebutuhan tenaga kerja.\n\n✓ Jawaban: B Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -303,7 +303,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-010",
@@ -318,7 +318,7 @@
         "E": "Rentenir mengenakan bunga yang lebih tinggi daripada koperasi simpan pinjam. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Induktif · Paket 4"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 10 · Pola 2 · Mudah Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: koperasi = pinjaman berbunga ringan + keberlangsungannya bergantung pada disiplin anggota membayar. Cek opsi ✓ A. “Koperasi tetap dapat bertahan meskipun banyak…” → tidak sesuai teks: berlawanan dengan kalimat kedua. ✗ B. “Bunga pinjaman koperasi lebih ringan dibandingkan…” → sesuai teks: sesuai kalimat pertama. ✗ C. “Kedisiplinan membayar angsuran berpengaruh pada keberlangsungan…” → sesuai teks: sesuai kalimat kedua. ✗ D. “Anggota koperasi simpan pinjam memiliki akses…” → sesuai teks: sesuai kalimat pertama. ✗ E. “Rentenir mengenakan bunga yang lebih tinggi…” → sesuai teks: kalimat pertama dibalik, maknanya tetap sama. Pengecoh terkuat: E terlihat berbeda karena subjeknya rentenir. Padahal itu hanya kalimat pertama yang dibalik. Maknanya tetap sesuai teks. ✓ Jawaban: A Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 10 · Pola 2 · Mudah\n\nMaksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: koperasi = pinjaman berbunga ringan + keberlangsungannya bergantung pada disiplin anggota membayar. Cek opsi\n✓ A. “Koperasi tetap dapat bertahan meskipun banyak…” → tidak sesuai teks: berlawanan dengan kalimat kedua.\n✗ B. “Bunga pinjaman koperasi lebih ringan dibandingkan…” → sesuai teks: sesuai kalimat pertama.\n✗ C. “Kedisiplinan membayar angsuran berpengaruh pada keberlangsungan…” → sesuai teks: sesuai kalimat kedua.\n✗ D. “Anggota koperasi simpan pinjam memiliki akses…” → sesuai teks: sesuai kalimat pertama.\n✗ E. “Rentenir mengenakan bunga yang lebih tinggi…” → sesuai teks: kalimat pertama dibalik, maknanya tetap sama. Pengecoh terkuat: E terlihat berbeda karena subjeknya rentenir. Padahal itu hanya kalimat pertama yang dibalik. Maknanya tetap sesuai teks.\n\n✓ Jawaban: A Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -335,7 +335,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-011",
@@ -350,7 +350,7 @@
         "E": "Jaring nelayan di perairan sekitar banyak menjerat penyu dewasa dalam dua tahun terakhir."
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 11 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat dugaan pengelola taman nasional paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: lampu penginapan → penyu menghindari pantai → penyu bertelur berkurang. Bisa salah kalau: penyu berkurang karena sebab lain. Celah: penyebab lain disingkirkan Cek opsi ✗ A. “Penginapan baru itu memiliki 40 kamar…” → TERUS KENAPA? Hanya fasilitas penginapan. ✗ B. “Penyu dapat hidup hingga lebih dari…” → TERUS KENAPA? Hanya pengetahuan umum tentang penyu. ✓ C. “Penyu tetap banyak bertelur di bagian…” → BUKTINYA penyu hanya menghindari bagian yang terang. ✗ D. “Jumlah penyu yang bertelur ternyata juga…” → TAPI pantai tanpa lampu pun mengalami penurunan. ✗ E. “Jaring nelayan di perairan sekitar banyak…” → TAPI ada penyebab lain berkurangnya penyu. Pengecoh terkuat: D membahas penyu yang berkurang sehingga terasa nyambung. Tapi kalau pantai tanpa penginapan pun turun, lampu bukan penyebabnya. Arahnya melemahkan. ✓ Jawaban: C Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 11 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat dugaan pengelola taman nasional paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: lampu penginapan → penyu menghindari pantai → penyu bertelur berkurang. Bisa salah kalau: penyu berkurang karena sebab lain. Celah: penyebab lain disingkirkan Cek opsi\n✗ A. “Penginapan baru itu memiliki 40 kamar…” → TERUS KENAPA? Hanya fasilitas penginapan.\n✗ B. “Penyu dapat hidup hingga lebih dari…” → TERUS KENAPA? Hanya pengetahuan umum tentang penyu.\n✓ C. “Penyu tetap banyak bertelur di bagian…” → BUKTINYA penyu hanya menghindari bagian yang terang.\n✗ D. “Jumlah penyu yang bertelur ternyata juga…” → TAPI pantai tanpa lampu pun mengalami penurunan.\n✗ E. “Jaring nelayan di perairan sekitar banyak…” → TAPI ada penyebab lain berkurangnya penyu. Pengecoh terkuat: D membahas penyu yang berkurang sehingga terasa nyambung. Tapi kalau pantai tanpa penginapan pun turun, lampu bukan penyebabnya. Arahnya melemahkan.\n\n✓ Jawaban: C Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -366,7 +366,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-012",
@@ -381,7 +381,7 @@
         "E": "Toko roti lain di kota itu bekerja sama dengan aplikasi ojek daring. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Induktif · Paket 4"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 12 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan pemilik toko roti paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: antar gratis → pesanan naik → untung naik. Bisa salah kalau: biaya antar lebih besar dari tambahan untung. Celah: biaya lebih besar dari hasil Cek opsi ✓ A. “Biaya kurir untuk setiap pengantaran lebih…” → TAPI biaya kurir lebih besar dari untung pesanan. ✗ B. “Toko roti itu menjual lebih dari…” → TERUS KENAPA? Hanya jumlah varian. ✗ C. “Roti yang diantar dikemas dalam kotak…” → TERUS KENAPA? Hanya kemasan. ✗ D. “Sebagian pelanggan lebih suka datang langsung…” → TERUS KENAPA? Mereka tetap membeli, hanya caranya berbeda. ✗ E. “Toko roti lain di kota itu…” → TERUS KENAPA? Kalau toko lain pakai aplikasi, tidak ada pengaruhnya ke pendapat. Pengecoh terkuat: D terasa memperlemah karena ada pelanggan yang tidak memakai layanan antar. Tapi mereka tetap membeli, jadi tidak membuat untung turun. ✓ Jawaban: A Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 12 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan pemilik toko roti paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: antar gratis → pesanan naik → untung naik. Bisa salah kalau: biaya antar lebih besar dari tambahan untung. Celah: biaya lebih besar dari hasil Cek opsi\n✓ A. “Biaya kurir untuk setiap pengantaran lebih…” → TAPI biaya kurir lebih besar dari untung pesanan.\n✗ B. “Toko roti itu menjual lebih dari…” → TERUS KENAPA? Hanya jumlah varian.\n✗ C. “Roti yang diantar dikemas dalam kotak…” → TERUS KENAPA? Hanya kemasan.\n✗ D. “Sebagian pelanggan lebih suka datang langsung…” → TERUS KENAPA? Mereka tetap membeli, hanya caranya berbeda.\n✗ E. “Toko roti lain di kota itu…” → TERUS KENAPA? Kalau toko lain pakai aplikasi, tidak ada pengaruhnya ke pendapat. Pengecoh terkuat: D terasa memperlemah karena ada pelanggan yang tidak memakai layanan antar. Tapi mereka tetap membeli, jadi tidak membuat untung turun.\n\n✓ Jawaban: A Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -398,7 +398,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-013",
@@ -413,7 +413,7 @@
         "E": "Selama periode itu, jumlah pembeli dan jumlah apoteker yang bertugas sama dengan bulan sebelumnya."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 13 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat kesimpulan pemilik apotek paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: papan antrean dipasang, waktu tunggu turun → papan penyebabnya. Bisa salah kalau: waktu tunggu turun karena hal lain, misalnya pembeli berkurang atau apoteker ditambah. Celah: penyebab lain disingkirkan Cek opsi ✗ A. “Pembeli merasa lebih tenang karena bisa…” → TERUS KENAPA? Perasaan tenang belum membuktikan waktu tunggu turun karena papan. ✗ B. “Papan antrean digital menampilkan nomor yang…” → TERUS KENAPA? Hanya menjelaskan tampilan papan. ✗ C. “Papan antrean dibeli dari toko elektronik…” → TERUS KENAPA? Kalau bergaransi, tidak ada pengaruhnya ke pendapat. ✗ D. “Apotek lain di kota itu juga…” → TERUS KENAPA? Kalau apotek lain tertarik, tidak ada pengaruhnya ke pendapat. ✓ E. “Selama periode itu, jumlah pembeli dan…” → BUKTINYA penyebab lain tidak berubah. Pengecoh terkuat: A terdengar sangat positif sehingga dikira memperkuat. Tapi rasa tenang tidak membuktikan papan yang membuat pelayanan lebih cepat. ✓ Jawaban: E Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 13 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat kesimpulan pemilik apotek paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: papan antrean dipasang, waktu tunggu turun → papan penyebabnya. Bisa salah kalau: waktu tunggu turun karena hal lain, misalnya pembeli berkurang atau apoteker ditambah. Celah: penyebab lain disingkirkan Cek opsi\n✗ A. “Pembeli merasa lebih tenang karena bisa…” → TERUS KENAPA? Perasaan tenang belum membuktikan waktu tunggu turun karena papan.\n✗ B. “Papan antrean digital menampilkan nomor yang…” → TERUS KENAPA? Hanya menjelaskan tampilan papan.\n✗ C. “Papan antrean dibeli dari toko elektronik…” → TERUS KENAPA? Kalau bergaransi, tidak ada pengaruhnya ke pendapat.\n✗ D. “Apotek lain di kota itu juga…” → TERUS KENAPA? Kalau apotek lain tertarik, tidak ada pengaruhnya ke pendapat.\n✓ E. “Selama periode itu, jumlah pembeli dan…” → BUKTINYA penyebab lain tidak berubah. Pengecoh terkuat: A terdengar sangat positif sehingga dikira memperkuat. Tapi rasa tenang tidak membuktikan papan yang membuat pelayanan lebih cepat.\n\n✓ Jawaban: E Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -429,7 +429,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-014",
@@ -444,7 +444,7 @@
         "E": "Majalah itu juga memuat resep makanan sehat setiap edisinya. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Induktif · Paket 4"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 14 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat kesimpulan redaksi paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: 70% pembaca majalah rutin olahraga → sebagian besar orang Indonesia rutin olahraga. Bisa salah kalau: pembaca majalah kesehatan tidak mewakili orang Indonesia. Celah: sampel tidak mewakili Cek opsi ✗ A. “Majalah itu terbit setiap bulan dan…” → TERUS KENAPA? Hanya cara terbit dan jualnya. ✗ B. “Sebagian pembaca mengaku sulit menemukan waktu…” → TERUS KENAPA? Sudah tercakup di 30% sisanya. ✓ C. “Pembaca majalah kesehatan umumnya adalah orang…” → TAPI pembacanya memang orang yang peduli kesehatan. ✗ D. “Olahraga yang paling banyak dilakukan pembaca…” → TERUS KENAPA? Jenis olahraga tidak menyentuh keterwakilan. ✗ E. “Majalah itu juga memuat resep makanan…” → TERUS KENAPA? Kalau ada resep, tidak ada pengaruhnya ke pendapat. Pengecoh terkuat: B bernada negatif sehingga terasa memperlemah. Padahal pembaca yang sulit berolahraga sudah masuk dalam 30% sisanya. ✓ Jawaban: C Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 14 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat kesimpulan redaksi paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: 70% pembaca majalah rutin olahraga → sebagian besar orang Indonesia rutin olahraga. Bisa salah kalau: pembaca majalah kesehatan tidak mewakili orang Indonesia. Celah: sampel tidak mewakili Cek opsi\n✗ A. “Majalah itu terbit setiap bulan dan…” → TERUS KENAPA? Hanya cara terbit dan jualnya.\n✗ B. “Sebagian pembaca mengaku sulit menemukan waktu…” → TERUS KENAPA? Sudah tercakup di 30% sisanya.\n✓ C. “Pembaca majalah kesehatan umumnya adalah orang…” → TAPI pembacanya memang orang yang peduli kesehatan.\n✗ D. “Olahraga yang paling banyak dilakukan pembaca…” → TERUS KENAPA? Jenis olahraga tidak menyentuh keterwakilan.\n✗ E. “Majalah itu juga memuat resep makanan…” → TERUS KENAPA? Kalau ada resep, tidak ada pengaruhnya ke pendapat. Pengecoh terkuat: B bernada negatif sehingga terasa memperlemah. Padahal pembaca yang sulit berolahraga sudah masuk dalam 30% sisanya.\n\n✓ Jawaban: C Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -461,7 +461,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-015",
@@ -476,7 +476,7 @@
         "E": "Sistem kerja fleksibel selalu membuat laporan pegawai selesai tepat waktu."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 15 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: kerja fleksibel bisa mendukung kinerja + batasan: harus ada target yang jelas dan terukur. Cek opsi ✗ A. “Pegawai yang bekerja dari rumah merasa…” → tidak dibahas: perasaan pegawai tidak dibahas. ✓ B. “Kerja fleksibel dapat mendukung kinerja jika…” → sesuai teks: memuat gagasan dan batasan. ✗ C. “Seluruh instansi pemerintah sebaiknya segera menerapkan…” → melebihi teks: saran untuk seluruh instansi melebihi isi teks. ✗ D. “Penilaian kinerja tetap mudah dilakukan meskipun…” → berlawanan: teks bilang tanpa target, atasan sulit menilai. ✗ E. “Sistem kerja fleksibel selalu membuat laporan…” → kata mutlak: teks hanya menyebut \"di beberapa instansi\", bukan \"selalu\". Pengecoh terkuat: E terdengar didukung kalimat kedua. Tapi kalimat kedua hanya menyebut \"beberapa instansi\", sedangkan opsi memakai kata \"selalu\". ✓ Jawaban: B Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 15 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: kerja fleksibel bisa mendukung kinerja + batasan: harus ada target yang jelas dan terukur. Cek opsi\n✗ A. “Pegawai yang bekerja dari rumah merasa…” → tidak dibahas: perasaan pegawai tidak dibahas.\n✓ B. “Kerja fleksibel dapat mendukung kinerja jika…” → sesuai teks: memuat gagasan dan batasan.\n✗ C. “Seluruh instansi pemerintah sebaiknya segera menerapkan…” → melebihi teks: saran untuk seluruh instansi melebihi isi teks.\n✗ D. “Penilaian kinerja tetap mudah dilakukan meskipun…” → berlawanan: teks bilang tanpa target, atasan sulit menilai.\n✗ E. “Sistem kerja fleksibel selalu membuat laporan…” → kata mutlak: teks hanya menyebut \"di beberapa instansi\", bukan \"selalu\". Pengecoh terkuat: E terdengar didukung kalimat kedua. Tapi kalimat kedua hanya menyebut \"beberapa instansi\", sedangkan opsi memakai kata \"selalu\".\n\n✓ Jawaban: B Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -492,7 +492,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-016",
@@ -507,7 +507,7 @@
         "E": "Sebagian pesan berantai memuat informasi kesehatan yang belum terbukti. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Induktif · Paket 4"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 16 · Pola 2 · Mudah Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: pesan berantai sering memuat info kesehatan belum terbukti + lansia rentan + pelatihan cek fakta membantu. Cek opsi ✓ A. “Semua informasi kesehatan dalam pesan berantai…” → tidak sesuai teks: teks hanya menulis \"sering\" dan \"belum terbukti\". Belum terbukti tidak sama dengan pasti salah. ✗ B. “Pelatihan cek fakta dapat membantu lansia…” → sesuai teks: sesuai kalimat ketiga. ✗ C. “Pesan berantai dapat tersebar melalui grup…” → sesuai teks: sesuai kalimat pertama. ✗ D. “Kebiasaan memercayai kiriman kerabat membuat lansia…” → sesuai teks: sesuai kalimat kedua. ✗ E. “Sebagian pesan berantai memuat informasi kesehatan…” → sesuai teks: \"Sering\" berarti sebagian, sesuai teks. Pengecoh terkuat: A terasa benar karena kita sering mendengar hoaks kesehatan. Tapi jawablah berdasarkan teks, bukan pengalaman pribadi. \"Belum terbukti\" tidak sama dengan \"pasti salah\". ✓ Jawaban: A Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 16 · Pola 2 · Mudah\n\nMaksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: pesan berantai sering memuat info kesehatan belum terbukti + lansia rentan + pelatihan cek fakta membantu. Cek opsi\n✓ A. “Semua informasi kesehatan dalam pesan berantai…” → tidak sesuai teks: teks hanya menulis \"sering\" dan \"belum terbukti\". Belum terbukti tidak sama dengan pasti salah.\n✗ B. “Pelatihan cek fakta dapat membantu lansia…” → sesuai teks: sesuai kalimat ketiga.\n✗ C. “Pesan berantai dapat tersebar melalui grup…” → sesuai teks: sesuai kalimat pertama.\n✗ D. “Kebiasaan memercayai kiriman kerabat membuat lansia…” → sesuai teks: sesuai kalimat kedua.\n✗ E. “Sebagian pesan berantai memuat informasi kesehatan…” → sesuai teks: \"Sering\" berarti sebagian, sesuai teks. Pengecoh terkuat: A terasa benar karena kita sering mendengar hoaks kesehatan. Tapi jawablah berdasarkan teks, bukan pengalaman pribadi. \"Belum terbukti\" tidak sama dengan \"pasti salah\".\n\n✓ Jawaban: A Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -524,7 +524,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-017",
@@ -539,7 +539,7 @@
         "E": "Ramainya kunjungan dapat menguntungkan warga, tetapi perlu dibatasi agar alam tidak rusak."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 17 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: kunjungan wisata menambah pendapatan warga + batasan: perlu pembatasan agar alam tidak rusak. Cek opsi ✗ A. “Setiap destinasi wisata yang viral di…” → kata mutlak: teks hanya menyebut \"berisiko\" dan \"apabila tidak dibatasi\". ✗ B. “Lonjakan kunjungan wisata tidak memengaruhi pendapatan…” → berlawanan: teks bilang lonjakan kunjungan menambah pendapatan warga. ✗ C. “Promosi destinasi wisata melalui media sosial…” → tidak dibahas: penghentian promosi tidak dibahas. ✗ D. “Wisatawan lebih menyukai destinasi terpencil daripada…” → tidak dibahas: selera wisatawan tidak dibahas. ✓ E. “Ramainya kunjungan dapat menguntungkan warga, tetapi…” → sesuai teks: memuat manfaat dan risikonya. Pengecoh terkuat: A terdengar seperti peringatan di teks. Tapi teks hanya menyebut \"berisiko\" dengan syarat \"apabila tidak dibatasi\", bukan \"pasti rusak\". ✓ Jawaban: E Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 17 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: kunjungan wisata menambah pendapatan warga + batasan: perlu pembatasan agar alam tidak rusak. Cek opsi\n✗ A. “Setiap destinasi wisata yang viral di…” → kata mutlak: teks hanya menyebut \"berisiko\" dan \"apabila tidak dibatasi\".\n✗ B. “Lonjakan kunjungan wisata tidak memengaruhi pendapatan…” → berlawanan: teks bilang lonjakan kunjungan menambah pendapatan warga.\n✗ C. “Promosi destinasi wisata melalui media sosial…” → tidak dibahas: penghentian promosi tidak dibahas.\n✗ D. “Wisatawan lebih menyukai destinasi terpencil daripada…” → tidak dibahas: selera wisatawan tidak dibahas.\n✓ E. “Ramainya kunjungan dapat menguntungkan warga, tetapi…” → sesuai teks: memuat manfaat dan risikonya. Pengecoh terkuat: A terdengar seperti peringatan di teks. Tapi teks hanya menyebut \"berisiko\" dengan syarat \"apabila tidak dibatasi\", bukan \"pasti rusak\".\n\n✓ Jawaban: E Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -555,7 +555,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-018",
@@ -570,7 +570,7 @@
         "E": "Lampu taman yang dipilih memakai teknologi hemat energi dengan umur pakai panjang. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Induktif · Paket 4"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 18 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan wali kota paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: taman terang → warga mau datang malam hari. Bisa salah kalau: alasan warga tidak ke taman malam hari bukan karena gelap. Celah: syarat rencana terpenuhi Cek opsi ✗ A. “Sebagian warga khawatir tagihan listrik kota…” → TERUS KENAPA? Kekhawatiran biaya tidak menyentuh jumlah pengunjung. ✓ B. “Survei menunjukkan warga enggan ke taman…” → BUKTINYA hambatan utamanya memang gelap. ✗ C. “Lampu akan dipasang oleh dinas pertamanan…” → TERUS KENAPA? Kalau dipasang dinas, tidak ada pengaruhnya ke pendapat. ✗ D. “Taman-taman kota tersebut dibangun pada masa…” → TERUS KENAPA? Hanya sejarah taman. ✗ E. “Lampu taman yang dipilih memakai teknologi…” → TERUS KENAPA? Kalau hemat energi, tidak ada pengaruhnya ke pendapat. Pengecoh terkuat: A bernada keberatan sehingga terasa memperlemah. Tapi soalnya meminta MEMPERKUAT, dan tagihan listrik tidak menyentuh minat warga. ✓ Jawaban: B Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 18 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan wali kota paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: taman terang → warga mau datang malam hari. Bisa salah kalau: alasan warga tidak ke taman malam hari bukan karena gelap. Celah: syarat rencana terpenuhi Cek opsi\n✗ A. “Sebagian warga khawatir tagihan listrik kota…” → TERUS KENAPA? Kekhawatiran biaya tidak menyentuh jumlah pengunjung.\n✓ B. “Survei menunjukkan warga enggan ke taman…” → BUKTINYA hambatan utamanya memang gelap.\n✗ C. “Lampu akan dipasang oleh dinas pertamanan…” → TERUS KENAPA? Kalau dipasang dinas, tidak ada pengaruhnya ke pendapat.\n✗ D. “Taman-taman kota tersebut dibangun pada masa…” → TERUS KENAPA? Hanya sejarah taman.\n✗ E. “Lampu taman yang dipilih memakai teknologi…” → TERUS KENAPA? Kalau hemat energi, tidak ada pengaruhnya ke pendapat. Pengecoh terkuat: A bernada keberatan sehingga terasa memperlemah. Tapi soalnya meminta MEMPERKUAT, dan tagihan listrik tidak menyentuh minat warga.\n\n✓ Jawaban: B Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -587,7 +587,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-019",
@@ -602,7 +602,7 @@
         "E": "Servis gratis hanya mencakup pemeriksaan rem, rantai, dan tekanan ban."
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 19 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan pemilik bengkel paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: servis gratis → pelanggan baru datang → untung naik. Bisa salah kalau: pelanggan gratis tidak kembali, sehingga hanya menambah biaya. Celah: biaya lebih besar dari hasil Cek opsi ✗ A. “Mekanik bengkel mengeluh pekerjaan mereka bertambah…” → TERUS KENAPA? Keluhan mekanik tidak menghitung untung-rugi. ✗ B. “Bengkel lain di sekitar sana tidak…” → TERUS KENAPA? Kebijakan bengkel lain tidak menyentuh untung bengkel ini. ✓ C. “Sebagian besar pelanggan baru hanya datang…” → TAPI pelanggan gratis tidak kembali. ✗ D. “Bengkel itu sudah berdiri lebih dari…” → TERUS KENAPA? Kalau sudah lama, tidak ada pengaruhnya ke pendapat. ✗ E. “Servis gratis hanya mencakup pemeriksaan rem,…” → TERUS KENAPA? Hanya isi layanannya. Pengecoh terkuat: A bernada keluhan sehingga terasa memperlemah. Tapi beban kerja mekanik tidak menunjukkan untung turun. ✓ Jawaban: C Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 19 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan pemilik bengkel paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: servis gratis → pelanggan baru datang → untung naik. Bisa salah kalau: pelanggan gratis tidak kembali, sehingga hanya menambah biaya. Celah: biaya lebih besar dari hasil Cek opsi\n✗ A. “Mekanik bengkel mengeluh pekerjaan mereka bertambah…” → TERUS KENAPA? Keluhan mekanik tidak menghitung untung-rugi.\n✗ B. “Bengkel lain di sekitar sana tidak…” → TERUS KENAPA? Kebijakan bengkel lain tidak menyentuh untung bengkel ini.\n✓ C. “Sebagian besar pelanggan baru hanya datang…” → TAPI pelanggan gratis tidak kembali.\n✗ D. “Bengkel itu sudah berdiri lebih dari…” → TERUS KENAPA? Kalau sudah lama, tidak ada pengaruhnya ke pendapat.\n✗ E. “Servis gratis hanya mencakup pemeriksaan rem,…” → TERUS KENAPA? Hanya isi layanannya. Pengecoh terkuat: A bernada keluhan sehingga terasa memperlemah. Tapi beban kerja mekanik tidak menunjukkan untung turun.\n\n✓ Jawaban: C Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -618,7 +618,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-020",
@@ -633,7 +633,7 @@
         "E": "Survei dilakukan melalui kuesioner kertas yang dibagikan oleh kondektur. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Induktif · Paket 4"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 20 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat kesimpulan perusahaan bus paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: 75% dari 300 responden ingin colokan → sebagian besar penumpang ingin colokan. Bisa salah kalau: 300 responden itu tidak mewakili seluruh penumpang. Celah: sampel acak dan mewakili Cek opsi ✗ A. “Sebagian besar penumpang membawa ponsel selama…” → TERUS KENAPA? Membawa ponsel tidak sama dengan ingin colokan. ✗ B. “Perusahaan bus pesaing sudah lebih dulu…” → TERUS KENAPA? Kalau pesaing sudah pasang, tidak ada pengaruhnya ke pendapat. ✗ C. “Pemasangan colokan listrik di setiap kursi…” → TERUS KENAPA? Biaya tidak menyentuh keinginan penumpang. ✓ D. “Responden dipilih acak dari semua rute,…” → BUKTINYA responden acak dari semua rute dan kelas. ✗ E. “Survei dilakukan melalui kuesioner kertas yang…” → TERUS KENAPA? Hanya cara survei, belum menunjukkan siapa yang ditanya. Pengecoh terkuat: A terdengar mendukung karena penumpang memang membawa ponsel. Tapi membawa ponsel tidak membuktikan hasil survei mewakili semua penumpang. ✓ Jawaban: D Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 20 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat kesimpulan perusahaan bus paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: 75% dari 300 responden ingin colokan → sebagian besar penumpang ingin colokan. Bisa salah kalau: 300 responden itu tidak mewakili seluruh penumpang. Celah: sampel acak dan mewakili Cek opsi\n✗ A. “Sebagian besar penumpang membawa ponsel selama…” → TERUS KENAPA? Membawa ponsel tidak sama dengan ingin colokan.\n✗ B. “Perusahaan bus pesaing sudah lebih dulu…” → TERUS KENAPA? Kalau pesaing sudah pasang, tidak ada pengaruhnya ke pendapat.\n✗ C. “Pemasangan colokan listrik di setiap kursi…” → TERUS KENAPA? Biaya tidak menyentuh keinginan penumpang.\n✓ D. “Responden dipilih acak dari semua rute,…” → BUKTINYA responden acak dari semua rute dan kelas.\n✗ E. “Survei dilakukan melalui kuesioner kertas yang…” → TERUS KENAPA? Hanya cara survei, belum menunjukkan siapa yang ditanya. Pengecoh terkuat: A terdengar mendukung karena penumpang memang membawa ponsel. Tapi membawa ponsel tidak membuktikan hasil survei mewakili semua penumpang.\n\n✓ Jawaban: D Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -650,7 +650,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-021",
@@ -665,7 +665,7 @@
         "E": "Semua daerah di Indonesia sudah memanfaatkan lapangan sekolah untuk pembinaan atlet."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 21 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: lapangan sekolah menekan biaya pembinaan + batasan: atlet tetap perlu berlatih di fasilitas berstandar. Cek opsi ✗ A. “Atlet muda cukup berlatih di lapangan…” → berlawanan: teks bilang atlet \"tetap perlu\" berlatih di fasilitas berstandar. ✓ B. “Lapangan sekolah menekan biaya pembinaan, tetapi…” → sesuai teks: memuat gagasan dan batasan. ✗ C. “Pemanfaatan lapangan sekolah membuat biaya pembinaan…” → berlawanan: teks bilang cara ini menekan biaya. ✗ D. “Atlet dari daerah yang memiliki stadion…” → tidak dibahas: prestasi atlet tidak dibahas. ✗ E. “Semua daerah di Indonesia sudah memanfaatkan…” → kata mutlak: teks hanya menyebut \"beberapa daerah\". Pengecoh terkuat: A terdengar hemat dan masuk akal. Tapi teks menyebut atlet \"tetap perlu\" berlatih di fasilitas berstandar, jadi kata \"cukup\" berlawanan dengan teks. ✓ Jawaban: B Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 21 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: lapangan sekolah menekan biaya pembinaan + batasan: atlet tetap perlu berlatih di fasilitas berstandar. Cek opsi\n✗ A. “Atlet muda cukup berlatih di lapangan…” → berlawanan: teks bilang atlet \"tetap perlu\" berlatih di fasilitas berstandar.\n✓ B. “Lapangan sekolah menekan biaya pembinaan, tetapi…” → sesuai teks: memuat gagasan dan batasan.\n✗ C. “Pemanfaatan lapangan sekolah membuat biaya pembinaan…” → berlawanan: teks bilang cara ini menekan biaya.\n✗ D. “Atlet dari daerah yang memiliki stadion…” → tidak dibahas: prestasi atlet tidak dibahas.\n✗ E. “Semua daerah di Indonesia sudah memanfaatkan…” → kata mutlak: teks hanya menyebut \"beberapa daerah\". Pengecoh terkuat: A terdengar hemat dan masuk akal. Tapi teks menyebut atlet \"tetap perlu\" berlatih di fasilitas berstandar, jadi kata \"cukup\" berlawanan dengan teks.\n\n✓ Jawaban: B Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -681,7 +681,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-022",
@@ -696,7 +696,7 @@
         "E": "Kesalahan satu istilah dalam terjemahan dokumen apa pun pasti mengubah seluruh isi dan makna dokumen tersebut. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Induktif · Paket 4"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 22 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: penerjemah otomatis mempercepat pemahaman + batasan: dokumen hukum tetap perlu diperiksa ahli. Cek opsi ✗ A. “Pegawai sebaiknya mengikuti kursus bahasa asing…” → tidak dibahas: kursus bahasa tidak dibahas. ✗ B. “Penerjemah ahli tidak lagi dibutuhkan setelah…” → berlawanan: teks bilang dokumen hukum tetap perlu diperiksa penerjemah ahli. ✗ C. “Hasil aplikasi penerjemah otomatis selalu keliru…” → berlawanan: teks justru bilang aplikasi itu membantu. Yang perlu diperiksa hanya dokumen hukum. ✓ D. “Penerjemah otomatis mempercepat kerja, tetapi terjemahan…” → sesuai teks: memuat gagasan dan batasan. ✗ E. “Kesalahan satu istilah dalam terjemahan dokumen…” → melebihi teks: teks hanya membahas dokumen hukum dan menulis \"dapat\", bukan \"pasti\". Pengecoh terkuat: E hampir mengutip alasan di teks. Bedanya, teks menulis \"dapat mengubah makna perjanjian\", sedangkan opsi memperluas menjadi \"dokumen apa pun\" dan \"pasti\". ✓ Jawaban: D Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 22 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: penerjemah otomatis mempercepat pemahaman + batasan: dokumen hukum tetap perlu diperiksa ahli. Cek opsi\n✗ A. “Pegawai sebaiknya mengikuti kursus bahasa asing…” → tidak dibahas: kursus bahasa tidak dibahas.\n✗ B. “Penerjemah ahli tidak lagi dibutuhkan setelah…” → berlawanan: teks bilang dokumen hukum tetap perlu diperiksa penerjemah ahli.\n✗ C. “Hasil aplikasi penerjemah otomatis selalu keliru…” → berlawanan: teks justru bilang aplikasi itu membantu. Yang perlu diperiksa hanya dokumen hukum.\n✓ D. “Penerjemah otomatis mempercepat kerja, tetapi terjemahan…” → sesuai teks: memuat gagasan dan batasan.\n✗ E. “Kesalahan satu istilah dalam terjemahan dokumen…” → melebihi teks: teks hanya membahas dokumen hukum dan menulis \"dapat\", bukan \"pasti\". Pengecoh terkuat: E hampir mengutip alasan di teks. Bedanya, teks menulis \"dapat mengubah makna perjanjian\", sedangkan opsi memperluas menjadi \"dokumen apa pun\" dan \"pasti\".\n\n✓ Jawaban: D Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -713,7 +713,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-023",
@@ -728,7 +728,7 @@
         "E": "Pedagang kaki lima di kota itu kebanyakan menjual makanan dan minuman."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 23 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat keputusan tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: pindah ke dekat terminal → trotoar bebas + pedagang tetap dapat pembeli. Bisa salah kalau: pedagang kehilangan pembeli di tempat baru. Celah: syarat rencana terpenuhi Cek opsi ✗ A. “Sebagian pedagang berencana kembali ke trotoar…” → TAPI trotoar bisa kembali dipakai berjualan. ✓ B. “Terminal itu dilalui ribuan penumpang setiap…” → BUKTINYA pembelinya ada di lokasi baru. ✗ C. “Lahan khusus itu dulunya merupakan lapangan…” → TERUS KENAPA? Asal-usul lahan tidak menjawab apakah pedagang tetap mendapat pembeli. ✗ D. “Lahan khusus itu terletak di bagian…” → TAPI lokasinya sepi pembeli. ✗ E. “Pedagang kaki lima di kota itu…” → TERUS KENAPA? Hanya jenis dagangan. Pengecoh terkuat: A membahas trotoar dan lapak, persis inti keputusan, jadi terasa nyambung. Tapi isinya menunjukkan pedagang bisa kembali ke trotoar, jadi arahnya melemahkan. ✓ Jawaban: B Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 23 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keputusan tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: pindah ke dekat terminal → trotoar bebas + pedagang tetap dapat pembeli. Bisa salah kalau: pedagang kehilangan pembeli di tempat baru. Celah: syarat rencana terpenuhi Cek opsi\n✗ A. “Sebagian pedagang berencana kembali ke trotoar…” → TAPI trotoar bisa kembali dipakai berjualan.\n✓ B. “Terminal itu dilalui ribuan penumpang setiap…” → BUKTINYA pembelinya ada di lokasi baru.\n✗ C. “Lahan khusus itu dulunya merupakan lapangan…” → TERUS KENAPA? Asal-usul lahan tidak menjawab apakah pedagang tetap mendapat pembeli.\n✗ D. “Lahan khusus itu terletak di bagian…” → TAPI lokasinya sepi pembeli.\n✗ E. “Pedagang kaki lima di kota itu…” → TERUS KENAPA? Hanya jenis dagangan. Pengecoh terkuat: A membahas trotoar dan lapak, persis inti keputusan, jadi terasa nyambung. Tapi isinya menunjukkan pedagang bisa kembali ke trotoar, jadi arahnya melemahkan.\n\n✓ Jawaban: B Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -744,7 +744,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-024",
@@ -759,7 +759,7 @@
         "E": "Selama ini warga harus belanja ke pasar kecamatan yang jauh karena desa belum punya pasar. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Penalaran Induktif · Paket 4"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 24 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan kepala desa paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: ada pasar Minggu → pembeli datang → pendapatan pedagang naik. Bisa salah kalau: pembelinya tidak ada. Celah: syarat rencana terpenuhi Cek opsi ✗ A. “Sebagian pedagang khawatir harus bersaing dengan…” → TERUS KENAPA? Kekhawatiran pedagang bukan bukti pendapatan naik atau turun. ✗ B. “Kepala desa pernah menjadi pedagang di…” → TERUS KENAPA? Kalau pernah jadi pedagang, tidak ada pengaruhnya ke pendapat. ✗ C. “Pasar desa akan dikelola oleh karang…” → TERUS KENAPA? Kalau dikelola karang taruna, tidak ada pengaruhnya ke pendapat. ✗ D. “Pasar akan diadakan di lapangan desa…” → TERUS KENAPA? Kalau lapangannya luas, tidak ada pengaruhnya ke pendapat. ✓ E. “Selama ini warga harus belanja ke…” → BUKTINYA pembelinya ada dan selama ini belanja jauh. Pengecoh terkuat: A terdengar seperti hambatan, jadi terasa memperlemah. Padahal soalnya meminta MEMPERKUAT, dan kekhawatiran pedagang tidak menunjukkan apa pun soal pembeli. ✓ Jawaban: E Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 24 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan kepala desa paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: ada pasar Minggu → pembeli datang → pendapatan pedagang naik. Bisa salah kalau: pembelinya tidak ada. Celah: syarat rencana terpenuhi Cek opsi\n✗ A. “Sebagian pedagang khawatir harus bersaing dengan…” → TERUS KENAPA? Kekhawatiran pedagang bukan bukti pendapatan naik atau turun.\n✗ B. “Kepala desa pernah menjadi pedagang di…” → TERUS KENAPA? Kalau pernah jadi pedagang, tidak ada pengaruhnya ke pendapat.\n✗ C. “Pasar desa akan dikelola oleh karang…” → TERUS KENAPA? Kalau dikelola karang taruna, tidak ada pengaruhnya ke pendapat.\n✗ D. “Pasar akan diadakan di lapangan desa…” → TERUS KENAPA? Kalau lapangannya luas, tidak ada pengaruhnya ke pendapat.\n✓ E. “Selama ini warga harus belanja ke…” → BUKTINYA pembelinya ada dan selama ini belanja jauh. Pengecoh terkuat: A terdengar seperti hambatan, jadi terasa memperlemah. Padahal soalnya meminta MEMPERKUAT, dan kekhawatiran pedagang tidak menunjukkan apa pun soal pembeli.\n\n✓ Jawaban: E Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -776,7 +776,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-025",
@@ -791,7 +791,7 @@
         "E": "Bencana banjir lebih sering terjadi di Indonesia daripada bencana gempa bumi."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 25 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: simulasi berkala mempercepat respons + batasan: warga harus paham jalur dan titik kumpul. Cek opsi ✗ A. “Simulasi evakuasi menjamin tidak akan ada…” → kata mutlak: teks hanya menyebut \"mempercepat respons\", bukan \"menjamin tidak ada korban\". ✓ B. “Simulasi evakuasi berkala efektif bila warga…” → sesuai teks: memuat gagasan dan syaratnya. ✗ C. “Pemahaman warga tentang titik kumpul tidak…” → berlawanan: teks menjadikan pemahaman titik kumpul sebagai syarat. ✗ D. “Simulasi evakuasi cukup dilakukan satu kali…” → berlawanan: teks menyebut simulasi \"secara berkala\". ✗ E. “Bencana banjir lebih sering terjadi di…” → tidak dibahas: jenis bencana tidak dibahas. Pengecoh terkuat: A terdengar seperti tujuan simulasi. Tapi teks hanya menyebut \"mempercepat respons\", bukan \"menjamin tidak ada korban\". ✓ Jawaban: B Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 25 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: simulasi berkala mempercepat respons + batasan: warga harus paham jalur dan titik kumpul. Cek opsi\n✗ A. “Simulasi evakuasi menjamin tidak akan ada…” → kata mutlak: teks hanya menyebut \"mempercepat respons\", bukan \"menjamin tidak ada korban\".\n✓ B. “Simulasi evakuasi berkala efektif bila warga…” → sesuai teks: memuat gagasan dan syaratnya.\n✗ C. “Pemahaman warga tentang titik kumpul tidak…” → berlawanan: teks menjadikan pemahaman titik kumpul sebagai syarat.\n✗ D. “Simulasi evakuasi cukup dilakukan satu kali…” → berlawanan: teks menyebut simulasi \"secara berkala\".\n✗ E. “Bencana banjir lebih sering terjadi di…” → tidak dibahas: jenis bencana tidak dibahas. Pengecoh terkuat: A terdengar seperti tujuan simulasi. Tapi teks hanya menyebut \"mempercepat respons\", bukan \"menjamin tidak ada korban\".\n\n✓ Jawaban: B Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -807,7 +807,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-026",
@@ -822,7 +822,7 @@
         "E": "Muatan lokal di sekolah dapat menghentikan penurunan jumlah penutur muda bahasa daerah. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Penalaran Induktif · Paket 4"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 26 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: muatan lokal memperlambat penurunan penutur + batasan: bahasa itu juga harus dipakai di rumah. Cek opsi ✓ A. “Pelestarian bahasa daerah memerlukan peran sekolah…” → sesuai teks: memuat gagasan dan batasan. ✗ B. “Semua penutur muda bahasa daerah tinggal…” → tidak dibahas: tempat tinggal penutur tidak dibahas. ✗ C. “Keluarga tidak memiliki peran dalam pelestarian…” → berlawanan: teks bilang pemakaian di rumah menentukan keberhasilan. ✗ D. “Bahasa daerah lebih sulit dipelajari oleh…” → tidak dibahas: tingkat kesulitan bahasa tidak dibahas. ✗ E. “Muatan lokal di sekolah dapat menghentikan…” → melebihi teks: teks menulis \"memperlambat\", bukan \"menghentikan\". Pengecoh terkuat: E hampir sama dengan kalimat kedua. Bedanya satu kata: teks menulis \"memperlambat\", opsi menulis \"menghentikan\". Bacalah kata kerjanya dengan teliti. ✓ Jawaban: A Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 26 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: muatan lokal memperlambat penurunan penutur + batasan: bahasa itu juga harus dipakai di rumah. Cek opsi\n✓ A. “Pelestarian bahasa daerah memerlukan peran sekolah…” → sesuai teks: memuat gagasan dan batasan.\n✗ B. “Semua penutur muda bahasa daerah tinggal…” → tidak dibahas: tempat tinggal penutur tidak dibahas.\n✗ C. “Keluarga tidak memiliki peran dalam pelestarian…” → berlawanan: teks bilang pemakaian di rumah menentukan keberhasilan.\n✗ D. “Bahasa daerah lebih sulit dipelajari oleh…” → tidak dibahas: tingkat kesulitan bahasa tidak dibahas.\n✗ E. “Muatan lokal di sekolah dapat menghentikan…” → melebihi teks: teks menulis \"memperlambat\", bukan \"menghentikan\". Pengecoh terkuat: E hampir sama dengan kalimat kedua. Bedanya satu kata: teks menulis \"memperlambat\", opsi menulis \"menghentikan\". Bacalah kata kerjanya dengan teliti.\n\n✓ Jawaban: A Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -839,7 +839,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-027",
@@ -854,7 +854,7 @@
         "E": "Beberapa perusahaan pengolahan ikan di kota sudah menyatakan siap membeli ikan langsung dari dermaga itu."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 27 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan kepala dinas paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: dermaga baru → jual langsung ke kapal pengangkut → harga ikan naik. Bisa salah kalau: syarat rencana tidak terpenuhi, misalnya kapal tidak bisa datang. Celah: syarat rencana tidak terpenuhi Cek opsi ✗ A. “Nelayan di daerah itu kebanyakan menangkap…” → TERUS KENAPA? Hanya jenis ikan. ✓ B. “Kapal pengangkut dari kota tidak dapat…” → TAPI kapalnya tidak bisa datang. ✗ C. “Selama ini nelayan terpaksa menjual ikan…” → BUKTINYA masalah lamanya memang tidak adanya dermaga. ✗ D. “Dermaga itu dibangun dengan konstruksi beton…” → TERUS KENAPA? Hanya ukuran dermaga. ✗ E. “Beberapa perusahaan pengolahan ikan di kota…” → BUKTINYA pembelinya ada. Pengecoh terkuat: C membahas harga murah sehingga terasa seperti masalah. Padahal itu justru alasan dermaga dibutuhkan, jadi memperkuat. ✓ Jawaban: B Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 27 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan kepala dinas paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: dermaga baru → jual langsung ke kapal pengangkut → harga ikan naik. Bisa salah kalau: syarat rencana tidak terpenuhi, misalnya kapal tidak bisa datang. Celah: syarat rencana tidak terpenuhi Cek opsi\n✗ A. “Nelayan di daerah itu kebanyakan menangkap…” → TERUS KENAPA? Hanya jenis ikan.\n✓ B. “Kapal pengangkut dari kota tidak dapat…” → TAPI kapalnya tidak bisa datang.\n✗ C. “Selama ini nelayan terpaksa menjual ikan…” → BUKTINYA masalah lamanya memang tidak adanya dermaga.\n✗ D. “Dermaga itu dibangun dengan konstruksi beton…” → TERUS KENAPA? Hanya ukuran dermaga.\n✗ E. “Beberapa perusahaan pengolahan ikan di kota…” → BUKTINYA pembelinya ada. Pengecoh terkuat: C membahas harga murah sehingga terasa seperti masalah. Padahal itu justru alasan dermaga dibutuhkan, jadi memperkuat.\n\n✓ Jawaban: B Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -870,7 +870,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-028",
@@ -885,7 +885,7 @@
         "E": "Pada tahun itu, beberapa pabrik garmen baru dibuka di sekitar balai dan menerima pekerja tanpa syarat keterampilan apa pun. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Penalaran Induktif · Paket 4"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 28 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat pernyataan kepala balai tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: pelatihan menjahit → punya keterampilan → lebih mudah dapat kerja. Bisa salah kalau: alumni bekerja karena hal lain, bukan karena pelatihan. Celah: penyebab lain disingkirkan Cek opsi ✓ A. “Di antara pendaftar, yang terpilih lewat…” → BUKTINYA pembandingnya adil karena dipilih lewat undian. ✗ B. “Sebagian besar alumni bekerja di usaha…” → TAPI mereka sudah bekerja sebelum pelatihan. ✗ C. “Peminat pelatihan menjahit di balai itu…” → TERUS KENAPA? Hanya data peminat. ✗ D. “Pelatihan menjahit berlangsung selama tiga bulan…” → TERUS KENAPA? Hanya lama dan alat pelatihan. ✗ E. “Pada tahun itu, beberapa pabrik garmen…” → TAPI tanpa pelatihan pun mereka bisa diterima bekerja. Pengecoh terkuat: E terdengar mendukung karena banyak alumni yang bekerja. Tapi kalau pabrik menerima pekerja tanpa syarat keterampilan, mereka tetap bisa bekerja walau tanpa pelatihan. ✓ Jawaban: A Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 28 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat pernyataan kepala balai tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: pelatihan menjahit → punya keterampilan → lebih mudah dapat kerja. Bisa salah kalau: alumni bekerja karena hal lain, bukan karena pelatihan. Celah: penyebab lain disingkirkan Cek opsi\n✓ A. “Di antara pendaftar, yang terpilih lewat…” → BUKTINYA pembandingnya adil karena dipilih lewat undian.\n✗ B. “Sebagian besar alumni bekerja di usaha…” → TAPI mereka sudah bekerja sebelum pelatihan.\n✗ C. “Peminat pelatihan menjahit di balai itu…” → TERUS KENAPA? Hanya data peminat.\n✗ D. “Pelatihan menjahit berlangsung selama tiga bulan…” → TERUS KENAPA? Hanya lama dan alat pelatihan.\n✗ E. “Pada tahun itu, beberapa pabrik garmen…” → TAPI tanpa pelatihan pun mereka bisa diterima bekerja. Pengecoh terkuat: E terdengar mendukung karena banyak alumni yang bekerja. Tapi kalau pabrik menerima pekerja tanpa syarat keterampilan, mereka tetap bisa bekerja walau tanpa pelatihan.\n\n✓ Jawaban: A Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -902,7 +902,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-029",
@@ -917,7 +917,7 @@
         "E": "Warga sekitar kini lebih suka berbelanja sayur melalui aplikasi daring."
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 29 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan pengelola pasar paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: renovasi → pasar tidak bocor dan becek → warga mau datang. Bisa salah kalau: warga enggan datang karena alasan lain, bukan kondisi bangunan. Celah: syarat rencana terpenuhi Cek opsi ✗ A. “Pasar itu sudah berdiri sejak tahun…” → TERUS KENAPA? Hanya sejarah pasar. ✗ B. “Renovasi pasar dikerjakan oleh kontraktor lokal…” → TERUS KENAPA? Hanya pelaksana dan lama renovasi. ✓ C. “Survei menunjukkan alasan utama warga enggan…” → BUKTINYA hambatan utamanya memang kondisi bangunan. ✗ D. “Sebagian besar warga beralih ke pasar…” → TAPI warga pergi karena harga, bukan bangunan. ✗ E. “Warga sekitar kini lebih suka berbelanja…” → TAPI warga punya alasan lain untuk tidak datang. Pengecoh terkuat: D dan E membahas jumlah pengunjung, jadi terasa nyambung. Keduanya justru menunjukkan alasan lain warga tidak datang, sehingga melemahkan. ✓ Jawaban: C Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 29 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan pengelola pasar paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: renovasi → pasar tidak bocor dan becek → warga mau datang. Bisa salah kalau: warga enggan datang karena alasan lain, bukan kondisi bangunan. Celah: syarat rencana terpenuhi Cek opsi\n✗ A. “Pasar itu sudah berdiri sejak tahun…” → TERUS KENAPA? Hanya sejarah pasar.\n✗ B. “Renovasi pasar dikerjakan oleh kontraktor lokal…” → TERUS KENAPA? Hanya pelaksana dan lama renovasi.\n✓ C. “Survei menunjukkan alasan utama warga enggan…” → BUKTINYA hambatan utamanya memang kondisi bangunan.\n✗ D. “Sebagian besar warga beralih ke pasar…” → TAPI warga pergi karena harga, bukan bangunan.\n✗ E. “Warga sekitar kini lebih suka berbelanja…” → TAPI warga punya alasan lain untuk tidak datang. Pengecoh terkuat: D dan E membahas jumlah pengunjung, jadi terasa nyambung. Keduanya justru menunjukkan alasan lain warga tidak datang, sehingga melemahkan.\n\n✓ Jawaban: C Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -933,7 +933,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-030",
@@ -948,7 +948,7 @@
         "E": "Membacakan cerita memperkaya kosakata anak, terlebih bila disertai diskusi isi cerita. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19 Penalaran Induktif · Paket 4"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 30 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: membacakan cerita menambah kosakata + batasan: manfaatnya LEBIH BESAR jika ada diskusi. Cek opsi ✗ A. “Diskusi tentang isi cerita justru mengurangi…” → berlawanan: teks bilang diskusi membuat manfaatnya lebih besar. ✗ B. “Membacakan buku sampai selesai tanpa disertai…” → berlawanan: teks bilang manfaatnya \"lebih besar\" dengan diskusi, artinya tanpa diskusi tetap ada manfaat. ✗ C. “Anak yang tidak dibacakan buku cerita…” → kata mutlak: \"Pasti\" melebihi teks. Anak bisa belajar kosakata dari sumber lain. ✗ D. “Buku cerita bergambar lebih disukai anak…” → tidak dibahas: jenis buku tidak dibahas. ✓ E. “Membacakan cerita memperkaya kosakata anak, terlebih…” → sesuai teks: memuat gagasan dan batasan. Pengecoh terkuat: B terlihat sejalan dengan kata \"bukan sekadar\". Tapi teks bilang manfaatnya \"lebih besar\" dengan diskusi, artinya tanpa diskusi pun tetap ada manfaat. ✓ Jawaban: E Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 30 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: membacakan cerita menambah kosakata + batasan: manfaatnya LEBIH BESAR jika ada diskusi. Cek opsi\n✗ A. “Diskusi tentang isi cerita justru mengurangi…” → berlawanan: teks bilang diskusi membuat manfaatnya lebih besar.\n✗ B. “Membacakan buku sampai selesai tanpa disertai…” → berlawanan: teks bilang manfaatnya \"lebih besar\" dengan diskusi, artinya tanpa diskusi tetap ada manfaat.\n✗ C. “Anak yang tidak dibacakan buku cerita…” → kata mutlak: \"Pasti\" melebihi teks. Anak bisa belajar kosakata dari sumber lain.\n✗ D. “Buku cerita bergambar lebih disukai anak…” → tidak dibahas: jenis buku tidak dibahas.\n✓ E. “Membacakan cerita memperkaya kosakata anak, terlebih…” → sesuai teks: memuat gagasan dan batasan. Pengecoh terkuat: B terlihat sejalan dengan kata \"bukan sekadar\". Tapi teks bilang manfaatnya \"lebih besar\" dengan diskusi, artinya tanpa diskusi pun tetap ada manfaat.\n\n✓ Jawaban: E Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -965,7 +965,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-031",
@@ -980,7 +980,7 @@
         "E": "Ponsel yang dibagikan dilengkapi aplikasi cuaca dan harga ikan dari pemerintah."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 31 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan kepala dinas paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: ponsel → info cuaca dan harga → keputusan lebih baik → pendapatan naik. Bisa salah kalau: ponsel tidak bisa dipakai di laut atau di kampung nelayan. Celah: syarat rencana tidak terpenuhi Cek opsi ✓ A. “Kampung nelayan dan perairan tempat mereka…” → TAPI tidak ada sinyal internet. ✗ B. “Program bagi-bagi ponsel juga pernah dilakukan…” → TERUS KENAPA? Kalau pernah untuk petani, tidak ada pengaruhnya ke pendapat. ✗ C. “Sebagian nelayan muda lebih senang memakai…” → TERUS KENAPA? Hanya sebagian, dan tidak menghalangi fungsi utama. ✗ D. “Harga ikan di pelabuhan biasanya berubah…” → TERUS KENAPA? Hanya latar perubahan harga. ✗ E. “Ponsel yang dibagikan dilengkapi aplikasi cuaca…” → TERUS KENAPA? Hanya isi ponselnya. Pengecoh terkuat: C bernada negatif sehingga terasa memperlemah. Tapi itu hanya sebagian nelayan, sedangkan A membuat ponsel sama sekali tidak berguna. ✓ Jawaban: A Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 31 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan kepala dinas paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: ponsel → info cuaca dan harga → keputusan lebih baik → pendapatan naik. Bisa salah kalau: ponsel tidak bisa dipakai di laut atau di kampung nelayan. Celah: syarat rencana tidak terpenuhi Cek opsi\n✓ A. “Kampung nelayan dan perairan tempat mereka…” → TAPI tidak ada sinyal internet.\n✗ B. “Program bagi-bagi ponsel juga pernah dilakukan…” → TERUS KENAPA? Kalau pernah untuk petani, tidak ada pengaruhnya ke pendapat.\n✗ C. “Sebagian nelayan muda lebih senang memakai…” → TERUS KENAPA? Hanya sebagian, dan tidak menghalangi fungsi utama.\n✗ D. “Harga ikan di pelabuhan biasanya berubah…” → TERUS KENAPA? Hanya latar perubahan harga.\n✗ E. “Ponsel yang dibagikan dilengkapi aplikasi cuaca…” → TERUS KENAPA? Hanya isi ponselnya. Pengecoh terkuat: C bernada negatif sehingga terasa memperlemah. Tapi itu hanya sebagian nelayan, sedangkan A membuat ponsel sama sekali tidak berguna.\n\n✓ Jawaban: A Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -996,7 +996,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-032",
@@ -1011,7 +1011,7 @@
         "E": "UMKM sebaiknya menutup toko fisiknya lalu beralih sepenuhnya ke pasar daring. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 20 Penalaran Induktif · Paket 4"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 32 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: pasar daring = jangkauan luas + batasan: kualitas dan pengiriman harus terjaga. Cek opsi ✗ A. “Kualitas produk tidak terlalu penting selama…” → berlawanan: teks justru menjadikan kualitas produk sebagai syarat. ✗ B. “Kecepatan pengiriman merupakan satu-satunya penentu keberhasilan…” → kata mutlak: \"Satu-satunya\", padahal syaratnya ada dua. ✓ C. “Pasar daring berpotensi menaikkan penjualan UMKM…” → sesuai teks: memuat manfaat dan syaratnya. ✗ D. “UMKM yang berjualan di pasar daring…” → kata mutlak: \"Pasti\", padahal teks menyebut ada syaratnya. ✗ E. “UMKM sebaiknya menutup toko fisiknya lalu…” → tidak dibahas: toko fisik tidak dibahas dalam teks. Pengecoh terkuat: B terasa benar karena menyebut pengiriman. Yang membuatnya gugur adalah kata \"satu-satunya\". ✓ Jawaban: C Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 32 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: pasar daring = jangkauan luas + batasan: kualitas dan pengiriman harus terjaga. Cek opsi\n✗ A. “Kualitas produk tidak terlalu penting selama…” → berlawanan: teks justru menjadikan kualitas produk sebagai syarat.\n✗ B. “Kecepatan pengiriman merupakan satu-satunya penentu keberhasilan…” → kata mutlak: \"Satu-satunya\", padahal syaratnya ada dua.\n✓ C. “Pasar daring berpotensi menaikkan penjualan UMKM…” → sesuai teks: memuat manfaat dan syaratnya.\n✗ D. “UMKM yang berjualan di pasar daring…” → kata mutlak: \"Pasti\", padahal teks menyebut ada syaratnya.\n✗ E. “UMKM sebaiknya menutup toko fisiknya lalu…” → tidak dibahas: toko fisik tidak dibahas dalam teks. Pengecoh terkuat: B terasa benar karena menyebut pengiriman. Yang membuatnya gugur adalah kata \"satu-satunya\".\n\n✓ Jawaban: C Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1028,7 +1028,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-033",
@@ -1043,7 +1043,7 @@
         "E": "Kehadiran lansia secara teratur memengaruhi manfaat posyandu."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 33 · Pola 2 · Mudah Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: posyandu memantau kesehatan lansia tiap bulan + manfaatnya bergantung pada kehadiran teratur. Cek opsi ✓ A. “Lansia yang datang sesekali tetap mendapat…” → tidak sesuai teks: berlawanan dengan batasan \"bergantung pada kehadiran teratur\". ✗ B. “Posyandu lansia melakukan pemantauan kesehatan setiap…” → sesuai teks: sesuai kalimat pertama. ✗ C. “Pemantauan rutin membantu gangguan kesehatan terdeteksi…” → sesuai teks: sesuai kalimat kedua. ✗ D. “Tekanan darah termasuk hal yang dipantau…” → sesuai teks: sesuai kalimat pertama. ✗ E. “Kehadiran lansia secara teratur memengaruhi manfaat…” → sesuai teks: sesuai kalimat ketiga. Pengecoh terkuat: Di soal TIDAK TEPAT, empat opsi biasanya hanya menyusun ulang kalimat teks. Opsi A memakai pola \"tetap ... sama\", ciri khas pernyataan yang melawan batasan. ✓ Jawaban: A Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 33 · Pola 2 · Mudah\n\nMaksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: posyandu memantau kesehatan lansia tiap bulan + manfaatnya bergantung pada kehadiran teratur. Cek opsi\n✓ A. “Lansia yang datang sesekali tetap mendapat…” → tidak sesuai teks: berlawanan dengan batasan \"bergantung pada kehadiran teratur\".\n✗ B. “Posyandu lansia melakukan pemantauan kesehatan setiap…” → sesuai teks: sesuai kalimat pertama.\n✗ C. “Pemantauan rutin membantu gangguan kesehatan terdeteksi…” → sesuai teks: sesuai kalimat kedua.\n✗ D. “Tekanan darah termasuk hal yang dipantau…” → sesuai teks: sesuai kalimat pertama.\n✗ E. “Kehadiran lansia secara teratur memengaruhi manfaat…” → sesuai teks: sesuai kalimat ketiga. Pengecoh terkuat: Di soal TIDAK TEPAT, empat opsi biasanya hanya menyusun ulang kalimat teks. Opsi A memakai pola \"tetap ... sama\", ciri khas pernyataan yang melawan batasan.\n\n✓ Jawaban: A Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1059,7 +1059,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-034",
@@ -1074,7 +1074,7 @@
         "E": "Keluarga yang rajin menabung tidak akan pernah mengalami kesulitan keuangan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 21 Penalaran Induktif · Paket 4"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 34 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: menabung membantu keluarga + batasan: pengeluaran juga harus dikendalikan (sama penting). Cek opsi ✗ A. “Menabung di bank lebih aman daripada…” → tidak dibahas: tempat menyimpan uang tidak dibahas. ✗ B. “Pengelolaan pengeluaran keluarga jauh lebih penting…” → berlawanan: teks bilang \"sama pentingnya\", bukan \"lebih penting\". ✗ C. “Kebiasaan berutang untuk kebutuhan konsumtif tidak…” → berlawanan: teks bilang utang konsumtif membuat tabungan tidak banyak membantu. ✓ D. “Ketahanan keuangan keluarga membutuhkan kebiasaan menabung…” → sesuai teks: memuat kedua hal yang disebut \"sama pentingnya\". ✗ E. “Keluarga yang rajin menabung tidak akan…” → kata mutlak: \"Tidak akan pernah\" melebihi teks. Pengecoh terkuat: B menyebut pengelolaan pengeluaran yang memang ditekankan teks. Tapi teks bilang \"sama pentingnya\", bukan \"lebih penting\". ✓ Jawaban: D Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 34 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: menabung membantu keluarga + batasan: pengeluaran juga harus dikendalikan (sama penting). Cek opsi\n✗ A. “Menabung di bank lebih aman daripada…” → tidak dibahas: tempat menyimpan uang tidak dibahas.\n✗ B. “Pengelolaan pengeluaran keluarga jauh lebih penting…” → berlawanan: teks bilang \"sama pentingnya\", bukan \"lebih penting\".\n✗ C. “Kebiasaan berutang untuk kebutuhan konsumtif tidak…” → berlawanan: teks bilang utang konsumtif membuat tabungan tidak banyak membantu.\n✓ D. “Ketahanan keuangan keluarga membutuhkan kebiasaan menabung…” → sesuai teks: memuat kedua hal yang disebut \"sama pentingnya\".\n✗ E. “Keluarga yang rajin menabung tidak akan…” → kata mutlak: \"Tidak akan pernah\" melebihi teks. Pengecoh terkuat: B menyebut pengelolaan pengeluaran yang memang ditekankan teks. Tapi teks bilang \"sama pentingnya\", bukan \"lebih penting\".\n\n✓ Jawaban: D Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1091,7 +1091,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-035",
@@ -1106,7 +1106,7 @@
         "E": "Pupuk kimia lebih menguntungkan petani daripada pupuk organik dalam jangka pendek."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 35 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: pupuk organik memperbaiki tanah + batasan: hasil panen baru naik setelah beberapa musim. Cek opsi ✓ A. “Pengaruh pupuk organik pada hasil panen…” → sesuai teks: sesuai kalimat kedua, tidak menambah apa pun. ✗ B. “Semua petani yang memakai pupuk organik…” → kata mutlak: teks menulis \"sering kali\" dan hanya untuk petani yang mengharapkan hasil cepat. ✗ C. “Pupuk organik pasti menaikkan hasil panen…” → berlawanan: teks bilang hasilnya baru terlihat setelah beberapa musim. ✗ D. “Pupuk organik membuat tanah semakin sulit…” → berlawanan: teks bilang tanah justru lebih mampu menyimpan air. ✗ E. “Pupuk kimia lebih menguntungkan petani daripada…” → tidak dibahas: pupuk kimia tidak dibahas dalam teks. Pengecoh terkuat: B dekat dengan kalimat terakhir teks. Tapi teks menulis \"sering kali\" dan hanya untuk petani yang ingin hasil cepat, bukan \"semua petani\". ✓ Jawaban: A Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 35 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: pupuk organik memperbaiki tanah + batasan: hasil panen baru naik setelah beberapa musim. Cek opsi\n✓ A. “Pengaruh pupuk organik pada hasil panen…” → sesuai teks: sesuai kalimat kedua, tidak menambah apa pun.\n✗ B. “Semua petani yang memakai pupuk organik…” → kata mutlak: teks menulis \"sering kali\" dan hanya untuk petani yang mengharapkan hasil cepat.\n✗ C. “Pupuk organik pasti menaikkan hasil panen…” → berlawanan: teks bilang hasilnya baru terlihat setelah beberapa musim.\n✗ D. “Pupuk organik membuat tanah semakin sulit…” → berlawanan: teks bilang tanah justru lebih mampu menyimpan air.\n✗ E. “Pupuk kimia lebih menguntungkan petani daripada…” → tidak dibahas: pupuk kimia tidak dibahas dalam teks. Pengecoh terkuat: B dekat dengan kalimat terakhir teks. Tapi teks menulis \"sering kali\" dan hanya untuk petani yang ingin hasil cepat, bukan \"semua petani\".\n\n✓ Jawaban: A Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1122,7 +1122,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-036",
@@ -1137,7 +1137,7 @@
         "E": "Layanan daring merupakan cara terbaik untuk seluruh jenis pelayanan pemerintah. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 22 Penalaran Induktif · Paket 4"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 36 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: perizinan daring memudahkan warga + batasan: manfaatnya belum merata di daerah berinternet lemah. Cek opsi ✗ A. “Kantor pelayanan perizinan sebaiknya ditutup karena…” → tidak dibahas: penutupan kantor tidak dibahas sama sekali. ✗ B. “Kualitas jaringan internet tidak berpengaruh pada…” → berlawanan: teks justru menyebut jaringan lemah menghambat manfaat layanan. ✗ C. “Semua warga kini dapat mengurus perizinan…” → kata mutlak: \"Semua\" melebihi teks. Warga di daerah sinyal lemah belum merasakan manfaatnya. ✓ D. “Layanan perizinan daring memudahkan warga, tetapi…” → sesuai teks: memuat gagasan dan batasan sekaligus. ✗ E. “Layanan daring merupakan cara terbaik untuk…” → melebihi teks: teks hanya membahas perizinan. \"Terbaik\" dan \"seluruh jenis pelayanan\" melebihi teks. Pengecoh terkuat: C terdengar seperti ringkasan manfaat layanan daring. Kata \"semua\" yang membuatnya gugur. ✓ Jawaban: D Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 36 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: perizinan daring memudahkan warga + batasan: manfaatnya belum merata di daerah berinternet lemah. Cek opsi\n✗ A. “Kantor pelayanan perizinan sebaiknya ditutup karena…” → tidak dibahas: penutupan kantor tidak dibahas sama sekali.\n✗ B. “Kualitas jaringan internet tidak berpengaruh pada…” → berlawanan: teks justru menyebut jaringan lemah menghambat manfaat layanan.\n✗ C. “Semua warga kini dapat mengurus perizinan…” → kata mutlak: \"Semua\" melebihi teks. Warga di daerah sinyal lemah belum merasakan manfaatnya.\n✓ D. “Layanan perizinan daring memudahkan warga, tetapi…” → sesuai teks: memuat gagasan dan batasan sekaligus.\n✗ E. “Layanan daring merupakan cara terbaik untuk…” → melebihi teks: teks hanya membahas perizinan. \"Terbaik\" dan \"seluruh jenis pelayanan\" melebihi teks. Pengecoh terkuat: C terdengar seperti ringkasan manfaat layanan daring. Kata \"semua\" yang membuatnya gugur.\n\n✓ Jawaban: D Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1154,7 +1154,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-037",
@@ -1169,7 +1169,7 @@
         "E": "Kota A dan Kabupaten B sama- sama berada di Pulau Jawa."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 37 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan Pemerintah Kabupaten B paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: bank pangan berhasil di Kota A → akan berhasil di Kabupaten B. Bisa salah kalau: kondisi Kabupaten B berbeda pada hal yang membuat program berhasil. Celah: dua hal tidak setara Cek opsi ✓ A. “Kabupaten B hampir tidak memiliki hotel…” → TAPI sumber makanannya tidak ada. ✗ B. “Bank pangan di Kota A diresmikan…” → TERUS KENAPA? Hanya acara peresmian. ✗ C. “Warga kurang mampu di Kabupaten B…” → BUKTINYA penerima bantuan ada. ✗ D. “Relawan bank pangan di Kabupaten B…” → BUKTINYA pelaksananya disiapkan dengan baik. ✗ E. “Kota A dan Kabupaten B sama-sama…” → TERUS KENAPA? Letak pulau tidak berkaitan dengan sisa makanan. Pengecoh terkuat: E memakai kata \"sama-sama\" sehingga terasa seperti perbandingan penting. Tapi letak pulau tidak berkaitan dengan ada atau tidaknya sisa makanan. ✓ Jawaban: A Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 37 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan Pemerintah Kabupaten B paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: bank pangan berhasil di Kota A → akan berhasil di Kabupaten B. Bisa salah kalau: kondisi Kabupaten B berbeda pada hal yang membuat program berhasil. Celah: dua hal tidak setara Cek opsi\n✓ A. “Kabupaten B hampir tidak memiliki hotel…” → TAPI sumber makanannya tidak ada.\n✗ B. “Bank pangan di Kota A diresmikan…” → TERUS KENAPA? Hanya acara peresmian.\n✗ C. “Warga kurang mampu di Kabupaten B…” → BUKTINYA penerima bantuan ada.\n✗ D. “Relawan bank pangan di Kabupaten B…” → BUKTINYA pelaksananya disiapkan dengan baik.\n✗ E. “Kota A dan Kabupaten B sama-sama…” → TERUS KENAPA? Letak pulau tidak berkaitan dengan sisa makanan. Pengecoh terkuat: E memakai kata \"sama-sama\" sehingga terasa seperti perbandingan penting. Tapi letak pulau tidak berkaitan dengan ada atau tidaknya sisa makanan.\n\n✓ Jawaban: A Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1185,7 +1185,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-038",
@@ -1200,7 +1200,7 @@
         "E": "Pendingin ruangan yang dipasang berjenis hemat listrik. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 23 Penalaran Induktif · Paket 4"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 38 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat kesimpulan manajer paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: pendingin dipasang, produk cacat turun → ruangan sejuk penyebabnya. Bisa salah kalau: cacat turun karena hal lain, misalnya mesin atau bahan diganti. Celah: penyebab lain disingkirkan Cek opsi ✗ A. “Pabrik garmen lain di kawasan itu…” → TERUS KENAPA? Kalau pabrik lain juga, tidak ada pengaruhnya ke pendapat. ✗ B. “Area jahit pabrik itu menampung sekitar…” → TERUS KENAPA? Hanya jumlah penjahit. ✗ C. “Penjahit mengaku jauh lebih nyaman dan…” → TERUS KENAPA? Nyaman belum membuktikan lebih teliti. ✓ D. “Selama periode itu, mesin jahit, bahan…” → BUKTINYA penyebab lain tidak berubah. ✗ E. “Pendingin ruangan yang dipasang berjenis hemat…” → TERUS KENAPA? Kalau hemat listrik, tidak ada pengaruhnya ke pendapat. Pengecoh terkuat: C terdengar positif sehingga dikira memperkuat paling kuat. Tapi merasa nyaman belum membuktikan cacat turun karena ruangan sejuk. ✓ Jawaban: D Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 38 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat kesimpulan manajer paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: pendingin dipasang, produk cacat turun → ruangan sejuk penyebabnya. Bisa salah kalau: cacat turun karena hal lain, misalnya mesin atau bahan diganti. Celah: penyebab lain disingkirkan Cek opsi\n✗ A. “Pabrik garmen lain di kawasan itu…” → TERUS KENAPA? Kalau pabrik lain juga, tidak ada pengaruhnya ke pendapat.\n✗ B. “Area jahit pabrik itu menampung sekitar…” → TERUS KENAPA? Hanya jumlah penjahit.\n✗ C. “Penjahit mengaku jauh lebih nyaman dan…” → TERUS KENAPA? Nyaman belum membuktikan lebih teliti.\n✓ D. “Selama periode itu, mesin jahit, bahan…” → BUKTINYA penyebab lain tidak berubah.\n✗ E. “Pendingin ruangan yang dipasang berjenis hemat…” → TERUS KENAPA? Kalau hemat listrik, tidak ada pengaruhnya ke pendapat. Pengecoh terkuat: C terdengar positif sehingga dikira memperkuat paling kuat. Tapi merasa nyaman belum membuktikan cacat turun karena ruangan sejuk.\n\n✓ Jawaban: D Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1217,7 +1217,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-039",
@@ -1232,7 +1232,7 @@
         "E": "Semua kendaraan berbahan bakar solar sebaiknya dilarang beroperasi di jalan raya."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 39 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: bus listrik lebih rendah emisi + batasan: manfaatnya bergantung pada sumber listrik. Cek opsi ✗ A. “Bus listrik sama sekali tidak menimbulkan…” → kata mutlak: teks hanya menyebut emisinya \"jauh lebih sedikit\" dan masih ada batasan. ✓ B. “Manfaat lingkungan bus listrik dipengaruhi oleh…” → sesuai teks: sesuai gagasan dan batasan teks. ✗ C. “Sumber pembangkit listrik tidak memengaruhi manfaat…” → berlawanan: teks bilang manfaatnya berkurang jika listriknya dari batu bara. ✗ D. “Harga tiket bus listrik lebih mahal…” → tidak dibahas: harga tiket tidak dibahas. ✗ E. “Semua kendaraan berbahan bakar solar sebaiknya…” → melebihi teks: larangan kendaraan tidak dibahas. Pengecoh terkuat: A terasa benar karena bus listrik memang lebih bersih. Tapi \"sama sekali tidak\" melebihi teks yang masih memberi batasan. ✓ Jawaban: B Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 39 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: bus listrik lebih rendah emisi + batasan: manfaatnya bergantung pada sumber listrik. Cek opsi\n✗ A. “Bus listrik sama sekali tidak menimbulkan…” → kata mutlak: teks hanya menyebut emisinya \"jauh lebih sedikit\" dan masih ada batasan.\n✓ B. “Manfaat lingkungan bus listrik dipengaruhi oleh…” → sesuai teks: sesuai gagasan dan batasan teks.\n✗ C. “Sumber pembangkit listrik tidak memengaruhi manfaat…” → berlawanan: teks bilang manfaatnya berkurang jika listriknya dari batu bara.\n✗ D. “Harga tiket bus listrik lebih mahal…” → tidak dibahas: harga tiket tidak dibahas.\n✗ E. “Semua kendaraan berbahan bakar solar sebaiknya…” → melebihi teks: larangan kendaraan tidak dibahas. Pengecoh terkuat: A terasa benar karena bus listrik memang lebih bersih. Tapi \"sama sekali tidak\" melebihi teks yang masih memberi batasan.\n\n✓ Jawaban: B Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1248,7 +1248,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-040",
@@ -1263,7 +1263,7 @@
         "E": "Desa itu menerima sinar matahari yang terik hampir sepanjang tahun. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 24 Penalaran Induktif · Paket 4"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 40 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan bahwa rencana tersebut akan menurunkan pengeluaran warga paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: listrik tenaga surya → tidak perlu bayar listrik PLN → pengeluaran turun. Bisa salah kalau: biaya pembangkit lebih besar daripada penghematan. Celah: biaya lebih besar dari hasil Cek opsi ✗ A. “Panel surya akan dipasang di atas…” → TERUS KENAPA? Hanya lokasi pemasangan. ✗ B. “Sebagian besar warga desa bekerja sebagai…” → TERUS KENAPA? Hanya pekerjaan warga. ✗ C. “Hitungan awal menunjukkan listrik dari pembangkit…” → BUKTINYA kebutuhan listrik warga tercukupi. ✓ D. “Biaya perawatan dan penggantian baterainya dibebankan…” → TAPI biaya barunya lebih besar daripada yang dihemat. ✗ E. “Desa itu menerima sinar matahari yang…” → BUKTINYA pembangkit bisa bekerja optimal. Pengecoh terkuat: E dan C terdengar meyakinkan dan nyambung dengan rencana. Justru karena itu keduanya memperkuat, bukan memperlemah. ✓ Jawaban: D Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 40 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan bahwa rencana tersebut akan menurunkan pengeluaran warga paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: listrik tenaga surya → tidak perlu bayar listrik PLN → pengeluaran turun. Bisa salah kalau: biaya pembangkit lebih besar daripada penghematan. Celah: biaya lebih besar dari hasil Cek opsi\n✗ A. “Panel surya akan dipasang di atas…” → TERUS KENAPA? Hanya lokasi pemasangan.\n✗ B. “Sebagian besar warga desa bekerja sebagai…” → TERUS KENAPA? Hanya pekerjaan warga.\n✗ C. “Hitungan awal menunjukkan listrik dari pembangkit…” → BUKTINYA kebutuhan listrik warga tercukupi.\n✓ D. “Biaya perawatan dan penggantian baterainya dibebankan…” → TAPI biaya barunya lebih besar daripada yang dihemat.\n✗ E. “Desa itu menerima sinar matahari yang…” → BUKTINYA pembangkit bisa bekerja optimal. Pengecoh terkuat: E dan C terdengar meyakinkan dan nyambung dengan rencana. Justru karena itu keduanya memperkuat, bukan memperlemah.\n\n✓ Jawaban: D Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1280,7 +1280,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-041",
@@ -1295,7 +1295,7 @@
         "E": "Kehadiran perpustakaan keliling dapat menumbuhkan minat baca anak di desa."
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 41 · Pola 2 · Mudah Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: perpustakaan keliling menjangkau desa jauh + jadwal terbatas + tetap menumbuhkan minat baca. Cek opsi ✗ A. “Anak-anak di desa yang dikunjungi tidak…” → sesuai teks: sesuai kalimat kedua. ✗ B. “Perpustakaan keliling memiliki keterbatasan jadwal kunjungan” → sesuai teks: sesuai kalimat kedua. ✓ C. “Karena jadwalnya terbatas, perpustakaan keliling tidak…” → tidak sesuai teks: berlawanan dengan kalimat ketiga. ✗ D. “Perpustakaan keliling menjangkau desa yang jauh…” → sesuai teks: sesuai kalimat pertama. ✗ E. “Kehadiran perpustakaan keliling dapat menumbuhkan minat…” → sesuai teks: sesuai kalimat ketiga. Pengecoh terkuat: C mengambil fakta yang benar (jadwal terbatas), lalu menarik kesimpulan yang berlawanan dengan kalimat \"meski begitu\" di akhir teks. ✓ Jawaban: C Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 41 · Pola 2 · Mudah\n\nMaksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: perpustakaan keliling menjangkau desa jauh + jadwal terbatas + tetap menumbuhkan minat baca. Cek opsi\n✗ A. “Anak-anak di desa yang dikunjungi tidak…” → sesuai teks: sesuai kalimat kedua.\n✗ B. “Perpustakaan keliling memiliki keterbatasan jadwal kunjungan” → sesuai teks: sesuai kalimat kedua.\n✓ C. “Karena jadwalnya terbatas, perpustakaan keliling tidak…” → tidak sesuai teks: berlawanan dengan kalimat ketiga.\n✗ D. “Perpustakaan keliling menjangkau desa yang jauh…” → sesuai teks: sesuai kalimat pertama.\n✗ E. “Kehadiran perpustakaan keliling dapat menumbuhkan minat…” → sesuai teks: sesuai kalimat ketiga. Pengecoh terkuat: C mengambil fakta yang benar (jadwal terbatas), lalu menarik kesimpulan yang berlawanan dengan kalimat \"meski begitu\" di akhir teks.\n\n✓ Jawaban: C Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1311,7 +1311,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-042",
@@ -1326,7 +1326,7 @@
         "E": "Kenaikan jabatan di perusahaan itu ditentukan oleh rapat direksi yang diadakan setiap akhir tahun anggaran. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 25 Penalaran Induktif · Paket 4"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 42 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat kesimpulan direktur SDM paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: peserta mentoring cepat naik jabatan → mentoring penyebabnya. Bisa salah kalau: urutannya terbalik. Karyawan yang memang menonjol yang dipilih ikut mentoring. Celah: urutan sebelum → sesudah terbukti Cek opsi ✗ A. “Banyak perusahaan besar di Indonesia memiliki…” → TERUS KENAPA? Kalau perusahaan lain juga, tidak ada pengaruhnya ke pendapat. ✗ B. “Program mentoring diadakan setiap dua minggu…” → TERUS KENAPA? Hanya jadwal program. ✗ C. “Sebagian mentor mengaku sulit membagi waktu…” → TERUS KENAPA? Kesulitan mentor tidak menyentuh kenaikan jabatan. ✓ D. “Peserta mentoring dipilih acak dari seluruh…” → BUKTINYA pesertanya acak, bukan yang sudah menonjol. ✗ E. “Kenaikan jabatan di perusahaan itu ditentukan…” → TERUS KENAPA? Hanya cara menentukan kenaikan jabatan. Pengecoh terkuat: A terdengar mendukung karena programnya umum dipakai. Tapi kebiasaan perusahaan lain tidak membuktikan mentoring yang mempercepat kenaikan jabatan. ✓ Jawaban: D Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 42 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat kesimpulan direktur SDM paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: peserta mentoring cepat naik jabatan → mentoring penyebabnya. Bisa salah kalau: urutannya terbalik. Karyawan yang memang menonjol yang dipilih ikut mentoring. Celah: urutan sebelum → sesudah terbukti Cek opsi\n✗ A. “Banyak perusahaan besar di Indonesia memiliki…” → TERUS KENAPA? Kalau perusahaan lain juga, tidak ada pengaruhnya ke pendapat.\n✗ B. “Program mentoring diadakan setiap dua minggu…” → TERUS KENAPA? Hanya jadwal program.\n✗ C. “Sebagian mentor mengaku sulit membagi waktu…” → TERUS KENAPA? Kesulitan mentor tidak menyentuh kenaikan jabatan.\n✓ D. “Peserta mentoring dipilih acak dari seluruh…” → BUKTINYA pesertanya acak, bukan yang sudah menonjol.\n✗ E. “Kenaikan jabatan di perusahaan itu ditentukan…” → TERUS KENAPA? Hanya cara menentukan kenaikan jabatan. Pengecoh terkuat: A terdengar mendukung karena programnya umum dipakai. Tapi kebiasaan perusahaan lain tidak membuktikan mentoring yang mempercepat kenaikan jabatan.\n\n✓ Jawaban: D Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1343,7 +1343,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-043",
@@ -1358,7 +1358,7 @@
         "E": "Gerbang tol otomatis itu dipasok oleh perusahaan dalam negeri."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 43 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan pengelola jalan tol paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: tambah gerbang otomatis → kendaraan lewat lebih cepat → antrean berkurang. Bisa salah kalau: antrean disebabkan hal lain, bukan kurangnya gerbang. Celah: syarat rencana tidak terpenuhi Cek opsi ✓ A. “Antrean di gerbang tol itu terjadi…” → TAPI penyebab antreannya penyempitan jalan, bukan jumlah gerbang. ✗ B. “Kendaraan yang melewati gerbang otomatis hanya…” → BUKTINYA gerbang otomatis memang lebih cepat. ✗ C. “Sebagian besar kendaraan yang melintas sudah…” → BUKTINYA pengguna siap memakai gerbang otomatis. ✗ D. “Jalan tol itu ramai terutama pada…” → TERUS KENAPA? Hanya waktu ramai. ✗ E. “Gerbang tol otomatis itu dipasok oleh…” → TERUS KENAPA? Hanya asal alat. Pengecoh terkuat: D terasa seperti masalah antrean, tapi tidak menunjukkan gerbang tambahan gagal mengurangi antrean. A menunjukkan sumber masalahnya ada di tempat lain. ✓ Jawaban: A Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 43 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan pengelola jalan tol paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: tambah gerbang otomatis → kendaraan lewat lebih cepat → antrean berkurang. Bisa salah kalau: antrean disebabkan hal lain, bukan kurangnya gerbang. Celah: syarat rencana tidak terpenuhi Cek opsi\n✓ A. “Antrean di gerbang tol itu terjadi…” → TAPI penyebab antreannya penyempitan jalan, bukan jumlah gerbang.\n✗ B. “Kendaraan yang melewati gerbang otomatis hanya…” → BUKTINYA gerbang otomatis memang lebih cepat.\n✗ C. “Sebagian besar kendaraan yang melintas sudah…” → BUKTINYA pengguna siap memakai gerbang otomatis.\n✗ D. “Jalan tol itu ramai terutama pada…” → TERUS KENAPA? Hanya waktu ramai.\n✗ E. “Gerbang tol otomatis itu dipasok oleh…” → TERUS KENAPA? Hanya asal alat. Pengecoh terkuat: D terasa seperti masalah antrean, tapi tidak menunjukkan gerbang tambahan gagal mengurangi antrean. A menunjukkan sumber masalahnya ada di tempat lain.\n\n✓ Jawaban: A Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1374,7 +1374,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-044",
@@ -1389,7 +1389,7 @@
         "E": "Musim panen padi di wilayah itu terjadi dua kali dalam setahun. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 26 Penalaran Induktif · Paket 4"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 44 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan kepala dinas paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: mesin pengering → gabah kering bagus → harga naik. Bisa salah kalau: mesin tidak bisa dipakai, atau harga tidak ditentukan oleh kualitas. Celah: syarat rencana tidak terpenuhi Cek opsi ✗ A. “Mesin pengering itu diproduksi oleh pabrik…” → TERUS KENAPA? Kalau buatan dalam negeri, tidak ada pengaruhnya ke pendapat. ✗ B. “Program bantuan mesin pengering juga dilaksanakan…” → TERUS KENAPA? Kalau kabupaten tetangga juga, tidak ada pengaruhnya ke pendapat. ✓ C. “Mesin pengering itu butuh listrik tiga…” → TAPI mesinnya tidak bisa dinyalakan di desa itu. ✗ D. “Sebagian petani masih senang menjemur gabah…” → TERUS KENAPA? Hanya sebagian dan soal kebiasaan, bukan kualitas. ✗ E. “Musim panen padi di wilayah itu…” → TERUS KENAPA? Hanya latar musim panen. Pengecoh terkuat: D terasa memperlemah karena ada petani yang tidak mau memakai mesin. Tapi itu hanya sebagian petani dan menyangkut kebiasaan. C membuat mesin sama sekali tidak bisa dipakai. ✓ Jawaban: C Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 44 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan kepala dinas paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: mesin pengering → gabah kering bagus → harga naik. Bisa salah kalau: mesin tidak bisa dipakai, atau harga tidak ditentukan oleh kualitas. Celah: syarat rencana tidak terpenuhi Cek opsi\n✗ A. “Mesin pengering itu diproduksi oleh pabrik…” → TERUS KENAPA? Kalau buatan dalam negeri, tidak ada pengaruhnya ke pendapat.\n✗ B. “Program bantuan mesin pengering juga dilaksanakan…” → TERUS KENAPA? Kalau kabupaten tetangga juga, tidak ada pengaruhnya ke pendapat.\n✓ C. “Mesin pengering itu butuh listrik tiga…” → TAPI mesinnya tidak bisa dinyalakan di desa itu.\n✗ D. “Sebagian petani masih senang menjemur gabah…” → TERUS KENAPA? Hanya sebagian dan soal kebiasaan, bukan kualitas.\n✗ E. “Musim panen padi di wilayah itu…” → TERUS KENAPA? Hanya latar musim panen. Pengecoh terkuat: D terasa memperlemah karena ada petani yang tidak mau memakai mesin. Tapi itu hanya sebagian petani dan menyangkut kebiasaan. C membuat mesin sama sekali tidak bisa dipakai.\n\n✓ Jawaban: C Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1406,7 +1406,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-045",
@@ -1421,7 +1421,7 @@
         "E": "Balita dari keluarga yang baru membuat kebun gizi mengalami kenaikan berat badan dalam enam bulan."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 45 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat kesimpulan camat paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: keluarga berkebun gizi, balita jarang gizi kurang → kebun gizi penyebabnya. Bisa salah kalau: ada faktor lain yang membedakan keluarga tersebut. Celah: ada penyebab lain Cek opsi ✗ A. “Sayuran dari kebun gizi dikonsumsi langsung…” → BUKTINYA cara kebun gizi bekerja masuk akal. ✓ B. “Keluarga yang membuat kebun gizi umumnya…” → TAPI keluarga itu memang lebih mampu sejak awal. ✗ C. “Program kebun gizi dicanangkan oleh tim…” → TERUS KENAPA? Hanya penggagas program. ✗ D. “Tanaman yang paling banyak ditanam di…” → TERUS KENAPA? Hanya jenis tanaman. ✗ E. “Balita dari keluarga yang baru membuat…” → BUKTINYA ada perubahan setelah kebun dibuat. Pengecoh terkuat: A terasa nyambung karena membahas balita makan sayur dari kebun. Tapi itu menjelaskan cara kebun gizi bekerja, jadi memperkuat. ✓ Jawaban: B Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 45 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat kesimpulan camat paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: keluarga berkebun gizi, balita jarang gizi kurang → kebun gizi penyebabnya. Bisa salah kalau: ada faktor lain yang membedakan keluarga tersebut. Celah: ada penyebab lain Cek opsi\n✗ A. “Sayuran dari kebun gizi dikonsumsi langsung…” → BUKTINYA cara kebun gizi bekerja masuk akal.\n✓ B. “Keluarga yang membuat kebun gizi umumnya…” → TAPI keluarga itu memang lebih mampu sejak awal.\n✗ C. “Program kebun gizi dicanangkan oleh tim…” → TERUS KENAPA? Hanya penggagas program.\n✗ D. “Tanaman yang paling banyak ditanam di…” → TERUS KENAPA? Hanya jenis tanaman.\n✗ E. “Balita dari keluarga yang baru membuat…” → BUKTINYA ada perubahan setelah kebun dibuat. Pengecoh terkuat: A terasa nyambung karena membahas balita makan sayur dari kebun. Tapi itu menjelaskan cara kebun gizi bekerja, jadi memperkuat.\n\n✓ Jawaban: B Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1437,7 +1437,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-046",
@@ -1452,7 +1452,7 @@
         "E": "Makanan buatan rumah mudah diatur bahannya, tetapi kecukupan gizinya bergantung pada keragaman menu. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 27 Penalaran Induktif · Paket 4"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 46 · Pola 1 · Mudah Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: makanan rumah unggul dalam pengaturan bahan dan kebersihan + batasan: gizinya bergantung pada keragaman menu. Cek opsi ✗ A. “Keragaman menu tidak memengaruhi kecukupan zat…” → berlawanan: teks bilang menu kurang beragam membuat zat besi belum tentu cukup. ✗ B. “Makanan instan mengandung bahan pengawet yang…” → tidak dibahas: bahan pengawet tidak dibahas. ✗ C. “Orang tua sebaiknya tidak memberikan makanan…” → melebihi teks: larangan mutlak ini tidak ada di teks. ✗ D. “Makanan pendamping buatan rumah pasti lebih…” → kata mutlak: keunggulan di teks soal bahan dan kebersihan, bukan gizi. Gizinya justru \"belum tentu\". ✓ E. “Makanan buatan rumah mudah diatur bahannya,…” → sesuai teks: memuat keunggulan dan batasannya. Pengecoh terkuat: D terasa benar karena teks menyebut makanan rumah lebih unggul. Tapi keunggulannya soal mengatur bahan dan kebersihan, bukan gizi. ✓ Jawaban: E Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 46 · Pola 1 · Mudah\n\nMaksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: gagasan: makanan rumah unggul dalam pengaturan bahan dan kebersihan + batasan: gizinya bergantung pada keragaman menu. Cek opsi\n✗ A. “Keragaman menu tidak memengaruhi kecukupan zat…” → berlawanan: teks bilang menu kurang beragam membuat zat besi belum tentu cukup.\n✗ B. “Makanan instan mengandung bahan pengawet yang…” → tidak dibahas: bahan pengawet tidak dibahas.\n✗ C. “Orang tua sebaiknya tidak memberikan makanan…” → melebihi teks: larangan mutlak ini tidak ada di teks.\n✗ D. “Makanan pendamping buatan rumah pasti lebih…” → kata mutlak: keunggulan di teks soal bahan dan kebersihan, bukan gizi. Gizinya justru \"belum tentu\".\n✓ E. “Makanan buatan rumah mudah diatur bahannya,…” → sesuai teks: memuat keunggulan dan batasannya. Pengecoh terkuat: D terasa benar karena teks menyebut makanan rumah lebih unggul. Tapi keunggulannya soal mengatur bahan dan kebersihan, bukan gizi.\n\n✓ Jawaban: E Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1469,7 +1469,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-047",
@@ -1484,7 +1484,7 @@
         "E": "Banyak warga mengaku tidak mendengar bunyi alat peringatan karena letaknya jauh dari permukiman."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 47 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat pernyataan pejabat tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: alat peringatan dini → warga tahu lebih awal → evakuasi lebih cepat. Bisa salah kalau: evakuasi cepat karena hal lain, atau alatnya tidak terdengar. Celah: penyebab lain disingkirkan Cek opsi ✗ A. “Alat peringatan dini itu dibeli dengan…” → TERUS KENAPA? Hanya asal dana. ✓ B. “Setelah alat dipasang, waktu warga tiba…” → BUKTINYA waktu evakuasi turun, sementara titik kumpulnya tidak berubah. ✗ C. “Pada tahun yang sama, pemerintah juga…” → TAPI ada penyebab lain yang bisa mempercepat evakuasi. ✗ D. “Banjir di wilayah itu biasanya terjadi…” → TERUS KENAPA? Hanya waktu banjir. ✗ E. “Banyak warga mengaku tidak mendengar bunyi…” → TAPI peringatannya tidak sampai ke warga. Pengecoh terkuat: C terdengar sebagai kabar baik soal evakuasi. Tapi tambahan perahu dan relawan adalah penyebab lain, jadi justru melemahkan klaim bahwa alat itulah penyebabnya. ✓ Jawaban: B Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 47 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat pernyataan pejabat tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: alat peringatan dini → warga tahu lebih awal → evakuasi lebih cepat. Bisa salah kalau: evakuasi cepat karena hal lain, atau alatnya tidak terdengar. Celah: penyebab lain disingkirkan Cek opsi\n✗ A. “Alat peringatan dini itu dibeli dengan…” → TERUS KENAPA? Hanya asal dana.\n✓ B. “Setelah alat dipasang, waktu warga tiba…” → BUKTINYA waktu evakuasi turun, sementara titik kumpulnya tidak berubah.\n✗ C. “Pada tahun yang sama, pemerintah juga…” → TAPI ada penyebab lain yang bisa mempercepat evakuasi.\n✗ D. “Banjir di wilayah itu biasanya terjadi…” → TERUS KENAPA? Hanya waktu banjir.\n✗ E. “Banyak warga mengaku tidak mendengar bunyi…” → TAPI peringatannya tidak sampai ke warga. Pengecoh terkuat: C terdengar sebagai kabar baik soal evakuasi. Tapi tambahan perahu dan relawan adalah penyebab lain, jadi justru melemahkan klaim bahwa alat itulah penyebabnya.\n\n✓ Jawaban: B Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1500,7 +1500,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-048",
@@ -1515,7 +1515,7 @@
         "E": "Lampu lalu lintas tenaga surya tetap bisa menyala ketika listrik padam sehingga persimpangan tidak semrawut. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 28 Penalaran Induktif · Paket 4"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 48 · Pola 3 · Sedang Maksud soal Cari satu pernyataan yang membuat keyakinan dinas perhubungan paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: lampu tenaga surya → tidak pakai listrik PLN → anggaran listrik turun. Bisa salah kalau: biaya alat dan perawatan lebih besar dari penghematan listrik. Celah: hasil lebih besar dari biaya Cek opsi ✗ A. “Kota itu memiliki sekitar 150 persimpangan…” → TERUS KENAPA? Hanya jumlah persimpangan. ✗ B. “Kota tetangga sudah lebih dulu memakai…” → TERUS KENAPA? Kalau kota tetangga sudah pakai, tidak ada pengaruhnya ke pendapat. ✗ C. “Sebagian warga khawatir panel surya dicuri…” → TERUS KENAPA? Kekhawatiran belum menjadi hitungan biaya. ✓ D. “Hitungan dinas menunjukkan hemat listrik selama…” → BUKTINYA penghematannya lebih besar dari biayanya. ✗ E. “Lampu lalu lintas tenaga surya tetap…” → TERUS KENAPA? Itu soal keandalan, bukan anggaran. Pengecoh terkuat: E terdengar sebagai keunggulan sehingga dikira memperkuat. Tapi keyakinannya soal anggaran, bukan soal lampu tetap menyala. ✓ Jawaban: D Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 48 · Pola 3 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat keyakinan dinas perhubungan paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: lampu tenaga surya → tidak pakai listrik PLN → anggaran listrik turun. Bisa salah kalau: biaya alat dan perawatan lebih besar dari penghematan listrik. Celah: hasil lebih besar dari biaya Cek opsi\n✗ A. “Kota itu memiliki sekitar 150 persimpangan…” → TERUS KENAPA? Hanya jumlah persimpangan.\n✗ B. “Kota tetangga sudah lebih dulu memakai…” → TERUS KENAPA? Kalau kota tetangga sudah pakai, tidak ada pengaruhnya ke pendapat.\n✗ C. “Sebagian warga khawatir panel surya dicuri…” → TERUS KENAPA? Kekhawatiran belum menjadi hitungan biaya.\n✓ D. “Hitungan dinas menunjukkan hemat listrik selama…” → BUKTINYA penghematannya lebih besar dari biayanya.\n✗ E. “Lampu lalu lintas tenaga surya tetap…” → TERUS KENAPA? Itu soal keandalan, bukan anggaran. Pengecoh terkuat: E terdengar sebagai keunggulan sehingga dikira memperkuat. Tapi keyakinannya soal anggaran, bukan soal lampu tetap menyala.\n\n✓ Jawaban: D Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1532,7 +1532,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-049",
@@ -1547,7 +1547,7 @@
         "E": "Pada periode yang sama, sekolah-sekolah itu baru mendapat sambungan air bersih dari PDAM."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 49 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat kesimpulan dinas kesehatan paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: kampanye cuci tangan dijalankan, diare turun → kampanye penyebabnya. Bisa salah kalau: diare turun karena hal lain. Celah: ada penyebab lain Cek opsi ✗ A. “Siswa yang ikut kampanye lebih sering…” → BUKTINYA kampanye mengubah kebiasaan siswa. ✗ B. “Sekolah-sekolah yang tidak ikut kampanye cuci…” → BUKTINYA ada pembanding, jadi arahnya memperkuat. ✗ C. “Kampanye dilakukan melalui poster dan lagu…” → TERUS KENAPA? Hanya cara kampanye. ✗ D. “Diare lebih sering menyerang anak usia…” → TERUS KENAPA? Hanya latar penyakit. ✓ E. “Pada periode yang sama, sekolah-sekolah itu…” → TAPI ada penyebab lain: air bersih baru tersedia. Pengecoh terkuat: B dan A terdengar nyambung karena membahas kampanye. Tapi keduanya justru memperkuat kesimpulan, padahal yang diminta MEMPERLEMAH. ✓ Jawaban: E Penalaran Induktif · Paket 4",
+      "pembahasan": "Nomor 49 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat kesimpulan dinas kesehatan paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: kampanye cuci tangan dijalankan, diare turun → kampanye penyebabnya. Bisa salah kalau: diare turun karena hal lain. Celah: ada penyebab lain Cek opsi\n✗ A. “Siswa yang ikut kampanye lebih sering…” → BUKTINYA kampanye mengubah kebiasaan siswa.\n✗ B. “Sekolah-sekolah yang tidak ikut kampanye cuci…” → BUKTINYA ada pembanding, jadi arahnya memperkuat.\n✗ C. “Kampanye dilakukan melalui poster dan lagu…” → TERUS KENAPA? Hanya cara kampanye.\n✗ D. “Diare lebih sering menyerang anak usia…” → TERUS KENAPA? Hanya latar penyakit.\n✓ E. “Pada periode yang sama, sekolah-sekolah itu…” → TAPI ada penyebab lain: air bersih baru tersedia. Pengecoh terkuat: B dan A terdengar nyambung karena membahas kampanye. Tapi keduanya justru memperkuat kesimpulan, padahal yang diminta MEMPERLEMAH.\n\n✓ Jawaban: E Penalaran Induktif · Paket 4",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1563,7 +1563,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-INDUKTIF-4-50-SOAL-050",
@@ -1578,7 +1578,7 @@
         "E": "Guru SMA itu pernah mengikuti seminar tentang metode belajar sambil bermain. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 29"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 50 · Pola 4 · Sedang Maksud soal Cari satu pernyataan yang membuat kesimpulan guru SMA paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: belajar sambil bermain berhasil untuk berhitung anak TK → akan berhasil untuk fisika SMA. Bisa salah kalau: materi dan peserta yang dibandingkan sangat berbeda. Celah: dua hal tidak setara Cek opsi ✗ A. “Sebagian guru TK mengaku metode itu…” → TERUS KENAPA? Metodenya tetap berhasil di TK. ✗ B. “Anak TK di sekolah itu belajar…” → TERUS KENAPA? Hanya alat belajarnya. ✓ C. “Fisika SMA menuntut pemahaman rumus dan…” → TAPI materinya sangat berbeda. ✗ D. “Siswa SMA di sekolah itu juga…” → TERUS KENAPA? Suka gim bukan bukti metodenya cocok. ✗ E. “Guru SMA itu pernah mengikuti seminar…” → TERUS KENAPA? Kalau pernah ikut seminar, tidak ada pengaruhnya ke pendapat. Pengecoh terkuat: D memakai kata \"bermain\", sehingga terasa nyambung dengan metodenya. Tapi suka bermain gim tidak menunjukkan metode itu cocok untuk fisika. ✓ Jawaban: C Penalaran Induktif · Paket 4 Penutup Grup belajar WhatsApp: link ada di folder Google Drive pembelian Paket lain: seri Penalaran Induktif Paket 1–4 Catatan versi & ralat: v1.0 – rilis awal",
+      "pembahasan": "Nomor 50 · Pola 4 · Sedang\n\nMaksud soal Cari satu pernyataan yang membuat kesimpulan guru SMA paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: belajar sambil bermain berhasil untuk berhitung anak TK → akan berhasil untuk fisika SMA. Bisa salah kalau: materi dan peserta yang dibandingkan sangat berbeda. Celah: dua hal tidak setara Cek opsi\n✗ A. “Sebagian guru TK mengaku metode itu…” → TERUS KENAPA? Metodenya tetap berhasil di TK.\n✗ B. “Anak TK di sekolah itu belajar…” → TERUS KENAPA? Hanya alat belajarnya.\n✓ C. “Fisika SMA menuntut pemahaman rumus dan…” → TAPI materinya sangat berbeda.\n✗ D. “Siswa SMA di sekolah itu juga…” → TERUS KENAPA? Suka gim bukan bukti metodenya cocok.\n✗ E. “Guru SMA itu pernah mengikuti seminar…” → TERUS KENAPA? Kalau pernah ikut seminar, tidak ada pengaruhnya ke pendapat. Pengecoh terkuat: D memakai kata \"bermain\", sehingga terasa nyambung dengan metodenya. Tapi suka bermain gim tidak menunjukkan metode itu cocok untuk fisika.\n\n✓ Jawaban: C Penalaran Induktif · Paket 4 Penutup Grup belajar WhatsApp: link ada di folder Google Drive pembelian Paket lain: seri Penalaran Induktif Paket 1–4 Catatan versi & ralat: v1.0 – rilis awal",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Induktif #4 (50 Soal).pdf",
@@ -1594,7 +1594,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     }
   ],
   "promotion": {

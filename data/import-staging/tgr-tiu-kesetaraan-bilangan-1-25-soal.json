@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-kesetaraan-bilangan-1-25-soal",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -183,7 +183,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-002",
@@ -213,7 +213,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-003",
@@ -243,7 +243,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-004",
@@ -274,7 +274,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-005",
@@ -304,7 +304,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-006",
@@ -335,7 +335,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-007",
@@ -365,13 +365,13 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-008",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Pasangan operasi pembagian berikut yang menghasilkan nilai identik adalah ....",
+      "pertanyaan": "Pasangan operasi pembagian berikut yang menghasilkan nilai identik adalah .... (Nomor 8 pada sumber)",
       "pilihan": {
         "A": "6.400 ÷ 20 = 8.000 ÷ 25",
         "B": "7.200 ÷ 24 = 9.600 ÷ 30",
@@ -395,7 +395,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #1 (25 Soal).pdf, nomor 8."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-009",
@@ -426,13 +427,13 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-010",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Pasangan operasi perkalian berikut yang menghasilkan nilai identik adalah ....",
+      "pertanyaan": "Pasangan operasi perkalian berikut yang menghasilkan nilai identik adalah .... (Nomor 10 pada sumber)",
       "pilihan": {
         "A": "600 × 1.250 = 750 × 1.100",
         "B": "450 × 1.600 = 800 × 950",
@@ -456,7 +457,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #1 (25 Soal).pdf, nomor 10."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-011",
@@ -486,7 +488,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-012",
@@ -517,7 +519,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-013",
@@ -548,7 +550,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-014",
@@ -578,7 +580,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-015",
@@ -608,7 +610,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-016",
@@ -638,13 +640,13 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-017",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ....",
+      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... (Nomor 17 pada sumber)",
       "pilihan": {
         "A": "29 × 3 < 100 − 14",
         "B": "91 − 47 > 7 × 7",
@@ -668,13 +670,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #1 (25 Soal).pdf, nomor 17."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-018",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ....",
+      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... (Nomor 18 pada sumber)",
       "pilihan": {
         "A": "15 × 4 − 12 > 100 − 53",
         "B": "144 ÷ 12 + 9 < 4 × 5",
@@ -700,13 +703,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #1 (25 Soal).pdf, nomor 18."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-019",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ....",
+      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... (Nomor 19 pada sumber)",
       "pilihan": {
         "A": "200 − 14 × 9 < 70",
         "B": "(96 + 24) ÷ 8 = 16",
@@ -730,13 +734,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #1 (25 Soal).pdf, nomor 19."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-020",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ....",
+      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... (Nomor 20 pada sumber)",
       "pilihan": {
         "A": "59 + 24 > 120 − 36",
         "B": "132 ÷ 11 = 7 + 6",
@@ -760,7 +765,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #1 (25 Soal).pdf, nomor 20."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-021",
@@ -790,13 +796,13 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-022",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Tentukan pasangan perkalian berikut yang memiliki hasil yang sama!",
+      "pertanyaan": "Tentukan pasangan perkalian berikut yang memiliki hasil yang sama! (Nomor 22 pada sumber)",
       "pilihan": {
         "A": "375 × 240 = 450 × 210",
         "B": "480 × 175 = 600 × 150",
@@ -820,7 +826,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #1 (25 Soal).pdf, nomor 22."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-023",
@@ -851,7 +858,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-024",
@@ -882,7 +889,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-025",
@@ -912,7 +919,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     }
   ],
   "promotion": {

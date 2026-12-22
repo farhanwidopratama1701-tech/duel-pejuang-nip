@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-penalaran-analitis-paket-4-rute-dan-jalur-20-soal",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -35,7 +35,7 @@
         "E": "8 rute"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 1 · Pola 1: Banyak rute, jalan satu arah · Mudah Maksud soal Hitung ada berapa jalan berbeda dari kantor pos sampai kelurahan, dengan mengikuti arah jalan. Diketahui • Kantor pos → A, B, C • A → B, D • B → D, kelurahan • C → kelurahan; D → kelurahan Ditanya: banyak rute dari kantor pos ke kelurahan. Penyelesaian\n1. Ubah daftar jalan menjadi gambar titik dan panah. Persimpangan cukup ditulis hurufnya. Penalaran Analitis · Paket 4 Rute\n2. Tulis di setiap titik banyak cara untuk sampai ke titik itu. Kantor pos diberi angka 1. Angka titik lain = jumlah angka titik-titik yang panahnya masuk ke titik itu.\nTitik | Panah masuk dari | Banyak cara\n| | 1\n| | 1 + 1 = 2\n| | 1\n| | 1 + 2 = 3\n| | 2 + 1 + 3 = 6\n3. Angka di kelurahan adalah banyak rutenya, yaitu 6 rute. Jalan pintas: B punya dua panah masuk, yaitu dari kantor pos dan dari A. Kalau panah A → B terlewat, hasilnya 4 dan kamu terjebak di opsi A. Biasakan menghitung panah masuk dari gambar, bukan dari kalimat soal. ✓ Jawaban: C. 6 rute",
+      "pembahasan": "Nomor 1 · Pola 1: Banyak rute, jalan satu arah · Mudah\n\nMaksud soal Hitung ada berapa jalan berbeda dari kantor pos sampai kelurahan, dengan mengikuti arah jalan. Diketahui • Kantor pos → A, B, C • A → B, D • B → D, kelurahan • C → kelurahan; D → kelurahan Ditanya: banyak rute dari kantor pos ke kelurahan.\n\nPenyelesaian\n1. Ubah daftar jalan menjadi gambar titik dan panah. Persimpangan cukup ditulis hurufnya. Penalaran Analitis · Paket 4 Rute\n2. Tulis di setiap titik banyak cara untuk sampai ke titik itu. Kantor pos diberi angka 1. Angka titik lain = jumlah angka titik-titik yang panahnya masuk ke titik itu.\nTitik | Panah masuk dari | Banyak cara\n| | 1\n| | 1 + 1 = 2\n| | 1\n| | 1 + 2 = 3\n| | 2 + 1 + 3 = 6\n3. Angka di kelurahan adalah banyak rutenya, yaitu 6 rute. Jalan pintas: B punya dua panah masuk, yaitu dari kantor pos dan dari A. Kalau panah A → B terlewat, hasilnya 4 dan kamu terjebak di opsi A. Biasakan menghitung panah masuk dari gambar, bukan dari kalimat soal.\n\n✓ Jawaban: C. 6 rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -51,7 +51,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-002",
@@ -66,7 +66,7 @@
         "E": "6 rute © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Penalaran Analitis · Paket 4 Rute"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 2 · Pola 1: Banyak rute, jalan satu arah · Mudah Maksud soal Hitung banyak jalan berbeda dari rumah ke sekolah, dengan mengikuti arah jalan. Diketahui • Rumah → A, B • A → B, C • B → C, sekolah • C → sekolah Ditanya: banyak rute dari rumah ke sekolah. Penalaran Analitis · Paket 4 Rute Penyelesaian\n1. Gambar titik dan panahnya.\n2. Isi banyak cara di setiap titik. Rumah diberi angka 1. Angka titik lain = jumlah angka titik asal panah yang masuk.\nTitik | Panah masuk dari | Banyak cara\n| | 1\n| | 1 + 1 = 2\n| | 1 + 2 = 3\n| | 2 + 3 = 5\n3. Angka di sekolah adalah 5, jadi ada 5 rute. Jalan pintas: Panah A → B membuat B punya dua jalan masuk. Kalau panah itu terlewat, hasilnya hanya 3 rute. ✓ Jawaban: D. 5 rute Penalaran Analitis · Paket 4 Rute",
+      "pembahasan": "Nomor 2 · Pola 1: Banyak rute, jalan satu arah · Mudah\n\nMaksud soal Hitung banyak jalan berbeda dari rumah ke sekolah, dengan mengikuti arah jalan. Diketahui • Rumah → A, B • A → B, C • B → C, sekolah • C → sekolah Ditanya: banyak rute dari rumah ke sekolah. Penalaran Analitis · Paket 4 Rute\n\nPenyelesaian\n1. Gambar titik dan panahnya.\n2. Isi banyak cara di setiap titik. Rumah diberi angka 1. Angka titik lain = jumlah angka titik asal panah yang masuk.\nTitik | Panah masuk dari | Banyak cara\n| | 1\n| | 1 + 1 = 2\n| | 1 + 2 = 3\n| | 2 + 3 = 5\n3. Angka di sekolah adalah 5, jadi ada 5 rute. Jalan pintas: Panah A → B membuat B punya dua jalan masuk. Kalau panah itu terlewat, hasilnya hanya 3 rute.\n\n✓ Jawaban: D. 5 rute Penalaran Analitis · Paket 4 Rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -84,7 +84,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-003",
@@ -99,7 +99,7 @@
         "E": "9 rute"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 3 · Pola 2: Wajib lewat / dilarang lewat titik · Mudah Maksud soal Rute harus lewat bank. Hitung banyak rute dari rumah ke kantor desa yang melewati bank. Diketahui • Rumah → A, B, bank • A → bank; B → bank, kantor desa • Bank → C, E, kantor desa; C → kantor desa; E → kantor desa • Rute wajib lewat bank Ditanya: banyak rute rumah ke kantor desa yang lewat bank. Penyelesaian\n1. Gambar petanya. Jalan yang dipakai rute lewat bank ditebalkan hijau. Jalan B → kantor desa tidak dipakai, karena lewat jalan itu berarti tidak mampir ke bank.\n2. Pecah perjalanan menjadi dua bagian. Rumah ke bank: langsung, lewat A, atau lewat B. Ada 3 cara.\n3. Bank ke kantor desa: langsung, lewat C, atau lewat E. Ada 3 cara.\n4. Setiap cara bagian pertama bisa disambung dengan setiap cara bagian kedua. Banyak rute = 3 × 3 = 9. Jalan pintas: Wajib lewat satu tempat berarti dikali, bukan dijumlah. Kalau dijumlah (3 + 3), hasilnya 6 dan salah. ✓ Jawaban: E. 9 rute Penalaran Analitis · Paket 4 Rute",
+      "pembahasan": "Nomor 3 · Pola 2: Wajib lewat / dilarang lewat titik · Mudah\n\nMaksud soal Rute harus lewat bank. Hitung banyak rute dari rumah ke kantor desa yang melewati bank. Diketahui • Rumah → A, B, bank • A → bank; B → bank, kantor desa • Bank → C, E, kantor desa; C → kantor desa; E → kantor desa • Rute wajib lewat bank Ditanya: banyak rute rumah ke kantor desa yang lewat bank.\n\nPenyelesaian\n1. Gambar petanya. Jalan yang dipakai rute lewat bank ditebalkan hijau. Jalan B → kantor desa tidak dipakai, karena lewat jalan itu berarti tidak mampir ke bank.\n2. Pecah perjalanan menjadi dua bagian. Rumah ke bank: langsung, lewat A, atau lewat B. Ada 3 cara.\n3. Bank ke kantor desa: langsung, lewat C, atau lewat E. Ada 3 cara.\n4. Setiap cara bagian pertama bisa disambung dengan setiap cara bagian kedua. Banyak rute = 3 × 3 = 9. Jalan pintas: Wajib lewat satu tempat berarti dikali, bukan dijumlah. Kalau dijumlah (3 + 3), hasilnya 6 dan salah.\n\n✓ Jawaban: E. 9 rute Penalaran Analitis · Paket 4 Rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -115,7 +115,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-004",
@@ -130,7 +130,7 @@
         "E": "14 km © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Analitis · Paket 4 Rute"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 4 · Pola 4: Rute terpendek atau tercepat · Mudah Maksud soal Cari jalan dari rumah ke sekolah yang jumlah jaraknya paling kecil. Diketahui • Jalan dua arah, angka = jarak (km) • Rumah–A 3, rumah–B 5, A–B 1, A–C 6 • B–C 2, B–sekolah 8, C–sekolah 4 Ditanya: jarak terpendek rumah ke sekolah. Penyelesaian\n1. Gambar petanya dan tulis jarak di setiap jalan.\n2. Tulis jarak terpendek ke setiap titik, mulai dari yang paling dekat rumah. Di setiap titik, simpan angka terkecil saja.\nTitik | Pilihan jalan masuk | Terpendek\n| | 3\n| | 4\n| | 6\n| | 10\nPenalaran Analitis · Paket 4 Rute\n3. Rute terpendeknya rumah–A–B–C–sekolah = 3 + 1 + 2 + 4 = 10 km. Jalan pintas: Jalan rumah–B (5 km) terlihat langsung, tetapi lewat A justru lebih pendek (3 + 1 = 4 km). Selalu bandingkan total, bukan satu jalan. ✓ Jawaban: A. 10 km",
+      "pembahasan": "Nomor 4 · Pola 4: Rute terpendek atau tercepat · Mudah\n\nMaksud soal Cari jalan dari rumah ke sekolah yang jumlah jaraknya paling kecil. Diketahui • Jalan dua arah, angka = jarak (km) • Rumah–A 3, rumah–B 5, A–B 1, A–C 6 • B–C 2, B–sekolah 8, C–sekolah 4 Ditanya: jarak terpendek rumah ke sekolah.\n\nPenyelesaian\n1. Gambar petanya dan tulis jarak di setiap jalan.\n2. Tulis jarak terpendek ke setiap titik, mulai dari yang paling dekat rumah. Di setiap titik, simpan angka terkecil saja.\nTitik | Pilihan jalan masuk | Terpendek\n| | 3\n| | 4\n| | 6\n| | 10\nPenalaran Analitis · Paket 4 Rute\n3. Rute terpendeknya rumah–A–B–C–sekolah = 3 + 1 + 2 + 4 = 10 km. Jalan pintas: Jalan rumah–B (5 km) terlihat langsung, tetapi lewat A justru lebih pendek (3 + 1 = 4 km). Selalu bandingkan total, bukan satu jalan.\n\n✓ Jawaban: A. 10 km",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -147,7 +147,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-005",
@@ -162,7 +162,7 @@
         "E": "7 rute"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 5 · Pola 5: Jalan dua arah, tanpa mengulang titik · Mudah Maksud soal Hitung semua rute dari gerbang ke taman bunga. Jalan dua arah, jadi rute boleh berbalik arah asal tidak mengulang pos. Diketahui • Jalan dua arah: gerbang–A, gerbang–B, A–B, A–taman, B–C, C–taman • Tidak boleh mengulang pos Ditanya: banyak rute gerbang ke taman bunga. Penyelesaian\n1. Gambar petanya tanpa panah, karena jalannya dua arah. Penalaran Analitis · Paket 4 Rute\n2. Daftar rute, dikelompokkan menurut langkah pertama dari gerbang.\nLangkah pertama | Rute | Banyak\n| | 2\n| | 2\n| | 4\n3. Total rute = 2 + 2 = 4. Jalan pintas: Rute yang berbalik arah, seperti gerbang–B–A–taman, sering terlupa. Setelah menulis rute yang lurus, cek lagi jalan A–B. ✓ Jawaban: B. 4 rute",
+      "pembahasan": "Nomor 5 · Pola 5: Jalan dua arah, tanpa mengulang titik · Mudah\n\nMaksud soal Hitung semua rute dari gerbang ke taman bunga. Jalan dua arah, jadi rute boleh berbalik arah asal tidak mengulang pos. Diketahui • Jalan dua arah: gerbang–A, gerbang–B, A–B, A–taman, B–C, C–taman • Tidak boleh mengulang pos Ditanya: banyak rute gerbang ke taman bunga.\n\nPenyelesaian\n1. Gambar petanya tanpa panah, karena jalannya dua arah. Penalaran Analitis · Paket 4 Rute\n2. Daftar rute, dikelompokkan menurut langkah pertama dari gerbang.\nLangkah pertama | Rute | Banyak\n| | 2\n| | 2\n| | 4\n3. Total rute = 2 + 2 = 4. Jalan pintas: Rute yang berbalik arah, seperti gerbang–B–A–taman, sering terlupa. Setelah menulis rute yang lurus, cek lagi jalan A–B.\n\n✓ Jawaban: B. 4 rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -178,7 +178,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-006",
@@ -193,7 +193,7 @@
         "E": "6 rute © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Analitis · Paket 4 Rute Tingkat Sedang · Nomor 7–15 Informasi berikut digunakan untuk menjawab soal nomor 7 dan 8. Dari rumah menuju kantor, Pak Rudi dapat melewati beberapa halte dan stasiun. Semua jalan hanya bisa dilalui satu arah, yaitu sebagai berikut. • Dari rumah ke Halte A, Halte B, atau Halte C. • Dari Halte A ke Stasiun S. • Dari Halte B ke Stasiun S atau ke Stasiun T. • Dari Halte C ke Stasiun T. • Dari Stasiun S ke kantor atau ke Stasiun T. • Dari Stasiun T ke kantor atau ke Halte U. • Dari Halte U ke kantor."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 6 · Pola 3: Jalan atau titik ditutup · Mudah Maksud soal Persimpangan C tidak bisa dilewati. Hitung rute dari depot ke sekolah yang tidak melewati C. Diketahui • Depot → A, B • A → B, C, D; B → C, sekolah • C → sekolah; D → sekolah • Persimpangan C ditutup Ditanya: banyak rute depot ke sekolah tanpa lewat C. Penalaran Analitis · Paket 4 Rute Penyelesaian\n1. Gambar petanya, lalu coret semua jalan yang masuk dan keluar dari C.\n2. Hitung ulang banyak cara di setiap titik yang tersisa.\nTitik | Panah masuk dari | Banyak cara\n| | 1\n| | 1 + 1 = 2\n| | 1\n| | 2 + 1 = 3\n3. Jadi masih ada 3 rute: depot–A–D–sekolah, depot–B–sekolah, dan depot–A–B– sekolah. Jalan pintas: Sebelum ditutup ada 6 rute. Jangan memakai angka lama. Setelah persimpangan dicoret, hitung ulang dari awal. ✓ Jawaban: B. 3 rute Penalaran Analitis · Paket 4 Rute",
+      "pembahasan": "Nomor 6 · Pola 3: Jalan atau titik ditutup · Mudah\n\nMaksud soal Persimpangan C tidak bisa dilewati. Hitung rute dari depot ke sekolah yang tidak melewati C. Diketahui • Depot → A, B • A → B, C, D; B → C, sekolah • C → sekolah; D → sekolah • Persimpangan C ditutup Ditanya: banyak rute depot ke sekolah tanpa lewat C. Penalaran Analitis · Paket 4 Rute\n\nPenyelesaian\n1. Gambar petanya, lalu coret semua jalan yang masuk dan keluar dari C.\n2. Hitung ulang banyak cara di setiap titik yang tersisa.\nTitik | Panah masuk dari | Banyak cara\n| | 1\n| | 1 + 1 = 2\n| | 1\n| | 2 + 1 = 3\n3. Jadi masih ada 3 rute: depot–A–D–sekolah, depot–B–sekolah, dan depot–A–B– sekolah. Jalan pintas: Sebelum ditutup ada 6 rute. Jangan memakai angka lama. Setelah persimpangan dicoret, hitung ulang dari awal.\n\n✓ Jawaban: B. 3 rute Penalaran Analitis · Paket 4 Rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -211,7 +211,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-007",
@@ -226,7 +226,7 @@
         "E": "12 rute"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 7 · Pola 1: Banyak rute, jalan satu arah · Sedang Maksud soal Hitung semua jalan berbeda dari rumah ke kantor, dengan mengikuti arah jalan. Diketahui • Rumah → A, B, C • A → S; B → S, T; C → T • S → kantor, T • T → kantor, U; U → kantor Ditanya: banyak rute dari rumah ke kantor. Penyelesaian\n1. Gambar petanya. Halte dan stasiun cukup ditulis hurufnya. Penalaran Analitis · Paket 4 Rute\n2. Isi banyak cara di setiap titik, dari kiri ke kanan. T dihitung setelah S, karena ada panah S → T.\nTitik | Panah masuk dari | Banyak cara\n| | 1\n| | 1\n| | 1\n| | 1 + 1 = 2\n| | 1 + 1 + 2 = 4\n| | 4\n| | 2 + 4 + 4 = 10\n3. Angka di kantor adalah 10, jadi ada 10 rute. Jalan pintas: Kalau cabangnya banyak, jangan mendaftar rute satu per satu. Isi angka di setiap titik, lalu jumlahkan sampai tujuan. ✓ Jawaban: D. 10 rute",
+      "pembahasan": "Nomor 7 · Pola 1: Banyak rute, jalan satu arah · Sedang\n\nMaksud soal Hitung semua jalan berbeda dari rumah ke kantor, dengan mengikuti arah jalan. Diketahui • Rumah → A, B, C • A → S; B → S, T; C → T • S → kantor, T • T → kantor, U; U → kantor Ditanya: banyak rute dari rumah ke kantor.\n\nPenyelesaian\n1. Gambar petanya. Halte dan stasiun cukup ditulis hurufnya. Penalaran Analitis · Paket 4 Rute\n2. Isi banyak cara di setiap titik, dari kiri ke kanan. T dihitung setelah S, karena ada panah S → T.\nTitik | Panah masuk dari | Banyak cara\n| | 1\n| | 1\n| | 1\n| | 1 + 1 = 2\n| | 1 + 1 + 2 = 4\n| | 4\n| | 2 + 4 + 4 = 10\n3. Angka di kantor adalah 10, jadi ada 10 rute. Jalan pintas: Kalau cabangnya banyak, jangan mendaftar rute satu per satu. Isi angka di setiap titik, lalu jumlahkan sampai tujuan.\n\n✓ Jawaban: D. 10 rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -242,7 +242,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-008",
@@ -257,7 +257,7 @@
         "E": "10 rute © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Analitis · Paket 4 Rute"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 8 · Pola 3: Jalan atau titik ditutup · Sedang Maksud soal Jalan S → T tidak bisa dipakai. Dari rute yang tersisa, hitung yang melewati Stasiun T. Diketahui • Peta sama dengan nomor 7 • Jalan S → T ditutup • Rute harus melewati T Ditanya: banyak rute rumah ke kantor yang lewat T. Penalaran Analitis · Paket 4 Rute Penyelesaian\n1. Coret jalan S → T di gambar. Jalan yang masih bisa dipakai menuju dan keluar dari T ditebalkan hijau.\n2. Rute yang lewat T dipecah menjadi dua bagian: dari rumah ke T, lalu dari T ke kantor.\n3. Rumah ke T: tanpa jalan S → T, Stasiun T hanya bisa didatangi dari Halte B dan Halte C. Jadi ada 2 cara.\n4. T ke kantor: langsung, atau lewat Halte U. Jadi ada 2 cara.\n5. Setiap cara bagian pertama bisa disambung dengan setiap cara bagian kedua. Banyak rute = 2 × 2 = 4.\nRumah ke T | T ke kantor | Rute utuh\n| | rumah–B–T–kantor\n| | rumah–B–T–U–kantor\n| | rumah–C–T–kantor\n| | rumah–C–T–U–kantor\nJalan pintas: Rute yang wajib lewat satu tempat = banyak cara sampai ke tempat itu × banyak cara dari tempat itu ke tujuan (Pola 2). ✓ Jawaban: B. 4 rute Penalaran Analitis · Paket 4 Rute",
+      "pembahasan": "Nomor 8 · Pola 3: Jalan atau titik ditutup · Sedang\n\nMaksud soal Jalan S → T tidak bisa dipakai. Dari rute yang tersisa, hitung yang melewati Stasiun T. Diketahui • Peta sama dengan nomor 7 • Jalan S → T ditutup • Rute harus melewati T Ditanya: banyak rute rumah ke kantor yang lewat T. Penalaran Analitis · Paket 4 Rute\n\nPenyelesaian\n1. Coret jalan S → T di gambar. Jalan yang masih bisa dipakai menuju dan keluar dari T ditebalkan hijau.\n2. Rute yang lewat T dipecah menjadi dua bagian: dari rumah ke T, lalu dari T ke kantor.\n3. Rumah ke T: tanpa jalan S → T, Stasiun T hanya bisa didatangi dari Halte B dan Halte C. Jadi ada 2 cara.\n4. T ke kantor: langsung, atau lewat Halte U. Jadi ada 2 cara.\n5. Setiap cara bagian pertama bisa disambung dengan setiap cara bagian kedua. Banyak rute = 2 × 2 = 4.\nRumah ke T | T ke kantor | Rute utuh\n| | rumah–B–T–kantor\n| | rumah–B–T–U–kantor\n| | rumah–C–T–kantor\n| | rumah–C–T–U–kantor\nJalan pintas: Rute yang wajib lewat satu tempat = banyak cara sampai ke tempat itu × banyak cara dari tempat itu ke tujuan (Pola 2).\n\n✓ Jawaban: B. 4 rute Penalaran Analitis · Paket 4 Rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -275,7 +275,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-009",
@@ -290,7 +290,7 @@
         "E": "21 menit"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 9 · Pola 4: Rute terpendek atau tercepat · Sedang Maksud soal Cari jalan dari puskesmas ke posyandu yang total waktunya paling kecil. Diketahui • Jalan dua arah, angka = waktu (menit) • Puskesmas–A 7, puskesmas–B 4, A–B 2, A–C 6, B–C 9 • B–D 8, C–D 3, C–posyandu 7, D–posyandu 5 Ditanya: waktu tercepat dari puskesmas ke posyandu. Penyelesaian\n1. Gambar petanya, lalu tulis waktu tempuh di tengah setiap jalan.\n2. Jangan asal memilih angka terkecil di setiap persimpangan. Cara itu menghasilkan puskesmas–B–A–C–D–posyandu = 4 + 2 + 6 + 3 + 5 = 20 menit, padahal ada yang lebih cepat. Penalaran Analitis · Paket 4 Rute\n3. Cara aman: tulis waktu tercepat untuk sampai ke setiap titik, mulai dari titik yang paling dekat puskesmas. Simpan angka terkecil saja.\nTitik | Pilihan jalan masuk | Tercepat\n| | 4\n| | 6\n| | 12\n| | 12\n| | 17\n4. Telusuri balik: posyandu didapat dari D, D dari B, B dari puskesmas. Rute tercepatnya puskesmas–B–D–posyandu = 4 + 8 + 5 = 17 menit. Jalan pintas: Simpan satu angka terkecil di setiap titik. Untuk titik berikutnya, cukup tambahkan waktu jalan dari titik yang sudah punya angka. ✓ Jawaban: A. 17 menit Penalaran Analitis · Paket 4 Rute",
+      "pembahasan": "Nomor 9 · Pola 4: Rute terpendek atau tercepat · Sedang\n\nMaksud soal Cari jalan dari puskesmas ke posyandu yang total waktunya paling kecil. Diketahui • Jalan dua arah, angka = waktu (menit) • Puskesmas–A 7, puskesmas–B 4, A–B 2, A–C 6, B–C 9 • B–D 8, C–D 3, C–posyandu 7, D–posyandu 5 Ditanya: waktu tercepat dari puskesmas ke posyandu.\n\nPenyelesaian\n1. Gambar petanya, lalu tulis waktu tempuh di tengah setiap jalan.\n2. Jangan asal memilih angka terkecil di setiap persimpangan. Cara itu menghasilkan puskesmas–B–A–C–D–posyandu = 4 + 2 + 6 + 3 + 5 = 20 menit, padahal ada yang lebih cepat. Penalaran Analitis · Paket 4 Rute\n3. Cara aman: tulis waktu tercepat untuk sampai ke setiap titik, mulai dari titik yang paling dekat puskesmas. Simpan angka terkecil saja.\nTitik | Pilihan jalan masuk | Tercepat\n| | 4\n| | 6\n| | 12\n| | 12\n| | 17\n4. Telusuri balik: posyandu didapat dari D, D dari B, B dari puskesmas. Rute tercepatnya puskesmas–B–D–posyandu = 4 + 8 + 5 = 17 menit. Jalan pintas: Simpan satu angka terkecil di setiap titik. Untuk titik berikutnya, cukup tambahkan waktu jalan dari titik yang sudah punya angka.\n\n✓ Jawaban: A. 17 menit Penalaran Analitis · Paket 4 Rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -307,7 +307,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-010",
@@ -322,7 +322,7 @@
         "E": "9 rute © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Analitis · Paket 4 Rute"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 10 · Pola 2: Wajib lewat / dilarang lewat titik · Sedang Maksud soal Rute wajib lewat madrasah. Hitung rute rumah ke kantor yang melewati madrasah. Diketahui • Rumah → A, B, C; A → madrasah; B → madrasah, D • C → D; D → F • Madrasah → E, F, kantor; E → kantor; F → kantor • Rute wajib lewat madrasah Ditanya: banyak rute rumah ke kantor yang lewat madrasah. Penyelesaian\n1. Gambar petanya. Jalan yang dipakai rute lewat madrasah ditebalkan hijau.\n2. Rumah ke madrasah: lewat A atau lewat B. Ada 2 cara. Jalan lewat C tidak bisa sampai ke madrasah, karena C hanya menuju D.\n3. Madrasah ke kantor: langsung, lewat E, atau lewat F. Ada 3 cara.\n4. Banyak rute = 2 × 3 = 6. Jalan pintas: Semua rute rumah ke kantor ada 8. Dua rute (rumah–B–D–F–kantor dan rumah–C–D–F–kantor) tidak lewat madrasah, jadi tidak dihitung. ✓ Jawaban: C. 6 rute Penalaran Analitis · Paket 4 Rute",
+      "pembahasan": "Nomor 10 · Pola 2: Wajib lewat / dilarang lewat titik · Sedang\n\nMaksud soal Rute wajib lewat madrasah. Hitung rute rumah ke kantor yang melewati madrasah. Diketahui • Rumah → A, B, C; A → madrasah; B → madrasah, D • C → D; D → F • Madrasah → E, F, kantor; E → kantor; F → kantor • Rute wajib lewat madrasah Ditanya: banyak rute rumah ke kantor yang lewat madrasah.\n\nPenyelesaian\n1. Gambar petanya. Jalan yang dipakai rute lewat madrasah ditebalkan hijau.\n2. Rumah ke madrasah: lewat A atau lewat B. Ada 2 cara. Jalan lewat C tidak bisa sampai ke madrasah, karena C hanya menuju D.\n3. Madrasah ke kantor: langsung, lewat E, atau lewat F. Ada 3 cara.\n4. Banyak rute = 2 × 3 = 6. Jalan pintas: Semua rute rumah ke kantor ada 8. Dua rute (rumah–B–D–F–kantor dan rumah–C–D–F–kantor) tidak lewat madrasah, jadi tidak dihitung.\n\n✓ Jawaban: C. 6 rute Penalaran Analitis · Paket 4 Rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -339,7 +339,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-011",
@@ -354,7 +354,7 @@
         "E": "8 rute"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 11 · Pola 2: Wajib lewat / dilarang lewat titik · Sedang Maksud soal Jembatan dilarang. Hitung rute gudang ke pasar yang tidak melewati jembatan. Diketahui • Gudang → A, B; A → jembatan, C; B → jembatan, D • Jembatan → C, D, pasar; C → pasar; D → pasar • Tidak boleh lewat jembatan Ditanya: banyak rute gudang ke pasar tanpa lewat jembatan. Penyelesaian\n1. Gambar petanya, lalu coret semua jalan yang masuk dan keluar dari jembatan.\n2. Yang tersisa hanya jalan pinggir: gudang–A–C–pasar dan gudang–B–D–pasar. Jadi ada 2 rute. Penalaran Analitis · Paket 4 Rute\n3. Cek dengan cara kedua. Semua rute gudang ke pasar ada 8. Rute yang lewat jembatan = (gudang ke jembatan) × (jembatan ke pasar) = 2 × 3 = 6. Rute tanpa jembatan = 8 − 6 = 2. Hasilnya sama.\nHitungan | Isi | Hasil\n| | 8\n| | 6\n| | 2\nJalan pintas: Untuk soal dilarang lewat, coret tempatnya lalu hitung yang tersisa. Kalau petanya besar, pakai total dikurangi rute yang lewat tempat itu. ✓ Jawaban: A. 2 rute",
+      "pembahasan": "Nomor 11 · Pola 2: Wajib lewat / dilarang lewat titik · Sedang\n\nMaksud soal Jembatan dilarang. Hitung rute gudang ke pasar yang tidak melewati jembatan. Diketahui • Gudang → A, B; A → jembatan, C; B → jembatan, D • Jembatan → C, D, pasar; C → pasar; D → pasar • Tidak boleh lewat jembatan Ditanya: banyak rute gudang ke pasar tanpa lewat jembatan.\n\nPenyelesaian\n1. Gambar petanya, lalu coret semua jalan yang masuk dan keluar dari jembatan.\n2. Yang tersisa hanya jalan pinggir: gudang–A–C–pasar dan gudang–B–D–pasar. Jadi ada 2 rute. Penalaran Analitis · Paket 4 Rute\n3. Cek dengan cara kedua. Semua rute gudang ke pasar ada 8. Rute yang lewat jembatan = (gudang ke jembatan) × (jembatan ke pasar) = 2 × 3 = 6. Rute tanpa jembatan = 8 − 6 = 2. Hasilnya sama.\nHitungan | Isi | Hasil\n| | 8\n| | 6\n| | 2\nJalan pintas: Untuk soal dilarang lewat, coret tempatnya lalu hitung yang tersisa. Kalau petanya besar, pakai total dikurangi rute yang lewat tempat itu.\n\n✓ Jawaban: A. 2 rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -370,7 +370,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-012",
@@ -385,7 +385,7 @@
         "E": "gudang–B–D–kantor kecamatan © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Analitis · Paket 4 Rute"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 12 · Pola 4: Rute terpendek atau tercepat · Sedang Maksud soal Cari rute dari gudang ke kantor kecamatan yang jumlah biayanya paling kecil. Diketahui • Jalan dua arah, angka = biaya (ribu rupiah) • Gudang–A 8, gudang–B 5, A–B 2, A–C 4 • B–D 9, C–D 4, C–kecamatan 7, D–kecamatan 2 Ditanya: rute termurah. Penalaran Analitis · Paket 4 Rute Penyelesaian\n1. Gambar petanya dan tulis biaya di setiap jalan (dalam ribu rupiah).\n2. Pilihan jawabannya berupa rute, jadi cara tercepat: jumlahkan biaya setiap opsi.\nOpsi | Biaya per jalan | Total\n| | 17\n| | 18\n| | 18\n| | 19\n| | 16\n3. Cek dengan cara angka di titik: B = 5, A = 7, C = 11, D = 14 (lewat B), kantor kecamatan = 16 (lewat D). Rute termurah tetap gudang–B–D–kantor kecamatan. Jalan pintas: Opsi A memakai jalan termurah di setiap persimpangan (5, lalu 2, lalu 4), tetapi totalnya 17. Jalan B–D yang mahal (9) justru membuat rute lebih murah. Penalaran Analitis · Paket 4 Rute ✓ Jawaban: E. gudang–B–D–kantor kecamatan (Rp16.000)",
+      "pembahasan": "Nomor 12 · Pola 4: Rute terpendek atau tercepat · Sedang\n\nMaksud soal Cari rute dari gudang ke kantor kecamatan yang jumlah biayanya paling kecil. Diketahui • Jalan dua arah, angka = biaya (ribu rupiah) • Gudang–A 8, gudang–B 5, A–B 2, A–C 4 • B–D 9, C–D 4, C–kecamatan 7, D–kecamatan 2 Ditanya: rute termurah. Penalaran Analitis · Paket 4 Rute\n\nPenyelesaian\n1. Gambar petanya dan tulis biaya di setiap jalan (dalam ribu rupiah).\n2. Pilihan jawabannya berupa rute, jadi cara tercepat: jumlahkan biaya setiap opsi.\nOpsi | Biaya per jalan | Total\n| | 17\n| | 18\n| | 18\n| | 19\n| | 16\n3. Cek dengan cara angka di titik: B = 5, A = 7, C = 11, D = 14 (lewat B), kantor kecamatan = 16 (lewat D). Rute termurah tetap gudang–B–D–kantor kecamatan. Jalan pintas: Opsi A memakai jalan termurah di setiap persimpangan (5, lalu 2, lalu 4), tetapi totalnya 17. Jalan B–D yang mahal (9) justru membuat rute lebih murah. Penalaran Analitis · Paket 4 Rute\n\n✓ Jawaban: E. gudang–B–D–kantor kecamatan (Rp16.000)",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -403,7 +403,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-013",
@@ -418,7 +418,7 @@
         "E": "8 rute"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 13 · Pola 5: Jalan dua arah, tanpa mengulang titik · Sedang Maksud soal Hitung semua rute dari gerbang ke taman tanpa mengulang gedung. Jalan dua arah, jadi rute boleh berbalik arah. Diketahui • Jalan dua arah: gerbang–A, gerbang–B, A–B, A–C, B–C, B–taman, C–taman • Tidak boleh mengulang gedung Ditanya: banyak rute gerbang ke taman. Penyelesaian\n1. Gambar petanya tanpa panah.\n2. Kelompokkan menurut langkah pertama. Mulai ke A. Dari A ke B: lalu B–taman atau B–C–taman (2 rute). Dari A ke C: lalu C–taman atau C–B–taman (2 rute). Jadi 4 rute. Penalaran Analitis · Paket 4 Rute\n3. Mulai ke B. Dari B: langsung ke taman, lewat C, atau berbalik B–A–C–taman. Jadi 3 rute.\nLangkah pertama | Rute (setelah gerbang) | Banyak\n| | 4\n| | 3\n| | 7\n4. Total rute = 4 + 3 = 7. Jalan pintas: Kelompok yang mulai ke A dan ke B tidak sama banyak, karena Gedung B terhubung langsung ke taman sedangkan Gedung A tidak. Jangan langsung mengalikan dua. ✓ Jawaban: D. 7 rute",
+      "pembahasan": "Nomor 13 · Pola 5: Jalan dua arah, tanpa mengulang titik · Sedang\n\nMaksud soal Hitung semua rute dari gerbang ke taman tanpa mengulang gedung. Jalan dua arah, jadi rute boleh berbalik arah. Diketahui • Jalan dua arah: gerbang–A, gerbang–B, A–B, A–C, B–C, B–taman, C–taman • Tidak boleh mengulang gedung Ditanya: banyak rute gerbang ke taman.\n\nPenyelesaian\n1. Gambar petanya tanpa panah.\n2. Kelompokkan menurut langkah pertama. Mulai ke A. Dari A ke B: lalu B–taman atau B–C–taman (2 rute). Dari A ke C: lalu C–taman atau C–B–taman (2 rute). Jadi 4 rute. Penalaran Analitis · Paket 4 Rute\n3. Mulai ke B. Dari B: langsung ke taman, lewat C, atau berbalik B–A–C–taman. Jadi 3 rute.\nLangkah pertama | Rute (setelah gerbang) | Banyak\n| | 4\n| | 3\n| | 7\n4. Total rute = 4 + 3 = 7. Jalan pintas: Kelompok yang mulai ke A dan ke B tidak sama banyak, karena Gedung B terhubung langsung ke taman sedangkan Gedung A tidak. Jangan langsung mengalikan dua.\n\n✓ Jawaban: D. 7 rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -434,7 +434,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-014",
@@ -449,7 +449,7 @@
         "E": "Pandan–Melati–Kenanga–Teratai–Dahlia–Anggrek–Flamboyan © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Analitis · Paket 4 Rute"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 14 · Pola 6: Rute terpanjang · Sedang Maksud soal Pilih opsi yang jalannya benar-benar ada, tidak mengulang desa, dan desanya paling banyak. Diketahui • Jalan dua arah: Pandan–Kenanga, Pandan–Melati, Kenanga–Melati, Kenanga–Teratai, Melati–Dahlia • Teratai–Dahlia, Teratai–Anggrek, Dahlia–Anggrek, Dahlia–Flamboyan, Anggrek– Flamboyan • Tidak boleh mengulang desa Ditanya: rute sah dengan desa terbanyak. Penalaran Analitis · Paket 4 Rute Penyelesaian\n1. Gambar petanya.\n2. Cek setiap opsi: apakah semua jalannya ada, apakah ada desa yang diulang, lalu hitung desanya.\nOpsi | Cek | Desa\n| | 5\n| | 6\n| tidak ada jalan Melati–Teratai | gugur\n| Desa Dahlia dilewati dua kali | gugur\n| | 7\n3. Opsi E melewati ketujuh desa, jadi tidak mungkin ada rute yang lebih panjang. Penalaran Analitis · Paket 4 Rute Jalan pintas: Cek dulu jalan yang tidak ada dan desa yang berulang. Dua opsi biasanya gugur di sini. Dari sisanya, pilih yang desanya paling banyak. ✓ Jawaban: E. Pandan–Melati–Kenanga–Teratai–Dahlia–Anggrek–Flamboyan",
+      "pembahasan": "Nomor 14 · Pola 6: Rute terpanjang · Sedang\n\nMaksud soal Pilih opsi yang jalannya benar-benar ada, tidak mengulang desa, dan desanya paling banyak. Diketahui • Jalan dua arah: Pandan–Kenanga, Pandan–Melati, Kenanga–Melati, Kenanga–Teratai, Melati–Dahlia • Teratai–Dahlia, Teratai–Anggrek, Dahlia–Anggrek, Dahlia–Flamboyan, Anggrek– Flamboyan • Tidak boleh mengulang desa Ditanya: rute sah dengan desa terbanyak. Penalaran Analitis · Paket 4 Rute\n\nPenyelesaian\n1. Gambar petanya.\n2. Cek setiap opsi: apakah semua jalannya ada, apakah ada desa yang diulang, lalu hitung desanya.\nOpsi | Cek | Desa\n| | 5\n| | 6\n| tidak ada jalan Melati–Teratai | gugur\n| Desa Dahlia dilewati dua kali | gugur\n| | 7\n3. Opsi E melewati ketujuh desa, jadi tidak mungkin ada rute yang lebih panjang. Penalaran Analitis · Paket 4 Rute Jalan pintas: Cek dulu jalan yang tidak ada dan desa yang berulang. Dua opsi biasanya gugur di sini. Dari sisanya, pilih yang desanya paling banyak.\n\n✓ Jawaban: E. Pandan–Melati–Kenanga–Teratai–Dahlia–Anggrek–Flamboyan",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -467,7 +467,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-015",
@@ -482,7 +482,7 @@
         "E": "22 menit Tingkat Sulit · Nomor 16–20"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 15 · Pola 3: Jalan atau titik ditutup · Sedang Maksud soal Jalan B–D tidak bisa dipakai. Cari waktu tercepat dari puskesmas ke rumah sakit tanpa jalan itu. Diketahui • Jalan dua arah, angka = waktu (menit) • Puskesmas–A 5, puskesmas–B 4, A–C 7, B–C 9 • B–D 3, C–D 2, C–RS 9, D–RS 6 • Jalan B–D ditutup Ditanya: waktu tercepat puskesmas ke rumah sakit. Penyelesaian\n1. Kalau jalan B–D masih buka, rute tercepatnya puskesmas–B–D–rumah sakit = 4 + 3 + 6 = 13 menit. Karena B–D ditutup, angka 13 tidak berlaku lagi.\n2. Coret jalan B–D, lalu hitung waktu tercepat ke setiap titik.\nTitik | Pilihan jalan masuk | Tercepat\n| | 4\n| | 5\n| | 12\n| | 14\n| | 20\nPenalaran Analitis · Paket 4 Rute\n3. Rute tercepat sekarang puskesmas–A–C–D–rumah sakit = 5 + 7 + 2 + 6 = 20 menit. Jalan pintas: Opsi 18 menit (puskesmas–B–D–C–rumah sakit) masih memakai jalan B–D yang ditutup. Setiap kali menjumlahkan, pastikan jalannya tidak dicoret. ✓ Jawaban: C. 20 menit",
+      "pembahasan": "Nomor 15 · Pola 3: Jalan atau titik ditutup · Sedang\n\nMaksud soal Jalan B–D tidak bisa dipakai. Cari waktu tercepat dari puskesmas ke rumah sakit tanpa jalan itu. Diketahui • Jalan dua arah, angka = waktu (menit) • Puskesmas–A 5, puskesmas–B 4, A–C 7, B–C 9 • B–D 3, C–D 2, C–RS 9, D–RS 6 • Jalan B–D ditutup Ditanya: waktu tercepat puskesmas ke rumah sakit.\n\nPenyelesaian\n1. Kalau jalan B–D masih buka, rute tercepatnya puskesmas–B–D–rumah sakit = 4 + 3 + 6 = 13 menit. Karena B–D ditutup, angka 13 tidak berlaku lagi.\n2. Coret jalan B–D, lalu hitung waktu tercepat ke setiap titik.\nTitik | Pilihan jalan masuk | Tercepat\n| | 4\n| | 5\n| | 12\n| | 14\n| | 20\nPenalaran Analitis · Paket 4 Rute\n3. Rute tercepat sekarang puskesmas–A–C–D–rumah sakit = 5 + 7 + 2 + 6 = 20 menit. Jalan pintas: Opsi 18 menit (puskesmas–B–D–C–rumah sakit) masih memakai jalan B–D yang ditutup. Setiap kali menjumlahkan, pastikan jalannya tidak dicoret.\n\n✓ Jawaban: C. 20 menit",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -498,7 +498,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-016",
@@ -513,7 +513,7 @@
         "E": "8 rute © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Analitis · Paket 4 Rute"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 16 · Pola 5: Jalan dua arah, tanpa mengulang titik · Sulit Maksud soal Hitung semua rute dari kantor kecamatan ke taman kota. Jalan dua arah, jadi rute boleh berbalik arah (misalnya dari B ke A), asal tidak melewati pos yang sama dua kali. Diketahui • Jalan dua arah: kecamatan–A, kecamatan–B, A–B, A–C, B–D, C–D, C–taman, D–taman • Tidak boleh mengulang pos Ditanya: banyak rute kecamatan ke taman kota. Penyelesaian\n1. Gambar petanya. Jalan dua arah digambar tanpa panah. Penalaran Analitis · Paket 4 Rute\n2. Cara angka di titik (Pola 1) tidak bisa dipakai di sini, karena jalan bisa dilalui bolak- balik. Daftar saja rutenya, dikelompokkan menurut langkah pertama: ke A atau ke B.\n3. Mulai ke A. Dari A bisa ke C atau ke B. Lewat C: langsung ke taman, atau C–D–taman (2 rute). Lewat B: B harus ke D, karena A sudah dilewati. Dari D: langsung ke taman, atau D–C–taman (2 rute). Jadi ada 4 rute.\n4. Mulai ke B. Bentuk petanya sama persis kalau A ditukar B dan C ditukar D, jadi hasilnya juga 4 rute.\nLangkah pertama | Rute (setelah kecamatan) | Banyak\n| | 4\n| | 4\n| | 8\n5. Total rute = 4 + 4 = 8. Jalan pintas: Kelompokkan rute menurut langkah pertama, lalu bercabang di setiap pos. Perhatikan jalan A–B: kalau jalan ini terlupa, hasilnya hanya 4 rute (opsi A). ✓ Jawaban: E. 8 rute Penalaran Analitis · Paket 4 Rute",
+      "pembahasan": "Nomor 16 · Pola 5: Jalan dua arah, tanpa mengulang titik · Sulit\n\nMaksud soal Hitung semua rute dari kantor kecamatan ke taman kota. Jalan dua arah, jadi rute boleh berbalik arah (misalnya dari B ke A), asal tidak melewati pos yang sama dua kali. Diketahui • Jalan dua arah: kecamatan–A, kecamatan–B, A–B, A–C, B–D, C–D, C–taman, D–taman • Tidak boleh mengulang pos Ditanya: banyak rute kecamatan ke taman kota.\n\nPenyelesaian\n1. Gambar petanya. Jalan dua arah digambar tanpa panah. Penalaran Analitis · Paket 4 Rute\n2. Cara angka di titik (Pola 1) tidak bisa dipakai di sini, karena jalan bisa dilalui bolak- balik. Daftar saja rutenya, dikelompokkan menurut langkah pertama: ke A atau ke B.\n3. Mulai ke A. Dari A bisa ke C atau ke B. Lewat C: langsung ke taman, atau C–D–taman (2 rute). Lewat B: B harus ke D, karena A sudah dilewati. Dari D: langsung ke taman, atau D–C–taman (2 rute). Jadi ada 4 rute.\n4. Mulai ke B. Bentuk petanya sama persis kalau A ditukar B dan C ditukar D, jadi hasilnya juga 4 rute.\nLangkah pertama | Rute (setelah kecamatan) | Banyak\n| | 4\n| | 4\n| | 8\n5. Total rute = 4 + 4 = 8. Jalan pintas: Kelompokkan rute menurut langkah pertama, lalu bercabang di setiap pos. Perhatikan jalan A–B: kalau jalan ini terlupa, hasilnya hanya 4 rute (opsi A).\n\n✓ Jawaban: E. 8 rute Penalaran Analitis · Paket 4 Rute",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -531,7 +531,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-017",
@@ -546,7 +546,7 @@
         "E": "8 pos © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Analitis · Paket 4 Rute"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 17 · Pola 6: Rute terpanjang · Sulit Maksud soal Cari rute dari Pos A ke Pos H yang melewati pos sebanyak mungkin, tanpa mengulang pos. Diketahui • Jalan dua arah: A–B, A–C, B–D, C–D, C–E • D–F, E–F, E–G, F–H, G–H • Tidak boleh mengulang pos Ditanya: banyak pos maksimal (A dan H ikut dihitung). Penyelesaian\n1. Gambar petanya. Ada 8 pos. Cek dulu kemungkinan terbesar: bisakah kedelapan pos dilewati?\n2. Pos B hanya terhubung ke A dan D. Supaya B ikut dilewati, rute harus diawali A–B–D. Pos G hanya terhubung ke E dan H. Supaya G ikut dilewati, rute harus diakhiri E–G– H.\n3. Jadi rutenya A–B–D–…–E–G–H. Di antara D dan E masih ada C dan F. Dari D bisa ke C lalu E (F terlewat), atau ke F lalu E (C terlewat). Tidak ada jalan yang melewati C dan F sekaligus, jadi 8 pos tidak mungkin. Penalaran Analitis · Paket 4 Rute\n4. Dengan satu pos terlewat, 7 pos bisa dicapai, misalnya A–B–D–C–E–G–H. Jalan pintas: Cari pos yang hanya punya dua jalan (di sini B dan G). Pos seperti itu memaksa urutan rute, sehingga cepat terlihat pos mana yang pasti terlewat. ✓ Jawaban: D. 7 pos",
+      "pembahasan": "Nomor 17 · Pola 6: Rute terpanjang · Sulit\n\nMaksud soal Cari rute dari Pos A ke Pos H yang melewati pos sebanyak mungkin, tanpa mengulang pos. Diketahui • Jalan dua arah: A–B, A–C, B–D, C–D, C–E • D–F, E–F, E–G, F–H, G–H • Tidak boleh mengulang pos Ditanya: banyak pos maksimal (A dan H ikut dihitung).\n\nPenyelesaian\n1. Gambar petanya. Ada 8 pos. Cek dulu kemungkinan terbesar: bisakah kedelapan pos dilewati?\n2. Pos B hanya terhubung ke A dan D. Supaya B ikut dilewati, rute harus diawali A–B–D. Pos G hanya terhubung ke E dan H. Supaya G ikut dilewati, rute harus diakhiri E–G– H.\n3. Jadi rutenya A–B–D–…–E–G–H. Di antara D dan E masih ada C dan F. Dari D bisa ke C lalu E (F terlewat), atau ke F lalu E (C terlewat). Tidak ada jalan yang melewati C dan F sekaligus, jadi 8 pos tidak mungkin. Penalaran Analitis · Paket 4 Rute\n4. Dengan satu pos terlewat, 7 pos bisa dicapai, misalnya A–B–D–C–E–G–H. Jalan pintas: Cari pos yang hanya punya dua jalan (di sini B dan G). Pos seperti itu memaksa urutan rute, sehingga cepat terlihat pos mana yang pasti terlewat.\n\n✓ Jawaban: D. 7 pos",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -563,7 +563,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-018",
@@ -578,7 +578,7 @@
         "E": "17 menit"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 18 · Pola 4: Rute terpendek atau tercepat · Sulit Maksud soal Rute wajib lewat toko buku. Cari waktu tercepat rumah ke toko buku, lalu toko buku ke sekolah, kemudian jumlahkan. Diketahui • Jalan dua arah, angka = waktu (menit) • Rumah–A 4, rumah–B 2, A–B 3, A–C 7, A–toko 5 • B–C 6, toko–C 2, toko–sekolah 6, C–sekolah 3 • Wajib mampir ke toko buku Ditanya: waktu tercepat rumah ke sekolah lewat toko buku. Penalaran Analitis · Paket 4 Rute Penyelesaian\n1. Gambar petanya dan tulis waktu di setiap jalan.\n2. Pecah perjalanan menjadi dua bagian, lalu cari yang tercepat di masing-masing bagian.\nBagian | Pilihan | Tercepat\n| | 9\n| | 5\n| | 14\n3. Rute tercepatnya rumah–A–toko buku–C–sekolah = 4 + 5 + 2 + 3 = 14 menit. Rute ini tidak mengulang tempat. Jalan pintas: Tanpa mampir, rute tercepat rumah–B–C–sekolah hanya 11 menit, tetapi tidak lewat toko buku. Opsi 15 menit muncul kalau dari toko buku langsung ke sekolah, padahal lewat C lebih cepat. Penalaran Analitis · Paket 4 Rute ✓ Jawaban: B. 14 menit",
+      "pembahasan": "Nomor 18 · Pola 4: Rute terpendek atau tercepat · Sulit\n\nMaksud soal Rute wajib lewat toko buku. Cari waktu tercepat rumah ke toko buku, lalu toko buku ke sekolah, kemudian jumlahkan. Diketahui • Jalan dua arah, angka = waktu (menit) • Rumah–A 4, rumah–B 2, A–B 3, A–C 7, A–toko 5 • B–C 6, toko–C 2, toko–sekolah 6, C–sekolah 3 • Wajib mampir ke toko buku Ditanya: waktu tercepat rumah ke sekolah lewat toko buku. Penalaran Analitis · Paket 4 Rute\n\nPenyelesaian\n1. Gambar petanya dan tulis waktu di setiap jalan.\n2. Pecah perjalanan menjadi dua bagian, lalu cari yang tercepat di masing-masing bagian.\nBagian | Pilihan | Tercepat\n| | 9\n| | 5\n| | 14\n3. Rute tercepatnya rumah–A–toko buku–C–sekolah = 4 + 5 + 2 + 3 = 14 menit. Rute ini tidak mengulang tempat. Jalan pintas: Tanpa mampir, rute tercepat rumah–B–C–sekolah hanya 11 menit, tetapi tidak lewat toko buku. Opsi 15 menit muncul kalau dari toko buku langsung ke sekolah, padahal lewat C lebih cepat. Penalaran Analitis · Paket 4 Rute\n\n✓ Jawaban: B. 14 menit",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -595,7 +595,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-019",
@@ -610,7 +610,7 @@
         "E": "144 cara © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Penalaran Analitis · Paket 4 Rute"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 19 · Pola 2: Wajib lewat / dilarang lewat titik · Sulit Maksud soal Hitung semua pasangan rute pergi dan rute pulang. Jalan yang dipakai saat pergi tidak boleh dipakai lagi saat pulang. Diketahui • Sukamaju–Sukasari: 4 jalan; Sukasari–Sukajaya: 3 jalan • Pergi lewat Sukasari, pulang juga lewat Sukasari • Jalan yang dipakai saat pergi tidak dipakai saat pulang Ditanya: banyak cara pergi dan pulang. Penyelesaian\n1. Perjalanan dipecah menjadi empat bagian. Setiap bagian dipilih satu jalan, lalu semua pilihan dikalikan (Pola 2).\n2. Saat pulang, satu jalan di setiap bagian sudah terpakai, jadi pilihannya berkurang satu.\nBagian | Pilihan jalan | Banyak\n| | 4\n| | 3\n| | 2\n| | 3\n| | 72\n3. Banyak cara = 4 × 3 × 2 × 3 = 72. Jalan pintas: Tanpa larangan hasilnya 12 × 12 = 144. Larangan berlaku untuk setiap jalan, bukan hanya rute yang sama persis. Kalau yang dibuang hanya rute pulang yang sama persis, hasilnya 144 − 12 = 132 dan salah. Penalaran Analitis · Paket 4 Rute ✓ Jawaban: C. 72 cara",
+      "pembahasan": "Nomor 19 · Pola 2: Wajib lewat / dilarang lewat titik · Sulit\n\nMaksud soal Hitung semua pasangan rute pergi dan rute pulang. Jalan yang dipakai saat pergi tidak boleh dipakai lagi saat pulang. Diketahui • Sukamaju–Sukasari: 4 jalan; Sukasari–Sukajaya: 3 jalan • Pergi lewat Sukasari, pulang juga lewat Sukasari • Jalan yang dipakai saat pergi tidak dipakai saat pulang Ditanya: banyak cara pergi dan pulang.\n\nPenyelesaian\n1. Perjalanan dipecah menjadi empat bagian. Setiap bagian dipilih satu jalan, lalu semua pilihan dikalikan (Pola 2).\n2. Saat pulang, satu jalan di setiap bagian sudah terpakai, jadi pilihannya berkurang satu.\nBagian | Pilihan jalan | Banyak\n| | 4\n| | 3\n| | 2\n| | 3\n| | 72\n3. Banyak cara = 4 × 3 × 2 × 3 = 72. Jalan pintas: Tanpa larangan hasilnya 12 × 12 = 144. Larangan berlaku untuk setiap jalan, bukan hanya rute yang sama persis. Kalau yang dibuang hanya rute pulang yang sama persis, hasilnya 144 − 12 = 132 dan salah. Penalaran Analitis · Paket 4 Rute\n\n✓ Jawaban: C. 72 cara",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -627,7 +627,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-4-RUTE-DAN-JALUR-20-SOAL-020",
@@ -642,7 +642,7 @@
         "E": "18 rute © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 20 · Pola 1: Banyak rute, jalan satu arah · Sulit Maksud soal Hitung semua rute stasiun ke terminal dengan mengikuti arah jalan. Petanya besar, jadi jangan didaftar satu per satu. Diketahui • Stasiun → A, B, C; A → B, D, E; B → E, F; C → F • D → G; E → G, H, terminal; F → H; G → terminal; H → terminal Ditanya: banyak rute stasiun ke terminal. Penyelesaian\n1. Gambar petanya. Susun persimpangan per kolom: A, B, C di kolom pertama; D, E, F di kolom kedua; G, H di kolom ketiga. Penalaran Analitis · Paket 4 Rute\n2. Isi banyak cara di setiap titik, kolom demi kolom. B dihitung setelah A, karena ada panah A → B.\nTitik | Panah masuk dari | Banyak cara\n| | 1\n| | 1 + 1 = 2\n| | 1\n| | 1\n| | 1 + 2 = 3\n| | 2 + 1 = 3\n| | 1 + 3 = 4\n| | 3 + 3 = 6\n| | 4 + 6 + 3 = 13\n3. Angka di terminal adalah 13, jadi ada 13 rute. Jalan pintas: Terminal punya tiga panah masuk, termasuk panah E → terminal yang langsung melompat. Kalau panah itu terlupa, hasilnya 10. ✓ Jawaban: A. 13 rute Penalaran Analitis · Paket 4 Rute Penutup Grup belajar WhatsApp: tautan ada di file PDF grup belajar dalam folder Google Drive paket ini. Paket lain: Paket Penalaran Analitis per pola dirilis bertahap sebagai update gratis untuk pembeli paket. Catatan versi & ralat: v1.0 – rilis awal (Desember 2026).",
+      "pembahasan": "Nomor 20 · Pola 1: Banyak rute, jalan satu arah · Sulit\n\nMaksud soal Hitung semua rute stasiun ke terminal dengan mengikuti arah jalan. Petanya besar, jadi jangan didaftar satu per satu. Diketahui • Stasiun → A, B, C; A → B, D, E; B → E, F; C → F • D → G; E → G, H, terminal; F → H; G → terminal; H → terminal Ditanya: banyak rute stasiun ke terminal.\n\nPenyelesaian\n1. Gambar petanya. Susun persimpangan per kolom: A, B, C di kolom pertama; D, E, F di kolom kedua; G, H di kolom ketiga. Penalaran Analitis · Paket 4 Rute\n2. Isi banyak cara di setiap titik, kolom demi kolom. B dihitung setelah A, karena ada panah A → B.\nTitik | Panah masuk dari | Banyak cara\n| | 1\n| | 1 + 1 = 2\n| | 1\n| | 1\n| | 1 + 2 = 3\n| | 2 + 1 = 3\n| | 1 + 3 = 4\n| | 3 + 3 = 6\n| | 4 + 6 + 3 = 13\n3. Angka di terminal adalah 13, jadi ada 13 rute. Jalan pintas: Terminal punya tiga panah masuk, termasuk panah E → terminal yang langsung melompat. Kalau panah itu terlupa, hasilnya 10.\n\n✓ Jawaban: A. 13 rute Penalaran Analitis · Paket 4 Rute Penutup Grup belajar WhatsApp: tautan ada di file PDF grup belajar dalam folder Google Drive paket ini. Paket lain: Paket Penalaran Analitis per pola dirilis bertahap sebagai update gratis untuk pembeli paket. Catatan versi & ralat: v1.0 – rilis awal (Desember 2026).",
       "tkpScores": null,
       "source": {
         "pdf": "Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
@@ -659,7 +659,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     }
   ],
   "promotion": {

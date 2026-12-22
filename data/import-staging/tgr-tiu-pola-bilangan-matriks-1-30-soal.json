@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-pola-bilangan-matriks-1-30-soal",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -106,7 +106,7 @@
         "E": "31"
       },
       "jawaban": "C",
-      "pembahasan": "3 | 4 | 11\n5 | 6 | 17\n7 | 8 | ?\n1. Lihat baris 1 (3, 4, 11). Coba tambah: 3 + 4 = 7, kurang 4 dari 11.\n2. Kurangnya 4, sama dengan angka di kolom 2 → kolom 2 dihitung dua kali: 3 + 2 × 4 = 3 + 8 = 11 ✓ Pola: Kolom 1 + 2 × Kolom 2 = Kolom 3\n3. Cek baris 2: 5 + 2 × 6 = 5 + 12 = 17 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 7 + 2 × 8 = 7 + 16 = 23 ✓ Jawaban: C (23)",
+      "pembahasan": "3 | 4 | 11\n5 | 6 | 17\n7 | 8 | ?\n1. Lihat baris 1 (3, 4, 11). Coba tambah: 3 + 4 = 7, kurang 4 dari 11.\n2. Kurangnya 4, sama dengan angka di kolom 2 → kolom 2 dihitung dua kali: 3 + 2 × 4 = 3 + 8 = 11 ✓ Pola: Kolom 1 + 2 × Kolom 2 = Kolom 3\n3. Cek baris 2: 5 + 2 × 6 = 5 + 12 = 17 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 7 + 2 × 8 = 7 + 16 = 23\n\n✓ Jawaban: C (23)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -121,7 +121,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-002",
@@ -136,7 +136,7 @@
         "E": "49"
       },
       "jawaban": "A",
-      "pembahasan": "3 | 5 | 11\n4 | 6 | 20\n7 | 8 | ?\n1. Lihat baris 2 (4, 6, 20). Angka 20 jauh lebih besar dari 4 + 6 → coba kali: 4 × 6 = 24, kelebihan 4.\n2. Baris 1 (3, 5, 11): 3 × 5 = 15, kelebihan 4 juga → ada konstanta −4 ✓ Pola: Kolom 1 × Kolom 2 − 4 = Kolom 3\n3. Cek di baris yang lengkap: Baris 1: 3 × 5 − 4 = 15 − 4 = 11 ✓ Baris 2: 4 × 6 − 4 = 24 − 4 = 20 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 7 × 8 − 4 = 56 − 4 = 52 ✓ Jawaban: A (52)",
+      "pembahasan": "3 | 5 | 11\n4 | 6 | 20\n7 | 8 | ?\n1. Lihat baris 2 (4, 6, 20). Angka 20 jauh lebih besar dari 4 + 6 → coba kali: 4 × 6 = 24, kelebihan 4.\n2. Baris 1 (3, 5, 11): 3 × 5 = 15, kelebihan 4 juga → ada konstanta −4 ✓ Pola: Kolom 1 × Kolom 2 − 4 = Kolom 3\n3. Cek di baris yang lengkap: Baris 1: 3 × 5 − 4 = 15 − 4 = 11 ✓ Baris 2: 4 × 6 − 4 = 24 − 4 = 20 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 7 × 8 − 4 = 56 − 4 = 52\n\n✓ Jawaban: A (52)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -151,7 +151,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-003",
@@ -166,7 +166,7 @@
         "E": "43"
       },
       "jawaban": "E",
-      "pembahasan": "2 | 3 | 7\n4 | 5 | 21\n6 | 7 | ?\n1. Lihat baris 2 (4, 5, 21). Coba kali: 4 × 5 = 20, kurang 1.\n2. Baris 1 (2, 3, 7): 2 × 3 = 6, kurang 1 juga → ada konstanta +1 ✓\n3. Catatan: pola Kolom 1² + Kolom 2 (2² + 3 = 7, 4² + 5 = 21) juga cocok, dan hasil akhirnya sama. Pola: Kolom 1 × Kolom 2 + 1 = Kolom 3\n4. Cek di baris yang lengkap: Baris 1: 2 × 3 + 1 = 6 + 1 = 7 ✓ Baris 2: 4 × 5 + 1 = 20 + 1 = 21 ✓\n5. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 6 × 7 + 1 = 42 + 1 = 43 ✓ Jawaban: E (43)",
+      "pembahasan": "2 | 3 | 7\n4 | 5 | 21\n6 | 7 | ?\n1. Lihat baris 2 (4, 5, 21). Coba kali: 4 × 5 = 20, kurang 1.\n2. Baris 1 (2, 3, 7): 2 × 3 = 6, kurang 1 juga → ada konstanta +1 ✓\n3. Catatan: pola Kolom 1² + Kolom 2 (2² + 3 = 7, 4² + 5 = 21) juga cocok, dan hasil akhirnya sama. Pola: Kolom 1 × Kolom 2 + 1 = Kolom 3\n4. Cek di baris yang lengkap: Baris 1: 2 × 3 + 1 = 6 + 1 = 7 ✓ Baris 2: 4 × 5 + 1 = 20 + 1 = 21 ✓\n5. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 6 × 7 + 1 = 42 + 1 = 43\n\n✓ Jawaban: E (43)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -181,7 +181,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-004",
@@ -196,7 +196,7 @@
         "E": "117"
       },
       "jawaban": "B",
-      "pembahasan": "5 | 3 | 16\n7 | 4 | 33\n9 | 6 | ?\n1. Lihat baris 2 (7, 4, 33). Coba kali: 7 × 4 = 28, kurang 5. Baris 1: 5 × 3 = 15, kurang 1. Kurangnya berbeda → bukan pola kali ✗.\n2. Coba kuadrat: 5² = 25, dan 25 − 16 = 9 = 3² (kolom 2 dikuadratkan) ✓ Pola: Kolom 1² − Kolom 2² = Kolom 3\n3. Cek baris 2: 7² − 4² = 49 − 16 = 33 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 9² − 6² = 81 − 36 = 45 ✓ Jawaban: B (45) Pola Bilangan (Matriks) #1",
+      "pembahasan": "5 | 3 | 16\n7 | 4 | 33\n9 | 6 | ?\n1. Lihat baris 2 (7, 4, 33). Coba kali: 7 × 4 = 28, kurang 5. Baris 1: 5 × 3 = 15, kurang 1. Kurangnya berbeda → bukan pola kali ✗.\n2. Coba kuadrat: 5² = 25, dan 25 − 16 = 9 = 3² (kolom 2 dikuadratkan) ✓ Pola: Kolom 1² − Kolom 2² = Kolom 3\n3. Cek baris 2: 7² − 4² = 49 − 16 = 33 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 9² − 6² = 81 − 36 = 45\n\n✓ Jawaban: B (45) Pola Bilangan (Matriks) #1",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -212,7 +212,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-005",
@@ -227,7 +227,7 @@
         "E": "90"
       },
       "jawaban": "D",
-      "pembahasan": "6 | 4 | 12\n8 | 5 | 20\n10 | 9 | ?\n1. Lihat baris 1 (6, 4, 12). Coba kali: 6 × 4 = 24, tepat 2 kali 12.\n2. Baris 2 (8, 5, 20): 8 × 5 = 40, tepat 2 kali 20 → hasil kalinya dibagi 2 ✓ Pola: = Kolom 3 𝐾𝑜𝑙𝑜𝑚 1 × 𝐾𝑜𝑙𝑜𝑚 2 2\n3. Cek di baris yang lengkap: Baris 1: = = 12 ✓ 6 × 4 2 24 2 Baris 2: = = 20 ✓ 8 × 5 2 40 2\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): = = 45 10 × 9 2 90 2 ✓ Jawaban: D (45)",
+      "pembahasan": "6 | 4 | 12\n8 | 5 | 20\n10 | 9 | ?\n1. Lihat baris 1 (6, 4, 12). Coba kali: 6 × 4 = 24, tepat 2 kali 12.\n2. Baris 2 (8, 5, 20): 8 × 5 = 40, tepat 2 kali 20 → hasil kalinya dibagi 2 ✓ Pola: = Kolom 3 𝐾𝑜𝑙𝑜𝑚 1 × 𝐾𝑜𝑙𝑜𝑚 2 2\n3. Cek di baris yang lengkap: Baris 1: = = 12 ✓ 6 × 4 2 24 2 Baris 2: = = 20 ✓ 8 × 5 2 40 2\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): = = 45 10 × 9 2 90 2\n\n✓ Jawaban: D (45)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -242,7 +242,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-006",
@@ -257,7 +257,7 @@
         "E": "69"
       },
       "jawaban": "B",
-      "pembahasan": "2 | 3 | 5\n3 | 4 | 23\n4 | 5 | ?\n1. Lihat baris 2 (3, 4, 23). Coba kali: 3 × 4 = 12, terlalu kecil ✗. Coba pangkat: 3² = 9 masih kecil, 3³ = 27 dekat 23.\n2. 27 − 23 = 4, dan 4 itu kolom 2 ✓ Pola: Kolom 1³ − Kolom 2 = Kolom 3\n3. Cek baris 1: 2³ − 3 = 8 − 3 = 5 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 4³ − 5 = 64 − 5 = 59 ✓ Jawaban: B (59)",
+      "pembahasan": "2 | 3 | 5\n3 | 4 | 23\n4 | 5 | ?\n1. Lihat baris 2 (3, 4, 23). Coba kali: 3 × 4 = 12, terlalu kecil ✗. Coba pangkat: 3² = 9 masih kecil, 3³ = 27 dekat 23.\n2. 27 − 23 = 4, dan 4 itu kolom 2 ✓ Pola: Kolom 1³ − Kolom 2 = Kolom 3\n3. Cek baris 1: 2³ − 3 = 8 − 3 = 5 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 4³ − 5 = 64 − 5 = 59\n\n✓ Jawaban: B (59)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -272,7 +272,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-007",
@@ -287,7 +287,7 @@
         "E": "29"
       },
       "jawaban": "E",
-      "pembahasan": "2 | 3 | 11\n3 | 4 | 19\n4 | 5 | ?\n1. Lihat baris 1 (2, 3, 11). Coba kali: 2 × 3 = 6, kurang 5 — dan 5 = 2 + 3.\n2. Baris 2 (3, 4, 19): 3 × 4 = 12, kurang 7 — dan 7 = 3 + 4 ✓ → hasil kali ditambah jumlah kedua angka. Pola: Kolom 1 × Kolom 2 + (Kolom 1 + Kolom 2) = Kolom 3\n3. Cek di baris yang lengkap: Baris 1: 2 × 3 + (2 + 3) = 6 + 5 = 11 ✓ Baris 2: 3 × 4 + (3 + 4) = 12 + 7 = 19 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 4 × 5 + (4 + 5) = 20 + 9 = 29 ✓ Jawaban: E (29)",
+      "pembahasan": "2 | 3 | 11\n3 | 4 | 19\n4 | 5 | ?\n1. Lihat baris 1 (2, 3, 11). Coba kali: 2 × 3 = 6, kurang 5 — dan 5 = 2 + 3.\n2. Baris 2 (3, 4, 19): 3 × 4 = 12, kurang 7 — dan 7 = 3 + 4 ✓ → hasil kali ditambah jumlah kedua angka. Pola: Kolom 1 × Kolom 2 + (Kolom 1 + Kolom 2) = Kolom 3\n3. Cek di baris yang lengkap: Baris 1: 2 × 3 + (2 + 3) = 6 + 5 = 11 ✓ Baris 2: 3 × 4 + (3 + 4) = 12 + 7 = 19 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 4 × 5 + (4 + 5) = 20 + 9 = 29\n\n✓ Jawaban: E (29)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -302,7 +302,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-008",
@@ -317,7 +317,7 @@
         "E": "29 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Pola Bilangan (Matriks) #1"
       },
       "jawaban": "A",
-      "pembahasan": "2 | 3 | 5\n8 | ? | 21\n34 | 55 | 89\n1. Baris 1: 2 + 3 = 5 → angka ketiga = jumlah dua angka sebelumnya.\n2. Baris 3: 34 + 55 = 89 ✓. Angka terakhir baris 1 juga berlanjut ke baris 2: 3 + 5 = 8 ✓ → deret Fibonacci yang dibaca kiri ke kanan, baris demi baris (menular).\n3. Urutannya: 2, 3, 5, 8, ?, 21, 34, 55, 89. Pola: Deret menular: tiap angka = jumlah dua angka sebelumnya (Fibonacci)\n4. Cek baris 3: 21 + 34 = 55 dan 34 + 55 = 89 ✓\n5. Jawab angka ke-5 pada urutan baca: ? = 5 + 8 = 13 Cek: 8 + 13 = 21 ✓ ✓ Jawaban: A (13) Pola Bilangan (Matriks) #1",
+      "pembahasan": "2 | 3 | 5\n8 | ? | 21\n34 | 55 | 89\n1. Baris 1: 2 + 3 = 5 → angka ketiga = jumlah dua angka sebelumnya.\n2. Baris 3: 34 + 55 = 89 ✓. Angka terakhir baris 1 juga berlanjut ke baris 2: 3 + 5 = 8 ✓ → deret Fibonacci yang dibaca kiri ke kanan, baris demi baris (menular).\n3. Urutannya: 2, 3, 5, 8, ?, 21, 34, 55, 89. Pola: Deret menular: tiap angka = jumlah dua angka sebelumnya (Fibonacci)\n4. Cek baris 3: 21 + 34 = 55 dan 34 + 55 = 89 ✓\n5. Jawab angka ke-5 pada urutan baca: ? = 5 + 8 = 13 Cek: 8 + 13 = 21 ✓\n\n✓ Jawaban: A (13) Pola Bilangan (Matriks) #1",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -334,7 +334,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-009",
@@ -349,7 +349,7 @@
         "E": "36"
       },
       "jawaban": "C",
-      "pembahasan": "3 | 4 | 5\n2 | 3 | 6\n6 | 12 | ?\n1. Di dalam baris tidak terlihat hubungan yang jelas, tapi baris 3 berisi angka paling besar → lihat per kolom (atas ke bawah).\n2. Kolom 1 (3, 2, 6): 3 × 2 = 6 ✓ → baris 1 × baris 2 = baris 3. Pola: Baris 1 × Baris 2 = Baris 3\n3. Cek kolom 2: 4 × 3 = 12 ✓\n4. Jawab kolom 3 (? di posisi hasil → langsung hitung): 5 × 6 = 30 ✓ Jawaban: C (30)",
+      "pembahasan": "3 | 4 | 5\n2 | 3 | 6\n6 | 12 | ?\n1. Di dalam baris tidak terlihat hubungan yang jelas, tapi baris 3 berisi angka paling besar → lihat per kolom (atas ke bawah).\n2. Kolom 1 (3, 2, 6): 3 × 2 = 6 ✓ → baris 1 × baris 2 = baris 3. Pola: Baris 1 × Baris 2 = Baris 3\n3. Cek kolom 2: 4 × 3 = 12 ✓\n4. Jawab kolom 3 (? di posisi hasil → langsung hitung): 5 × 6 = 30\n\n✓ Jawaban: C (30)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -364,7 +364,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-010",
@@ -379,7 +379,7 @@
         "E": "48"
       },
       "jawaban": "D",
-      "pembahasan": "5 | 6 | 4\n7 | 2 | 3\n18 | 34 | ?\n1. Baris 1 dan 2 berisi angka kecil, baris 3 jauh lebih besar → lihat per kolom (atas ke bawah).\n2. Kolom 1 (5, 7, 18): coba kali 5 × 7 = 35, kebesaran ✗. Coba kuadrat: 5² = 25, dan 25 − 7 = 18 ✓ Pola: Baris 1² − Baris 2 = Baris 3\n3. Cek kolom 2: 6² − 2 = 36 − 2 = 34 ✓\n4. Jawab kolom 3 (? di posisi hasil → langsung hitung): 4² − 3 = 16 − 3 = 13 ✓ Jawaban: D (13)",
+      "pembahasan": "5 | 6 | 4\n7 | 2 | 3\n18 | 34 | ?\n1. Baris 1 dan 2 berisi angka kecil, baris 3 jauh lebih besar → lihat per kolom (atas ke bawah).\n2. Kolom 1 (5, 7, 18): coba kali 5 × 7 = 35, kebesaran ✗. Coba kuadrat: 5² = 25, dan 25 − 7 = 18 ✓ Pola: Baris 1² − Baris 2 = Baris 3\n3. Cek kolom 2: 6² − 2 = 36 − 2 = 34 ✓\n4. Jawab kolom 3 (? di posisi hasil → langsung hitung): 4² − 3 = 16 − 3 = 13\n\n✓ Jawaban: D (13)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -394,7 +394,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-011",
@@ -409,7 +409,7 @@
         "E": "20"
       },
       "jawaban": "C",
-      "pembahasan": "16 | 2 | 12\n6 | ? | 14\n8 | 18 | 4\n1. Soal sudah memberi petunjuk: jumlah angka di setiap baris, kolom, dan diagonal sama.\n2. Cari jumlah tetapnya dari baris yang lengkap: baris 1 → 16 + 2 + 12 = 30. Pola: Jumlah setiap baris, kolom, dan diagonal = 30\n3. Cek baris 3: 8 + 18 + 4 = 30 ✓\n4. Jawab baris 2: 6 + ? + 14 = 30 20 + ? = 30 ? = 30 − 20 = 10 Cek diagonal: 16 + 10 + 4 = 30 ✓ ✓ Jawaban: C (10)",
+      "pembahasan": "16 | 2 | 12\n6 | ? | 14\n8 | 18 | 4\n1. Soal sudah memberi petunjuk: jumlah angka di setiap baris, kolom, dan diagonal sama.\n2. Cari jumlah tetapnya dari baris yang lengkap: baris 1 → 16 + 2 + 12 = 30. Pola: Jumlah setiap baris, kolom, dan diagonal = 30\n3. Cek baris 3: 8 + 18 + 4 = 30 ✓\n4. Jawab baris 2: 6 + ? + 14 = 30 20 + ? = 30 ? = 30 − 20 = 10 Cek diagonal: 16 + 10 + 4 = 30 ✓\n\n✓ Jawaban: C (10)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -424,7 +424,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-012",
@@ -439,7 +439,7 @@
         "E": "14"
       },
       "jawaban": "E",
-      "pembahasan": "12 | 9 | 15 | 8\n5 | 4 | 7 | 3\n22 | 17 | 29 | ?\n1. Baris 3 berisi angka paling besar → lihat per kolom (atas ke bawah).\n2. Kolom 1 (12, 5, 22): 12 + 5 = 17, kurang 5 dari 22 — dan 5 itu angka baris 2 → baris 2 dihitung dua kali: 12 + 2 × 5 = 22 ✓ Pola: Baris 1 + 2 × Baris 2 = Baris 3\n3. Cek di baris yang lengkap: Kolom 2: 9 + 2 × 4 = 9 + 8 = 17 ✓ Kolom 3: 15 + 2 × 7 = 15 + 14 = 29 ✓\n4. Jawab kolom 4 (? di posisi hasil → langsung hitung): 8 + 2 × 3 = 8 + 6 = 14 ✓ Jawaban: E (14) Pola Bilangan (Matriks) #1",
+      "pembahasan": "12 | 9 | 15 | 8\n5 | 4 | 7 | 3\n22 | 17 | 29 | ?\n1. Baris 3 berisi angka paling besar → lihat per kolom (atas ke bawah).\n2. Kolom 1 (12, 5, 22): 12 + 5 = 17, kurang 5 dari 22 — dan 5 itu angka baris 2 → baris 2 dihitung dua kali: 12 + 2 × 5 = 22 ✓ Pola: Baris 1 + 2 × Baris 2 = Baris 3\n3. Cek di baris yang lengkap: Kolom 2: 9 + 2 × 4 = 9 + 8 = 17 ✓ Kolom 3: 15 + 2 × 7 = 15 + 14 = 29 ✓\n4. Jawab kolom 4 (? di posisi hasil → langsung hitung): 8 + 2 × 3 = 8 + 6 = 14\n\n✓ Jawaban: E (14) Pola Bilangan (Matriks) #1",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -455,7 +455,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-013",
@@ -470,7 +470,7 @@
         "E": "196"
       },
       "jawaban": "B",
-      "pembahasan": "3 | 4 | 25\n5 | 12 | 169\n6 | 8 | ?\n1. Lihat kolom 3: 25 = 5² dan 169 = 13², keduanya bilangan kuadrat → coba pangkat.\n2. Baris 1 (3, 4, 25): 3² + 4² = 9 + 16 = 25 ✓ Pola: Kolom 1² + Kolom 2² = Kolom 3\n3. Cek baris 2: 5² + 12² = 25 + 144 = 169 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 6² + 8² = 36 + 64 = 100 ✓ Jawaban: B (100)",
+      "pembahasan": "3 | 4 | 25\n5 | 12 | 169\n6 | 8 | ?\n1. Lihat kolom 3: 25 = 5² dan 169 = 13², keduanya bilangan kuadrat → coba pangkat.\n2. Baris 1 (3, 4, 25): 3² + 4² = 9 + 16 = 25 ✓ Pola: Kolom 1² + Kolom 2² = Kolom 3\n3. Cek baris 2: 5² + 12² = 25 + 144 = 169 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 6² + 8² = 36 + 64 = 100\n\n✓ Jawaban: B (100)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -485,7 +485,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-014",
@@ -500,7 +500,7 @@
         "E": "150"
       },
       "jawaban": "A",
-      "pembahasan": "1 | 8 | 27\n64 | ? | 216\n343 | 512 | 729\n1. Angka-angkanya bilangan kubik: 1 = 1³, 8 = 2³, 27 = 3³.\n2. Lanjut ke baris 2 dan 3: 64 = 4³, 216 = 6³, 343 = 7³, 512 = 8³, 729 = 9³ → urutan 1³ sampai 9³, dibaca kiri ke kanan baris demi baris. Pola: Deret menular: 1³, 2³, 3³, …, 9³\n3. Cek kotak ? ada di antara 4³ = 64 dan 6³ = 216 ✓\n4. Jawab angka ke-5 pada urutan baca: ? = 5³ = 5 × 5 × 5 = 125 ✓ Jawaban: A (125)",
+      "pembahasan": "1 | 8 | 27\n64 | ? | 216\n343 | 512 | 729\n1. Angka-angkanya bilangan kubik: 1 = 1³, 8 = 2³, 27 = 3³.\n2. Lanjut ke baris 2 dan 3: 64 = 4³, 216 = 6³, 343 = 7³, 512 = 8³, 729 = 9³ → urutan 1³ sampai 9³, dibaca kiri ke kanan baris demi baris. Pola: Deret menular: 1³, 2³, 3³, …, 9³\n3. Cek kotak ? ada di antara 4³ = 64 dan 6³ = 216 ✓\n4. Jawab angka ke-5 pada urutan baca: ? = 5³ = 5 × 5 × 5 = 125\n\n✓ Jawaban: A (125)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -515,7 +515,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-015",
@@ -530,7 +530,7 @@
         "E": "125"
       },
       "jawaban": "D",
-      "pembahasan": "2 | 3 | 8\n3 | 4 | 81\n5 | 2 | ?\n1. Lihat baris 2 (3, 4, 81). Angka 81 jauh lebih besar dari 3 × 4 = 12 → coba pangkat: 81 = 3 × 3 × 3 × 3 (3 pangkat 4).\n2. Pangkatnya 4, sama dengan kolom 2 → kolom 1 dipangkatkan kolom 2 ✓ Pola: Kolom 1 pangkat Kolom 2 = Kolom 3\n3. Cek baris 1: 2³ = 2 × 2 × 2 = 8 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 5² = 5 × 5 = 25 ✓ Jawaban: D (25)",
+      "pembahasan": "2 | 3 | 8\n3 | 4 | 81\n5 | 2 | ?\n1. Lihat baris 2 (3, 4, 81). Angka 81 jauh lebih besar dari 3 × 4 = 12 → coba pangkat: 81 = 3 × 3 × 3 × 3 (3 pangkat 4).\n2. Pangkatnya 4, sama dengan kolom 2 → kolom 1 dipangkatkan kolom 2 ✓ Pola: Kolom 1 pangkat Kolom 2 = Kolom 3\n3. Cek baris 1: 2³ = 2 × 2 × 2 = 8 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 5² = 5 × 5 = 25\n\n✓ Jawaban: D (25)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -545,7 +545,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-016",
@@ -560,7 +560,7 @@
         "E": "14 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Pola Bilangan (Matriks) #1"
       },
       "jawaban": "E",
-      "pembahasan": "24 | 4 | 10\n35 | 5 | 12\n48 | 6 | ?\n1. Lihat baris 1 (24, 4, 10). Angka 24 habis dibagi 4: = 6, kurang 4 dari 10 — dan 4 itu kolom 24 4 2.\n2. Baris 2 (35, 5, 12): = 7, kurang 5 dari 12 — 35 5 dan 5 itu kolom 2 ✓ → hasil bagi ditambah kolom 2. Pola: + Kolom 2 = Kolom 3 𝐾𝑜𝑙𝑜𝑚 1 𝐾𝑜𝑙𝑜𝑚 2\n3. Cek di baris yang lengkap: Baris 1: + 4 = 6 + 4 = 10 ✓ 24 4 Baris 2: + 5 = 7 + 5 = 12 ✓ 35 5\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): + 6 = 8 + 6 = 14 48 6 ✓ Jawaban: E (14)",
+      "pembahasan": "24 | 4 | 10\n35 | 5 | 12\n48 | 6 | ?\n1. Lihat baris 1 (24, 4, 10). Angka 24 habis dibagi 4: = 6, kurang 4 dari 10 — dan 4 itu kolom 24 4 2.\n2. Baris 2 (35, 5, 12): = 7, kurang 5 dari 12 — 35 5 dan 5 itu kolom 2 ✓ → hasil bagi ditambah kolom 2. Pola: + Kolom 2 = Kolom 3 𝐾𝑜𝑙𝑜𝑚 1 𝐾𝑜𝑙𝑜𝑚 2\n3. Cek di baris yang lengkap: Baris 1: + 4 = 6 + 4 = 10 ✓ 24 4 Baris 2: + 5 = 7 + 5 = 12 ✓ 35 5\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): + 6 = 8 + 6 = 14 48 6\n\n✓ Jawaban: E (14)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -576,7 +576,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-017",
@@ -591,7 +591,7 @@
         "E": "66"
       },
       "jawaban": "C",
-      "pembahasan": "3 | 2 | 10\n5 | 4 | 36\n6 | 5 | ?\nPola Bilangan (Matriks) #1\n1. Lihat baris 2 (5, 4, 36). Coba kali: 5 × 4 = 20, kekecilan ✗.\n2. 36 = 4 × 9, dan 9 = 5 + 4 → jumlahkan dulu, lalu kali kolom 2.\n3. Baris 1 (3, 2, 10): (3 + 2) × 2 = 5 × 2 = 10 ✓ Pola: (Kolom 1 + Kolom 2) × Kolom 2 = Kolom 3\n4. Cek baris 2: (5 + 4) × 4 = 9 × 4 = 36 ✓\n5. Jawab baris 3 (? ada di posisi hasil → langsung hitung): (6 + 5) × 5 = 11 × 5 = 55 ✓ Jawaban: C (55)",
+      "pembahasan": "3 | 2 | 10\n5 | 4 | 36\n6 | 5 | ?\nPola Bilangan (Matriks) #1\n1. Lihat baris 2 (5, 4, 36). Coba kali: 5 × 4 = 20, kekecilan ✗.\n2. 36 = 4 × 9, dan 9 = 5 + 4 → jumlahkan dulu, lalu kali kolom 2.\n3. Baris 1 (3, 2, 10): (3 + 2) × 2 = 5 × 2 = 10 ✓ Pola: (Kolom 1 + Kolom 2) × Kolom 2 = Kolom 3\n4. Cek baris 2: (5 + 4) × 4 = 9 × 4 = 36 ✓\n5. Jawab baris 3 (? ada di posisi hasil → langsung hitung): (6 + 5) × 5 = 11 × 5 = 55\n\n✓ Jawaban: C (55)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -607,7 +607,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-018",
@@ -622,7 +622,7 @@
         "E": "89"
       },
       "jawaban": "B",
-      "pembahasan": "| |\n4 | 5 | 11\n6 | 7 | 29\n8 | 9 | ?\n1. Lihat baris 1 (4, 5, 11). Coba kali: 4 × 5 = 20, kelebihan 9 — dan 9 = 4 + 5.\n2. Baris 2 (6, 7, 29): 6 × 7 = 42, kelebihan 13 — dan 13 = 6 + 7 ✓ → hasil kali dikurangi jumlah kedua angka. Pola: Kolom 1 × Kolom 2 − (Kolom 1 + Kolom 2) = Kolom 3\n3. Cek di baris yang lengkap: Baris 1: 4 × 5 − (4 + 5) = 20 − 9 = 11 ✓ Baris 2: 6 × 7 − (6 + 7) = 42 − 13 = 29 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 8 × 9 − (8 + 9) = 72 − 17 = 55 ✓ Jawaban: B (55)",
+      "pembahasan": "| |\n4 | 5 | 11\n6 | 7 | 29\n8 | 9 | ?\n1. Lihat baris 1 (4, 5, 11). Coba kali: 4 × 5 = 20, kelebihan 9 — dan 9 = 4 + 5.\n2. Baris 2 (6, 7, 29): 6 × 7 = 42, kelebihan 13 — dan 13 = 6 + 7 ✓ → hasil kali dikurangi jumlah kedua angka. Pola: Kolom 1 × Kolom 2 − (Kolom 1 + Kolom 2) = Kolom 3\n3. Cek di baris yang lengkap: Baris 1: 4 × 5 − (4 + 5) = 20 − 9 = 11 ✓ Baris 2: 6 × 7 − (6 + 7) = 42 − 13 = 29 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 8 × 9 − (8 + 9) = 72 − 17 = 55\n\n✓ Jawaban: B (55)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -637,7 +637,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-019",
@@ -652,7 +652,7 @@
         "E": "9"
       },
       "jawaban": "A",
-      "pembahasan": "3 | 4 | 15\n5 | ? | 35\n7 | 8 | 63\n1. Lihat baris 1 (3, 4, 15). Coba kali: 3 × 4 = 12, kurang 3 ✗. Tapi 15 = 3 × 5, dan 5 = 4 + 1.\n2. Baris 3 (7, 8, 63): 63 = 7 × 9, dan 9 = 8 + 1 ✓ Pola: Kolom 1 × (Kolom 2 + 1) = Kolom 3\n3. Cek di baris yang lengkap: Baris 1: 3 × (4 + 1) = 3 × 5 = 15 ✓ Baris 3: 7 × (8 + 1) = 7 × 9 = 63 ✓\n4. Jawab baris 2 (? ada di posisi hitungan → balik operasinya): 5 × (? + 1) = 35 ? + 1 = = 7 35 5 ? = 7 − 1 = 6 ✓ Jawaban: A (6)",
+      "pembahasan": "3 | 4 | 15\n5 | ? | 35\n7 | 8 | 63\n1. Lihat baris 1 (3, 4, 15). Coba kali: 3 × 4 = 12, kurang 3 ✗. Tapi 15 = 3 × 5, dan 5 = 4 + 1.\n2. Baris 3 (7, 8, 63): 63 = 7 × 9, dan 9 = 8 + 1 ✓ Pola: Kolom 1 × (Kolom 2 + 1) = Kolom 3\n3. Cek di baris yang lengkap: Baris 1: 3 × (4 + 1) = 3 × 5 = 15 ✓ Baris 3: 7 × (8 + 1) = 7 × 9 = 63 ✓\n4. Jawab baris 2 (? ada di posisi hitungan → balik operasinya): 5 × (? + 1) = 35 ? + 1 = = 7 35 5 ? = 7 − 1 = 6\n\n✓ Jawaban: A (6)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -667,7 +667,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-020",
@@ -682,7 +682,7 @@
         "E": "51"
       },
       "jawaban": "D",
-      "pembahasan": "3 | 4 | 5 | 7\n5 | 6 | 8 | 22\n6 | 7 | 9 | ?\n1. Lihat baris 2 (5, 6, 8, 22). Angka 22 paling besar → coba kali dua angka pertama: 5 × 6 = 30, kelebihan 8 — dan 8 itu kolom 3.\n2. Baris 1 (3, 4, 5, 7): 3 × 4 = 12, kelebihan 5 — dan 5 itu kolom 3 ✓ Pola: Kolom 1 × Kolom 2 − Kolom 3 = Kolom 4\n3. Cek di baris yang lengkap: Baris 1: 3 × 4 − 5 = 12 − 5 = 7 ✓ Baris 2: 5 × 6 − 8 = 30 − 8 = 22 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 6 × 7 − 9 = 42 − 9 = 33 ✓ Jawaban: D (33)",
+      "pembahasan": "3 | 4 | 5 | 7\n5 | 6 | 8 | 22\n6 | 7 | 9 | ?\n1. Lihat baris 2 (5, 6, 8, 22). Angka 22 paling besar → coba kali dua angka pertama: 5 × 6 = 30, kelebihan 8 — dan 8 itu kolom 3.\n2. Baris 1 (3, 4, 5, 7): 3 × 4 = 12, kelebihan 5 — dan 5 itu kolom 3 ✓ Pola: Kolom 1 × Kolom 2 − Kolom 3 = Kolom 4\n3. Cek di baris yang lengkap: Baris 1: 3 × 4 − 5 = 12 − 5 = 7 ✓ Baris 2: 5 × 6 − 8 = 30 − 8 = 22 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 6 × 7 − 9 = 42 − 9 = 33\n\n✓ Jawaban: D (33)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -697,7 +697,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-021",
@@ -712,7 +712,7 @@
         "E": "22"
       },
       "jawaban": "C",
-      "pembahasan": "4 | 3 | 7\n5 | 6 | 17\n2 | 5 | ?\nPola Bilangan (Matriks) #1\n1. Baris 1 (4, 3, 7): 4 + 3 = 7 → kelihatannya tambah biasa.\n2. Baris 2 (5, 6, 17): 5 + 6 = 11, kurang 6 — dan 6 itu kolom 2 → di baris 2, kolom 2 dihitung dua kali: 5 + 2 × 6 = 17.\n3. Di baris 1 kolom 2 dikali 1, di baris 2 dikali 2 → pengalinya sama dengan nomor baris. Pola: Kolom 1 + Kolom 2 × nomor baris = Kolom 3\n4. Cek di baris yang lengkap: Baris 1: 4 + 3 × 1 = 7 ✓ Baris 2: 5 + 6 × 2 = 5 + 12 = 17 ✓\n5. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 2 + 5 × 3 = 2 + 15 = 17 ✓ Jawaban: C (17)",
+      "pembahasan": "4 | 3 | 7\n5 | 6 | 17\n2 | 5 | ?\nPola Bilangan (Matriks) #1\n1. Baris 1 (4, 3, 7): 4 + 3 = 7 → kelihatannya tambah biasa.\n2. Baris 2 (5, 6, 17): 5 + 6 = 11, kurang 6 — dan 6 itu kolom 2 → di baris 2, kolom 2 dihitung dua kali: 5 + 2 × 6 = 17.\n3. Di baris 1 kolom 2 dikali 1, di baris 2 dikali 2 → pengalinya sama dengan nomor baris. Pola: Kolom 1 + Kolom 2 × nomor baris = Kolom 3\n4. Cek di baris yang lengkap: Baris 1: 4 + 3 × 1 = 7 ✓ Baris 2: 5 + 6 × 2 = 5 + 12 = 17 ✓\n5. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 2 + 5 × 3 = 2 + 15 = 17\n\n✓ Jawaban: C (17)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -728,7 +728,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-022",
@@ -743,7 +743,7 @@
         "E": "37"
       },
       "jawaban": "E",
-      "pembahasan": "1 | 2 | 4\n7 | 11 | 16\n22 | 29 | ?\n1. Baris 1: 1, 2, 4 → selisihnya +1, +2.\n2. Angka terakhir baris 1 (4) berlanjut ke baris 2: 4 → 7 (+3), 7 → 11 (+4), 11 → 16 (+5) → deret menular dengan selisih naik 1.\n3. Urutannya: 1, 2, 4, 7, 11, 16, 22, 29, ? dengan selisih +1, +2, +3, +4, +5, +6, +7. Pola: Deret menular: selisihnya naik 1 terus\n4. Cek 16 → 22 (+6) dan 22 → 29 (+7) ✓\n5. Jawab angka ke-9 pada urutan baca: Selisih berikutnya +8 ? = 29 + 8 = 37 ✓ Jawaban: E (37)",
+      "pembahasan": "1 | 2 | 4\n7 | 11 | 16\n22 | 29 | ?\n1. Baris 1: 1, 2, 4 → selisihnya +1, +2.\n2. Angka terakhir baris 1 (4) berlanjut ke baris 2: 4 → 7 (+3), 7 → 11 (+4), 11 → 16 (+5) → deret menular dengan selisih naik 1.\n3. Urutannya: 1, 2, 4, 7, 11, 16, 22, 29, ? dengan selisih +1, +2, +3, +4, +5, +6, +7. Pola: Deret menular: selisihnya naik 1 terus\n4. Cek 16 → 22 (+6) dan 22 → 29 (+7) ✓\n5. Jawab angka ke-9 pada urutan baca: Selisih berikutnya +8 ? = 29 + 8 = 37\n\n✓ Jawaban: E (37)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -758,7 +758,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-023",
@@ -773,7 +773,7 @@
         "E": "775"
       },
       "jawaban": "B",
-      "pembahasan": "2 | 5 | 11\n23 | 47 | 95\n191 | 383 | ?\n1. Angkanya naik kira-kira dua kali lipat: 2 → 5, 5 → 11.\n2. Coba ×2: 2 × 2 = 4, kurang 1 dari 5; 5 × 2 = 10, kurang 1 dari 11 → dikali 2 lalu ditambah 1.\n3. Berlanjut ke baris berikutnya (menular): 11 × 2 + 1 = 23 ✓ Pola: Deret menular: angka berikutnya = angka sebelumnya × 2 + 1\n4. Cek baris 3: 191 × 2 + 1 = 383 ✓\n5. Jawab angka ke-9 pada urutan baca: ? = 383 × 2 + 1 = 766 + 1 = 767 ✓ Jawaban: B (767)",
+      "pembahasan": "2 | 5 | 11\n23 | 47 | 95\n191 | 383 | ?\n1. Angkanya naik kira-kira dua kali lipat: 2 → 5, 5 → 11.\n2. Coba ×2: 2 × 2 = 4, kurang 1 dari 5; 5 × 2 = 10, kurang 1 dari 11 → dikali 2 lalu ditambah 1.\n3. Berlanjut ke baris berikutnya (menular): 11 × 2 + 1 = 23 ✓ Pola: Deret menular: angka berikutnya = angka sebelumnya × 2 + 1\n4. Cek baris 3: 191 × 2 + 1 = 383 ✓\n5. Jawab angka ke-9 pada urutan baca: ? = 383 × 2 + 1 = 766 + 1 = 767\n\n✓ Jawaban: B (767)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -788,7 +788,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-024",
@@ -803,7 +803,7 @@
         "E": "210 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Pola Bilangan (Matriks) #1"
       },
       "jawaban": "A",
-      "pembahasan": "| |\n20 | 150 | 30\n15 | 80 | 12\n35 | 60 | ?\n1. Lihat baris 1 (20, 150, 30). Angka 30 jauh lebih kecil dari 150 → coba bagi atau persen. Ternyata 30 itu 20% dari 150.\n2. Baris 2 (15, 80, 12): 15% dari 80 → = 15 × 80/100 = 12 ✓ → kolom 1 adalah persennya. 1200 100 Pola: Kolom 1 persen dari Kolom 2 = Kolom 3\n3. Cek baris 1: = = 30 ✓ 20 × 150 100 3000 100\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): = = 21 35 × 60 100 2100 100 ✓ Jawaban: A (21)",
+      "pembahasan": "| |\n20 | 150 | 30\n15 | 80 | 12\n35 | 60 | ?\n1. Lihat baris 1 (20, 150, 30). Angka 30 jauh lebih kecil dari 150 → coba bagi atau persen. Ternyata 30 itu 20% dari 150.\n2. Baris 2 (15, 80, 12): 15% dari 80 → = 15 × 80/100 = 12 ✓ → kolom 1 adalah persennya. 1200 100 Pola: Kolom 1 persen dari Kolom 2 = Kolom 3\n3. Cek baris 1: = = 30 ✓ 20 × 150 100 3000 100\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): = = 21 35 × 60 100 2100 100\n\n✓ Jawaban: A (21)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -819,7 +819,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-025",
@@ -834,7 +834,7 @@
         "E": "25"
       },
       "jawaban": "D",
-      "pembahasan": "| |\n0,5 | 8 | 4\n1,5 | 6 | 9\n2,5 | 4 | ?\nPola Bilangan (Matriks) #1\n1. Lihat baris 1 (0,5; 8; 4). Angka 0,5 artinya setengah, dan setengah dari 8 adalah 4 → coba kali: 0,5 × 8 = 4 ✓\n2. Baris 2 (1,5; 6; 9): 1,5 × 6 = 9 ✓ Pola: Kolom 1 × Kolom 2 = Kolom 3\n3. Cek baris 1: 0,5 × 8 = 4 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 2,5 × 4 = 10 ✓ Jawaban: D (10)",
+      "pembahasan": "| |\n0,5 | 8 | 4\n1,5 | 6 | 9\n2,5 | 4 | ?\nPola Bilangan (Matriks) #1\n1. Lihat baris 1 (0,5; 8; 4). Angka 0,5 artinya setengah, dan setengah dari 8 adalah 4 → coba kali: 0,5 × 8 = 4 ✓\n2. Baris 2 (1,5; 6; 9): 1,5 × 6 = 9 ✓ Pola: Kolom 1 × Kolom 2 = Kolom 3\n3. Cek baris 1: 0,5 × 8 = 4 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 2,5 × 4 = 10\n\n✓ Jawaban: D (10)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -850,7 +850,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-026",
@@ -865,7 +865,7 @@
         "E": "12"
       },
       "jawaban": "C",
-      "pembahasan": "12 | 8 | 15\n9 | 14 | 7\n? | 8 | 8\n1. Di dalam baris tidak terlihat hubungan tambah/ kali yang jelas → coba jumlahkan per kolom (atas ke bawah).\n2. Kolom 2: 8 + 14 + 8 = 30. Pola: Jumlah tiap kolom = 30\n3. Cek kolom 3: 15 + 7 + 8 = 30 ✓\n4. Jawab kolom 1: 12 + 9 + ? = 30 21 + ? = 30 ? = 30 − 21 = 9 ✓ Jawaban: C (9)",
+      "pembahasan": "12 | 8 | 15\n9 | 14 | 7\n? | 8 | 8\n1. Di dalam baris tidak terlihat hubungan tambah/ kali yang jelas → coba jumlahkan per kolom (atas ke bawah).\n2. Kolom 2: 8 + 14 + 8 = 30. Pola: Jumlah tiap kolom = 30\n3. Cek kolom 3: 15 + 7 + 8 = 30 ✓\n4. Jawab kolom 1: 12 + 9 + ? = 30 21 + ? = 30 ? = 30 − 21 = 9\n\n✓ Jawaban: C (9)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -880,7 +880,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-027",
@@ -895,7 +895,7 @@
         "E": "18"
       },
       "jawaban": "E",
-      "pembahasan": "48 | 72 | 90\n6 | 8 | 5\n8 | 9 | ?\n1. Baris 1 berisi angka besar, baris 2 dan 3 berisi angka kecil → lihat per kolom (atas ke bawah).\n2. Kolom 1 (48, 6, 8): 6 × 8 = 48 ✓ → baris 2 × baris 3 = baris 1. Pola: Baris 2 × Baris 3 = Baris 1\n3. Cek kolom 2: 8 × 9 = 72 ✓\n4. Jawab kolom 3 (? di posisi hitungan → balik operasinya): 5 × ? = 90 ? = = 18 90 5 ✓ Jawaban: E (18)",
+      "pembahasan": "48 | 72 | 90\n6 | 8 | 5\n8 | 9 | ?\n1. Baris 1 berisi angka besar, baris 2 dan 3 berisi angka kecil → lihat per kolom (atas ke bawah).\n2. Kolom 1 (48, 6, 8): 6 × 8 = 48 ✓ → baris 2 × baris 3 = baris 1. Pola: Baris 2 × Baris 3 = Baris 1\n3. Cek kolom 2: 8 × 9 = 72 ✓\n4. Jawab kolom 3 (? di posisi hitungan → balik operasinya): 5 × ? = 90 ? = = 18 90 5\n\n✓ Jawaban: E (18)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -910,7 +910,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-028",
@@ -925,7 +925,7 @@
         "E": "48"
       },
       "jawaban": "B",
-      "pembahasan": "3 | 2 | 4 | 20\n2 | 6 | 3 | 24\n5 | 1 | 7 | ?\n1. Lihat baris 1 (3, 2, 4, 20). Angka 20 = 5 × 4, dan 5 = 3 + 2 → jumlahkan dua angka pertama, lalu kali angka ketiga.\n2. Baris 2 (2, 6, 3, 24): (2 + 6) × 3 = 8 × 3 = 24 ✓ Pola: (Kolom 1 + Kolom 2) × Kolom 3 = Kolom 4\n3. Cek baris 1: (3 + 2) × 4 = 5 × 4 = 20 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): (5 + 1) × 7 = 6 × 7 = 42 ✓ Jawaban: B (42)",
+      "pembahasan": "3 | 2 | 4 | 20\n2 | 6 | 3 | 24\n5 | 1 | 7 | ?\n1. Lihat baris 1 (3, 2, 4, 20). Angka 20 = 5 × 4, dan 5 = 3 + 2 → jumlahkan dua angka pertama, lalu kali angka ketiga.\n2. Baris 2 (2, 6, 3, 24): (2 + 6) × 3 = 8 × 3 = 24 ✓ Pola: (Kolom 1 + Kolom 2) × Kolom 3 = Kolom 4\n3. Cek baris 1: (3 + 2) × 4 = 5 × 4 = 20 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): (5 + 1) × 7 = 6 × 7 = 42\n\n✓ Jawaban: B (42)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -940,7 +940,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-029",
@@ -955,7 +955,7 @@
         "E": "245"
       },
       "jawaban": "A",
-      "pembahasan": "16 | 3 | 12\n25 | 4 | 20\n49 | 5 | ?\nPola Bilangan (Matriks) #1\n1. Angka di kolom 1 (16, 25, 49) semuanya bilangan kuadrat → curiga diakarkan.\n2. Baris 1: √16 = 4, lalu 4 × 3 = 12 ✓ Pola: √Kolom 1 × Kolom 2 = Kolom 3\n3. Cek baris 2: √25 × 4 = 5 × 4 = 20 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): √49 × 5 = 7 × 5 = 35 ✓ Jawaban: A (35)",
+      "pembahasan": "16 | 3 | 12\n25 | 4 | 20\n49 | 5 | ?\nPola Bilangan (Matriks) #1\n1. Angka di kolom 1 (16, 25, 49) semuanya bilangan kuadrat → curiga diakarkan.\n2. Baris 1: √16 = 4, lalu 4 × 3 = 12 ✓ Pola: √Kolom 1 × Kolom 2 = Kolom 3\n3. Cek baris 2: √25 × 4 = 5 × 4 = 20 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): √49 × 5 = 7 × 5 = 35\n\n✓ Jawaban: A (35)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -971,7 +971,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-1-30-SOAL-030",
@@ -986,7 +986,7 @@
         "E": "343 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10"
       },
       "jawaban": "D",
-      "pembahasan": "| |\n2 | 3 | 17\n3 | 4 | 43\n4 | 3 | ?\n1. Lihat baris 2 (3, 4, 43). Coba kali: 3 × 4 = 12, terlalu kecil → coba pangkat: 3³ = 27, sisanya 43 − 27 = 16 = 4² ✓\n2. Baris 1 (2, 3, 17): 2³ + 3² = 8 + 9 = 17 ✓ Pola: Kolom 1³ + Kolom 2² = Kolom 3\n3. Cek baris 2: 3³ + 4² = 27 + 16 = 43 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 4³ + 3² = 64 + 9 = 73 ✓ Jawaban: D (73) Pola Bilangan (Matriks) #1 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "pembahasan": "| |\n2 | 3 | 17\n3 | 4 | 43\n4 | 3 | ?\n1. Lihat baris 2 (3, 4, 43). Coba kali: 3 × 4 = 12, terlalu kecil → coba pangkat: 3³ = 27, sisanya 43 − 27 = 16 = 4² ✓\n2. Baris 1 (2, 3, 17): 2³ + 3² = 8 + 9 = 17 ✓ Pola: Kolom 1³ + Kolom 2² = Kolom 3\n3. Cek baris 2: 3³ + 4² = 27 + 16 = 43 ✓\n4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 4³ + 3² = 64 + 9 = 73\n\n✓ Jawaban: D (73) Pola Bilangan (Matriks) #1 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Matriks) #1 (30 Soal).pdf",
@@ -1002,7 +1002,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     }
   ],
   "promotion": {

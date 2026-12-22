@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-kesetaraan-bilangan-3-25-soal",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -414,7 +414,7 @@
         "E": "360 × 660 = 720 × 310"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 1 · Langkah 1 + 2 · Mudah Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang B, D, dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✗ A. 190 → 380 (dikali 2), jadi 630 harus dibagi 2 menjadi 315. Ternyata 325. ✗ B, D, dan E. Angka belakang beda: B (0 dan 8), D (0 dan 6), E (6 dan 2). ✓ C. 120 × 920 = 240 × 460. 120 → 240 (dikali 2), jadi 920 harus dibagi 2 menjadi 460. Seimbang. ✓ Jawaban: C. 120 × 920 = 240 × 460",
+      "pembahasan": "Nomor 1 ·\n\nLangkah 1 + 2 · Mudah Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang B, D, dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✗ A. 190 → 380 (dikali 2), jadi 630 harus dibagi 2 menjadi 315. Ternyata 325. ✗ B, D, dan E. Angka belakang beda: B (0 dan 8), D (0 dan 6), E (6 dan 2). ✓ C. 120 × 920 = 240 × 460. 120 → 240 (dikali 2), jadi 920 harus dibagi 2 menjadi 460. Seimbang. ✓\n\nJawaban: C. 120 × 920 = 240 × 460",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -429,7 +429,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-002",
@@ -444,7 +444,7 @@
         "E": "1.032 ÷ 24 = 2.160 ÷ 54"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 2 · Langkah 1 + 4 · Mudah Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang C, D, dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4). Cek opsi ✗ A. = 47 dan = 48. Beda. 2.350 50 1.344 28 ✓ B. = 38 dan = 38. Sama. 1.596 42 1.710 45 ✗ C, D, dan E. Angka belakang beda: C (2 dan 0), D (6 dan 0), E (8 dan 0). ✓ Jawaban: B. 1.596 ÷ 42 = 1.710 ÷ 45",
+      "pembahasan": "Nomor 2 ·\n\nLangkah 1 + 4 · Mudah Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang C, D, dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4).\n\nCek opsi ✗ A. = 47 dan = 48. Beda. 2.350 50 1.344 28 ✓ B. = 38 dan = 38. Sama. 1.596 42 1.710 45 ✗ C, D, dan E. Angka belakang beda: C (2 dan 0), D (6 dan 0), E (8 dan 0). ✓\n\nJawaban: B. 1.596 ÷ 42 = 1.710 ÷ 45",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -459,13 +459,13 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-003",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pernyataan yang benar?",
+      "pertanyaan": "Manakah pernyataan yang benar? (Nomor 3 pada sumber)",
       "pilihan": {
         "A": "156 × 225 = 175 × 200",
         "B": "144 × 275 = 165 × 250",
@@ -474,7 +474,7 @@
         "E": "168 × 225 = 189 × 200"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 3 · Langkah 1 + 3 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angka belakang semua opsi sama, jadi angkanya perlu dikecilkan dulu. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Semua opsi angka belakangnya sama, jadi belum ada yang terbuang.\n2. Kecilkan angkanya (Langkah 3): bagi satu angka kiri dan satu angka kanan dengan angka yang sama, lalu hitung. Kesetaraan Bilangan · Operasi di Opsi Cek opsi ✗ A. 156 dan 200 dibagi 4 → 39 dan 50; 225 dan 175 dibagi 25 → 9 dan 7. Jadi 39 × 9 = 351 vs 7 × 50 = 350. Beda. ✗ B. 144 dan 165 dibagi 3 → 48 dan 55; 275 dan 250 dibagi 25 → 11 dan 10. Jadi 48 × 11 = 528 vs 55 × 10 = 550. Beda. ✗ C. 192 dan 150 dibagi 6 → 32 dan 25; 175 dan 210 dibagi 5, lalu dibagi 7 → 5 dan 6. Jadi 32 × 5 = 160 vs 6 × 25 = 150. Beda. ✗ D. 132 dan 240 dibagi 12 → 11 dan 20; 275 dan 150 dibagi 25 → 11 dan 6. Jadi 11 × 11 = 121 vs 6 × 20 = 120. Beda. ✓ E. 168 dan 189 dibagi 3, lalu dibagi 7 → 8 dan 9; 225 dan 200 dibagi 25 → 9 dan 8. Jadi 8 × 9 = 72 vs 9 × 8 = 72. Sama. ✓ Jawaban: E. 168 × 225 = 189 × 200",
+      "pembahasan": "Nomor 3 ·\n\nLangkah 1 + 3 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angka belakang semua opsi sama, jadi angkanya perlu dikecilkan dulu. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Semua opsi angka belakangnya sama, jadi belum ada yang terbuang.\n2. Kecilkan angkanya (Langkah 3): bagi satu angka kiri dan satu angka kanan dengan angka yang sama, lalu hitung. Kesetaraan Bilangan · Operasi di Opsi\n\nCek opsi ✗ A. 156 dan 200 dibagi 4 → 39 dan 50; 225 dan 175 dibagi 25 → 9 dan 7. Jadi 39 × 9 = 351 vs 7 × 50 = 350. Beda. ✗ B. 144 dan 165 dibagi 3 → 48 dan 55; 275 dan 250 dibagi 25 → 11 dan 10. Jadi 48 × 11 = 528 vs 55 × 10 = 550. Beda. ✗ C. 192 dan 150 dibagi 6 → 32 dan 25; 175 dan 210 dibagi 5, lalu dibagi 7 → 5 dan 6. Jadi 32 × 5 = 160 vs 6 × 25 = 150. Beda. ✗ D. 132 dan 240 dibagi 12 → 11 dan 20; 275 dan 150 dibagi 25 → 11 dan 6. Jadi 11 × 11 = 121 vs 6 × 20 = 120. Beda. ✓ E. 168 dan 189 dibagi 3, lalu dibagi 7 → 8 dan 9; 225 dan 200 dibagi 25 → 9 dan 8. Jadi 8 × 9 = 72 vs 9 × 8 = 72. Sama. ✓\n\nJawaban: E. 168 × 225 = 189 × 200",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -490,13 +490,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 3."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-004",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pernyataan yang benar?",
+      "pertanyaan": "Manakah pernyataan yang benar? (Nomor 4 pada sumber)",
       "pilihan": {
         "A": "22 × 24 = 1.602 ÷ 3",
         "B": "15 × 27 = 2.055 ÷ 5",
@@ -505,7 +506,7 @@
         "E": "23 × 19 = 1.293 ÷ 3"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 4 · Langkah 1 + 5 · Mudah Maksud soal Cari pasangan yang hasil kali di kiri sama dengan hasil bagi di kanan. Penyelesaian\n1. Pindahkan pembagi ke kiri, lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang A, C, dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dihitung langsung, karena angkanya kecil (Langkah 5). Cek opsi ✗ A, C, dan E. Angka belakang beda: A (4 dan 2), C (8 dan 4), E (1 dan 3). ✗ B. 15 × 27 = 405, dan = 411. Beda. 2.055 5 ✓ D. 17 × 33 = 561, dan = 561. Sama. 3.366 6 ✓ Jawaban: D. 17 × 33 = 3.366 ÷ 6",
+      "pembahasan": "Nomor 4 ·\n\nLangkah 1 + 5 · Mudah Maksud soal Cari pasangan yang hasil kali di kiri sama dengan hasil bagi di kanan. Penyelesaian\n1. Pindahkan pembagi ke kiri, lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang A, C, dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dihitung langsung, karena angkanya kecil (Langkah 5).\n\nCek opsi ✗ A, C, dan E. Angka belakang beda: A (4 dan 2), C (8 dan 4), E (1 dan 3). ✗ B. 15 × 27 = 405, dan = 411. Beda. 2.055 5 ✓ D. 17 × 33 = 561, dan = 561. Sama. 3.366 6 ✓\n\nJawaban: D. 17 × 33 = 3.366 ÷ 6",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -520,13 +521,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 4."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-005",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Pernyataan yang bernilai benar adalah …",
+      "pertanyaan": "Pernyataan yang bernilai benar adalah … (Nomor 5 pada sumber)",
       "pilihan": {
         "A": "285 × 150 = 95 × 470",
         "B": "34 × 225 = 17 × 430",
@@ -535,7 +537,7 @@
         "E": "72 × 50 = 24 × 170"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 5 · Langkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang D dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✗ A. 285 → 95 (dibagi 3), jadi 150 harus dikali 3 menjadi 450. Ternyata 470. ✗ B. 34 → 17 (dibagi 2), jadi 225 harus dikali 2 menjadi 450. Ternyata 430. ✓ C. 117 × 150 = 39 × 450. 117 → 39 (dibagi 3), jadi 150 harus dikali 3 menjadi 450. Seimbang. ✗ D dan E. Angka belakang beda: D (5 dan 9), E (0 dan 8). ✓ Jawaban: C. 117 × 150 = 39 × 450 Kesetaraan Bilangan · Operasi di Opsi",
+      "pembahasan": "Nomor 5 ·\n\nLangkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang D dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✗ A. 285 → 95 (dibagi 3), jadi 150 harus dikali 3 menjadi 450. Ternyata 470. ✗ B. 34 → 17 (dibagi 2), jadi 225 harus dikali 2 menjadi 450. Ternyata 430. ✓ C. 117 × 150 = 39 × 450. 117 → 39 (dibagi 3), jadi 150 harus dikali 3 menjadi 450. Seimbang. ✗ D dan E. Angka belakang beda: D (5 dan 9), E (0 dan 8). ✓\n\nJawaban: C. 117 × 150 = 39 × 450 Kesetaraan Bilangan · Operasi di Opsi",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -551,7 +553,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 5."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-006",
@@ -566,7 +569,7 @@
         "E": "1.375 × 16 = 2.750 × 9 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 5 Kesetaraan Bilangan · Operasi di Opsi"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 6 · Langkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angkanya ribuan, jadi yang dicari hubungan angkanya, bukan hasil kalinya. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Semua opsi angka belakangnya sama, jadi belum ada yang terbuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✗ A. 1.225 → 2.450 (dikali 2), jadi 28 harus dibagi 2 menjadi 14. Ternyata 15. ✓ B. 1.125 → 4.500 (dikali 4), jadi 32 harus dibagi 4 menjadi 8. Seimbang. ✗ C. 24 → 12 (dibagi 2), jadi 1.250 harus dikali 2 menjadi 2.500. Ternyata 3.000. ✗ D. 1.175 → 2.350 (dikali 2), jadi 36 harus dibagi 2 menjadi 18. Ternyata 17. ✗ E. 1.375 → 2.750 (dikali 2), jadi 16 harus dibagi 2 menjadi 8. Ternyata 9. ✓ Jawaban: B. 1.125 × 32 = 4.500 × 8",
+      "pembahasan": "Nomor 6 ·\n\nLangkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angkanya ribuan, jadi yang dicari hubungan angkanya, bukan hasil kalinya. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Semua opsi angka belakangnya sama, jadi belum ada yang terbuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✗ A. 1.225 → 2.450 (dikali 2), jadi 28 harus dibagi 2 menjadi 14. Ternyata 15. ✓ B. 1.125 → 4.500 (dikali 4), jadi 32 harus dibagi 4 menjadi 8. Seimbang. ✗ C. 24 → 12 (dibagi 2), jadi 1.250 harus dikali 2 menjadi 2.500. Ternyata 3.000. ✗ D. 1.175 → 2.350 (dikali 2), jadi 36 harus dibagi 2 menjadi 18. Ternyata 17. ✗ E. 1.375 → 2.750 (dikali 2), jadi 16 harus dibagi 2 menjadi 8. Ternyata 9. ✓\n\nJawaban: B. 1.125 × 32 = 4.500 × 8",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -582,13 +585,13 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-007",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pernyataan yang benar?",
+      "pertanyaan": "Manakah pernyataan yang benar? (Nomor 7 pada sumber)",
       "pilihan": {
         "A": "2.016 ÷ 48 = 1.540 ÷ 35",
         "B": "2.115 ÷ 47 = 2.494 ÷ 58",
@@ -597,7 +600,7 @@
         "E": "1.512 ÷ 42 = 1.640 ÷ 40"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 7 · Langkah 1 + 4 · Sedang Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang B dan C beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4). Cek opsi ✗ A. = 42 dan = 44. Beda. 2.016 48 1.540 35 ✗ B dan C. Angka belakang beda: B (0 dan 8), C (6 dan 2). ✓ D. = 49 dan = 49. Sama. 2.842 58 882 18 ✗ E. = 36 dan = 41. Beda. 1.512 42 1.640 40 ✓ Jawaban: D. 2.842 ÷ 58 = 882 ÷ 18",
+      "pembahasan": "Nomor 7 ·\n\nLangkah 1 + 4 · Sedang Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang B dan C beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4).\n\nCek opsi ✗ A. = 42 dan = 44. Beda. 2.016 48 1.540 35 ✗ B dan C. Angka belakang beda: B (0 dan 8), C (6 dan 2). ✓ D. = 49 dan = 49. Sama. 2.842 58 882 18 ✗ E. = 36 dan = 41. Beda. 1.512 42 1.640 40 ✓\n\nJawaban: D. 2.842 ÷ 58 = 882 ÷ 18",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -612,13 +615,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 7."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-008",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pernyataan yang benar?",
+      "pertanyaan": "Manakah pernyataan yang benar? (Nomor 8 pada sumber)",
       "pilihan": {
         "A": "3.700 × 14 = 7.650 × 7",
         "B": "3.000 × 14 = 5.750 × 7",
@@ -627,7 +631,7 @@
         "E": "1.800 × 36 = 8.200 × 9"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 8 · Langkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angkanya ribuan, jadi yang dicari hubungan angkanya, bukan hasil kalinya. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang A dan B beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Kesetaraan Bilangan · Operasi di Opsi Cek opsi ✗ A dan B. Angka belakang beda: A (0 dan 5), B (0 dan 5). ✓ C. 1.700 × 45 = 5.100 × 15. 1.700 → 5.100 (dikali 3), jadi 45 harus dibagi 3 menjadi 15. Seimbang. ✗ D. 3.500 → 7.000 (dikali 2), jadi 12 harus dibagi 2 menjadi 6. Ternyata 8. ✗ E. 36 → 9 (dibagi 4), jadi 1.800 harus dikali 4 menjadi 7.200. Ternyata 8.200. ✓ Jawaban: C. 1.700 × 45 = 5.100 × 15",
+      "pembahasan": "Nomor 8 ·\n\nLangkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angkanya ribuan, jadi yang dicari hubungan angkanya, bukan hasil kalinya. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang A dan B beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Kesetaraan Bilangan · Operasi di Opsi\n\nCek opsi ✗ A dan B. Angka belakang beda: A (0 dan 5), B (0 dan 5). ✓ C. 1.700 × 45 = 5.100 × 15. 1.700 → 5.100 (dikali 3), jadi 45 harus dibagi 3 menjadi 15. Seimbang. ✗ D. 3.500 → 7.000 (dikali 2), jadi 12 harus dibagi 2 menjadi 6. Ternyata 8. ✗ E. 36 → 9 (dibagi 4), jadi 1.800 harus dikali 4 menjadi 7.200. Ternyata 8.200. ✓\n\nJawaban: C. 1.700 × 45 = 5.100 × 15",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -643,7 +647,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 8."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-009",
@@ -658,7 +663,7 @@
         "E": "71 × 450 = 213 × 140"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 9 · Langkah 1 + 2 · Mudah Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang A, B, dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✗ A, B, dan E. Angka belakang beda: A (5 dan 6), B (0 dan 9), E (5 dan 2). ✗ C. 118 → 59 (dibagi 2), jadi 75 harus dikali 2 menjadi 150. Ternyata 140. ✓ D. 102 × 150 = 34 × 450. 102 → 34 (dibagi 3), jadi 150 harus dikali 3 menjadi 450. Seimbang. ✓ Jawaban: D. 102 × 150 = 34 × 450",
+      "pembahasan": "Nomor 9 ·\n\nLangkah 1 + 2 · Mudah Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang A, B, dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✗ A, B, dan E. Angka belakang beda: A (5 dan 6), B (0 dan 9), E (5 dan 2). ✗ C. 118 → 59 (dibagi 2), jadi 75 harus dikali 2 menjadi 150. Ternyata 140. ✓ D. 102 × 150 = 34 × 450. 102 → 34 (dibagi 3), jadi 150 harus dikali 3 menjadi 450. Seimbang. ✓\n\nJawaban: D. 102 × 150 = 34 × 450",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -673,7 +678,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-010",
@@ -688,7 +693,7 @@
         "E": "19 × 26 = 4.016 ÷ 8"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 10 · Langkah 1 + 5 · Mudah Maksud soal Cari pasangan yang hasil kali di kiri sama dengan hasil bagi di kanan. Penyelesaian\n1. Pindahkan pembagi ke kiri, lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang B, D, dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dihitung langsung, karena angkanya kecil (Langkah 5). Cek opsi ✗ A. 42 × 11 = 462, dan = 456. Beda. 2.280 5 ✗ B, D, dan E. Angka belakang beda: B (8 dan 6), D (5 dan 8), E (2 dan 6). ✓ C. 12 × 26 = 312, dan = 312. Sama. 2.184 7 ✓ Jawaban: C. 12 × 26 = 2.184 ÷ 7",
+      "pembahasan": "Nomor 10 ·\n\nLangkah 1 + 5 · Mudah Maksud soal Cari pasangan yang hasil kali di kiri sama dengan hasil bagi di kanan. Penyelesaian\n1. Pindahkan pembagi ke kiri, lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang B, D, dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dihitung langsung, karena angkanya kecil (Langkah 5).\n\nCek opsi ✗ A. 42 × 11 = 462, dan = 456. Beda. 2.280 5 ✗ B, D, dan E. Angka belakang beda: B (8 dan 6), D (5 dan 8), E (2 dan 6). ✓ C. 12 × 26 = 312, dan = 312. Sama. 2.184 7 ✓\n\nJawaban: C. 12 × 26 = 2.184 ÷ 7",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -703,7 +708,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-011",
@@ -718,7 +723,7 @@
         "E": "1.990 × 20 = 7.960 × 5 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Kesetaraan Bilangan · Operasi di Opsi"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 11 · Langkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angkanya ribuan, jadi yang dicari hubungan angkanya, bukan hasil kalinya. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang B dan D beda, jadi langsung dibuang. Kesetaraan Bilangan · Operasi di Opsi\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✗ A. 14 → 7 (dibagi 2), jadi 4.780 harus dikali 2 menjadi 9.560. Ternyata 8.560. ✗ B dan D. Angka belakang beda: B (8 dan 4), D (2 dan 5). ✗ C. 24 → 6 (dibagi 4), jadi 1.490 harus dikali 4 menjadi 5.960. Ternyata 6.960. ✓ E. 1.990 × 20 = 7.960 × 5. 1.990 → 7.960 (dikali 4), jadi 20 harus dibagi 4 menjadi 5. Seimbang. ✓ Jawaban: E. 1.990 × 20 = 7.960 × 5",
+      "pembahasan": "Nomor 11 ·\n\nLangkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angkanya ribuan, jadi yang dicari hubungan angkanya, bukan hasil kalinya. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang B dan D beda, jadi langsung dibuang. Kesetaraan Bilangan · Operasi di Opsi\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✗ A. 14 → 7 (dibagi 2), jadi 4.780 harus dikali 2 menjadi 9.560. Ternyata 8.560. ✗ B dan D. Angka belakang beda: B (8 dan 4), D (2 dan 5). ✗ C. 24 → 6 (dibagi 4), jadi 1.490 harus dikali 4 menjadi 5.960. Ternyata 6.960. ✓ E. 1.990 × 20 = 7.960 × 5. 1.990 → 7.960 (dikali 4), jadi 20 harus dibagi 4 menjadi 5. Seimbang. ✓\n\nJawaban: E. 1.990 × 20 = 7.960 × 5",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -735,7 +740,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-012",
@@ -750,7 +755,7 @@
         "E": "1.215 ÷ 45 = 1.248 ÷ 52"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 12 · Langkah 1 + 4 · Mudah Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang B, C, dan D beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4). Cek opsi ✓ A. = 28 dan = 28. Sama. 1.344 48 1.008 36 ✗ B, C, dan D. Angka belakang beda: B (0 dan 2), C (4 dan 0), D (4 dan 0). ✗ E. = 27 dan = 24. Beda. 1.215 45 1.248 52 ✓ Jawaban: A. 1.344 ÷ 48 = 1.008 ÷ 36",
+      "pembahasan": "Nomor 12 ·\n\nLangkah 1 + 4 · Mudah Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang B, C, dan D beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4).\n\nCek opsi ✓ A. = 28 dan = 28. Sama. 1.344 48 1.008 36 ✗ B, C, dan D. Angka belakang beda: B (0 dan 2), C (4 dan 0), D (4 dan 0). ✗ E. = 27 dan = 24. Beda. 1.215 45 1.248 52 ✓\n\nJawaban: A. 1.344 ÷ 48 = 1.008 ÷ 36",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -765,13 +770,13 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-013",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pernyataan yang benar?",
+      "pertanyaan": "Manakah pernyataan yang benar? (Nomor 13 pada sumber)",
       "pilihan": {
         "A": "180 × 240 = 360 × 120",
         "B": "210 × 320 = 420 × 150",
@@ -780,7 +785,7 @@
         "E": "140 × 360 = 280 × 190"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 13 · Langkah 1 + 2 · Mudah Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang B, C, dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✓ A. 180 × 240 = 360 × 120. 180 → 360 (dikali 2), jadi 240 harus dibagi 2 menjadi 120. Seimbang. ✗ B, C, dan E. Angka belakang beda: B (2 dan 0), C (2 dan 6), E (4 dan 2). ✗ D. 150 → 300 (dikali 2), jadi 480 harus dibagi 2 menjadi 240. Ternyata 250. ✓ Jawaban: A. 180 × 240 = 360 × 120 Kesetaraan Bilangan · Operasi di Opsi",
+      "pembahasan": "Nomor 13 ·\n\nLangkah 1 + 2 · Mudah Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang B, C, dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✓ A. 180 × 240 = 360 × 120. 180 → 360 (dikali 2), jadi 240 harus dibagi 2 menjadi 120. Seimbang. ✗ B, C, dan E. Angka belakang beda: B (2 dan 0), C (2 dan 6), E (4 dan 2). ✗ D. 150 → 300 (dikali 2), jadi 480 harus dibagi 2 menjadi 240. Ternyata 250. ✓\n\nJawaban: A. 180 × 240 = 360 × 120 Kesetaraan Bilangan · Operasi di Opsi",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -796,13 +801,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 13."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-014",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pernyataan yang benar?",
+      "pertanyaan": "Manakah pernyataan yang benar? (Nomor 14 pada sumber)",
       "pilihan": {
         "A": "870 ÷ 30 = 1.176 ÷ 42",
         "B": "1.995 ÷ 57 = 1.961 ÷ 53",
@@ -811,7 +817,7 @@
         "E": "1.800 ÷ 36 = 1.100 ÷ 25"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 14 · Langkah 1 + 4 · Mudah Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang A, B, dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4). Cek opsi ✗ A, B, dan E. Angka belakang beda: A (4 dan 8), B (5 dan 7), E (0 dan 6). ✗ C. = 41 dan = 46. Beda. 1.312 32 828 18 ✓ D. = 44 dan = 44. Sama. 1.056 24 2.332 53 ✓ Jawaban: D. 1.056 ÷ 24 = 2.332 ÷ 53",
+      "pembahasan": "Nomor 14 ·\n\nLangkah 1 + 4 · Mudah Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang A, B, dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4).\n\nCek opsi ✗ A, B, dan E. Angka belakang beda: A (4 dan 8), B (5 dan 7), E (0 dan 6). ✗ C. = 41 dan = 46. Beda. 1.312 32 828 18 ✓ D. = 44 dan = 44. Sama. 1.056 24 2.332 53 ✓\n\nJawaban: D. 1.056 ÷ 24 = 2.332 ÷ 53",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -826,13 +832,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 14."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-015",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pasangan operasi yang nilainya sama?",
+      "pertanyaan": "Manakah pasangan operasi yang nilainya sama? (Nomor 15 pada sumber)",
       "pilihan": {
         "A": "270 × 950 = 540 × 485",
         "B": "800 × 75 = 400 × 170",
@@ -841,7 +848,7 @@
         "E": "320 × 445 = 160 × 890"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 15 · Langkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang C dan D beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✗ A. 270 → 540 (dikali 2), jadi 950 harus dibagi 2 menjadi 475. Ternyata 485. ✗ B. 800 → 400 (dibagi 2), jadi 75 harus dikali 2 menjadi 150. Ternyata 170. ✗ C dan D. Angka belakang beda: C (9 dan 0), D (0 dan 8). ✓ E. 320 × 445 = 160 × 890. 320 → 160 (dibagi 2), jadi 445 harus dikali 2 menjadi 890. Seimbang. ✓ Jawaban: E. 320 × 445 = 160 × 890",
+      "pembahasan": "Nomor 15 ·\n\nLangkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang C dan D beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✗ A. 270 → 540 (dikali 2), jadi 950 harus dibagi 2 menjadi 475. Ternyata 485. ✗ B. 800 → 400 (dibagi 2), jadi 75 harus dikali 2 menjadi 150. Ternyata 170. ✗ C dan D. Angka belakang beda: C (9 dan 0), D (0 dan 8). ✓ E. 320 × 445 = 160 × 890. 320 → 160 (dibagi 2), jadi 445 harus dikali 2 menjadi 890. Seimbang. ✓\n\nJawaban: E. 320 × 445 = 160 × 890",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -856,13 +863,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 15."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-016",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pernyataan yang benar?",
+      "pertanyaan": "Manakah pernyataan yang benar? (Nomor 16 pada sumber)",
       "pilihan": {
         "A": "832 ÷ 32 = 868 ÷ 28",
         "B": "1.100 ÷ 20 = 2.310 ÷ 42",
@@ -871,7 +879,7 @@
         "E": "1.044 ÷ 18 = 1.980 ÷ 36"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 16 · Langkah 1 + 4 · Sedang Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang C dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4). Kesetaraan Bilangan · Operasi di Opsi Cek opsi ✗ A. = 26 dan = 31. Beda. 832 32 868 28 ✓ B. = 55 dan = 55. Sama. 1.100 20 2.310 42 ✗ C dan E. Angka belakang beda: C (0 dan 7), E (4 dan 0). ✗ D. = 48 dan = 53. Beda. 1.776 37 2.968 56 ✓ Jawaban: B. 1.100 ÷ 20 = 2.310 ÷ 42",
+      "pembahasan": "Nomor 16 ·\n\nLangkah 1 + 4 · Sedang Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang C dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4). Kesetaraan Bilangan · Operasi di Opsi\n\nCek opsi ✗ A. = 26 dan = 31. Beda. 832 32 868 28 ✓ B. = 55 dan = 55. Sama. 1.100 20 2.310 42 ✗ C dan E. Angka belakang beda: C (0 dan 7), E (4 dan 0). ✗ D. = 48 dan = 53. Beda. 1.776 37 2.968 56 ✓\n\nJawaban: B. 1.100 ÷ 20 = 2.310 ÷ 42",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -887,13 +895,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 16."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-017",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pernyataan yang benar?",
+      "pertanyaan": "Manakah pernyataan yang benar? (Nomor 17 pada sumber)",
       "pilihan": {
         "A": "840 × 120 = 420 × 240",
         "B": "150 × 660 = 450 × 230",
@@ -902,7 +911,7 @@
         "E": "180 × 740 = 720 × 180 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Kesetaraan Bilangan · Operasi di Opsi"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 17 · Langkah 1 + 2 · Mudah Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang B, C, dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✓ A. 840 × 120 = 420 × 240. 840 → 420 (dibagi 2), jadi 120 harus dikali 2 menjadi 240. Seimbang. ✗ B, C, dan E. Angka belakang beda: B (0 dan 5), C (0 dan 5), E (2 dan 6). ✗ D. 820 → 410 (dibagi 2), jadi 115 harus dikali 2 menjadi 230. Ternyata 220. ✓ Jawaban: A. 840 × 120 = 420 × 240",
+      "pembahasan": "Nomor 17 ·\n\nLangkah 1 + 2 · Mudah Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang B, C, dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✓ A. 840 × 120 = 420 × 240. 840 → 420 (dibagi 2), jadi 120 harus dikali 2 menjadi 240. Seimbang. ✗ B, C, dan E. Angka belakang beda: B (0 dan 5), C (0 dan 5), E (2 dan 6). ✗ D. 820 → 410 (dibagi 2), jadi 115 harus dikali 2 menjadi 230. Ternyata 220. ✓\n\nJawaban: A. 840 × 120 = 420 × 240",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -918,7 +927,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 17."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-018",
@@ -933,7 +943,7 @@
         "E": "893 ÷ 19 = 900 ÷ 20"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 18 · Langkah 1 + 4 · Sedang Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang C dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4). Cek opsi ✗ A. = 56 dan = 58. Beda. 2.296 41 1.450 25 ✓ B. = 53 dan = 53. Sama. 1.484 28 1.855 35 ✗ C dan E. Angka belakang beda: C (6 dan 0), E (6 dan 0). ✗ D. = 31 dan = 36. Beda. 1.209 39 1.944 54 ✓ Jawaban: B. 1.484 ÷ 28 = 1.855 ÷ 35 Kesetaraan Bilangan · Operasi di Opsi",
+      "pembahasan": "Nomor 18 ·\n\nLangkah 1 + 4 · Sedang Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang C dan E beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4).\n\nCek opsi ✗ A. = 56 dan = 58. Beda. 2.296 41 1.450 25 ✓ B. = 53 dan = 53. Sama. 1.484 28 1.855 35 ✗ C dan E. Angka belakang beda: C (6 dan 0), E (6 dan 0). ✗ D. = 31 dan = 36. Beda. 1.209 39 1.944 54 ✓\n\nJawaban: B. 1.484 ÷ 28 = 1.855 ÷ 35 Kesetaraan Bilangan · Operasi di Opsi",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -949,7 +959,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-019",
@@ -964,7 +974,7 @@
         "E": "460 × 800 = 920 × 400"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 19 · Langkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang B dan C beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✗ A. 940 → 470 (dibagi 2), jadi 215 harus dikali 2 menjadi 430. Ternyata 410. ✗ B dan C. Angka belakang beda: B (5 dan 0), C (0 dan 4). ✗ D. 780 → 390 (dibagi 2), jadi 245 harus dikali 2 menjadi 490. Ternyata 480. ✓ E. 460 × 800 = 920 × 400. 460 → 920 (dikali 2), jadi 800 harus dibagi 2 menjadi 400. Seimbang. ✓ Jawaban: E. 460 × 800 = 920 × 400",
+      "pembahasan": "Nomor 19 ·\n\nLangkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang B dan C beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✗ A. 940 → 470 (dibagi 2), jadi 215 harus dikali 2 menjadi 430. Ternyata 410. ✗ B dan C. Angka belakang beda: B (5 dan 0), C (0 dan 4). ✗ D. 780 → 390 (dibagi 2), jadi 245 harus dikali 2 menjadi 490. Ternyata 480. ✓ E. 460 × 800 = 920 × 400. 460 → 920 (dikali 2), jadi 800 harus dibagi 2 menjadi 400. Seimbang. ✓\n\nJawaban: E. 460 × 800 = 920 × 400",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -979,13 +989,13 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-020",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pasangan operasi yang nilainya sama?",
+      "pertanyaan": "Manakah pasangan operasi yang nilainya sama? (Nomor 20 pada sumber)",
       "pilihan": {
         "A": "1.554 ÷ 42 = 1.188 ÷ 33",
         "B": "918 ÷ 34 = 1.080 ÷ 45",
@@ -994,7 +1004,7 @@
         "E": "1.173 ÷ 51 = 1.035 ÷ 45"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 20 · Langkah 1 + 4 · Mudah Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang A, C, dan D beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4). Cek opsi ✗ A, C, dan D. Angka belakang beda: A (2 dan 6), C (6 dan 8), D (0 dan 4). ✗ B. = 27 dan = 24. Beda. 918 34 1.080 45 ✓ E. = 23 dan = 23. Sama. 1.173 51 1.035 45 ✓ Jawaban: E. 1.173 ÷ 51 = 1.035 ÷ 45",
+      "pembahasan": "Nomor 20 ·\n\nLangkah 1 + 4 · Mudah Maksud soal Cari pasangan pembagian yang hasil baginya sama. Penyelesaian\n1. Pindahkan pembagi (kali silang: jauh × jauh, dekat × dekat), lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang A, C, dan D beda, jadi langsung dibuang.\n2. Opsi yang tersisa dibagi langsung, karena hasilnya bulat (Langkah 4).\n\nCek opsi ✗ A, C, dan D. Angka belakang beda: A (2 dan 6), C (6 dan 8), D (0 dan 4). ✗ B. = 27 dan = 24. Beda. 918 34 1.080 45 ✓ E. = 23 dan = 23. Sama. 1.173 51 1.035 45 ✓\n\nJawaban: E. 1.173 ÷ 51 = 1.035 ÷ 45",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -1009,7 +1019,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 20."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-021",
@@ -1024,7 +1035,7 @@
         "E": "24 × 15 = 2.880 ÷ 9"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 21 · Langkah 1 + 5 · Mudah Maksud soal Cari pasangan yang hasil kali di kiri sama dengan hasil bagi di kanan. Penyelesaian\n1. Pindahkan pembagi ke kiri, lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang A, B, dan D beda, jadi langsung dibuang.\n2. Opsi yang tersisa dihitung langsung, karena angkanya kecil (Langkah 5). Cek opsi ✗ A, B, dan D. Angka belakang beda: A (4 dan 8), B (2 dan 4), D (0 dan 4). ✓ C. 18 × 25 = 450, dan = 450. Sama. 3.150 7 ✗ E. 24 × 15 = 360, dan = 320. Beda. 2.880 9 ✓ Jawaban: C. 18 × 25 = 3.150 ÷ 7 Kesetaraan Bilangan · Operasi di Opsi",
+      "pembahasan": "Nomor 21 ·\n\nLangkah 1 + 5 · Mudah Maksud soal Cari pasangan yang hasil kali di kiri sama dengan hasil bagi di kanan. Penyelesaian\n1. Pindahkan pembagi ke kiri, lalu kalikan angka belakangnya saja (Langkah 1). Angka belakang A, B, dan D beda, jadi langsung dibuang.\n2. Opsi yang tersisa dihitung langsung, karena angkanya kecil (Langkah 5).\n\nCek opsi ✗ A, B, dan D. Angka belakang beda: A (4 dan 8), B (2 dan 4), D (0 dan 4). ✓ C. 18 × 25 = 450, dan = 450. Sama. 3.150 7 ✗ E. 24 × 15 = 360, dan = 320. Beda. 2.880 9 ✓\n\nJawaban: C. 18 × 25 = 3.150 ÷ 7 Kesetaraan Bilangan · Operasi di Opsi",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -1040,13 +1051,13 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-022",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pernyataan yang benar?",
+      "pertanyaan": "Manakah pernyataan yang benar? (Nomor 22 pada sumber)",
       "pilihan": {
         "A": "2.375 × 34 = 4.750 × 17",
         "B": "1.125 × 40 = 4.250 × 10",
@@ -1055,7 +1066,7 @@
         "E": "1.875 × 18 = 3.650 × 9"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 22 · Langkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angkanya ribuan, jadi yang dicari hubungan angkanya, bukan hasil kalinya. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang C beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✓ A. 2.375 → 4.750 (dikali 2), jadi 34 harus dibagi 2 menjadi 17. Seimbang. ✗ B. 40 → 10 (dibagi 4), jadi 1.125 harus dikali 4 menjadi 4.500. Ternyata 4.250. ✗ C. Angka belakang beda (0 dan 5). ✗ D. 1.625 → 4.875 (dikali 3), jadi 33 harus dibagi 3 menjadi 11. Ternyata 13. ✗ E. 18 → 9 (dibagi 2), jadi 1.875 harus dikali 2 menjadi 3.750. Ternyata 3.650. ✓ Jawaban: A. 2.375 × 34 = 4.750 × 17",
+      "pembahasan": "Nomor 22 ·\n\nLangkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angkanya ribuan, jadi yang dicari hubungan angkanya, bukan hasil kalinya. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang C beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✓ A. 2.375 → 4.750 (dikali 2), jadi 34 harus dibagi 2 menjadi 17. Seimbang. ✗ B. 40 → 10 (dibagi 4), jadi 1.125 harus dikali 4 menjadi 4.500. Ternyata 4.250. ✗ C. Angka belakang beda (0 dan 5). ✗ D. 1.625 → 4.875 (dikali 3), jadi 33 harus dibagi 3 menjadi 11. Ternyata 13. ✗ E. 18 → 9 (dibagi 2), jadi 1.875 harus dikali 2 menjadi 3.750. Ternyata 3.650. ✓\n\nJawaban: A. 2.375 × 34 = 4.750 × 17",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -1070,13 +1081,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 22."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-023",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pasangan operasi yang nilainya sama?",
+      "pertanyaan": "Manakah pasangan operasi yang nilainya sama? (Nomor 23 pada sumber)",
       "pilihan": {
         "A": "90 × 225 = 162 × 125",
         "B": "84 × 275 = 156 × 175",
@@ -1085,7 +1097,7 @@
         "E": "126 × 125 = 90 × 225 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Kesetaraan Bilangan · Operasi di Opsi"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 23 · Langkah 1 + 3 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angka belakang semua opsi sama, jadi angkanya perlu dikecilkan dulu. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Semua opsi angka belakangnya sama, jadi belum ada yang terbuang.\n2. Kecilkan angkanya (Langkah 3): bagi satu angka kiri dan satu angka kanan dengan angka yang sama, lalu hitung. Cek opsi ✓ A. 90 dan 162 dibagi 9 → 10 dan 18; 225 dan 125 dibagi 25 → 9 dan 5. Jadi 10 × 9 = 90 vs 18 × 5 =\n90. Sama. ✗ B. 84 dan 156 dibagi 12 → 7 dan 13; 275 dan 175 dibagi 25 → 11 dan 7. Jadi 7 × 11 = 77 vs 13 × 7 = 91. Beda. ✗ C. 156 dan 84 dibagi 12 → 13 dan 7; 175 dan 375 dibagi 25 → 7 dan 15. Jadi 13 × 7 = 91 vs 7 × 15 = 105. Beda. ✗ D. 176 dan 208 dibagi 2, lalu dibagi 8 → 11 dan 13; 375 dan 275 dibagi 25 → 15 dan 11. Jadi 11 × 15 = 165 vs 13 × 11 = 143. Beda. ✗ E. 126 dan 90 dibagi 9 → 14 dan 10; 125 dan 225 dibagi 25 → 5 dan 9. Jadi 14 × 5 = 70 vs 10 × 9 =\n90. Beda. ✓ Jawaban: A. 90 × 225 = 162 × 125 Kesetaraan Bilangan · Operasi di Opsi",
+      "pembahasan": "Nomor 23 ·\n\nLangkah 1 + 3 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angka belakang semua opsi sama, jadi angkanya perlu dikecilkan dulu. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Semua opsi angka belakangnya sama, jadi belum ada yang terbuang.\n2. Kecilkan angkanya (Langkah 3): bagi satu angka kiri dan satu angka kanan dengan angka yang sama, lalu hitung.\n\nCek opsi ✓ A. 90 dan 162 dibagi 9 → 10 dan 18; 225 dan 125 dibagi 25 → 9 dan 5. Jadi 10 × 9 = 90 vs 18 × 5 =\n90. Sama. ✗ B. 84 dan 156 dibagi 12 → 7 dan 13; 275 dan 175 dibagi 25 → 11 dan 7. Jadi 7 × 11 = 77 vs 13 × 7 = 91. Beda. ✗ C. 156 dan 84 dibagi 12 → 13 dan 7; 175 dan 375 dibagi 25 → 7 dan 15. Jadi 13 × 7 = 91 vs 7 × 15 = 105. Beda. ✗ D. 176 dan 208 dibagi 2, lalu dibagi 8 → 11 dan 13; 375 dan 275 dibagi 25 → 15 dan 11. Jadi 11 × 15 = 165 vs 13 × 11 = 143. Beda. ✗ E. 126 dan 90 dibagi 9 → 14 dan 10; 125 dan 225 dibagi 25 → 5 dan 9. Jadi 14 × 5 = 70 vs 10 × 9 =\n90. Beda. ✓\n\nJawaban: A. 90 × 225 = 162 × 125 Kesetaraan Bilangan · Operasi di Opsi",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -1102,13 +1114,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 23."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-024",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Pernyataan yang bernilai benar adalah …",
+      "pertanyaan": "Pernyataan yang bernilai benar adalah … (Nomor 24 pada sumber)",
       "pilihan": {
         "A": "940 × 225 = 470 × 440",
         "B": "160 × 500 = 320 × 250",
@@ -1117,7 +1130,7 @@
         "E": "160 × 640 = 640 × 150"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 24 · Langkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang C dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k. Cek opsi ✗ A. 940 → 470 (dibagi 2), jadi 225 harus dikali 2 menjadi 450. Ternyata 440. ✓ B. 160 × 500 = 320 × 250. 160 → 320 (dikali 2), jadi 500 harus dibagi 2 menjadi 250. Seimbang. ✗ C dan E. Angka belakang beda: C (3 dan 4), E (4 dan 0). ✗ D. 340 → 680 (dikali 2), jadi 720 harus dibagi 2 menjadi 360. Ternyata 365. ✓ Jawaban: B. 160 × 500 = 320 × 250",
+      "pembahasan": "Nomor 24 ·\n\nLangkah 1 + 2 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Angka belakang C dan E beda, jadi langsung dibuang.\n2. Untuk opsi yang tersisa, cari angka yang kenal (Langkah 2): kalau satu angka dikali k, pasangannya harus dibagi k.\n\nCek opsi ✗ A. 940 → 470 (dibagi 2), jadi 225 harus dikali 2 menjadi 450. Ternyata 440. ✓ B. 160 × 500 = 320 × 250. 160 → 320 (dikali 2), jadi 500 harus dibagi 2 menjadi 250. Seimbang. ✗ C dan E. Angka belakang beda: C (3 dan 4), E (4 dan 0). ✗ D. 340 → 680 (dikali 2), jadi 720 harus dibagi 2 menjadi 360. Ternyata 365. ✓\n\nJawaban: B. 160 × 500 = 320 × 250",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -1132,13 +1145,14 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 24."
     },
     {
       "id": "TGR-TIU-KESETARAAN-BILANGAN-3-25-SOAL-025",
       "kategori": "TIU",
       "subkategori": "Kesetaraan Bilangan",
-      "pertanyaan": "Manakah pasangan operasi yang nilainya sama?",
+      "pertanyaan": "Manakah pasangan operasi yang nilainya sama? (Nomor 25 pada sumber)",
       "pilihan": {
         "A": "108 × 325 = 156 × 175",
         "B": "80 × 275 = 144 × 125",
@@ -1147,7 +1161,7 @@
         "E": "108 × 325 = 132 × 225 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 25 · Langkah 1 + 3 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angka belakang semua opsi sama, jadi angkanya perlu dikecilkan dulu. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Semua opsi angka belakangnya sama, jadi belum ada yang terbuang.\n2. Kecilkan angkanya (Langkah 3): bagi satu angka kiri dan satu angka kanan dengan angka yang sama, lalu hitung. Cek opsi ✗ A. 108 dan 156 dibagi 12 → 9 dan 13; 325 dan 175 dibagi 25 → 13 dan 7. Jadi 9 × 13 = 117 vs 13 × 7 = 91. Beda. ✗ B. 80 dan 144 dibagi 8 → 10 dan 18; 275 dan 125 dibagi 25 → 11 dan 5. Jadi 10 × 11 = 110 vs 18 × 5 = 90. Beda. ✗ C. 234 dan 162 dibagi 9 → 26 dan 18; 225 dan 375 dibagi 3, lalu dibagi 25 → 3 dan 5. Jadi 26 × 3 = 78 vs 18 × 5 = 90. Beda. ✓ D. 132 dan 84 dibagi 12 → 11 dan 7; 175 dan 275 dibagi 25 → 7 dan 11. Jadi 11 × 7 = 77 vs 7 × 11 = 77. Sama. ✗ E. 108 dan 132 dibagi 12 → 9 dan 11; 325 dan 225 dibagi 25 → 13 dan 9. Jadi 9 × 13 = 117 vs 11 × 9 = 99. Beda. ✓ Jawaban: D. 132 × 175 = 84 × 275 Kesetaraan Bilangan · Operasi di Opsi Penutup Grup belajar WhatsApp: [link grup] Paket lain: [daftar paket / link] Catatan versi: v1.0 · rilis awal.",
+      "pembahasan": "Nomor 25 ·\n\nLangkah 1 + 3 · Sedang Maksud soal Cari pasangan perkalian yang nilainya sama. Angka belakang semua opsi sama, jadi angkanya perlu dikecilkan dulu. Penyelesaian\n1. Coret nol berpasangan, lalu kalikan angka paling belakang saja (Langkah 1). Semua opsi angka belakangnya sama, jadi belum ada yang terbuang.\n2. Kecilkan angkanya (Langkah 3): bagi satu angka kiri dan satu angka kanan dengan angka yang sama, lalu hitung.\n\nCek opsi ✗ A. 108 dan 156 dibagi 12 → 9 dan 13; 325 dan 175 dibagi 25 → 13 dan 7. Jadi 9 × 13 = 117 vs 13 × 7 = 91. Beda. ✗ B. 80 dan 144 dibagi 8 → 10 dan 18; 275 dan 125 dibagi 25 → 11 dan 5. Jadi 10 × 11 = 110 vs 18 × 5 = 90. Beda. ✗ C. 234 dan 162 dibagi 9 → 26 dan 18; 225 dan 375 dibagi 3, lalu dibagi 25 → 3 dan 5. Jadi 26 × 3 = 78 vs 18 × 5 = 90. Beda. ✓ D. 132 dan 84 dibagi 12 → 11 dan 7; 175 dan 275 dibagi 25 → 7 dan 11. Jadi 11 × 7 = 77 vs 7 × 11 = 77. Sama. ✗ E. 108 dan 132 dibagi 12 → 9 dan 11; 325 dan 225 dibagi 25 → 13 dan 9. Jadi 9 × 13 = 117 vs 11 × 9 = 99. Beda. ✓\n\nJawaban: D. 132 × 175 = 84 × 275 Kesetaraan Bilangan · Operasi di Opsi Penutup Grup belajar WhatsApp: [link grup] Paket lain: [daftar paket / link] Catatan versi: v1.0 · rilis awal.",
       "tkpScores": null,
       "source": {
         "pdf": "Kesetaraan Bilangan #3 (25 Soal).pdf",
@@ -1163,7 +1177,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Redaksi soal sama dengan soal lain; sumber: Kesetaraan Bilangan #3 (25 Soal).pdf, nomor 25."
     }
   ],
   "promotion": {

@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-optimasi-biaya-1-40-soal",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -50,7 +50,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-002",
@@ -80,7 +80,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-003",
@@ -110,7 +110,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-004",
@@ -124,8 +124,8 @@
         "D": "2 truk engkel dan 1 truk besar",
         "E": "4 truk engkel"
       },
-      "jawaban": "A",
-      "pembahasan": "4) Biaya terendah dari pilihan yang lolos adalah A, yaitu Rp6.100.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 30 + 2×50 = 130 | ✓ | Rp6.100.000\nB | 3×50 = 150 | ✓ | Rp6.900.000\nC | 15 + 2×50 = 115 | ✗ kapasitas kurang (115 < 130) | Rp5.500.000\nD | 3×30 + 50 = 140 | ✓ | Rp6.800.000\nE | 2×15 + 2×50 = 130 | ✓ | Rp6.400.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: C (Rp5.500.000) → A (Rp6.100.000) → E (Rp6.400.000) → D (Rp6.800.000) → B (Rp6.900.000). Cek syarat mulai dari yang termurah: C ✗ kapasitas kurang (115 < 130). A ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Logika di baliknya, harga per orang: elf = = Rp60.000; bus sedang = = 900.000/15 1.500.000 30 Rp50.000; bus besar = = Rp46.000. Susunan A pas tanpa sisa kapasitas, jadi tidak 2.300.000 50 ada uang yang terbuang. Bedah jebakan. • Pilihan C (Rp5.500.000) lebih murah daripada jawaban, tetapi kapasitas kurang (115 < 130). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan B hanya memakai bus besar yang paling murah per orang, tetapi totalnya Rp6.900.000 karena ada 20 kursi kosong yang ikut dibayar. • Pilihan D dan E lolos syarat, tetapi lebih mahal: D selisih Rp700.000 dan E selisih Rp300.000. Kesimpulan. Susunan paling hemat adalah 1 bus sedang dan 2 bus besar dengan biaya Rp6.100.000. Jawaban: A.\n2. Jawaban: D. 1 ruang Melati, 1 ruang Anggrek, dan 1 ruang Cendana Maksud soal. Kita mencari susunan ruang yang kapasitasnya pas 115 kursi, lalu memilih yang biayanya paling rendah. Kata kunci. “Setiap kursi harus terisi” dan “tepat 115” berarti kapasitas lebih dari 115 juga dilarang. Jadi syaratnya sama dengan 115, bukan minimal 115. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas = 115 kursi (tidak boleh lebih, tidak boleh kurang).\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: A, C, dan E gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: B = 4 × 600.000 + 1.000.000 = Rp3.400.000; D = 600.000 + 1.000.000 + 1.550.000 = Rp3.150.000.\n4) Biaya terendah dari pilihan yang lolos adalah D, yaitu Rp3.150.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 2×60 = 120 | ✗ kapasitas tidak tepat 115 | Rp3.100.000\nB | 4×20 + 35 = 115 | ✓ | Rp3.400.000\nC | 2×35 + 60 = 130 | ✗ kapasitas tidak tepat 115 | Rp3.550.000\nD | 20 + 35 + 60 = 115 | ✓ | Rp3.150.000\nE | 20 + 2×60 = 140 | ✗ kapasitas tidak tepat 115 | Rp3.700.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: A (Rp3.100.000) → D (Rp3.150.000) → B (Rp3.400.000) → C (Rp3.550.000) → E (Rp3.700.000). Cek syarat mulai dari yang termurah: A ✗ kapasitas tidak tepat 115. D ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan A (Rp3.100.000) lebih murah daripada jawaban, tetapi kapasitas tidak tepat 115. Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan B lolos syarat, tetapi lebih mahal: B selisih Rp250.000. Kesimpulan. Susunan paling hemat adalah 1 ruang Melati, 1 ruang Anggrek, dan 1 ruang Cendana dengan biaya Rp3.150.000. Jawaban: D.\n3. Jawaban: A. 2 paket 50 GB Maksud soal. Kita mencari susunan paket kuota yang kapasitasnya berada di antara 100 dan di bawah 120 GB, lalu memilih yang biayanya paling rendah. Kata kunci. Ada dua batas: “minimal 100 GB” (100 boleh) dan “kurang dari 120 GB” (120 sendiri tidak boleh). Jadi syaratnya 100 ≤ total < 120. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: 100 ≤ total kapasitas < 120 GB.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: B dan C gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: A = 2 × 220.000 = Rp440.000; D = 75.000 + 3 × 130.000 = Rp465.000; E = 2 × 130.000 + 220.000 = Rp480.000.\n4) Biaya terendah dari pilihan yang lolos adalah A, yaitu Rp440.000.\nPiliha n | Kapasitas | Cek syarat | Biaya\nA | 2×50 = 100 | ✓ | Rp440.0 00\nB | 3×30 = 90 | ✗ kapasitas kurang dari 100 | Rp390.0 00\nC | 4×30 = 120 | ✗ kapasitas 120, padahal harus kurang dari 120 | Rp520.0 00\nD | 15 + 3×30 = 105 | ✓ | Rp465.0 00\nE | 2×30 + 50 = 110 | ✓ | Rp480.0 00\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: B (Rp390.000) → A (Rp440.000) → D (Rp465.000) → E (Rp480.000) → C (Rp520.000). Cek syarat mulai dari yang termurah: B ✗ kapasitas kurang dari 100. A ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan B (Rp390.000) lebih murah daripada jawaban, tetapi kapasitas kurang dari 100. Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan D dan E lolos syarat, tetapi lebih mahal: D selisih Rp25.000 dan E selisih Rp40.000. Kesimpulan. Susunan paling hemat adalah 2 paket 50 GB dengan biaya Rp440.000. Jawaban: A.\n4. Jawaban: D. 2 truk engkel dan 1 truk besar Maksud soal. Kita mencari susunan armada yang dapat memuat minimal 520 paket dengan biaya paling rendah. Kata kunci. “Hanya tersedia 2 unit” dan “hanya 1 unit” adalah batas jumlah, bukan batas muatan. “Boleh berlebih” berarti total muatan cukup minimal 520 paket. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas ≥ 520 paket; truk engkel maksimal 2 unit dan truk besar maksimal 1 unit.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: A dan E gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: B = 2 × 380.000 + 700.000 + 950.000 = Rp2.410.000; C = 9 × 380.000 = Rp3.420.000; D = 2 × 700.000 + 950.000 = Rp2.350.000.\n4) Biaya terendah dari pilihan yang lolos adalah D, yaitu Rp2.350.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 60 + 2×250 = 560 | ✗ truk besar hanya 1 unit | Rp2.280.000\nB | 2×60 + 150 + 250 = 520 | ✓ | Rp2.410.000\nC | 9×60 = 540 | ✓ | Rp3.420.000\nD | 2×150 + 250 = 550 | ✓ | Rp2.350.000\nE | 4×150 = 600 | ✗ truk engkel hanya 2 unit | Rp2.800.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: A (Rp2.280.000) → D (Rp2.350.000) → B (Rp2.410.000) → E (Rp2.800.000) → C (Rp3.420.000). Cek syarat mulai dari yang termurah: A ✗ truk besar hanya 1 unit. D ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan A (Rp2.280.000) lebih murah daripada jawaban, tetapi truk besar hanya 1 unit. Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan E melanggar batas stok: truk engkel hanya 2 unit. • Pilihan B dan C lolos syarat, tetapi lebih mahal: B selisih Rp60.000 dan C selisih Rp1.070.000. Kesimpulan. Susunan paling hemat adalah 2 truk engkel dan 1 truk besar dengan biaya Rp2.350.000. Jawaban: D.",
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D — 2 truk engkel dan 1 truk besar.\n\nSyarat kapasitas minimal 520 paket, truk engkel maksimal 2 unit, dan truk besar maksimal 1 unit.\n\nA. 1 pikap + 2 truk besar = 60 + 500 = 560 paket, tetapi melanggar batas truk besar (tersedia 1 unit).\nB. 2 pikap + 1 truk engkel + 1 truk besar = 120 + 150 + 250 = 520 paket. Biaya = 2×Rp380.000 + Rp700.000 + Rp950.000 = Rp2.410.000.\nC. 9 pikap = 9×60 = 540 paket. Biaya = 9×Rp380.000 = Rp3.420.000.\nD. 2 truk engkel + 1 truk besar = 2×150 + 250 = 550 paket. Biaya = 2×Rp700.000 + Rp950.000 = Rp2.350.000.\nE. 4 truk engkel = 600 paket, tetapi melanggar batas truk engkel (tersedia 2 unit).\n\nBandingkan pilihan yang memenuhi semua batas. D paling murah dengan Rp2.350.000.",
       "tkpScores": null,
       "source": {
         "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
@@ -142,7 +142,8 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual",
+      "sourceNote": "Staging sebelumnya memuat pembahasan soal nomor 1 pada nomor 4; PDF sumber menetapkan jawaban D dan rincian hitung yang telah dipulihkan."
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-005",
@@ -174,7 +175,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-006",
@@ -205,7 +206,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-007",
@@ -237,7 +238,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-008",
@@ -267,7 +268,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-009",
@@ -298,7 +299,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-010",
@@ -329,7 +330,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-011",
@@ -361,7 +362,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-012",
@@ -391,7 +392,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-013",
@@ -422,7 +423,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-014",
@@ -453,7 +454,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-015",
@@ -485,7 +486,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-016",
@@ -515,7 +516,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-017",
@@ -546,7 +547,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-018",
@@ -577,7 +578,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-019",
@@ -609,7 +610,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-020",
@@ -640,7 +641,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-021",
@@ -670,7 +671,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-022",
@@ -701,7 +702,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-023",
@@ -732,7 +733,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-024",
@@ -763,7 +764,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-025",
@@ -793,7 +794,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-026",
@@ -824,7 +825,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-027",
@@ -855,7 +856,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-028",
@@ -887,7 +888,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-029",
@@ -917,7 +918,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-030",
@@ -948,7 +949,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-031",
@@ -979,7 +980,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-032",
@@ -1009,7 +1010,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-033",
@@ -1040,7 +1041,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-034",
@@ -1071,7 +1072,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-035",
@@ -1103,7 +1104,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-036",
@@ -1133,7 +1134,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-037",
@@ -1163,7 +1164,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-038",
@@ -1195,7 +1196,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-039",
@@ -1226,7 +1227,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-040",
@@ -1258,7 +1259,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     }
   ],
   "promotion": {

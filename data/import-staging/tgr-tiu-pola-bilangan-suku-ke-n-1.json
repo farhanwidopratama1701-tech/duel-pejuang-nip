@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-pola-bilangan-suku-ke-n-1",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -35,7 +35,7 @@
         "E": "75"
       },
       "jawaban": "C",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 5 = 15. Pola Bilangan (Suku ke-n) #1\n2. 15 harus dikurangi berapa supaya jadi 12? 15 − 12 = 3, jadi angka tambahannya −3. Rumusnya Un = 5n − 3.\n3. Cek ke suku ke-6: 6 × 5 − 3 = 27 ✓\n4. Masukkan n = 15: x = 15 × 5 − 3. 15 × 5 bisa dipecah: 10 × 5 + 5 × 5 = 50 + 25 = 75. 𝑥 = 75 − 3 = 72 Cek dengan Cara 2: dari suku ke-12 (57) maju 3 nomor: 57 + 3 × 5 = 72 ✓ ✗ Kenapa pilihan lain salah? 75 = 15 × 5 saja. Angka tambahan −3 lupa dikurangkan. 69 selisihnya dengan jawaban benar (3) bukan kelipatan 5, jadi 69 bahkan bukan anggota barisan ini. ✓ Jawaban: C (72)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 5 = 15. Pola Bilangan (Suku ke-n) #1\n2. 15 harus dikurangi berapa supaya jadi 12? 15 − 12 = 3, jadi angka tambahannya −3. Rumusnya Un = 5n − 3.\n3. Cek ke suku ke-6: 6 × 5 − 3 = 27 ✓\n4. Masukkan n = 15: x = 15 × 5 − 3. 15 × 5 bisa dipecah: 10 × 5 + 5 × 5 = 50 + 25 = 75. 𝑥 = 75 − 3 = 72 Cek dengan Cara 2: dari suku ke-12 (57) maju 3 nomor: 57 + 3 × 5 = 72 ✓ ✗ Kenapa pilihan lain salah? 75 = 15 × 5 saja. Angka tambahan −3 lupa dikurangkan. 69 selisihnya dengan jawaban benar (3) bukan kelipatan 5, jadi 69 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: C (72)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -51,7 +51,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-002",
@@ -66,7 +66,7 @@
         "E": "98"
       },
       "jawaban": "E",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-10: 10 × 4 = 40.\n2. 40 harus dikurangi berapa supaya jadi 38? 40 − 38 = 2, jadi angka tambahannya −2. Rumusnya Un = 4n − 2.\n3. Cek ke suku ke-12: 12 × 4 − 2 = 46 ✓\n4. Masukkan n = 25: U25 = 25 × 4 − 2. 25 × 4 bisa dipecah: 20 × 4 + 5 × 4 = 80 + 20 = 100. 𝑈25 = 100 − 2 = 98 Cek dengan Cara 2: dari suku ke-18 (70) maju 7 nomor: 70 + 7 × 4 = 98 ✓ ✗ Kenapa pilihan lain salah? 94 jaraknya dihitung 6, padahal 25 − 18 = 7. 93 selisihnya dengan jawaban benar (5) bukan kelipatan 4, jadi 93 bahkan bukan anggota barisan ini. ✓ Jawaban: E (98)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-10: 10 × 4 = 40.\n2. 40 harus dikurangi berapa supaya jadi 38? 40 − 38 = 2, jadi angka tambahannya −2. Rumusnya Un = 4n − 2.\n3. Cek ke suku ke-12: 12 × 4 − 2 = 46 ✓\n4. Masukkan n = 25: U25 = 25 × 4 − 2. 25 × 4 bisa dipecah: 20 × 4 + 5 × 4 = 80 + 20 = 100. 𝑈25 = 100 − 2 = 98 Cek dengan Cara 2: dari suku ke-18 (70) maju 7 nomor: 70 + 7 × 4 = 98 ✓ ✗ Kenapa pilihan lain salah? 94 jaraknya dihitung 6, padahal 25 − 18 = 7. 93 selisihnya dengan jawaban benar (5) bukan kelipatan 4, jadi 93 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: E (98)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -82,7 +82,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-003",
@@ -97,7 +97,7 @@
         "E": "88"
       },
       "jawaban": "B",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × 8 = 16.\n2. 16 harus dikurangi berapa supaya jadi 11? 16 − 11 = 5, jadi angka tambahannya −5. Rumusnya Un = 8n − 5.\n3. Cek ke suku ke-4: 4 × 8 − 5 = 27 ✓\n4. Masukkan n = 11: R = 11 × 8 − 5. 11 × 8 bisa dipecah: 10 × 8 + 1 × 8 = 80 + 8 = 88. 𝑅 = 88 − 5 = 83 Cek dengan Cara 2: dari suku ke-8 (59) maju 3 nomor: 59 + 3 × 8 = 83 ✓ ✗ Kenapa pilihan lain salah? 88 = 11 × 8 saja. Angka tambahan −5 lupa dikurangkan. 81 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi 81 bahkan bukan anggota barisan ini. ✓ Jawaban: B (83) Pola Bilangan (Suku ke-n) #1",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × 8 = 16.\n2. 16 harus dikurangi berapa supaya jadi 11? 16 − 11 = 5, jadi angka tambahannya −5. Rumusnya Un = 8n − 5.\n3. Cek ke suku ke-4: 4 × 8 − 5 = 27 ✓\n4. Masukkan n = 11: R = 11 × 8 − 5. 11 × 8 bisa dipecah: 10 × 8 + 1 × 8 = 80 + 8 = 88. 𝑅 = 88 − 5 = 83 Cek dengan Cara 2: dari suku ke-8 (59) maju 3 nomor: 59 + 3 × 8 = 83 ✓ ✗ Kenapa pilihan lain salah? 88 = 11 × 8 saja. Angka tambahan −5 lupa dikurangkan. 81 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi 81 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: B (83) Pola Bilangan (Suku ke-n) #1",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -114,7 +114,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-004",
@@ -129,7 +129,7 @@
         "E": "44 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Pola Bilangan (Suku ke-n) #1"
       },
       "jawaban": "B",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-5: 5 × 3 = 15.\n2. 15 harus dikurangi berapa supaya jadi 11? 15 − 11 = 4, jadi angka tambahannya −4. Rumusnya Un = 3n − 4.\n3. Cek ke suku ke-8: 8 × 3 − 4 = 20 ✓\n4. Masukkan n = 15: x = 15 × 3 − 4. 15 × 3 bisa dipecah: 10 × 3 + 5 × 3 = 30 + 15 = 45. 𝑥 = 45 − 4 = 41 Cek dengan Cara 2: dari suku ke-11 (29) maju 4 nomor: 29 + 4 × 3 = 41 ✓ ✗ Kenapa pilihan lain salah? 44 jaraknya dihitung 5, padahal 15 − 11 = 4. 39 selisihnya dengan jawaban benar (2) bukan kelipatan 3, jadi 39 bahkan bukan anggota barisan ini. Pola Bilangan (Suku ke-n) #1 ✓ Jawaban: B (41)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-5: 5 × 3 = 15.\n2. 15 harus dikurangi berapa supaya jadi 11? 15 − 11 = 4, jadi angka tambahannya −4. Rumusnya Un = 3n − 4.\n3. Cek ke suku ke-8: 8 × 3 − 4 = 20 ✓\n4. Masukkan n = 15: x = 15 × 3 − 4. 15 × 3 bisa dipecah: 10 × 3 + 5 × 3 = 30 + 15 = 45. 𝑥 = 45 − 4 = 41 Cek dengan Cara 2: dari suku ke-11 (29) maju 4 nomor: 29 + 4 × 3 = 41 ✓ ✗ Kenapa pilihan lain salah? 44 jaraknya dihitung 5, padahal 15 − 11 = 4. 39 selisihnya dengan jawaban benar (2) bukan kelipatan 3, jadi 39 bahkan bukan anggota barisan ini. Pola Bilangan (Suku ke-n) #1\n\n✓ Jawaban: B (41)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -146,7 +146,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-005",
@@ -161,7 +161,7 @@
         "E": "49"
       },
       "jawaban": "E",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 5 = 15.\n2. 15 harus dikurangi berapa supaya jadi 14? 15 − 14 = 1, jadi angka tambahannya −1. Rumusnya Un = 5n − 1.\n3. Cek ke suku ke-5: 5 × 5 − 1 = 24 ✓\n4. Masukkan n = 10: x = 10 × 5 − 1. 𝑥 = 50 − 1 = 49 Cek dengan Cara 2: dari suku ke-7 (34) maju 3 nomor: 34 + 3 × 5 = 49 ✓ ✗ Kenapa pilihan lain salah? 50 = 10 × 5 saja. Angka tambahan −1 lupa dikurangkan. Pola Bilangan (Suku ke-n) #1 40 selisihnya dengan jawaban benar (9) bukan kelipatan 5, jadi 40 bahkan bukan anggota barisan ini. ✓ Jawaban: E (49)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 5 = 15.\n2. 15 harus dikurangi berapa supaya jadi 14? 15 − 14 = 1, jadi angka tambahannya −1. Rumusnya Un = 5n − 1.\n3. Cek ke suku ke-5: 5 × 5 − 1 = 24 ✓\n4. Masukkan n = 10: x = 10 × 5 − 1. 𝑥 = 50 − 1 = 49 Cek dengan Cara 2: dari suku ke-7 (34) maju 3 nomor: 34 + 3 × 5 = 49 ✓ ✗ Kenapa pilihan lain salah? 50 = 10 × 5 saja. Angka tambahan −1 lupa dikurangkan. Pola Bilangan (Suku ke-n) #1 40 selisihnya dengan jawaban benar (9) bukan kelipatan 5, jadi 40 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: E (49)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -177,7 +177,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-006",
@@ -192,7 +192,7 @@
         "E": "106"
       },
       "jawaban": "D",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 4 = 12.\n2. 12 harus ditambah berapa supaya jadi 14? 14 − 12 = 2. Rumusnya Un = 4n + 2.\n3. Cek ke suku ke-6: 6 × 4 + 2 = 26 ✓\n4. Masukkan n = 25: P = 25 × 4 + 2. 25 × 4 bisa dipecah: 20 × 4 + 5 × 4 = 80 + 20 = 100. 𝑃 = 100 + 2 = 102 Pola Bilangan (Suku ke-n) #1 Cek dengan Cara 2: dari suku ke-15 (62) maju 10 nomor: 62 + 10 × 4 = 102 ✓ ✗ Kenapa pilihan lain salah? 100 = 25 × 4 saja. Angka tambahan 2 lupa ditambahkan. 98 jaraknya dihitung 9, padahal 25 − 15 = 10. ✓ Jawaban: D (102)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 4 = 12.\n2. 12 harus ditambah berapa supaya jadi 14? 14 − 12 = 2. Rumusnya Un = 4n + 2.\n3. Cek ke suku ke-6: 6 × 4 + 2 = 26 ✓\n4. Masukkan n = 25: P = 25 × 4 + 2. 25 × 4 bisa dipecah: 20 × 4 + 5 × 4 = 80 + 20 = 100. 𝑃 = 100 + 2 = 102 Pola Bilangan (Suku ke-n) #1 Cek dengan Cara 2: dari suku ke-15 (62) maju 10 nomor: 62 + 10 × 4 = 102 ✓ ✗ Kenapa pilihan lain salah? 100 = 25 × 4 saja. Angka tambahan 2 lupa ditambahkan. 98 jaraknya dihitung 9, padahal 25 − 15 = 10.\n\n✓ Jawaban: D (102)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -208,7 +208,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-007",
@@ -223,7 +223,7 @@
         "E": "170"
       },
       "jawaban": "A",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-6: 6 × 4 = 24.\n2. 24 harus ditambah berapa supaya jadi 31? 31 − 24 = 7. Rumusnya Un = 4n + 7.\n3. Cek ke suku ke-10: 10 × 4 + 7 = 47 ✓\n4. Masukkan n = 36: U36 = 36 × 4 + 7. 36 × 4 bisa dipecah: 30 × 4 + 6 × 4 = 120 + 24 = 144. 𝑈36 = 144 + 7 = 151 Cek dengan Cara 2: dari suku ke-21 (91) maju 15 nomor: 91 + 15 × 4 = 151 ✓ ✗ Kenapa pilihan lain salah? 156 selisihnya dengan jawaban benar (5) bukan kelipatan 4, jadi 156 bahkan bukan anggota barisan ini. 162 selisihnya dengan jawaban benar (11) bukan kelipatan 4, jadi 162 bahkan bukan anggota barisan ini. ✓ Jawaban: A (151)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-6: 6 × 4 = 24.\n2. 24 harus ditambah berapa supaya jadi 31? 31 − 24 = 7. Rumusnya Un = 4n + 7.\n3. Cek ke suku ke-10: 10 × 4 + 7 = 47 ✓\n4. Masukkan n = 36: U36 = 36 × 4 + 7. 36 × 4 bisa dipecah: 30 × 4 + 6 × 4 = 120 + 24 = 144. 𝑈36 = 144 + 7 = 151 Cek dengan Cara 2: dari suku ke-21 (91) maju 15 nomor: 91 + 15 × 4 = 151 ✓ ✗ Kenapa pilihan lain salah? 156 selisihnya dengan jawaban benar (5) bukan kelipatan 4, jadi 156 bahkan bukan anggota barisan ini. 162 selisihnya dengan jawaban benar (11) bukan kelipatan 4, jadi 162 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: A (151)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -239,7 +239,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-008",
@@ -254,7 +254,7 @@
         "E": "10 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Pola Bilangan (Suku ke-n) #1"
       },
       "jawaban": "D",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × (−4) = −8.\n2. −8 harus ditambah berapa supaya jadi 60? 60 − (−8) = 68. Rumusnya Un = −4n + 68.\n3. Cek ke suku ke-5: 5 × (−4) + 68 = 48 ✓\n4. Masukkan n = 15: P = 15 × (−4) + 68. 15 × 4 bisa dipecah: 10 × 4 + 5 × 4 = 40 + 20 = 60. 𝑃 = −60 + 68 = 8 Cek dengan Cara 2: dari suku ke-11 (24) maju 4 nomor: 24 − 4 × 4 = 8 ✓ ✗ Kenapa pilihan lain salah? 4 jaraknya dihitung 5, padahal 15 − 11 = 4. 5 selisihnya dengan jawaban benar (3) bukan kelipatan 4, jadi 5 bahkan bukan anggota barisan ini. ✓ Jawaban: D (8) Pola Bilangan (Suku ke-n) #1",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × (−4) = −8.\n2. −8 harus ditambah berapa supaya jadi 60? 60 − (−8) = 68. Rumusnya Un = −4n + 68.\n3. Cek ke suku ke-5: 5 × (−4) + 68 = 48 ✓\n4. Masukkan n = 15: P = 15 × (−4) + 68. 15 × 4 bisa dipecah: 10 × 4 + 5 × 4 = 40 + 20 = 60. 𝑃 = −60 + 68 = 8 Cek dengan Cara 2: dari suku ke-11 (24) maju 4 nomor: 24 − 4 × 4 = 8 ✓ ✗ Kenapa pilihan lain salah? 4 jaraknya dihitung 5, padahal 15 − 11 = 4. 5 selisihnya dengan jawaban benar (3) bukan kelipatan 4, jadi 5 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: D (8) Pola Bilangan (Suku ke-n) #1",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -272,7 +272,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-009",
@@ -287,7 +287,7 @@
         "E": "190"
       },
       "jawaban": "C",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-1: 1 × 4 = 4.\n2. 4 harus ditambah berapa supaya jadi 6? 6 − 4 = 2. Rumusnya Un = 4n + 2.\n3. Cek ke suku ke-2: 2 × 4 + 2 = 10 ✓\n4. Masukkan n = 32: U32 = 32 × 4 + 2. 32 × 4 bisa dipecah: 30 × 4 + 2 × 4 = 120 + 8 = 128. 𝑈32 = 128 + 2 = 130 Pola Bilangan (Suku ke-n) #1 Cek dengan Cara 2: dari suku ke-5 (22) maju 27 nomor: 22 + 27 × 4 = 130 ✓ ✗ Kenapa pilihan lain salah? 128 = 32 × 4 saja. Angka tambahan 2 lupa ditambahkan. 126 jaraknya dihitung 26, padahal 32 − 5 = 27. ✓ Jawaban: C (130)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-1: 1 × 4 = 4.\n2. 4 harus ditambah berapa supaya jadi 6? 6 − 4 = 2. Rumusnya Un = 4n + 2.\n3. Cek ke suku ke-2: 2 × 4 + 2 = 10 ✓\n4. Masukkan n = 32: U32 = 32 × 4 + 2. 32 × 4 bisa dipecah: 30 × 4 + 2 × 4 = 120 + 8 = 128. 𝑈32 = 128 + 2 = 130 Pola Bilangan (Suku ke-n) #1 Cek dengan Cara 2: dari suku ke-5 (22) maju 27 nomor: 22 + 27 × 4 = 130 ✓ ✗ Kenapa pilihan lain salah? 128 = 32 × 4 saja. Angka tambahan 2 lupa ditambahkan. 126 jaraknya dihitung 26, padahal 32 − 5 = 27.\n\n✓ Jawaban: C (130)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -303,7 +303,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-010",
@@ -318,7 +318,7 @@
         "E": "274"
       },
       "jawaban": "A",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 5 = 15. Pola Bilangan (Suku ke-n) #1\n2. 15 harus dikurangi berapa supaya jadi 14? 15 − 14 = 1, jadi angka tambahannya −1. Rumusnya Un = 5n − 1.\n3. Cek ke suku ke-7: 7 × 5 − 1 = 34 ✓\n4. Masukkan n = 52: U52 = 52 × 5 − 1. 52 × 5 bisa dipecah: 50 × 5 + 2 × 5 = 250 + 10 = 260. 𝑈52 = 260 − 1 = 259 Cek dengan Cara 2: dari suku ke-42 (209) maju 10 nomor: 209 + 10 × 5 = 259 ✓ ✗ Kenapa pilihan lain salah? 264 jaraknya dihitung 11, padahal 52 − 42 = 10. 261 selisihnya dengan jawaban benar (2) bukan kelipatan 5, jadi 261 bahkan bukan anggota barisan ini. ✓ Jawaban: A (259)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 5 = 15. Pola Bilangan (Suku ke-n) #1\n2. 15 harus dikurangi berapa supaya jadi 14? 15 − 14 = 1, jadi angka tambahannya −1. Rumusnya Un = 5n − 1.\n3. Cek ke suku ke-7: 7 × 5 − 1 = 34 ✓\n4. Masukkan n = 52: U52 = 52 × 5 − 1. 52 × 5 bisa dipecah: 50 × 5 + 2 × 5 = 250 + 10 = 260. 𝑈52 = 260 − 1 = 259 Cek dengan Cara 2: dari suku ke-42 (209) maju 10 nomor: 209 + 10 × 5 = 259 ✓ ✗ Kenapa pilihan lain salah? 264 jaraknya dihitung 11, padahal 52 − 42 = 10. 261 selisihnya dengan jawaban benar (2) bukan kelipatan 5, jadi 261 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: A (259)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -334,7 +334,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-011",
@@ -349,7 +349,7 @@
         "E": "182"
       },
       "jawaban": "B",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 7 = 21.\n2. 21 harus dikurangi berapa supaya jadi 9? 21 − 9 = 12, jadi angka tambahannya −12. Rumusnya Un = 7n − 12.\n3. Cek ke suku ke-8: 8 × 7 − 12 = 44 ✓\n4. Masukkan n = 27: x = 27 × 7 − 12. 27 × 7 bisa dipecah: 20 × 7 + 7 × 7 = 140 + 49 = 189. 𝑥 = 189 − 12 = 177 Cek dengan Cara 2: dari suku ke-20 (128) maju 7 nomor: 128 + 7 × 7 = 177 ✓ ✗ Kenapa pilihan lain salah? 175 selisihnya dengan jawaban benar (2) bukan kelipatan 7, jadi 175 bahkan bukan anggota barisan ini. 179 selisihnya dengan jawaban benar (2) bukan kelipatan 7, jadi 179 bahkan bukan anggota barisan ini. ✓ Jawaban: B (177)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 7 = 21.\n2. 21 harus dikurangi berapa supaya jadi 9? 21 − 9 = 12, jadi angka tambahannya −12. Rumusnya Un = 7n − 12.\n3. Cek ke suku ke-8: 8 × 7 − 12 = 44 ✓\n4. Masukkan n = 27: x = 27 × 7 − 12. 27 × 7 bisa dipecah: 20 × 7 + 7 × 7 = 140 + 49 = 189. 𝑥 = 189 − 12 = 177 Cek dengan Cara 2: dari suku ke-20 (128) maju 7 nomor: 128 + 7 × 7 = 177 ✓ ✗ Kenapa pilihan lain salah? 175 selisihnya dengan jawaban benar (2) bukan kelipatan 7, jadi 175 bahkan bukan anggota barisan ini. 179 selisihnya dengan jawaban benar (2) bukan kelipatan 7, jadi 179 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: B (177)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -365,7 +365,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-012",
@@ -380,7 +380,7 @@
         "E": "184 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Pola Bilangan (Suku ke-n) #1"
       },
       "jawaban": "E",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-5: 5 × 6 = 30.\n2. 30 harus ditambah berapa supaya jadi 34? 34 − 30 = 4. Rumusnya Un = 6n + 4.\n3. Cek ke suku ke-9: 9 × 6 + 4 = 58 ✓\n4. Masukkan n = 30: R = 30 × 6 + 4. 𝑅 = 180 + 4 = 184 Cek dengan Cara 2: dari suku ke-18 (112) maju 12 nomor: 112 + 12 × 6 = 184 ✓ ✗ Kenapa pilihan lain salah? 178 jaraknya dihitung 11, padahal 30 − 18 = 12. 179 selisihnya dengan jawaban benar (5) bukan kelipatan 6, jadi 179 bahkan bukan anggota barisan ini. ✓ Jawaban: E (184)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-5: 5 × 6 = 30.\n2. 30 harus ditambah berapa supaya jadi 34? 34 − 30 = 4. Rumusnya Un = 6n + 4.\n3. Cek ke suku ke-9: 9 × 6 + 4 = 58 ✓\n4. Masukkan n = 30: R = 30 × 6 + 4. 𝑅 = 180 + 4 = 184 Cek dengan Cara 2: dari suku ke-18 (112) maju 12 nomor: 112 + 12 × 6 = 184 ✓ ✗ Kenapa pilihan lain salah? 178 jaraknya dihitung 11, padahal 30 − 18 = 12. 179 selisihnya dengan jawaban benar (5) bukan kelipatan 6, jadi 179 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: E (184)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -397,7 +397,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-013",
@@ -412,7 +412,7 @@
         "E": "123"
       },
       "jawaban": "A",
-      "pembahasan": "1. Baris terdekat dengan suku ke-18 adalah suku ke-40 (nilai 270).\n2. Jaraknya: 22 nomor (mundur).\n3. Mundur 22 nomor, nilainya turun 22 × 7. 22 × 7 bisa dipecah: 20 × 7 + 2 × 7 = 140 + 14 = 154.\n4. Kurangkan dari 270: 𝑈18 = 270 − 154 = 116 Cek dengan Cara 1: rumusnya Un = 7n − 10, jadi U18 = 18 × 7 − 10 = 126 − 10 = 116 ✓ ✗ Kenapa pilihan lain salah? 123 jaraknya dihitung 21, padahal 40 − 18 = 22. 118 selisihnya dengan jawaban benar (2) bukan kelipatan 7, jadi 118 bahkan bukan anggota barisan ini. Pola Bilangan (Suku ke-n) #1 ✓ Jawaban: A (116)",
+      "pembahasan": "1. Baris terdekat dengan suku ke-18 adalah suku ke-40 (nilai 270).\n2. Jaraknya: 22 nomor (mundur).\n3. Mundur 22 nomor, nilainya turun 22 × 7. 22 × 7 bisa dipecah: 20 × 7 + 2 × 7 = 140 + 14 = 154.\n4. Kurangkan dari 270: 𝑈18 = 270 − 154 = 116 Cek dengan Cara 1: rumusnya Un = 7n − 10, jadi U18 = 18 × 7 − 10 = 126 − 10 = 116 ✓ ✗ Kenapa pilihan lain salah? 123 jaraknya dihitung 21, padahal 40 − 18 = 22. 118 selisihnya dengan jawaban benar (2) bukan kelipatan 7, jadi 118 bahkan bukan anggota barisan ini. Pola Bilangan (Suku ke-n) #1\n\n✓ Jawaban: A (116)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -429,7 +429,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-014",
@@ -444,7 +444,7 @@
         "E": "−78"
       },
       "jawaban": "D",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × (−6) = −12.\n2. −12 harus ditambah berapa supaya jadi 40? 40 − (−12) = 52. Rumusnya Un = −6n + 52.\n3. Cek ke suku ke-6: 6 × (−6) + 52 = 16 ✓\n4. Masukkan n = 22: P = 22 × (−6) + 52. 22 × 6 bisa dipecah: 20 × 6 + 2 × 6 = 120 + 12 = 132. 𝑃 = −132 + 52 = −80 Cek dengan Cara 2: dari suku ke-15 (−38) maju 7 nomor: −38 − 7 × 6 = −80 ✓ Pola Bilangan (Suku ke-n) #1 ✗ Kenapa pilihan lain salah? −85 selisihnya dengan jawaban benar (5) bukan kelipatan 6, jadi −85 bahkan bukan anggota barisan ini. −83 selisihnya dengan jawaban benar (3) bukan kelipatan 6, jadi −83 bahkan bukan anggota barisan ini. ✓ Jawaban: D (−80)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × (−6) = −12.\n2. −12 harus ditambah berapa supaya jadi 40? 40 − (−12) = 52. Rumusnya Un = −6n + 52.\n3. Cek ke suku ke-6: 6 × (−6) + 52 = 16 ✓\n4. Masukkan n = 22: P = 22 × (−6) + 52. 22 × 6 bisa dipecah: 20 × 6 + 2 × 6 = 120 + 12 = 132. 𝑃 = −132 + 52 = −80 Cek dengan Cara 2: dari suku ke-15 (−38) maju 7 nomor: −38 − 7 × 6 = −80 ✓ Pola Bilangan (Suku ke-n) #1 ✗ Kenapa pilihan lain salah? −85 selisihnya dengan jawaban benar (5) bukan kelipatan 6, jadi −85 bahkan bukan anggota barisan ini. −83 selisihnya dengan jawaban benar (3) bukan kelipatan 6, jadi −83 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: D (−80)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -460,7 +460,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-015",
@@ -475,7 +475,7 @@
         "E": "318"
       },
       "jawaban": "C",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-6: 6 × 8 = 48.\n2. 48 harus dikurangi berapa supaya jadi 43? 48 − 43 = 5, jadi angka tambahannya −5. Rumusnya Un = 8n − 5.\n3. Cek ke suku ke-11: 11 × 8 − 5 = 83 ✓ Pola Bilangan (Suku ke-n) #1\n4. Masukkan n = 40: x = 40 × 8 − 5. 𝑥 = 320 − 5 = 315 Cek dengan Cara 2: dari suku ke-24 (187) maju 16 nomor: 187 + 16 × 8 = 315 ✓ ✗ Kenapa pilihan lain salah? 312 selisihnya dengan jawaban benar (3) bukan kelipatan 8, jadi 312 bahkan bukan anggota barisan ini. 313 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi 313 bahkan bukan anggota barisan ini. ✓ Jawaban: C (315)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-6: 6 × 8 = 48.\n2. 48 harus dikurangi berapa supaya jadi 43? 48 − 43 = 5, jadi angka tambahannya −5. Rumusnya Un = 8n − 5.\n3. Cek ke suku ke-11: 11 × 8 − 5 = 83 ✓ Pola Bilangan (Suku ke-n) #1\n4. Masukkan n = 40: x = 40 × 8 − 5. 𝑥 = 320 − 5 = 315 Cek dengan Cara 2: dari suku ke-24 (187) maju 16 nomor: 187 + 16 × 8 = 315 ✓ ✗ Kenapa pilihan lain salah? 312 selisihnya dengan jawaban benar (3) bukan kelipatan 8, jadi 312 bahkan bukan anggota barisan ini. 313 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi 313 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: C (315)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -491,7 +491,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-016",
@@ -506,7 +506,7 @@
         "E": "159 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Pola Bilangan (Suku ke-n) #1"
       },
       "jawaban": "B",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-1: 1 × 6 = 6.\n2. 6 harus dikurangi berapa supaya jadi −20? 6 − (−20) = 26, jadi angka tambahannya −26. Rumusnya Un = 6n − 26.\n3. Cek ke suku ke-2: 2 × 6 − 26 = −14 ✓\n4. Masukkan n = 30: U30 = 30 × 6 − 26. 𝑈30 = 180 − 26 = 154 Cek dengan Cara 2: dari suku ke-5 (4) maju 25 nomor: 4 + 25 × 6 = 154 ✓ ✗ Kenapa pilihan lain salah? 152 selisihnya dengan jawaban benar (2) bukan kelipatan 6, jadi 152 bahkan bukan anggota barisan ini. 156 selisihnya dengan jawaban benar (2) bukan kelipatan 6, jadi 156 bahkan bukan anggota barisan ini. ✓ Jawaban: B (154)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-1: 1 × 6 = 6.\n2. 6 harus dikurangi berapa supaya jadi −20? 6 − (−20) = 26, jadi angka tambahannya −26. Rumusnya Un = 6n − 26.\n3. Cek ke suku ke-2: 2 × 6 − 26 = −14 ✓\n4. Masukkan n = 30: U30 = 30 × 6 − 26. 𝑈30 = 180 − 26 = 154 Cek dengan Cara 2: dari suku ke-5 (4) maju 25 nomor: 4 + 25 × 6 = 154 ✓ ✗ Kenapa pilihan lain salah? 152 selisihnya dengan jawaban benar (2) bukan kelipatan 6, jadi 152 bahkan bukan anggota barisan ini. 156 selisihnya dengan jawaban benar (2) bukan kelipatan 6, jadi 156 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: B (154)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -523,7 +523,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-017",
@@ -538,7 +538,7 @@
         "E": "47"
       },
       "jawaban": "E",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 4 = 12.\n2. 12 harus ditambah berapa supaya jadi 23? 23 − 12 = 11. Rumusnya Un = 4n + 11.\n3. Cek ke suku ke-7: 7 × 4 + 11 = 39 ✓\n4. Masukkan n = 9: U9 = 9 × 4 + 11. 𝑈9 = 36 + 11 = 47 Cek dengan Cara 2: dari suku ke-7 (39) maju 2 nomor: 39 + 2 × 4 = 47 ✓ ✗ Kenapa pilihan lain salah? 43 = 39 + 4. Itu baru suku ke-8, karena hanya maju 1 nomor. Dari suku ke-7 ke suku ke-9 ada 2 langkah. 42 selisihnya dengan jawaban benar (5) bukan kelipatan 4, jadi 42 bahkan bukan anggota barisan ini. ✓ Jawaban: E (47) Pola Bilangan (Suku ke-n) #1",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 4 = 12.\n2. 12 harus ditambah berapa supaya jadi 23? 23 − 12 = 11. Rumusnya Un = 4n + 11.\n3. Cek ke suku ke-7: 7 × 4 + 11 = 39 ✓\n4. Masukkan n = 9: U9 = 9 × 4 + 11. 𝑈9 = 36 + 11 = 47 Cek dengan Cara 2: dari suku ke-7 (39) maju 2 nomor: 39 + 2 × 4 = 47 ✓ ✗ Kenapa pilihan lain salah? 43 = 39 + 4. Itu baru suku ke-8, karena hanya maju 1 nomor. Dari suku ke-7 ke suku ke-9 ada 2 langkah. 42 selisihnya dengan jawaban benar (5) bukan kelipatan 4, jadi 42 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: E (47) Pola Bilangan (Suku ke-n) #1",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -555,7 +555,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-018",
@@ -570,7 +570,7 @@
         "E": "254"
       },
       "jawaban": "E",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × 5 = 10.\n2. 10 harus ditambah berapa supaya jadi 14? 14 − 10 = 4. Rumusnya Un = 5n + 4.\n3. Cek ke suku ke-5: 5 × 5 + 4 = 29 ✓\n4. Masukkan n = 50: R = 50 × 5 + 4. 𝑅 = 250 + 4 = 254 Cek dengan Cara 2: dari suku ke-20 (104) maju 30 nomor: 104 + 30 × 5 = 254 ✓ ✗ Kenapa pilihan lain salah? 249 jaraknya dihitung 29, padahal 50 − 20 = 30. 244 itu nilai suku ke-48, bukan suku ke-50. ✓ Jawaban: E (254) Pola Bilangan (Suku ke-n) #1",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × 5 = 10.\n2. 10 harus ditambah berapa supaya jadi 14? 14 − 10 = 4. Rumusnya Un = 5n + 4.\n3. Cek ke suku ke-5: 5 × 5 + 4 = 29 ✓\n4. Masukkan n = 50: R = 50 × 5 + 4. 𝑅 = 250 + 4 = 254 Cek dengan Cara 2: dari suku ke-20 (104) maju 30 nomor: 104 + 30 × 5 = 254 ✓ ✗ Kenapa pilihan lain salah? 249 jaraknya dihitung 29, padahal 50 − 20 = 30. 244 itu nilai suku ke-48, bukan suku ke-50.\n\n✓ Jawaban: E (254) Pola Bilangan (Suku ke-n) #1",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -586,7 +586,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-019",
@@ -601,7 +601,7 @@
         "E": "123"
       },
       "jawaban": "C",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-1: 1 × 3 = 3.\n2. 3 harus ditambah berapa supaya jadi 5? 5 − 3 = 2. Rumusnya Un = 3n + 2.\n3. Cek ke suku ke-2: 2 × 3 + 2 = 8 ✓\n4. Masukkan n = 25: U25 = 25 × 3 + 2. 25 × 3 bisa dipecah: 20 × 3 + 5 × 3 = 60 + 15 = 75. 𝑈25 = 75 + 2 = 77 Pola Bilangan (Suku ke-n) #1 Cek dengan Cara 2: dari suku ke-5 (17) maju 20 nomor: 17 + 20 × 3 = 77 ✓ ✗ Kenapa pilihan lain salah? 75 = 25 × 3 saja. Angka tambahan 2 lupa ditambahkan. 74 jaraknya dihitung 19, padahal 25 − 5 = 20. ✓ Jawaban: C (77)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-1: 1 × 3 = 3.\n2. 3 harus ditambah berapa supaya jadi 5? 5 − 3 = 2. Rumusnya Un = 3n + 2.\n3. Cek ke suku ke-2: 2 × 3 + 2 = 8 ✓\n4. Masukkan n = 25: U25 = 25 × 3 + 2. 25 × 3 bisa dipecah: 20 × 3 + 5 × 3 = 60 + 15 = 75. 𝑈25 = 75 + 2 = 77 Pola Bilangan (Suku ke-n) #1 Cek dengan Cara 2: dari suku ke-5 (17) maju 20 nomor: 17 + 20 × 3 = 77 ✓ ✗ Kenapa pilihan lain salah? 75 = 25 × 3 saja. Angka tambahan 2 lupa ditambahkan. 74 jaraknya dihitung 19, padahal 25 − 5 = 20.\n\n✓ Jawaban: C (77)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -617,7 +617,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-020",
@@ -632,7 +632,7 @@
         "E": "170 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Pola Bilangan (Suku ke-n) #1"
       },
       "jawaban": "C",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 5 = 15.\n2. 15 harus dikurangi berapa supaya jadi 12? 15 − 12 = 3, jadi angka tambahannya −3. Rumusnya Un = 5n − 3. Pola Bilangan (Suku ke-n) #1\n3. Cek ke suku ke-7: 7 × 5 − 3 = 32 ✓\n4. Masukkan n = 33: R = 33 × 5 − 3. 33 × 5 bisa dipecah: 30 × 5 + 3 × 5 = 150 + 15 = 165. 𝑅 = 165 − 3 = 162 Cek dengan Cara 2: dari suku ke-25 (122) maju 8 nomor: 122 + 8 × 5 = 162 ✓ ✗ Kenapa pilihan lain salah? 146 selisihnya dengan jawaban benar (16) bukan kelipatan 5, jadi 146 bahkan bukan anggota barisan ini. 150 selisihnya dengan jawaban benar (12) bukan kelipatan 5, jadi 150 bahkan bukan anggota barisan ini. ✓ Jawaban: C (162)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 5 = 15.\n2. 15 harus dikurangi berapa supaya jadi 12? 15 − 12 = 3, jadi angka tambahannya −3. Rumusnya Un = 5n − 3. Pola Bilangan (Suku ke-n) #1\n3. Cek ke suku ke-7: 7 × 5 − 3 = 32 ✓\n4. Masukkan n = 33: R = 33 × 5 − 3. 33 × 5 bisa dipecah: 30 × 5 + 3 × 5 = 150 + 15 = 165. 𝑅 = 165 − 3 = 162 Cek dengan Cara 2: dari suku ke-25 (122) maju 8 nomor: 122 + 8 × 5 = 162 ✓ ✗ Kenapa pilihan lain salah? 146 selisihnya dengan jawaban benar (16) bukan kelipatan 5, jadi 146 bahkan bukan anggota barisan ini. 150 selisihnya dengan jawaban benar (12) bukan kelipatan 5, jadi 150 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: C (162)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -649,7 +649,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-021",
@@ -664,7 +664,7 @@
         "E": "57"
       },
       "jawaban": "C",
-      "pembahasan": "1. Baris terdekat dengan suku ke-15 adalah suku ke-54 (nilai 170).\n2. Jaraknya: 39 nomor (mundur).\n3. Mundur 39 nomor, nilainya turun 39 × 3. 39 × 3 bisa dipecah: 30 × 3 + 9 × 3 = 90 + 27 = 117.\n4. Kurangkan dari 170: 𝑈15 = 170 − 117 = 53 Cek dengan Cara 1: rumusnya Un = 3n + 8, jadi U15 = 15 × 3 + 8 = 45 + 8 = 53 ✓ ✗ Kenapa pilihan lain salah? 49 selisihnya dengan jawaban benar (4) bukan kelipatan 3, jadi 49 bahkan bukan anggota barisan ini. 51 selisihnya dengan jawaban benar (2) bukan kelipatan 3, jadi 51 bahkan bukan anggota barisan ini. ✓ Jawaban: C (53)",
+      "pembahasan": "1. Baris terdekat dengan suku ke-15 adalah suku ke-54 (nilai 170).\n2. Jaraknya: 39 nomor (mundur).\n3. Mundur 39 nomor, nilainya turun 39 × 3. 39 × 3 bisa dipecah: 30 × 3 + 9 × 3 = 90 + 27 = 117.\n4. Kurangkan dari 170: 𝑈15 = 170 − 117 = 53 Cek dengan Cara 1: rumusnya Un = 3n + 8, jadi U15 = 15 × 3 + 8 = 45 + 8 = 53 ✓ ✗ Kenapa pilihan lain salah? 49 selisihnya dengan jawaban benar (4) bukan kelipatan 3, jadi 49 bahkan bukan anggota barisan ini. 51 selisihnya dengan jawaban benar (2) bukan kelipatan 3, jadi 51 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: C (53)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -680,7 +680,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-022",
@@ -695,7 +695,7 @@
         "E": "49"
       },
       "jawaban": "A",
-      "pembahasan": "1. Baris terdekat dengan suku ke-12 adalah suku ke-52 (nilai 158).\n2. Jaraknya: 40 nomor (mundur).\n3. Mundur 40 nomor, nilainya turun 40 × 3.\n4. Kurangkan dari 158: 𝑈12 = 158 − 120 = 38 Cek dengan Cara 1: rumusnya Un = 3n + 2, jadi U12 = 12 × 3 + 2 = 36 + 2 = 38 ✓ ✗ Kenapa pilihan lain salah? 42 selisihnya dengan jawaban benar (4) bukan kelipatan 3, jadi 42 bahkan bukan anggota barisan ini. 45 selisihnya dengan jawaban benar (7) bukan kelipatan 3, jadi 45 bahkan bukan anggota barisan ini. Pola Bilangan (Suku ke-n) #1 ✓ Jawaban: A (38)",
+      "pembahasan": "1. Baris terdekat dengan suku ke-12 adalah suku ke-52 (nilai 158).\n2. Jaraknya: 40 nomor (mundur).\n3. Mundur 40 nomor, nilainya turun 40 × 3.\n4. Kurangkan dari 158: 𝑈12 = 158 − 120 = 38 Cek dengan Cara 1: rumusnya Un = 3n + 2, jadi U12 = 12 × 3 + 2 = 36 + 2 = 38 ✓ ✗ Kenapa pilihan lain salah? 42 selisihnya dengan jawaban benar (4) bukan kelipatan 3, jadi 42 bahkan bukan anggota barisan ini. 45 selisihnya dengan jawaban benar (7) bukan kelipatan 3, jadi 45 bahkan bukan anggota barisan ini. Pola Bilangan (Suku ke-n) #1\n\n✓ Jawaban: A (38)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -712,7 +712,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-023",
@@ -727,7 +727,7 @@
         "E": "131"
       },
       "jawaban": "A",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 3 = 9.\n2. 9 harus dikurangi berapa supaya jadi −4? 9 − (−4) = 13, jadi angka tambahannya −13. Rumusnya Un = 3n − 13.\n3. Cek ke suku ke-8: 8 × 3 − 13 = 11 ✓\n4. Masukkan n = 45: P = 45 × 3 − 13. 45 × 3 bisa dipecah: 40 × 3 + 5 × 3 = 120 + 15 = 135. 𝑃 = 135 − 13 = 122 Cek dengan Cara 2: dari suku ke-22 (53) maju 23 nomor: 53 + 23 × 3 = 122 ✓ Pola Bilangan (Suku ke-n) #1 ✗ Kenapa pilihan lain salah? 125 jaraknya dihitung 24, padahal 45 − 22 = 23. 124 selisihnya dengan jawaban benar (2) bukan kelipatan 3, jadi 124 bahkan bukan anggota barisan ini. ✓ Jawaban: A (122)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 3 = 9.\n2. 9 harus dikurangi berapa supaya jadi −4? 9 − (−4) = 13, jadi angka tambahannya −13. Rumusnya Un = 3n − 13.\n3. Cek ke suku ke-8: 8 × 3 − 13 = 11 ✓\n4. Masukkan n = 45: P = 45 × 3 − 13. 45 × 3 bisa dipecah: 40 × 3 + 5 × 3 = 120 + 15 = 135. 𝑃 = 135 − 13 = 122 Cek dengan Cara 2: dari suku ke-22 (53) maju 23 nomor: 53 + 23 × 3 = 122 ✓ Pola Bilangan (Suku ke-n) #1 ✗ Kenapa pilihan lain salah? 125 jaraknya dihitung 24, padahal 45 − 22 = 23. 124 selisihnya dengan jawaban benar (2) bukan kelipatan 3, jadi 124 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: A (122)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -743,7 +743,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-024",
@@ -758,7 +758,7 @@
         "E": "−18"
       },
       "jawaban": "B",
-      "pembahasan": "1. Baris terdekat dengan suku ke-4 adalah suku ke-15 (nilai 65).\n2. Jaraknya: 11 nomor (mundur).\n3. Mundur 11 nomor, nilainya turun 11 × 8. 11 × 8 bisa dipecah: 10 × 8 + 1 × 8 = 80 + 8 = 88. Pola Bilangan (Suku ke-n) #1\n4. Kurangkan dari 65: 𝑈4 = 65 − 88 = −23 Cek dengan Cara 1: rumusnya Un = 8n − 55, jadi U4 = 4 × 8 − 55 = 32 − 55 = −23 ✓ ✗ Kenapa pilihan lain salah? −25 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi −25 bahkan bukan anggota barisan ini. −21 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi −21 bahkan bukan anggota barisan ini. ✓ Jawaban: B (−23)",
+      "pembahasan": "1. Baris terdekat dengan suku ke-4 adalah suku ke-15 (nilai 65).\n2. Jaraknya: 11 nomor (mundur).\n3. Mundur 11 nomor, nilainya turun 11 × 8. 11 × 8 bisa dipecah: 10 × 8 + 1 × 8 = 80 + 8 = 88. Pola Bilangan (Suku ke-n) #1\n4. Kurangkan dari 65: 𝑈4 = 65 − 88 = −23 Cek dengan Cara 1: rumusnya Un = 8n − 55, jadi U4 = 4 × 8 − 55 = 32 − 55 = −23 ✓ ✗ Kenapa pilihan lain salah? −25 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi −25 bahkan bukan anggota barisan ini. −21 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi −21 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: B (−23)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -774,7 +774,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-025",
@@ -789,7 +789,7 @@
         "E": "492 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Pola Bilangan (Suku ke-n) #1"
       },
       "jawaban": "A",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-11: 11 × 5 = 55. Pola Bilangan (Suku ke-n) #1\n2. 55 harus dikurangi berapa supaya jadi 41? 55 − 41 = 14, jadi angka tambahannya −14. Rumusnya Un = 5n − 14.\n3. Cek ke suku ke-25: 25 × 5 − 14 = 111 ✓\n4. Masukkan n = 100: R = 100 × 5 − 14. 𝑅 = 500 − 14 = 486 Cek dengan Cara 2: dari suku ke-53 (251) maju 47 nomor: 251 + 47 × 5 = 486 ✓ ✗ Kenapa pilihan lain salah? 491 jaraknya dihitung 48, padahal 100 − 53 = 47. 488 selisihnya dengan jawaban benar (2) bukan kelipatan 5, jadi 488 bahkan bukan anggota barisan ini. ✓ Jawaban: A (486)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-11: 11 × 5 = 55. Pola Bilangan (Suku ke-n) #1\n2. 55 harus dikurangi berapa supaya jadi 41? 55 − 41 = 14, jadi angka tambahannya −14. Rumusnya Un = 5n − 14.\n3. Cek ke suku ke-25: 25 × 5 − 14 = 111 ✓\n4. Masukkan n = 100: R = 100 × 5 − 14. 𝑅 = 500 − 14 = 486 Cek dengan Cara 2: dari suku ke-53 (251) maju 47 nomor: 251 + 47 × 5 = 486 ✓ ✗ Kenapa pilihan lain salah? 491 jaraknya dihitung 48, padahal 100 − 53 = 47. 488 selisihnya dengan jawaban benar (2) bukan kelipatan 5, jadi 488 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: A (486)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -806,7 +806,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-026",
@@ -821,7 +821,7 @@
         "E": "246"
       },
       "jawaban": "D",
-      "pembahasan": "1. Baris terdekat dengan suku ke-8 adalah suku ke-14 (nilai 202).\n2. Jaraknya: 6 nomor (mundur).\n3. Mundur 6 nomor, nilainya naik 6 × 7.\n4. Tambahkan ke 202: 𝑃 = 202 + 42 = 244 Cek dengan Cara 1: rumusnya Un = −7n + 300, jadi P = 8 × (−7) + 300 = −56 + 300 = 244 ✓ ✗ Kenapa pilihan lain salah? 239 selisihnya dengan jawaban benar (5) bukan kelipatan 7, jadi 239 bahkan bukan anggota barisan ini. 241 selisihnya dengan jawaban benar (3) bukan kelipatan 7, jadi 241 bahkan bukan anggota barisan ini. ✓ Jawaban: D (244)",
+      "pembahasan": "1. Baris terdekat dengan suku ke-8 adalah suku ke-14 (nilai 202).\n2. Jaraknya: 6 nomor (mundur).\n3. Mundur 6 nomor, nilainya naik 6 × 7.\n4. Tambahkan ke 202: 𝑃 = 202 + 42 = 244 Cek dengan Cara 1: rumusnya Un = −7n + 300, jadi P = 8 × (−7) + 300 = −56 + 300 = 244 ✓ ✗ Kenapa pilihan lain salah? 239 selisihnya dengan jawaban benar (5) bukan kelipatan 7, jadi 239 bahkan bukan anggota barisan ini. 241 selisihnya dengan jawaban benar (3) bukan kelipatan 7, jadi 241 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: D (244)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -837,7 +837,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-027",
@@ -852,7 +852,7 @@
         "E": "−285"
       },
       "jawaban": "B",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-17: 17 × (−8) = −136.\n2. −136 harus ditambah berapa supaya jadi 14? 14 − (−136) = 150. Rumusnya Un = −8n + 150.\n3. Cek ke suku ke-29: 29 × (−8) + 150 = −82 ✓\n4. Masukkan n = 55: U55 = 55 × (−8) + 150. 55 × 8 bisa dipecah: 50 × 8 + 5 × 8 = 400 + 40 = 440. 𝑈55 = −440 + 150 = −290 Cek dengan Cara 2: dari suku ke-41 (−178) maju 14 nomor: −178 − 14 × 8 = −290 ✓ ✗ Kenapa pilihan lain salah? −292 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi −292 bahkan bukan anggota barisan ini. −288 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi −288 bahkan bukan anggota barisan ini. ✓ Jawaban: B (−290)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-17: 17 × (−8) = −136.\n2. −136 harus ditambah berapa supaya jadi 14? 14 − (−136) = 150. Rumusnya Un = −8n + 150.\n3. Cek ke suku ke-29: 29 × (−8) + 150 = −82 ✓\n4. Masukkan n = 55: U55 = 55 × (−8) + 150. 55 × 8 bisa dipecah: 50 × 8 + 5 × 8 = 400 + 40 = 440. 𝑈55 = −440 + 150 = −290 Cek dengan Cara 2: dari suku ke-41 (−178) maju 14 nomor: −178 − 14 × 8 = −290 ✓ ✗ Kenapa pilihan lain salah? −292 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi −292 bahkan bukan anggota barisan ini. −288 selisihnya dengan jawaban benar (2) bukan kelipatan 8, jadi −288 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: B (−290)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -868,7 +868,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-028",
@@ -883,7 +883,7 @@
         "E": "524"
       },
       "jawaban": "C",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-4: 4 × 6 = 24.\n2. 24 harus ditambah berapa supaya jadi 35? 35 − 24 = 11. Rumusnya Un = 6n + 11.\n3. Cek ke suku ke-13: 13 × 6 + 11 = 89 ✓\n4. Masukkan n = 85: x = 85 × 6 + 11. 85 × 6 bisa dipecah: 80 × 6 + 5 × 6 = 480 + 30 = 510. 𝑥 = 510 + 11 = 521 Cek dengan Cara 2: dari suku ke-40 (251) maju 45 nomor: 251 + 45 × 6 = 521 ✓ ✗ Kenapa pilihan lain salah? 518 selisihnya dengan jawaban benar (3) bukan kelipatan 6, jadi 518 bahkan bukan anggota barisan ini. 519 selisihnya dengan jawaban benar (2) bukan kelipatan 6, jadi 519 bahkan bukan anggota barisan ini. ✓ Jawaban: C (521) Pola Bilangan (Suku ke-n) #1",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-4: 4 × 6 = 24.\n2. 24 harus ditambah berapa supaya jadi 35? 35 − 24 = 11. Rumusnya Un = 6n + 11.\n3. Cek ke suku ke-13: 13 × 6 + 11 = 89 ✓\n4. Masukkan n = 85: x = 85 × 6 + 11. 85 × 6 bisa dipecah: 80 × 6 + 5 × 6 = 480 + 30 = 510. 𝑥 = 510 + 11 = 521 Cek dengan Cara 2: dari suku ke-40 (251) maju 45 nomor: 251 + 45 × 6 = 521 ✓ ✗ Kenapa pilihan lain salah? 518 selisihnya dengan jawaban benar (3) bukan kelipatan 6, jadi 518 bahkan bukan anggota barisan ini. 519 selisihnya dengan jawaban benar (2) bukan kelipatan 6, jadi 519 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: C (521) Pola Bilangan (Suku ke-n) #1",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -900,7 +900,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-029",
@@ -915,7 +915,7 @@
         "E": "519"
       },
       "jawaban": "D",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-8: 8 × 7 = 56.\n2. 56 harus dikurangi berapa supaya jadi 43? 56 − 43 = 13, jadi angka tambahannya −13. Rumusnya Un = 7n − 13.\n3. Cek ke suku ke-20: 20 × 7 − 13 = 127 ✓\n4. Masukkan n = 75: U75 = 75 × 7 − 13. 75 × 7 bisa dipecah: 70 × 7 + 5 × 7 = 490 + 35 = 525. 𝑈75 = 525 − 13 = 512 Cek dengan Cara 2: dari suku ke-32 (211) maju 43 nomor: 211 + 43 × 7 = 512 ✓ ✗ Kenapa pilihan lain salah? 505 jaraknya dihitung 42, padahal 75 − 32 = 43. Pola Bilangan (Suku ke-n) #1 519 jaraknya dihitung 44, padahal 75 − 32 = 43. ✓ Jawaban: D (512)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-8: 8 × 7 = 56.\n2. 56 harus dikurangi berapa supaya jadi 43? 56 − 43 = 13, jadi angka tambahannya −13. Rumusnya Un = 7n − 13.\n3. Cek ke suku ke-20: 20 × 7 − 13 = 127 ✓\n4. Masukkan n = 75: U75 = 75 × 7 − 13. 75 × 7 bisa dipecah: 70 × 7 + 5 × 7 = 490 + 35 = 525. 𝑈75 = 525 − 13 = 512 Cek dengan Cara 2: dari suku ke-32 (211) maju 43 nomor: 211 + 43 × 7 = 512 ✓ ✗ Kenapa pilihan lain salah? 505 jaraknya dihitung 42, padahal 75 − 32 = 43. Pola Bilangan (Suku ke-n) #1 519 jaraknya dihitung 44, padahal 75 − 32 = 43.\n\n✓ Jawaban: D (512)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -931,7 +931,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-1-030",
@@ -946,7 +946,7 @@
         "E": "−79 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12"
       },
       "jawaban": "D",
-      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-4: 4 × (−3) = −12.\n2. −12 harus ditambah berapa supaya jadi 5? 5 − (−12) = 17. Rumusnya Un = −3n + 17.\n3. Cek ke suku ke-9: 9 × (−3) + 17 = −10 ✓\n4. Masukkan n = 30: P = 30 × (−3) + 17. 𝑃 = −90 + 17 = −73 Cek dengan Cara 2: dari suku ke-12 (−19) maju 18 nomor: −19 − 18 × 3 = −73 ✓ Pola Bilangan (Suku ke-n) #1 ✗ Kenapa pilihan lain salah? −60 selisihnya dengan jawaban benar (13) bukan kelipatan 3, jadi −60 bahkan bukan anggota barisan ini. −42 selisihnya dengan jawaban benar (31) bukan kelipatan 3, jadi −42 bahkan bukan anggota barisan ini. ✓ Jawaban: D (−73)",
+      "pembahasan": "1. Kalikan nomor suku dengan beda. Pakai suku ke-4: 4 × (−3) = −12.\n2. −12 harus ditambah berapa supaya jadi 5? 5 − (−12) = 17. Rumusnya Un = −3n + 17.\n3. Cek ke suku ke-9: 9 × (−3) + 17 = −10 ✓\n4. Masukkan n = 30: P = 30 × (−3) + 17. 𝑃 = −90 + 17 = −73 Cek dengan Cara 2: dari suku ke-12 (−19) maju 18 nomor: −19 − 18 × 3 = −73 ✓ Pola Bilangan (Suku ke-n) #1 ✗ Kenapa pilihan lain salah? −60 selisihnya dengan jawaban benar (13) bukan kelipatan 3, jadi −60 bahkan bukan anggota barisan ini. −42 selisihnya dengan jawaban benar (31) bukan kelipatan 3, jadi −42 bahkan bukan anggota barisan ini.\n\n✓ Jawaban: D (−73)",
       "tkpScores": null,
       "source": {
         "pdf": "Pola Bilangan (Suku ke-n) #1 .pdf",
@@ -962,7 +962,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     }
   ],
   "promotion": {

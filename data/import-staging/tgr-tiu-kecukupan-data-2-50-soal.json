@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-kecukupan-data-2-50-soal",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Kecukupan Data #2 (50 soal).pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -44,7 +44,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "B",
-      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Bilangan (ganjil dan genap) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah a + b ganjil? Cukup jika pasti Ya atau pasti Tidak. Kunci: a + b ganjil hanya jika satu ganjil dan satu genap. Langkah 2: Uji pernyataan (1) saja b tidak diketahui. a = 3, b = 2 → 5 (Ya); a = 3, b = 5 → 8 (Tidak). → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Hasil kali ganjil hanya jika keduanya ganjil. Ganjil + ganjil = genap. Jawabannya pasti \"Tidak\". Cukup.   Hitungan lengkapnya (agar paham asal angkanya): Contoh: 3 × 5 = 15 → 3 + 5 = 8 (genap); 7 × 9 = 63 → 7 + 9 = 16 (genap). → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nAwas jebakan Jawaban pernyataan (2) adalah \"Tidak\". Itu tetap jawaban pasti, jadi pernyataan (2) cukup.",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Bilangan (ganjil dan genap) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: apakah a + b ganjil? Cukup jika pasti Ya atau pasti Tidak. Kunci: a + b ganjil hanya jika satu ganjil dan satu genap.\n\nLangkah 2: Uji pernyataan (1) saja b tidak diketahui. a = 3, b = 2 → 5 (Ya); a = 3, b = 5 → 8 (Tidak). → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Hasil kali ganjil hanya jika keduanya ganjil. Ganjil + ganjil = genap. Jawabannya pasti \"Tidak\". Cukup.   Hitungan lengkapnya (agar paham asal angkanya): Contoh: 3 × 5 = 15 → 3 + 5 = 8 (genap); 7 × 9 = 63 → 7 + 9 = 16 (genap). → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\n\nAwas jebakan Jawaban pernyataan (2) adalah \"Tidak\". Itu tetap jawaban pasti, jadi pernyataan (2) cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -60,7 +60,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-002",
@@ -75,7 +75,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "A",
-      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Geometri (persegi) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: luas = s × s. Yang dibutuhkan: panjang sisi. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Keliling = 4 × sisi → sisi pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): s = = 9 cm → luas = 9 × 9 = 81 cm² 36 4 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Hanya batas. s = 9 → 81 cm²; s = 10 → 100 cm². → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Geometri (persegi) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: luas = s × s. Yang dibutuhkan: panjang sisi.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Keliling = 4 × sisi → sisi pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): s = = 9 cm → luas = 9 × 9 = 81 cm² 36 4 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Hanya batas. s = 9 → 81 cm²; s = 10 → 100 cm². → Pernyataan (2) saja TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -90,7 +90,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-003",
@@ -105,7 +105,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "E",
-      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu (jam tiba) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah tiba sebelum 09.00? Dari 07.30 ke 09.00 ada 1,5 jam. Dengan kecepatan 40 km/jam, dalam 1,5 jam Dodi menempuh 40 × 1,5 = 60 km. Jadi pertanyaannya sama dengan: apakah jaraknya kurang dari 60 km?   Langkah 2: Uji pernyataan (1) saja Jarak tidak diketahui. 50 km → 1,25 jam → 08.45 (Ya); 80 km → 2 jam → 09.30 (Tidak). → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Kecepatan dan jam berangkat tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Jarak \"lebih dari 40 km\" bisa di bawah 60 km (Ya) atau di atas 60 km (Tidak). Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nJarak | Waktu = 𝑗𝑎𝑟𝑎𝑘 40 | Tiba | Sebelum 09.00?\n50 km | 1,25 jam | 08.45 | Ya\n80 km | 2 jam | 09.30 | Tidak\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu (jam tiba) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: apakah tiba sebelum 09.00? Dari 07.30 ke 09.00 ada 1,5 jam. Dengan kecepatan 40 km/jam, dalam 1,5 jam Dodi menempuh 40 × 1,5 = 60 km. Jadi pertanyaannya sama dengan: apakah jaraknya kurang dari 60 km?\n\nLangkah 2: Uji pernyataan (1) saja Jarak tidak diketahui. 50 km → 1,25 jam → 08.45 (Ya); 80 km → 2 jam → 09.30 (Tidak). → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Kecepatan dan jam berangkat tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Jarak \"lebih dari 40 km\" bisa di bawah 60 km (Ya) atau di atas 60 km (Tidak). Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nJarak | Waktu = 𝑗𝑎𝑟𝑎𝑘 40 | Tiba | Sebelum 09.00?\n50 km | 1,25 jam | 08.45 | Ya\n80 km | 2 jam | 09.30 | Tidak\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -121,7 +121,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-004",
@@ -136,7 +136,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "A",
-      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aritmetika sosial (rugi) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: harga beli. Rumus: harga jual = (100% − persen rugi) × harga beli. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Harga jual (rupiah) dan persen rugi diketahui → harga beli pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 90% × harga beli = 1.350.000 Harga beli = × 100 = 15.000 × 100 = Rp1.500.000,00 1.350.000 90 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Hanya besar rugi. Harga beli Rp1.500.000,00 (jual Rp1.350.000,00) atau Rp2.000.000,00 (jual Rp1.850.000,00) sama-sama mungkin. → Pernyataan (2) saja TIDAK CUKUP ✗   Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aritmetika sosial (rugi) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: harga beli. Rumus: harga jual = (100% − persen rugi) × harga beli.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Harga jual (rupiah) dan persen rugi diketahui → harga beli pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 90% × harga beli = 1.350.000 Harga beli = × 100 = 15.000 × 100 = Rp1.500.000,00 1.350.000 90 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Hanya besar rugi. Harga beli Rp1.500.000,00 (jual Rp1.350.000,00) atau Rp2.000.000,00 (jual Rp1.850.000,00) sama-sama mungkin. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -153,7 +153,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-005",
@@ -168,7 +168,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "E",
-      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: waktu = . 𝑗𝑎𝑟𝑎𝑘 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 Yang dibutuhkan: jarak dan kecepatan yang pasti. Langkah 2: Uji pernyataan (1) saja Kecepatan tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Kecepatan hanya berupa batas, jarak tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Jarak pasti, kecepatan hanya batas. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nKecepatan | Waktu = 18 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛\n12 km/jam | 1,5 jam\n18 km/jam | 1 jam\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: waktu = . 𝑗𝑎𝑟𝑎𝑘 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 Yang dibutuhkan: jarak dan kecepatan yang pasti.\n\nLangkah 2: Uji pernyataan (1) saja Kecepatan tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Kecepatan hanya berupa batas, jarak tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Jarak pasti, kecepatan hanya batas. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nKecepatan | Waktu = 18 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛\n12 km/jam | 1,5 jam\n18 km/jam | 1 jam\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -183,7 +183,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-006",
@@ -198,7 +198,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "B",
-      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Aritmetika sosial (diskon dan pajak) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: harga bayar = harga setelah diskon + PPN. Yang dibutuhkan: harga setelah diskon dan persen PPN.   Langkah 2: Uji pernyataan (1) saja Harga setelah diskon bisa dihitung (Rp4.000.000,00), tetapi persen PPN tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Harga setelah diskon dan persen PPN-nya langsung diberikan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): PPN = 10% × 4.000.000 = 400.000 Harga bayar = 4.000.000 + 400.000 = Rp4.400.000,00 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nAwas jebakan Pernyataan (1) memang bisa menghasilkan Rp4.000.000,00, tetapi tanpa persen PPN harga akhir belum bisa dihitung.",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Aritmetika sosial (diskon dan pajak) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: harga bayar = harga setelah diskon + PPN. Yang dibutuhkan: harga setelah diskon dan persen PPN.\n\nLangkah 2: Uji pernyataan (1) saja Harga setelah diskon bisa dihitung (Rp4.000.000,00), tetapi persen PPN tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Harga setelah diskon dan persen PPN-nya langsung diberikan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): PPN = 10% × 4.000.000 = 400.000 Harga bayar = 4.000.000 + 400.000 = Rp4.400.000,00 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\n\nAwas jebakan Pernyataan (1) memang bisa menghasilkan Rp4.000.000,00, tetapi tanpa persen PPN harga akhir belum bisa dihitung.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -214,7 +214,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-007",
@@ -229,7 +229,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "C",
-      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Geometri (persegi panjang) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: keliling = 2 × (p + l). Yang dibutuhkan: p dan l. Langkah 2: Uji pernyataan (1) saja Banyak pasangan dengan luas 48: 8 × 6 → keliling 28; 12 × 4 → keliling 32. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya hubungan p = l + 2. Contoh: 5 × 3 → keliling 16; 10 × 8 → keliling 36. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Dua syarat untuk dua ukuran (p dan l), dan ukuran harus positif → hanya satu pasangan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Cari dua bilangan yang selisihnya 2 dan hasil kalinya 48:\nl | p = l + 2 | p × l | = 48?\n4 | 6 | 24 | ✗\n \n6 | 8 | 48 | ✓\n8 | 10 | 80 | ✗\nKeliling = 2 × (8 + 6) = 28 cm → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nAwas jebakan Pada persamaan l × (l + 2) = 48 juga ada penyelesaian l = −8, tetapi panjang tidak mungkin negatif, jadi diabaikan.",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Geometri (persegi panjang) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: keliling = 2 × (p + l). Yang dibutuhkan: p dan l.\n\nLangkah 2: Uji pernyataan (1) saja Banyak pasangan dengan luas 48: 8 × 6 → keliling 28; 12 × 4 → keliling 32. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Hanya hubungan p = l + 2. Contoh: 5 × 3 → keliling 16; 10 × 8 → keliling 36. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Dua syarat untuk dua ukuran (p dan l), dan ukuran harus positif → hanya satu pasangan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Cari dua bilangan yang selisihnya 2 dan hasil kalinya 48:\nl | p = l + 2 | p × l | = 48?\n4 | 6 | 24 | ✗\n \n6 | 8 | 48 | ✓\n8 | 10 | 80 | ✗\nKeliling = 2 × (8 + 6) = 28 cm → Kedua pernyataan digabung CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\n\nAwas jebakan Pada persamaan l × (l + 2) = 48 juga ada penyelesaian l = −8, tetapi panjang tidak mungkin negatif, jadi diabaikan.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -245,7 +245,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-008",
@@ -260,7 +260,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "E",
-      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aljabar (soal cerita) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: banyak permen Rina. Dari (1): Rina = 2 × Sita. Yang dibutuhkan: banyak permen Sita yang pasti. Langkah 2: Uji pernyataan (1) saja Sita tidak diketahui. Sita 10 → Rina 20; Sita 12 → Rina 24. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya batas jumlah. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Rina + Sita = 3 × Sita > 30 → Sita > 10. Sita bisa 11, 12, 13, ... Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nSita | Rina | Jumlah\n11 | 22 | 33 (> 30 ✓)\n12 | 24 | 36 (> 30 ✓)\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aljabar (soal cerita) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: banyak permen Rina. Dari (1): Rina = 2 × Sita. Yang dibutuhkan: banyak permen Sita yang pasti.\n\nLangkah 2: Uji pernyataan (1) saja Sita tidak diketahui. Sita 10 → Rina 20; Sita 12 → Rina 24. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Hanya batas jumlah. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Rina + Sita = 3 × Sita > 30 → Sita > 10. Sita bisa 11, 12, 13, ... Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nSita | Rina | Jumlah\n11 | 22 | 33 (> 30 ✓)\n12 | 24 | 36 (> 30 ✓)\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -277,7 +277,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-009",
@@ -292,7 +292,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "C",
-      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Bilangan (kuadrat dan kubik) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: nilai n (satu angka pasti). Strategi: daftar semua kemungkinan di bawah 50, lalu cari irisannya. Langkah 2: Uji pernyataan (1) saja Bilangan kuadrat < 50: 1, 4, 9, 16, 25, 36, 49. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Bilangan kubik < 50: 1, 8, 27. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan\nSyarat | Bilangan yang memenuhi (< 50)\nKuadrat | 1, 4, 9, 16, 25, 36, 49\nKubik | 1, 8, 27\nKeduanya | 1\nHanya 1 yang muncul di kedua daftar (1 = 1² = 1³). Bilangan berikutnya yang kuadrat sekaligus kubik adalah 64, sudah lebih dari 50. n = 1 → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nAwas jebakan Banyak yang lupa bahwa 1 juga bilangan kuadrat dan kubik, lalu mengira tidak ada yang memenuhi.",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Bilangan (kuadrat dan kubik) • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai n (satu angka pasti). Strategi: daftar semua kemungkinan di bawah 50, lalu cari irisannya.\n\nLangkah 2: Uji pernyataan (1) saja Bilangan kuadrat < 50: 1, 4, 9, 16, 25, 36, 49. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Bilangan kubik < 50: 1, 8, 27. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan\nSyarat | Bilangan yang memenuhi (< 50)\nKuadrat | 1, 4, 9, 16, 25, 36, 49\nKubik | 1, 8, 27\nKeduanya | 1\nHanya 1 yang muncul di kedua daftar (1 = 1² = 1³). Bilangan berikutnya yang kuadrat sekaligus kubik adalah 64, sudah lebih dari 50. n = 1 → Kedua pernyataan digabung CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\n\nAwas jebakan Banyak yang lupa bahwa 1 juga bilangan kuadrat dan kubik, lalu mengira tidak ada yang memenuhi.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -307,7 +307,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-010",
@@ -322,7 +322,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "B",
-      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Rata-rata • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: rata-rata = . 𝑗𝑢𝑚𝑙𝑎ℎ 𝑡𝑖𝑛𝑔𝑔𝑖 5 Yang dibutuhkan: jumlah tinggi kelima pemain. Langkah 2: Uji pernyataan (1) saja Hanya satu pemain yang diketahui. Contoh: 185, 170, 170, 170, 175 → rata-rata 174; 185, 160, 160, 165, 170 → rata-rata 168.   → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jumlah langsung diberikan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Rata-rata = = 170 cm 850 5 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Rata-rata • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: rata-rata = . 𝑗𝑢𝑚𝑙𝑎ℎ 𝑡𝑖𝑛𝑔𝑔𝑖 5 Yang dibutuhkan: jumlah tinggi kelima pemain.\n\nLangkah 2: Uji pernyataan (1) saja Hanya satu pemain yang diketahui. Contoh: 185, 170, 170, 170, 175 → rata-rata 174; 185, 160, 160, 165, 170 → rata-rata 168.   → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jumlah langsung diberikan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Rata-rata = = 170 cm 850 5 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -338,7 +338,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-011",
@@ -353,7 +353,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "D",
-      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Pertidaksamaan • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: apakah x² > x? Cukup jika pasti Ya atau pasti Tidak. Kapan x² > x? Jika x > 1 (contoh 2: 4 > 2) atau x < 0 (contoh −2: 4 > −2). Untuk 0 ≤ x ≤ 1, x² tidak lebih besar daripada x (contoh 0,5: 0,25 < 0,5). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) x > 1 → x² = x × x, yaitu x dikali bilangan yang lebih dari 1, pasti lebih besar daripada x. Cukup (Ya). Hitungan lengkapnya (agar paham asal angkanya): Contoh: x = 1,5 → 2,25 > 1,5; x = 3 → 9 > 3. → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) x² > 1 berarti x > 1 atau x < −1. Kedua daerah ini termasuk daerah \"x² > x\". Cukup (Ya). Hitungan lengkapnya (agar paham asal angkanya): x x² x² > x?  \n2 | 4 | Ya\n−2 | 4 | Ya (4 > −2)\n−1,5 | 2,25 | Ya\n→ Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nAwas jebakan Pada pernyataan (2), x bisa negatif. Bilangan negatif tetap memenuhi x² > x karena x² positif.",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Pertidaksamaan • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: apakah x² > x? Cukup jika pasti Ya atau pasti Tidak. Kapan x² > x? Jika x > 1 (contoh 2: 4 > 2) atau x < 0 (contoh −2: 4 > −2). Untuk 0 ≤ x ≤ 1, x² tidak lebih besar daripada x (contoh 0,5: 0,25 < 0,5).\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) x > 1 → x² = x × x, yaitu x dikali bilangan yang lebih dari 1, pasti lebih besar daripada x. Cukup (Ya). Hitungan lengkapnya (agar paham asal angkanya): Contoh: x = 1,5 → 2,25 > 1,5; x = 3 → 9 > 3. → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) x² > 1 berarti x > 1 atau x < −1. Kedua daerah ini termasuk daerah \"x² > x\". Cukup (Ya). Hitungan lengkapnya (agar paham asal angkanya): x x² x² > x?  \n2 | 4 | Ya\n−2 | 4 | Ya (4 > −2)\n−1,5 | 2,25 | Ya\n→ Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\n\nAwas jebakan Pada pernyataan (2), x bisa negatif. Bilangan negatif tetap memenuhi x² > x karena x² positif.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -369,7 +369,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-012",
@@ -384,7 +384,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "C",
-      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Jarak, kecepatan, waktu (benda panjang) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: panjang jembatan (J). Kunci: jarak yang ditempuh saat melewati jembatan = J + panjang kereta = J + 150. Langkah 2: Uji pernyataan (1) saja Waktu melewati jembatan tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Kecepatan tidak diketahui. 20 m/detik → jarak 400 m → J = 250 m; 15 m/detik → jarak 300 m → J = 150 m. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Kecepatan dan waktu diketahui → jarak pasti → J = jarak − 150 pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Samakan satuan dulu. 72 km/jam diubah ke meter per detik: 72 km/jam = = 20 m/detik 72.000 𝑚 3.600 𝑑𝑒𝑡𝑖𝑘 Jarak = 20 × 20 = 400 m   J = 400 − 150 = 250 meter → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nAwas jebakan Jangan lupa menambahkan panjang kereta. Jika jarak 400 m dianggap panjang jembatan, jawabannya salah.",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Jarak, kecepatan, waktu (benda panjang) • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: panjang jembatan (J). Kunci: jarak yang ditempuh saat melewati jembatan = J + panjang kereta = J + 150.\n\nLangkah 2: Uji pernyataan (1) saja Waktu melewati jembatan tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Kecepatan tidak diketahui. 20 m/detik → jarak 400 m → J = 250 m; 15 m/detik → jarak 300 m → J = 150 m. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Kecepatan dan waktu diketahui → jarak pasti → J = jarak − 150 pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Samakan satuan dulu. 72 km/jam diubah ke meter per detik: 72 km/jam = = 20 m/detik 72.000 𝑚 3.600 𝑑𝑒𝑡𝑖𝑘 Jarak = 20 × 20 = 400 m   J = 400 − 150 = 250 meter → Kedua pernyataan digabung CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\n\nAwas jebakan Jangan lupa menambahkan panjang kereta. Jika jarak 400 m dianggap panjang jembatan, jawabannya salah.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -401,7 +401,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-013",
@@ -416,7 +416,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "E",
-      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aritmetika sosial (bruto, tara, neto) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: tara = bruto − neto. Yang dibutuhkan: bruto dan neto yang pasti. Langkah 2: Uji pernyataan (1) saja Hanya bruto. Neto tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Neto hanya berupa batas, dan bruto tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Bruto pasti, tetapi neto hanya \"lebih dari 23 kg\". Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nNeto | Tara = 25 − neto\n23,5 kg | 1,5 kg\n24 kg | 1 kg\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aritmetika sosial (bruto, tara, neto) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: tara = bruto − neto. Yang dibutuhkan: bruto dan neto yang pasti.\n\nLangkah 2: Uji pernyataan (1) saja Hanya bruto. Neto tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Neto hanya berupa batas, dan bruto tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Bruto pasti, tetapi neto hanya \"lebih dari 23 kg\". Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nNeto | Tara = 25 − neto\n23,5 kg | 1,5 kg\n24 kg | 1 kg\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -432,7 +432,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-014",
@@ -447,7 +447,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "A",
-      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aljabar (persamaan) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: nilai k (satu angka pasti). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Persamaan linear satu variabel → satu nilai. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 2k − k = 9 − 5 → k = 4/CUKUP → Pernyataan (1) saja ✓ Langkah 3: Uji pernyataan (2) saja Bilangan genap positif kurang dari 6: 2 dan 4. Ada dua kemungkinan. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aljabar (persamaan) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai k (satu angka pasti).\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Persamaan linear satu variabel → satu nilai. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 2k − k = 9 − 5 → k = 4/CUKUP → Pernyataan (1) saja ✓\n\nLangkah 3: Uji pernyataan (2) saja Bilangan genap positif kurang dari 6: 2 dan 4. Ada dua kemungkinan. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -462,7 +462,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-015",
@@ -477,7 +477,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "A",
-      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aritmetika sosial (untung campuran) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: total untung = total penjualan − total modal. Total modal sudah diketahui: 50 × 40.000 = Rp2.000.000,00. Yang dibutuhkan: total penjualan. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Banyak kaos dan harga jual tiap kelompok diketahui → total penjualan pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya):\nKelompok | Banyak | Harga jual | Penjualan\nPertama | 30 | 60.000 | 1.800.000\nSisanya | 20 | 35.000 | 700.000\nTotal | 50 | | 2.500.000\nUntung = 2.500.000 − 2.000.000 = Rp500.000,00 → Pernyataan (1) saja CUKUP ✓   Langkah 3: Uji pernyataan (2) saja Hanya informasi waktu, tidak ada harga jual. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\nAwas jebakan Sebagian kaos dijual rugi (Rp35.000,00 < Rp40.000,00), tetapi yang ditanya total keuntungan secara keseluruhan.",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aritmetika sosial (untung campuran) • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: total untung = total penjualan − total modal. Total modal sudah diketahui: 50 × 40.000 = Rp2.000.000,00. Yang dibutuhkan: total penjualan.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Banyak kaos dan harga jual tiap kelompok diketahui → total penjualan pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya):\nKelompok | Banyak | Harga jual | Penjualan\nPertama | 30 | 60.000 | 1.800.000\nSisanya | 20 | 35.000 | 700.000\nTotal | 50 | | 2.500.000\nUntung = 2.500.000 − 2.000.000 = Rp500.000,00 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Hanya informasi waktu, tidak ada harga jual. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\n\nAwas jebakan Sebagian kaos dijual rugi (Rp35.000,00 < Rp40.000,00), tetapi yang ditanya total keuntungan secara keseluruhan.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -493,7 +493,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-016",
@@ -508,7 +508,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "B",
-      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Geometri (balok) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: volume = panjang × lebar × tinggi = luas alas × tinggi. Langkah 2: Uji pernyataan (1) saja Tinggi tidak diketahui. Tinggi 4 → 200 cm³; tinggi 6 → 300 cm³. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Volume = luas alas × tinggi, keduanya diketahui. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Volume = 50 × 4 = 200 cm³/CUKUP → Pernyataan (2) saja ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nAwas jebakan Pernyataan (2) tidak menyebut panjang dan lebar, tetapi luas alas sudah mewakili panjang × lebar.",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Geometri (balok) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: volume = panjang × lebar × tinggi = luas alas × tinggi.\n\nLangkah 2: Uji pernyataan (1) saja Tinggi tidak diketahui. Tinggi 4 → 200 cm³; tinggi 6 → 300 cm³. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Volume = luas alas × tinggi, keduanya diketahui. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Volume = 50 × 4 = 200 cm³/CUKUP → Pernyataan (2) saja ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\n\nAwas jebakan Pernyataan (2) tidak menyebut panjang dan lebar, tetapi luas alas sudah mewakili panjang × lebar.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -525,7 +525,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-017",
@@ -540,7 +540,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "D",
-      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Kecepatan kerja (perbandingan berbalik nilai) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: waktu 6 pekerja. Kunci: semakin banyak pekerja, semakin cepat selesai. Total pekerjaan = banyak pekerja × banyak hari (tetap). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Satu pasangan (pekerja, hari) sudah memberi total pekerjaan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Total pekerjaan = 4 × 12 = 48 hari-orang 6 pekerja: = 8 hari 48 6 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Sama seperti (1), pasangan ini memberi total pekerjaan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Total pekerjaan = 8 × 6 = 48 hari-orang → 6 pekerja: = 8 hari 48 6 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Kecepatan kerja (perbandingan berbalik nilai) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: waktu 6 pekerja. Kunci: semakin banyak pekerja, semakin cepat selesai. Total pekerjaan = banyak pekerja × banyak hari (tetap).\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Satu pasangan (pekerja, hari) sudah memberi total pekerjaan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Total pekerjaan = 4 × 12 = 48 hari-orang 6 pekerja: = 8 hari 48 6 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Sama seperti (1), pasangan ini memberi total pekerjaan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Total pekerjaan = 8 × 6 = 48 hari-orang → 6 pekerja: = 8 hari 48 6 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -555,7 +555,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-018",
@@ -570,7 +570,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "D",
-      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Rata-rata • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: nilai ujian keempat. Jumlah tiga ujian pertama = 75 × 3 = 225. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Rata-rata 4 ujian diketahui → jumlah 4 ujian pasti → nilai keempat = selisihnya. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Jumlah 4 ujian = 78 × 4 = 312   Ujian keempat = 312 − 225 = 87 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Langsung memberi nilai: 75 + 12. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Ujian keempat = 75 + 12 = 87 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nCara cepat Cara cepat (1): rata-rata naik 3 poin untuk 4 ujian → nilai keempat = 75 + 3 × 4 = 87.",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Rata-rata • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai ujian keempat. Jumlah tiga ujian pertama = 75 × 3 = 225.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Rata-rata 4 ujian diketahui → jumlah 4 ujian pasti → nilai keempat = selisihnya. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Jumlah 4 ujian = 78 × 4 = 312   Ujian keempat = 312 − 225 = 87 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Langsung memberi nilai: 75 + 12. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Ujian keempat = 75 + 12 = 87 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nCara cepat Cara cepat (1): rata-rata naik 3 poin untuk 4 ujian → nilai keempat = 75 + 3 × 4 = 87.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -586,7 +586,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-019",
@@ -601,7 +601,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "A",
-      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Geometri (lingkaran) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: keliling = 2 × π × r. Yang dibutuhkan: jari-jari (r). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Luas = π × r². Dari luas, r pasti (jari-jari selalu positif). Cukup. Hitungan lengkapnya (agar paham asal angkanya): × r² = 616 → r² = 616 × = 196 → r = 14 cm 22 7 7 22 Keliling = 2 × × 14 = 88 cm 22 7 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Hanya batas. r = 14 → keliling 88 cm; r = 21 → keliling 132 cm. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Geometri (lingkaran) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: keliling = 2 × π × r. Yang dibutuhkan: jari-jari (r).\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Luas = π × r². Dari luas, r pasti (jari-jari selalu positif). Cukup. Hitungan lengkapnya (agar paham asal angkanya): × r² = 616 → r² = 616 × = 196 → r = 14 cm 22 7 7 22 Keliling = 2 × × 14 = 88 cm 22 7 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Hanya batas. r = 14 → keliling 88 cm; r = 21 → keliling 132 cm. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -617,7 +617,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-020",
@@ -632,7 +632,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "C",
-      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Aljabar (sistem persamaan) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: nilai x. Yang dibutuhkan: dua persamaan berbeda untuk dua variabel. Langkah 2: Uji pernyataan (1) saja Satu persamaan dua variabel. Contoh: x = 6, y = 4 atau x = 8, y = 2. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Satu persamaan dua variabel. Contoh: x = 6, y = 2 atau x = 9, y = 5. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Dua persamaan yang berbeda (bukan kelipatan satu sama lain) untuk dua variabel → x pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Jumlahkan kedua persamaan agar y hilang: (x + y) + (x − y) = 10 + 4 → 2x = 14 → x = 7 → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Aljabar (sistem persamaan) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai x. Yang dibutuhkan: dua persamaan berbeda untuk dua variabel.\n\nLangkah 2: Uji pernyataan (1) saja Satu persamaan dua variabel. Contoh: x = 6, y = 4 atau x = 8, y = 2. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Satu persamaan dua variabel. Contoh: x = 6, y = 2 atau x = 9, y = 5. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Dua persamaan yang berbeda (bukan kelipatan satu sama lain) untuk dua variabel → x pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Jumlahkan kedua persamaan agar y hilang: (x + y) + (x − y) = 10 + 4 → 2x = 14 → x = 7 → Kedua pernyataan digabung CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -648,7 +648,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-021",
@@ -663,7 +663,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "C",
-      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Aljabar (bentuk kuadrat) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: nilai x × y. Bentuk penting: (x + y)² = x² + y² + 2xy. Langkah 2: Uji pernyataan (1) saja x + y = 7 atau −7, tetapi x dan y masing-masing bebas. Contoh: 3 dan 4 → xy = 12; 7 dan 0 → xy = 0. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Contoh: 3 dan 4 → xy = 12; 5 dan 0 → xy = 0. → Pernyataan (2) saja TIDAK CUKUP ✗   Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Bentuk (x + y)² dan x² + y² keduanya diketahui. Selisihnya tepat 2xy, jadi xy pasti. Cukup, tanpa perlu mencari x dan y. Hitungan lengkapnya (agar paham asal angkanya): (x + y)² = x² + y² + 2xy 49 = 25 + 2xy → 2xy = 24 → xy = 12 Contoh yang memenuhi: x = 3, y = 4 (atau x = −3, y = −4). Keduanya memberi xy = 12. → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nAwas jebakan Dari (1) dan (2) memang ada beberapa pasangan x dan y, tetapi yang ditanya hanya hasil kalinya, dan hasil kalinya selalu 12.",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Aljabar (bentuk kuadrat) • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai x × y. Bentuk penting: (x + y)² = x² + y² + 2xy.\n\nLangkah 2: Uji pernyataan (1) saja x + y = 7 atau −7, tetapi x dan y masing-masing bebas. Contoh: 3 dan 4 → xy = 12; 7 dan 0 → xy = 0. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Contoh: 3 dan 4 → xy = 12; 5 dan 0 → xy = 0. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Bentuk (x + y)² dan x² + y² keduanya diketahui. Selisihnya tepat 2xy, jadi xy pasti. Cukup, tanpa perlu mencari x dan y. Hitungan lengkapnya (agar paham asal angkanya): (x + y)² = x² + y² + 2xy 49 = 25 + 2xy → 2xy = 24 → xy = 12 Contoh yang memenuhi: x = 3, y = 4 (atau x = −3, y = −4). Keduanya memberi xy = 12. → Kedua pernyataan digabung CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\n\nAwas jebakan Dari (1) dan (2) memang ada beberapa pasangan x dan y, tetapi yang ditanya hanya hasil kalinya, dan hasil kalinya selalu 12.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -679,7 +679,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-022",
@@ -694,7 +694,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "D",
-      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Perbandingan • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: uang Citra. Tulis Ayu = 2k, Bima = 3k, Citra = 5k. Yang dibutuhkan: satu nilai nyata untuk menemukan k. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Jumlah Ayu + Bima adalah nilai nyata → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 2k + 3k = 150.000 → k = 30.000 Citra = 5 × 30.000 = Rp150.000,00 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Selisih Citra − Ayu juga nilai nyata → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 5k − 2k = 90.000 → 3k = 90.000 → k = 30.000 Citra = 5 × 30.000 = Rp150.000,00 → Pernyataan (2) saja CUKUP ✓   Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Perbandingan • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: uang Citra. Tulis Ayu = 2k, Bima = 3k, Citra = 5k. Yang dibutuhkan: satu nilai nyata untuk menemukan k.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Jumlah Ayu + Bima adalah nilai nyata → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 2k + 3k = 150.000 → k = 30.000 Citra = 5 × 30.000 = Rp150.000,00 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Selisih Citra − Ayu juga nilai nyata → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 5k − 2k = 90.000 → 3k = 90.000 → k = 30.000 Citra = 5 × 30.000 = Rp150.000,00 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -710,7 +710,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-023",
@@ -725,7 +725,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "C",
-      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Aljabar (persamaan kuadrat) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: nilai x. Langkah 2: Uji pernyataan (1) saja Jangan langsung membagi dengan x! Pindahkan semua ke satu ruas: x² − 4x = 0 → x × (x − 4) = 0 → x = 0 atau x = 4 Ada dua kemungkinan. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja x ≠ 0 masih menyisakan tak terhingga banyak bilangan. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Dari (1) hanya ada dua calon (0 dan 4). Pernyataan (2) mencoret 0. Cukup. Hitungan lengkapnya (agar paham asal angkanya): x = 4 → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nAwas jebakan Jika kedua ruas x² = 4x langsung dibagi x, kita mendapat x = 4 saja dan kehilangan x = 0. Akibatnya banyak yang memilih A.",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Aljabar (persamaan kuadrat) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai x.\n\nLangkah 2: Uji pernyataan (1) saja Jangan langsung membagi dengan x! Pindahkan semua ke satu ruas: x² − 4x = 0 → x × (x − 4) = 0 → x = 0 atau x = 4 Ada dua kemungkinan. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja x ≠ 0 masih menyisakan tak terhingga banyak bilangan. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Dari (1) hanya ada dua calon (0 dan 4). Pernyataan (2) mencoret 0. Cukup. Hitungan lengkapnya (agar paham asal angkanya): x = 4 → Kedua pernyataan digabung CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\n\nAwas jebakan Jika kedua ruas x² = 4x langsung dibagi x, kita mendapat x = 4 saja dan kehilangan x = 0. Akibatnya banyak yang memilih A.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -740,7 +740,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-024",
@@ -755,7 +755,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "D",
-      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Umur dan perbandingan • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: umur Doni. Tulis Doni = 5k, adik = 3k. Yang dibutuhkan: nilai k.   Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Perbandingan baru memberi satu persamaan dengan satu variabel (k). Cukup. Hitungan lengkapnya (agar paham asal angkanya):\n| Sekarang | 4 tahun lagi\nDoni | 5k | 5k + 4\nAdik | 3k | 3k + 4\n= → 2 × (5k + 4) = 3 × (3k + 4) 5𝑘 + 4 3𝑘 + 4 3 2 10k + 8 = 9k + 12 → k = 4 Doni = 5 × 4 = 20 tahun Cek: 20 dan 12; empat tahun lagi 24 dan 16 (24 : 16 = 3 : 2) ✓ → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Selisih bagian = 5 − 3 = 2 bagian = 8 tahun → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 2k = 8 → k = 4 → Doni = 20 tahun → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Umur dan perbandingan • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: umur Doni. Tulis Doni = 5k, adik = 3k. Yang dibutuhkan: nilai k.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Perbandingan baru memberi satu persamaan dengan satu variabel (k). Cukup. Hitungan lengkapnya (agar paham asal angkanya):\n| Sekarang | 4 tahun lagi\nDoni | 5k | 5k + 4\nAdik | 3k | 3k + 4\n= → 2 × (5k + 4) = 3 × (3k + 4) 5𝑘 + 4 3𝑘 + 4 3 2 10k + 8 = 9k + 12 → k = 4 Doni = 5 × 4 = 20 tahun Cek: 20 dan 12; empat tahun lagi 24 dan 16 (24 : 16 = 3 : 2) ✓ → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Selisih bagian = 5 − 3 = 2 bagian = 8 tahun → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 2k = 8 → k = 4 → Doni = 20 tahun → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -771,7 +771,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-025",
@@ -786,7 +786,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "A",
-      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aljabar (bentuk persamaan) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: nilai a + b (bentuk gabungan). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) 3a + 3b = 3 × (a + b). Jadi a + b langsung diperoleh. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 3 × (a + b) = 21 → a + b = 7 → Pernyataan (1) saja CUKUP ✓   Langkah 3: Uji pernyataan (2) saja Nilai b tidak diketahui. b = 1 → a + b = 5; b = 3 → a + b = 7. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\nAwas jebakan Jangan memilih C karena ingin mencari a dan b satu per satu. Yang ditanya a + b, dan (1) langsung memberikannya.",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aljabar (bentuk persamaan) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai a + b (bentuk gabungan).\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) 3a + 3b = 3 × (a + b). Jadi a + b langsung diperoleh. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 3 × (a + b) = 21 → a + b = 7 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Nilai b tidak diketahui. b = 1 → a + b = 5; b = 3 → a + b = 7. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\n\nAwas jebakan Jangan memilih C karena ingin mencari a dan b satu per satu. Yang ditanya a + b, dan (1) langsung memberikannya.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -803,7 +803,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-026",
@@ -818,7 +818,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "E",
-      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Statistik (modus) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: modus (nilai yang paling sering muncul). Saat ini 5 dan 6 sama-sama muncul dua kali. Nilai x menentukan apakah salah satunya \"menang\". Langkah 2: Uji pernyataan (1) saja x = 6 → 6 muncul tiga kali → modus 6. x = 4 → 4, 5, 6 masing-masing dua kali → modus ada tiga. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja x = 6 → modus 6. x = 7 → 5 dan 6 masih sama-sama dua kali → modus 5 dan 6. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) x genap dan lebih dari 5: bisa 6, 8, 10, ... Nilai 6 mengubah modus, nilai 8 tidak. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nx | Data | Modus\n6 | 4, 5, 5, 6, 6, 6 | 6\n8 | 4, 5, 5, 6, 6, 8 | 5 dan 6\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\n  Awas jebakan Banyak yang hanya membayangkan x = 6 lalu memilih C. Coba juga bilangan yang tidak ada di data, misalnya 8.",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Statistik (modus) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: modus (nilai yang paling sering muncul). Saat ini 5 dan 6 sama-sama muncul dua kali. Nilai x menentukan apakah salah satunya \"menang\".\n\nLangkah 2: Uji pernyataan (1) saja x = 6 → 6 muncul tiga kali → modus 6. x = 4 → 4, 5, 6 masing-masing dua kali → modus ada tiga. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja x = 6 → modus 6. x = 7 → 5 dan 6 masih sama-sama dua kali → modus 5 dan 6. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) x genap dan lebih dari 5: bisa 6, 8, 10, ... Nilai 6 mengubah modus, nilai 8 tidak. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nx | Data | Modus\n6 | 4, 5, 5, 6, 6, 6 | 6\n8 | 4, 5, 5, 6, 6, 8 | 5 dan 6\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\n\nAwas jebakan Banyak yang hanya membayangkan x = 6 lalu memilih C. Coba juga bilangan yang tidak ada di data, misalnya 8.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -834,7 +834,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-027",
@@ -849,7 +849,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "C",
-      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Umur • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: umur Ani (a). Langkah 2: Uji pernyataan (1) saja Ibu = 3a, tetapi a belum diketahui. Ani 10 → ibu 30; Ani 12 → ibu 36. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya selisih. Ani 10 → ibu 34; Ani 12 → ibu 36. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Perbandingan (1 : 3) dan selisih nyata (24 tahun) → umur pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 3a − a = 24 → 2a = 24 → a = 12 tahun → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Umur • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: umur Ani (a).\n\nLangkah 2: Uji pernyataan (1) saja Ibu = 3a, tetapi a belum diketahui. Ani 10 → ibu 30; Ani 12 → ibu 36. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Hanya selisih. Ani 10 → ibu 34; Ani 12 → ibu 36. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Perbandingan (1 : 3) dan selisih nyata (24 tahun) → umur pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 3a − a = 24 → 2a = 24 → a = 12 tahun → Kedua pernyataan digabung CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -864,7 +864,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-028",
@@ -879,7 +879,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "C",
-      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Rata-rata gabungan • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: rata-rata kelas Q. Kunci: rata-rata gabungan bergantung pada rata-rata tiap kelas dan perbandingan banyak siswanya. Langkah 2: Uji pernyataan (1) saja Perbandingan banyak siswa tidak diketahui. Jika P : Q = 1 : 1 → Q = 80; jika P : Q = 1 : 2 → Q = 78. → Pernyataan (1) saja TIDAK CUKUP ✗   Langkah 3: Uji pernyataan (2) saja Rata-rata P tidak diketahui. Jika P = 72 → Q = 80; jika P = 70 → Q = 82. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Banyak siswa sama, jadi rata-rata gabungan tepat di tengah-tengah rata-rata P dan Q. P diketahui → Q pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 76 = → 72 + Q = 152 → Q = 80 72 + 𝑄 2 Cek dengan contoh 10 siswa per kelas: = = 76 ✓ 720 + 800 20 1.520 20 → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Rata-rata gabungan • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: rata-rata kelas Q. Kunci: rata-rata gabungan bergantung pada rata-rata tiap kelas dan perbandingan banyak siswanya.\n\nLangkah 2: Uji pernyataan (1) saja Perbandingan banyak siswa tidak diketahui. Jika P : Q = 1 : 1 → Q = 80; jika P : Q = 1 : 2 → Q = 78. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Rata-rata P tidak diketahui. Jika P = 72 → Q = 80; jika P = 70 → Q = 82. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Banyak siswa sama, jadi rata-rata gabungan tepat di tengah-tengah rata-rata P dan Q. P diketahui → Q pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 76 = → 72 + Q = 152 → Q = 80 72 + 𝑄 2 Cek dengan contoh 10 siswa per kelas: = = 76 ✓ 720 + 800 20 1.520 20 → Kedua pernyataan digabung CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -895,7 +895,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-029",
@@ -910,7 +910,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "D",
-      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Rata-rata • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: rata-rata 9 bilangan = . 𝑗𝑢𝑚𝑙𝑎ℎ 8 𝑏𝑖𝑙𝑎𝑛𝑔𝑎𝑛 + 𝑏𝑖𝑙𝑎𝑛𝑔𝑎𝑛 𝑏𝑎𝑟𝑢 9 Jumlah 8 bilangan = 15 × 8 = 120. Yang dibutuhkan: bilangan baru. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Bilangan baru diketahui. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Rata-rata = = = 16 120 + 24 9 144 9 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Bilangan baru = 15 + 9 = 24, sama dengan (1). Cukup. Hitungan lengkapnya (agar paham asal angkanya): Rata-rata = = 16 120 + 24 9 → Pernyataan (2) saja CUKUP ✓   Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nCara cepat Bilangan baru 9 di atas rata-rata lama. \"Kelebihan\" 9 dibagi rata ke 9 bilangan → rata-rata naik 1 → 15 + 1 = 16.",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Rata-rata • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: rata-rata 9 bilangan = . 𝑗𝑢𝑚𝑙𝑎ℎ 8 𝑏𝑖𝑙𝑎𝑛𝑔𝑎𝑛 + 𝑏𝑖𝑙𝑎𝑛𝑔𝑎𝑛 𝑏𝑎𝑟𝑢 9 Jumlah 8 bilangan = 15 × 8 = 120. Yang dibutuhkan: bilangan baru.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Bilangan baru diketahui. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Rata-rata = = = 16 120 + 24 9 144 9 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Bilangan baru = 15 + 9 = 24, sama dengan (1). Cukup. Hitungan lengkapnya (agar paham asal angkanya): Rata-rata = = 16 120 + 24 9 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nCara cepat Bilangan baru 9 di atas rata-rata lama. \"Kelebihan\" 9 dibagi rata ke 9 bilangan → rata-rata naik 1 → 15 + 1 = 16.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -927,7 +927,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-030",
@@ -942,7 +942,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "E",
-      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Bilangan (kuadrat) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: nilai n (satu angka pasti). Strategi: daftar kemungkinan tiap pernyataan, lalu cari irisannya. Langkah 2: Uji pernyataan (1) saja n² < 50: 1² = 1, 2² = 4, ..., 7² = 49 (8² = 64 sudah terlalu besar). n bisa 1 sampai 7. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Bilangan genap positif: 2, 4, 6, 8, ... Tak terhingga banyaknya. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan\nSyarat | Bilangan yang memenuhi\nn² < 50 | 1, 2, 3, 4, 5, 6, 7\nGenap | 2, 4, 6, 8, 10, ...\nKeduanya | 2, 4, dan 6\nMasih ada tiga kemungkinan. → Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Bilangan (kuadrat) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai n (satu angka pasti). Strategi: daftar kemungkinan tiap pernyataan, lalu cari irisannya.\n\nLangkah 2: Uji pernyataan (1) saja n² < 50: 1² = 1, 2² = 4, ..., 7² = 49 (8² = 64 sudah terlalu besar). n bisa 1 sampai 7. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Bilangan genap positif: 2, 4, 6, 8, ... Tak terhingga banyaknya. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan\nSyarat | Bilangan yang memenuhi\nn² < 50 | 1, 2, 3, 4, 5, 6, 7\nGenap | 2, 4, 6, 8, 10, ...\nKeduanya | 2, 4, dan 6\nMasih ada tiga kemungkinan. → Kedua pernyataan digabung tetap TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -957,7 +957,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-031",
@@ -972,7 +972,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "D",
-      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Aritmetika sosial (diskon) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: harga sebelum diskon. Rumus: harga setelah diskon = (100% − diskon) × harga awal; atau harga awal = harga setelah diskon + potongan.   Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Persen diskon dan harga setelah diskon (rupiah) diketahui → harga awal pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 75% × harga awal = 240.000 Harga awal = × 100 = 3.200 × 100 = Rp320.000,00 240.000 75 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Harga awal = harga setelah diskon + potongan. Keduanya diketahui. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Harga awal = 240.000 + 80.000 = Rp320.000,00 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Aritmetika sosial (diskon) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: harga sebelum diskon. Rumus: harga setelah diskon = (100% − diskon) × harga awal; atau harga awal = harga setelah diskon + potongan.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Persen diskon dan harga setelah diskon (rupiah) diketahui → harga awal pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 75% × harga awal = 240.000 Harga awal = × 100 = 3.200 × 100 = Rp320.000,00 240.000 75 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Harga awal = harga setelah diskon + potongan. Keduanya diketahui. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Harga awal = 240.000 + 80.000 = Rp320.000,00 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -988,7 +988,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-032",
@@ -1003,7 +1003,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "E",
-      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aritmetika sosial (bunga tunggal) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: bunga 8 bulan = modal × persen bunga × . 8 12 Yang dibutuhkan: modal dan persen bunga yang pasti. Langkah 2: Uji pernyataan (1) saja Persen bunga tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya batas persen, dan modal tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Modal pasti, tetapi persen bunga hanya \"lebih dari 8%\", bukan angka pasti. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya): Persen bunga Bunga 8 bulan  \n9% | 3.000.000 × 9% × 8 = Rp180.000,00 12\n12% | 3.000.000 × 12% × 8 = Rp240.000,00 12\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aritmetika sosial (bunga tunggal) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: bunga 8 bulan = modal × persen bunga × . 8 12 Yang dibutuhkan: modal dan persen bunga yang pasti.\n\nLangkah 2: Uji pernyataan (1) saja Persen bunga tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Hanya batas persen, dan modal tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Modal pasti, tetapi persen bunga hanya \"lebih dari 8%\", bukan angka pasti. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya): Persen bunga Bunga 8 bulan  \n9% | 3.000.000 × 9% × 8 = Rp180.000,00 12\n12% | 3.000.000 × 12% × 8 = Rp240.000,00 12\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1019,7 +1019,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-033",
@@ -1034,7 +1034,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "D",
-      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Geometri dan perbandingan • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: luas = p × l. Tulis p = 3k dan l = 2k. Yang dibutuhkan: nilai k. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Keliling adalah nilai nyata → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 2 × (3k + 2k) = 50 → 10k = 50 → k = 5 Luas = 15 × 10 = 150 cm²/CUKUP → Pernyataan (1) saja ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Panjang = 3k = 15 → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): k = 5 → l = 10 → luas = 15 × 10 = 150 cm² → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Geometri dan perbandingan • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: luas = p × l. Tulis p = 3k dan l = 2k. Yang dibutuhkan: nilai k.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Keliling adalah nilai nyata → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 2 × (3k + 2k) = 50 → 10k = 50 → k = 5 Luas = 15 × 10 = 150 cm²/CUKUP → Pernyataan (1) saja ✓\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Panjang = 3k = 15 → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): k = 5 → l = 10 → luas = 15 × 10 = 150 cm² → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1051,7 +1051,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-034",
@@ -1066,7 +1066,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "B",
-      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Jarak, kecepatan, waktu • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: kecepatan rata-rata = . 𝑗𝑎𝑟𝑎𝑘 𝑤𝑎𝑘𝑡𝑢 Yang dibutuhkan: jarak dan lama perjalanan. Langkah 2: Uji pernyataan (1) saja Hanya jarak. Jika perjalanan 3 jam → 60 km/jam; jika 4 jam → 45 km/jam. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Pernyataan (2) sudah memuat jarak sekaligus jam berangkat dan jam tiba. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Waktu = 09.00 − 06.00 = 3 jam Kecepatan rata-rata = = 60 km/jam 180 3 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nAwas jebakan Pernyataan (2) sudah menyebut 180 km sendiri, jadi tidak perlu digabung dengan (1). Bacalah setiap pernyataan sampai habis.",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Jarak, kecepatan, waktu • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: kecepatan rata-rata = . 𝑗𝑎𝑟𝑎𝑘 𝑤𝑎𝑘𝑡𝑢 Yang dibutuhkan: jarak dan lama perjalanan.\n\nLangkah 2: Uji pernyataan (1) saja Hanya jarak. Jika perjalanan 3 jam → 60 km/jam; jika 4 jam → 45 km/jam. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Pernyataan (2) sudah memuat jarak sekaligus jam berangkat dan jam tiba. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Waktu = 09.00 − 06.00 = 3 jam Kecepatan rata-rata = = 60 km/jam 180 3 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\n\nAwas jebakan Pernyataan (2) sudah menyebut 180 km sendiri, jadi tidak perlu digabung dengan (1). Bacalah setiap pernyataan sampai habis.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1081,7 +1081,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-035",
@@ -1096,7 +1096,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "D",
-      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu (menyusul) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: kecepatan Hana. Kunci: saat menyusul, jarak Hana dari rumah = jarak Sinta dari rumah. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Jam menyusul diketahui → jarak Sinta saat itu pasti (data Sinta lengkap) → Hana menempuh jarak yang sama dalam waktu yang diketahui → kecepatan Hana pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Sinta berjalan 08.00–08.40 = 40 menit = jam → jarak = 4 × = km 2 3 2 3 8 3   Hana bersepeda 08.30–08.40 = 10 menit = jam 1 6 Kecepatan Hana = × 6 = 16 km/jam 8 3 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Langsung memberi kecepatan: 4 × 4. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Kecepatan Hana = 4 × 4 = 16 km/jam → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nCara cepat Cara lain (1): pukul 08.30 Sinta sudah 2 km di depan. Hana butuh 10 menit = jam untuk menutup 1 6 jarak itu, jadi selisih kecepatan = 2 × 6 = 12 km/jam → Hana = 4 + 12 = 16 km/jam.",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu (menyusul) • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: kecepatan Hana. Kunci: saat menyusul, jarak Hana dari rumah = jarak Sinta dari rumah.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Jam menyusul diketahui → jarak Sinta saat itu pasti (data Sinta lengkap) → Hana menempuh jarak yang sama dalam waktu yang diketahui → kecepatan Hana pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Sinta berjalan 08.00–08.40 = 40 menit = jam → jarak = 4 × = km 2 3 2 3 8 3   Hana bersepeda 08.30–08.40 = 10 menit = jam 1 6 Kecepatan Hana = × 6 = 16 km/jam 8 3 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Langsung memberi kecepatan: 4 × 4. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Kecepatan Hana = 4 × 4 = 16 km/jam → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nCara cepat Cara lain (1): pukul 08.30 Sinta sudah 2 km di depan. Hana butuh 10 menit = jam untuk menutup 1 6 jarak itu, jadi selisih kecepatan = 2 × 6 = 12 km/jam → Hana = 4 + 12 = 16 km/jam.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1112,7 +1112,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-036",
@@ -1127,7 +1127,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "E",
-      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu (kecepatan rata-rata) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: kecepatan rata-rata = . 𝑗𝑎𝑟𝑎𝑘 𝑡𝑜𝑡𝑎𝑙 𝑤𝑎𝑘𝑡𝑢 𝑡𝑜𝑡𝑎𝑙 Yang dibutuhkan: jarak dan waktu kedua tahap. Langkah 2: Uji pernyataan (1) saja Tahap kedua tidak diketahui sama sekali. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Tahap pertama tidak diketahui, dan lama tahap kedua juga tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗   Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Tahap kedua hanya diketahui kecepatannya, tetapi lamanya tidak. Semakin lama tahap kedua, semakin dekat rata-ratanya ke 60. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nLama tahap 2 | Jarak tahap 2 | Jarak total | Waktu total | Rata-rata\n1 jam | 60 km | 150 km | 3 jam | 50 km/jam\n2 jam | 120 km | 210 km | 4 jam | 52,5 km/jam\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\nAwas jebakan Kecepatan rata-rata bukan = 52,5 km/jam begitu saja. Rata-rata hanya bisa dihitung dari 45 + 60 2 jarak total dan waktu total.",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu (kecepatan rata-rata) • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: kecepatan rata-rata = . 𝑗𝑎𝑟𝑎𝑘 𝑡𝑜𝑡𝑎𝑙 𝑤𝑎𝑘𝑡𝑢 𝑡𝑜𝑡𝑎𝑙 Yang dibutuhkan: jarak dan waktu kedua tahap.\n\nLangkah 2: Uji pernyataan (1) saja Tahap kedua tidak diketahui sama sekali. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Tahap pertama tidak diketahui, dan lama tahap kedua juga tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Tahap kedua hanya diketahui kecepatannya, tetapi lamanya tidak. Semakin lama tahap kedua, semakin dekat rata-ratanya ke 60. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nLama tahap 2 | Jarak tahap 2 | Jarak total | Waktu total | Rata-rata\n1 jam | 60 km | 150 km | 3 jam | 50 km/jam\n2 jam | 120 km | 210 km | 4 jam | 52,5 km/jam\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\n\nAwas jebakan Kecepatan rata-rata bukan = 52,5 km/jam begitu saja. Rata-rata hanya bisa dihitung dari 45 + 60 2 jarak total dan waktu total.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1143,7 +1143,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-037",
@@ -1158,7 +1158,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "A",
-      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Bilangan (keterbagian) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah x² habis dibagi 4? Cukup jika pasti Ya atau pasti Tidak. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) x genap berarti x = 2 × (suatu bilangan bulat). Maka x² = 4 × (bilangan itu)², pasti kelipatan 4. Cukup (Ya). Hitungan lengkapnya (agar paham asal angkanya):\nx | x² | Habis dibagi 4?\n2 | 4 | Ya\n6 | 36 | Ya\n10 | 100 | Ya\n→ Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Contoh: x = 6 → 36 (Ya); x = 3 → 9 (Tidak).   → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Bilangan (keterbagian) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: apakah x² habis dibagi 4? Cukup jika pasti Ya atau pasti Tidak.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) x genap berarti x = 2 × (suatu bilangan bulat). Maka x² = 4 × (bilangan itu)², pasti kelipatan 4. Cukup (Ya). Hitungan lengkapnya (agar paham asal angkanya):\nx | x² | Habis dibagi 4?\n2 | 4 | Ya\n6 | 36 | Ya\n10 | 100 | Ya\n→ Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Contoh: x = 6 → 36 (Ya); x = 3 → 9 (Tidak).   → Pernyataan (2) saja TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1175,7 +1175,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-038",
@@ -1190,7 +1190,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "B",
-      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Aritmetika sosial (untung) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah persen untung > 20%? Cukup jika pasti Ya atau pasti Tidak. Yang ditanya persen, jadi perbandingan harga jual terhadap harga beli sudah cukup. Langkah 2: Uji pernyataan (1) saja Hanya harga beli. Harga jual Rp55.000,00 → untung 10% (Tidak); Rp65.000,00 → untung 30% (Ya). → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Harga jual = 1,24 × harga beli = 124% dari harga beli → untung 24%. Persen ditanya, persen diberikan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Persen untung = 124% − 100% = 24% 24% > 20%, jawabannya pasti \"Ya\". → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Aritmetika sosial (untung) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: apakah persen untung > 20%? Cukup jika pasti Ya atau pasti Tidak. Yang ditanya persen, jadi perbandingan harga jual terhadap harga beli sudah cukup.\n\nLangkah 2: Uji pernyataan (1) saja Hanya harga beli. Harga jual Rp55.000,00 → untung 10% (Tidak); Rp65.000,00 → untung 30% (Ya). → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Harga jual = 1,24 × harga beli = 124% dari harga beli → untung 24%. Persen ditanya, persen diberikan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Persen untung = 124% − 100% = 24% 24% > 20%, jawabannya pasti \"Ya\". → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1205,7 +1205,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-039",
@@ -1220,7 +1220,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "A",
-      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Statistik (median) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: median dari 6 data = rata-rata data ke-3 dan ke-4 setelah diurutkan. Kunci: cukup tahu posisi x, tidak perlu nilai pastinya. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) x < 3 → x berada paling kiri. Data ke-3 dan ke-4 pasti 8 dan 10. Cukup.   Hitungan lengkapnya (agar paham asal angkanya): Urutan: x, 3, 8, 10, 12, 15 → median = = 9 8 + 10 2 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja x < 11 masih bisa berada di beberapa posisi:\nx | Data terurut | Median\n5 | 3, 5, 8, 10, 12, 15 | 9\n9 | 3, 8, 9, 10, 12, 15 | 9,5\n→ Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Statistik (median) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: median dari 6 data = rata-rata data ke-3 dan ke-4 setelah diurutkan. Kunci: cukup tahu posisi x, tidak perlu nilai pastinya.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) x < 3 → x berada paling kiri. Data ke-3 dan ke-4 pasti 8 dan 10. Cukup.   Hitungan lengkapnya (agar paham asal angkanya): Urutan: x, 3, 8, 10, 12, 15 → median = = 9 8 + 10 2 → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja x < 11 masih bisa berada di beberapa posisi:\nx | Data terurut | Median\n5 | 3, 5, 8, 10, 12, 15 | 9\n9 | 3, 8, 9, 10, 12, 15 | 9,5\n→ Pernyataan (2) saja TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1236,7 +1236,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-040",
@@ -1251,7 +1251,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "C",
-      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Kecepatan kerja • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: waktu bersama = . 1.200 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 𝐴 + 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 𝐵 Yang dibutuhkan: kecepatan A dan kecepatan B. Langkah 2: Uji pernyataan (1) saja Kecepatan B tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya perbandingan kecepatan, tidak ada nilai nyata. Jika A = 400 brosur/jam → bersama 1 jam; jika A = 200 brosur/jam → bersama 2 jam. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Kecepatan A pasti (dari 1), kecepatan B = 2 × A pasti (dari 2). Cukup. Hitungan lengkapnya (agar paham asal angkanya): Kecepatan A = = 400 brosur/jam 1.200 3 Kecepatan B = 2 × 400 = 800 brosur/jam Waktu bersama = = = 1 jam 1.200 400 + 800 1.200 1.200 → Kedua pernyataan digabung CUKUP ✓   Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nCara cepat Tanpa angka: B 2 kali lebih cepat dari A, jadi bersama = 3 kali kecepatan A. A butuh 3 jam, maka bersama butuh = 1 jam. 3 3",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Kecepatan kerja • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: waktu bersama = . 1.200 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 𝐴 + 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 𝐵 Yang dibutuhkan: kecepatan A dan kecepatan B.\n\nLangkah 2: Uji pernyataan (1) saja Kecepatan B tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Hanya perbandingan kecepatan, tidak ada nilai nyata. Jika A = 400 brosur/jam → bersama 1 jam; jika A = 200 brosur/jam → bersama 2 jam. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Kecepatan A pasti (dari 1), kecepatan B = 2 × A pasti (dari 2). Cukup. Hitungan lengkapnya (agar paham asal angkanya): Kecepatan A = = 400 brosur/jam 1.200 3 Kecepatan B = 2 × 400 = 800 brosur/jam Waktu bersama = = = 1 jam 1.200 400 + 800 1.200 1.200 → Kedua pernyataan digabung CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nCara cepat Tanpa angka: B 2 kali lebih cepat dari A, jadi bersama = 3 kali kecepatan A. A butuh 3 jam, maka bersama butuh = 1 jam. 3 3",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1267,7 +1267,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-041",
@@ -1282,7 +1282,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "B",
-      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Perbandingan • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: banyak apel. Tulis apel = 4k dan jeruk = 5k. Yang dibutuhkan: nilai k yang pasti. Langkah 2: Uji pernyataan (1) saja 9k < 40 → k bisa 1, 2, 3, atau 4. Apel bisa 4, 8, 12, atau 16. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jeruk tidak berubah, hanya apel yang berkurang 6. Ini memberi satu persamaan dengan satu variabel (k). Cukup. Hitungan lengkapnya (agar paham asal angkanya): Perhatikan bahwa jeruk tetap 5 bagian, apel turun dari 4 bagian menjadi 2 bagian. Jadi 2 bagian = 6 apel → 1 bagian = 3. Apel mula-mula = 4 × 3 = 12 Cek: apel 12, jeruk 15 (12 : 15 = 4 : 5). Setelah diambil 6: 6 : 15 = 2 : 5 ✓ → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nCara cepat Jika satu bagian perbandingan tidak berubah (jeruk tetap 5), selisih bagian yang berubah langsung setara dengan perubahan nyatanya.",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Perbandingan • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: banyak apel. Tulis apel = 4k dan jeruk = 5k. Yang dibutuhkan: nilai k yang pasti.\n\nLangkah 2: Uji pernyataan (1) saja 9k < 40 → k bisa 1, 2, 3, atau 4. Apel bisa 4, 8, 12, atau 16. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jeruk tidak berubah, hanya apel yang berkurang 6. Ini memberi satu persamaan dengan satu variabel (k). Cukup. Hitungan lengkapnya (agar paham asal angkanya): Perhatikan bahwa jeruk tetap 5 bagian, apel turun dari 4 bagian menjadi 2 bagian. Jadi 2 bagian = 6 apel → 1 bagian = 3. Apel mula-mula = 4 × 3 = 12 Cek: apel 12, jeruk 15 (12 : 15 = 4 : 5). Setelah diambil 6: 6 : 15 = 2 : 5 ✓ → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nCara cepat Jika satu bagian perbandingan tidak berubah (jeruk tetap 5), selisih bagian yang berubah langsung setara dengan perubahan nyatanya.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1299,7 +1299,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-042",
@@ -1314,7 +1314,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "E",
-      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aljabar (persamaan setara) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: nilai p. Yang dibutuhkan: dua persamaan yang benar-benar berbeda. Langkah 2: Uji pernyataan (1) saja Contoh: p = 4, q = 5 atau p = 6, q = 3. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja 2p + 2q = 18 sama dengan p + q = 9. Contoh yang sama: p = 4 atau p = 6. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Pernyataan (2) hanya 2 kali pernyataan (1). Tetap satu persamaan untuk dua variabel. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\np | q | p + q | 2p + 2q\n4 | 5 | 9 ✓ | 18 ✓\n6 | 3 | 9 ✓ | 18 ✓\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aljabar (persamaan setara) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai p. Yang dibutuhkan: dua persamaan yang benar-benar berbeda.\n\nLangkah 2: Uji pernyataan (1) saja Contoh: p = 4, q = 5 atau p = 6, q = 3. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja 2p + 2q = 18 sama dengan p + q = 9. Contoh yang sama: p = 4 atau p = 6. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Pernyataan (2) hanya 2 kali pernyataan (1). Tetap satu persamaan untuk dua variabel. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\np | q | p + q | 2p + 2q\n4 | 5 | 9 ✓ | 18 ✓\n6 | 3 | 9 ✓ | 18 ✓\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1329,7 +1329,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-043",
@@ -1344,7 +1344,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "E",
-      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Barisan aritmetika • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: beda (b). Rumus: Un = Uk + (n − k) × b. Yang dibutuhkan: dua suku yang berbeda. Langkah 2: Uji pernyataan (1) saja U1 + U5 = 26. Contoh: U1 = 5, U5 = 21 → b = 4; U1 = 9, U5 = 17 → b = 2. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya satu suku. Beda bisa berapa saja. → Pernyataan (2) saja TIDAK CUKUP ✗   Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) U3 adalah suku tengah antara U1 dan U5, sehingga U1 + U5 = 2 × U3 = 26. Artinya pernyataan (1) sama dengan pernyataan (2). Tidak ada informasi baru. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya): U1 = U3 − 2b dan U5 = U3 + 2b → U1 + U5 = 2 × U3\nBeda | U1 | U3 | U5 | U1 + U5\n2 | 9 | 13 | 17 | 26 ✓\n4 | 5 | 13 | 21 | 26 ✓\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\nCara cepat Pada barisan aritmetika, jumlah dua suku yang posisinya simetris (U1 + U5, U2 + U4) selalu = 2 × suku tengahnya (U3).",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Barisan aritmetika • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: beda (b). Rumus: Un = Uk + (n − k) × b. Yang dibutuhkan: dua suku yang berbeda.\n\nLangkah 2: Uji pernyataan (1) saja U1 + U5 = 26. Contoh: U1 = 5, U5 = 21 → b = 4; U1 = 9, U5 = 17 → b = 2. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Hanya satu suku. Beda bisa berapa saja. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) U3 adalah suku tengah antara U1 dan U5, sehingga U1 + U5 = 2 × U3 = 26. Artinya pernyataan (1) sama dengan pernyataan (2). Tidak ada informasi baru. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya): U1 = U3 − 2b dan U5 = U3 + 2b → U1 + U5 = 2 × U3\nBeda | U1 | U3 | U5 | U1 + U5\n2 | 9 | 13 | 17 | 26 ✓\n4 | 5 | 13 | 21 | 26 ✓\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\nCara cepat Pada barisan aritmetika, jumlah dua suku yang posisinya simetris (U1 + U5, U2 + U4) selalu = 2 × suku tengahnya (U3).",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1360,7 +1360,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-044",
@@ -1375,7 +1375,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "B",
-      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Bilangan (prima) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: nilai p (satu angka pasti). Fakta penting: 2 adalah satu-satunya bilangan prima yang genap. Langkah 2: Uji pernyataan (1) saja Prima kurang dari 5: 2 dan 3. Ada dua kemungkinan. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Prima genap hanya 2. Cukup. Hitungan lengkapnya (agar paham asal angkanya): p = 2 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Bilangan (prima) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai p (satu angka pasti). Fakta penting: 2 adalah satu-satunya bilangan prima yang genap.\n\nLangkah 2: Uji pernyataan (1) saja Prima kurang dari 5: 2 dan 3. Ada dua kemungkinan. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Prima genap hanya 2. Cukup. Hitungan lengkapnya (agar paham asal angkanya): p = 2 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1391,7 +1391,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-045",
@@ -1406,7 +1406,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "B",
-      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Jarak, kecepatan, waktu (berpapasan) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: waktu berpapasan = . 𝑗𝑎𝑟𝑎𝑘 𝐴–𝐵 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 𝑅𝑢𝑑𝑖 + 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 𝑆𝑎𝑛𝑖 Langkah 2: Uji pernyataan (1) saja Kecepatan Sani dan jarak tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jarak dan jumlah kecepatan keduanya langsung diberikan. Itulah dua bahan rumus berpapasan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Waktu = = 2 jam 150 75 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nAwas jebakan Kecepatan masing-masing tidak perlu diketahui. Rumus berpapasan hanya butuh jumlah kecepatannya.",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Jarak, kecepatan, waktu (berpapasan) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: waktu berpapasan = . 𝑗𝑎𝑟𝑎𝑘 𝐴–𝐵 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 𝑅𝑢𝑑𝑖 + 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 𝑆𝑎𝑛𝑖\n\nLangkah 2: Uji pernyataan (1) saja Kecepatan Sani dan jarak tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jarak dan jumlah kecepatan keduanya langsung diberikan. Itulah dua bahan rumus berpapasan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Waktu = = 2 jam 150 75 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\n\nAwas jebakan Kecepatan masing-masing tidak perlu diketahui. Rumus berpapasan hanya butuh jumlah kecepatannya.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1422,7 +1422,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-046",
@@ -1437,7 +1437,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "A",
-      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Geometri (Pythagoras) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah siku-siku? Cukup jika pasti Ya atau pasti Tidak. Cara cek: segitiga siku-siku jika (sisi terpanjang)² = jumlah kuadrat dua sisi lainnya. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Ketiga sisi diketahui → bisa langsung dicek dengan Pythagoras, hasilnya pasti Ya atau Tidak. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 9² + 12² = 81 + 144 = 225 = 15² → siku-siku (Ya)   → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Banyak segitiga dengan keliling 36: 9-12-15 (siku-siku, Ya) atau 12-12-12 (sama sisi, Tidak). → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\nCara cepat 9-12-15 adalah kelipatan 3 dari tripel 3-4-5, jadi tanpa menghitung pun sudah pasti siku-siku.",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Geometri (Pythagoras) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: apakah siku-siku? Cukup jika pasti Ya atau pasti Tidak. Cara cek: segitiga siku-siku jika (sisi terpanjang)² = jumlah kuadrat dua sisi lainnya.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Ketiga sisi diketahui → bisa langsung dicek dengan Pythagoras, hasilnya pasti Ya atau Tidak. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 9² + 12² = 81 + 144 = 225 = 15² → siku-siku (Ya)   → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Banyak segitiga dengan keliling 36: 9-12-15 (siku-siku, Ya) atau 12-12-12 (sama sisi, Tidak). → Pernyataan (2) saja TIDAK CUKUP ✗\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\nCara cepat 9-12-15 adalah kelipatan 3 dari tripel 3-4-5, jadi tanpa menghitung pun sudah pasti siku-siku.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1453,7 +1453,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-047",
@@ -1468,7 +1468,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "B",
-      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Aritmetika sosial (untung) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: persen untung = × 100%. 𝑢𝑛𝑡𝑢𝑛𝑔 ℎ𝑎𝑟𝑔𝑎 𝑏𝑒𝑙𝑖 Yang dibutuhkan: untung dan harga beli. Langkah 2: Uji pernyataan (1) saja Harga beli tidak diketahui. Beli Rp80.000,00 → 25%; beli Rp100.000,00 → 20%. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Harga beli dan harga jual diketahui → untung pasti → persen pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Untung = 100.000 − 80.000 = 20.000 Persen untung = × 100% = 25% 20.000 80.000 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Aritmetika sosial (untung) • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: persen untung = × 100%. 𝑢𝑛𝑡𝑢𝑛𝑔 ℎ𝑎𝑟𝑔𝑎 𝑏𝑒𝑙𝑖 Yang dibutuhkan: untung dan harga beli.\n\nLangkah 2: Uji pernyataan (1) saja Harga beli tidak diketahui. Beli Rp80.000,00 → 25%; beli Rp100.000,00 → 20%. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Harga beli dan harga jual diketahui → untung pasti → persen pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Untung = 100.000 − 80.000 = 20.000 Persen untung = × 100% = 25% 20.000 80.000 → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1484,7 +1484,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-048",
@@ -1499,7 +1499,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "C",
-      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Persentase • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: jumlah penduduk (nominal, dalam orang). Yang dibutuhkan: satu nilai nyata dan persen yang sesuai dengannya. Langkah 2: Uji pernyataan (1) saja Hanya persen. Tidak ada jumlah orang sama sekali. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya banyak orang dewasa. Banyak anak-anak tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Anak-anak 40% → dewasa 60%, dan 60% itu = 360 orang. Persen dan nilai nyatanya cocok → total pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 60% = 360 orang → 10% = 60 orang → 100% = 600 orang → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Persentase • Tingkat: Mudah\n\nLangkah 1: Pahami pertanyaannya Ditanya: jumlah penduduk (nominal, dalam orang). Yang dibutuhkan: satu nilai nyata dan persen yang sesuai dengannya.\n\nLangkah 2: Uji pernyataan (1) saja Hanya persen. Tidak ada jumlah orang sama sekali. → Pernyataan (1) saja TIDAK CUKUP ✗\n\nLangkah 3: Uji pernyataan (2) saja Hanya banyak orang dewasa. Banyak anak-anak tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nLangkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Anak-anak 40% → dewasa 60%, dan 60% itu = 360 orang. Persen dan nilai nyatanya cocok → total pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 60% = 360 orang → 10% = 60 orang → 100% = 600 orang → Kedua pernyataan digabung CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1514,7 +1514,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-049",
@@ -1529,7 +1529,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
       },
       "jawaban": "D",
-      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Bilangan (ganjil dan genap) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah x + y genap? Cukup jika pasti Ya atau pasti Tidak. Kunci: x + y genap jika x dan y sama jenisnya (sama-sama genap atau sama-sama ganjil). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) x − y genap hanya terjadi jika x dan y sama jenisnya. Sama jenis → x + y pasti genap. Cukup (Ya). Hitungan lengkapnya (agar paham asal angkanya):\nx | y | x − y | x + y\n7 | 3 | 4 (genap) | 10 (genap)\n8 | 2 | 6 (genap) | 10 (genap)\n  → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Hasil kali ganjil hanya jika keduanya ganjil. Ganjil + ganjil = genap. Cukup (Ya). Hitungan lengkapnya (agar paham asal angkanya): Contoh: 3 × 5 = 15 (ganjil) → 3 + 5 = 8 (genap). → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Bilangan (ganjil dan genap) • Tingkat: Sedang\n\nLangkah 1: Pahami pertanyaannya Ditanya: apakah x + y genap? Cukup jika pasti Ya atau pasti Tidak. Kunci: x + y genap jika x dan y sama jenisnya (sama-sama genap atau sama-sama ganjil).\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) x − y genap hanya terjadi jika x dan y sama jenisnya. Sama jenis → x + y pasti genap. Cukup (Ya). Hitungan lengkapnya (agar paham asal angkanya):\nx | y | x − y | x + y\n7 | 3 | 4 (genap) | 10 (genap)\n8 | 2 | 6 (genap) | 10 (genap)\n  → Pernyataan (1) saja CUKUP ✓\n\nLangkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Hasil kali ganjil hanya jika keduanya ganjil. Ganjil + ganjil = genap. Cukup (Ya). Hitungan lengkapnya (agar paham asal angkanya): Contoh: 3 × 5 = 15 (ganjil) → 3 + 5 = 8 (genap). → Pernyataan (2) saja CUKUP ✓\n\nKesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1546,7 +1546,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     },
     {
       "id": "TGR-TIU-KECUKUPAN-DATA-2-50-SOAL-050",
@@ -1561,7 +1561,7 @@
         "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
       },
       "jawaban": "A",
-      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Bilangan bulat (persamaan) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: nilai x. Kunci: x dan y bulat positif (1, 2, 3, ...). Syarat ini membuat satu persamaan pun bisa cukup, karena kemungkinannya sangat terbatas. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Daftar y = 1, 2, 3, ... dan lihat apakah x bulat positif. Kemungkinannya sedikit, jadi langsung didaftar. Hitungan lengkapnya (agar paham asal angkanya):\ny | 2x = 12 − 3y | x | Bulat positif?\n1 | 9 | 4,5 | ✗\n2 | 6 | 3 | ✓\n3 | 3 | 1,5 | ✗\n4 | 0 | 0 | ✗ (bukan positif)\nHanya satu pasangan: x = 3/CUKUP, y = 2. → Pernyataan (1) saja ✓ Langkah 3: Uji pernyataan (2) saja Pasangan bulat positif dengan jumlah 5: (1, 4), (2, 3), (3, 2), (4, 1). x bisa 1, 2, 3, atau 4. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan Pernyataan (1) saja Pernyataan (2) saja Digabung Jawaban   Cukup ✓ Tidak cukup ✗ Tidak perlu A Awas jebakan Pada bilangan real, 2x + 3y = 12 jelas tidak cukup. Tetapi karena x dan y harus bulat positif, hanya satu pasangan yang mungkin. Selalu perhatikan syarat jenis bilangan di soal.",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Bilangan bulat (persamaan) • Tingkat: Sulit\n\nLangkah 1: Pahami pertanyaannya Ditanya: nilai x. Kunci: x dan y bulat positif (1, 2, 3, ...). Syarat ini membuat satu persamaan pun bisa cukup, karena kemungkinannya sangat terbatas.\n\nLangkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Daftar y = 1, 2, 3, ... dan lihat apakah x bulat positif. Kemungkinannya sedikit, jadi langsung didaftar. Hitungan lengkapnya (agar paham asal angkanya):\ny | 2x = 12 − 3y | x | Bulat positif?\n1 | 9 | 4,5 | ✗\n2 | 6 | 3 | ✓\n3 | 3 | 1,5 | ✗\n4 | 0 | 0 | ✗ (bukan positif)\nHanya satu pasangan: x = 3/CUKUP, y = 2. → Pernyataan (1) saja ✓\n\nLangkah 3: Uji pernyataan (2) saja Pasangan bulat positif dengan jumlah 5: (1, 4), (2, 3), (3, 2), (4, 1). x bisa 1, 2, 3, atau 4. → Pernyataan (2) saja TIDAK CUKUP ✗\n\nKesimpulan Pernyataan (1) saja Pernyataan (2) saja Digabung Jawaban   Cukup ✓ Tidak cukup ✗ Tidak perlu A\n\nAwas jebakan Pada bilangan real, 2x + 3y = 12 jelas tidak cukup. Tetapi karena x dan y harus bulat positif, hanya satu pasangan yang mungkin. Selalu perhatikan syarat jenis bilangan di soal.",
       "tkpScores": null,
       "source": {
         "pdf": "Kecukupan Data #2 (50 soal).pdf",
@@ -1577,7 +1577,7 @@
         "modelId": "model-baru",
         "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "verified-source-visual"
     }
   ],
   "promotion": {

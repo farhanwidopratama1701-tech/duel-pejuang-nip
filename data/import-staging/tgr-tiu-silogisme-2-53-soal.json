@@ -3,7 +3,7 @@
   "batch": "tgr-tiu-silogisme-2-53-soal",
   "generatedOn": "2026-12-19",
   "publicationStatus": "imported-to-local-bank",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "verified-source-visual",
   "source": {
     "pdf": "Silogisme #2 (53 Soal).pdf",
     "publisher": "Tegar Indera Hidayat",
@@ -11,7 +11,8 @@
     "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
     "collectionId": "sahatu-tiu",
     "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
-    "modelId": "model-baru"
+    "modelId": "model-baru",
+    "verificationNote": "Nama berkas PDF menyebut 53 Soal, tetapi halaman judul dan isi versi ini mencantumkan serta memuat 57 soal; seluruh 57 soal dicocokkan."
   },
   "counts": {
     "questions": 57,
@@ -35,7 +36,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 1 · Bagian A Diketahui (misalkan) p = berkas lengkap · q = permohonan diproses P1: p → q P2: p (berkas Pak Hadi lengkap) Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus ponens: p → q dan p benar, maka q benar.\n2. Jadi permohonan Pak Hadi diproses. Cek opsi ✗ A. Permohonan izin usaha Pak Hadi pasti disetujui. 'diproses' belum tentu 'disetujui'. ✗ B. Permohonan izin usaha Pak Hadi tidak diproses. Bertentangan dengan modus ponens. ✗ C. Permohonan yang berkasnya tidak lengkap pasti tidak diproses. Invers, tidak dijamin premis. ✓ D. Permohonan izin usaha Pak Hadi diproses. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: D",
+      "pembahasan": "Nomor 1 · Bagian A Diketahui (misalkan) p = berkas lengkap · q = permohonan diproses P1: p → q P2: p (berkas Pak Hadi lengkap)\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus ponens: p → q dan p benar, maka q benar.\n2. Jadi permohonan Pak Hadi diproses. Cek opsi\n✗ A. Permohonan izin usaha Pak Hadi pasti disetujui. 'diproses' belum tentu 'disetujui'.\n✗ B. Permohonan izin usaha Pak Hadi tidak diproses. Bertentangan dengan modus ponens.\n✗ C. Permohonan yang berkasnya tidak lengkap pasti tidak diproses. Invers, tidak dijamin premis.\n✓ D. Permohonan izin usaha Pak Hadi diproses. Sesuai hasil penyelesaian.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -65,7 +66,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 2 · Bagian A Diketahui (misalkan) p = lampu hijau · q = mesin siap P1: p → q P2: ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: p → q dan ~q, maka ~p.\n2. Jadi lampu indikator tidak menyala hijau. Cek opsi ✗ A. Lampu indikator menyala hijau. Bertentangan dengan modus tollens. Silogisme 1B ✗ B. Lampu indikator menyala merah. Belum tentu; lampu bisa mati atau warna lain. ✓ C. Lampu indikator tidak menyala hijau. Sesuai hasil penyelesaian. ✗ D. Setiap kali mesin siap digunakan, lampu indikator menyala hijau. Arah P1 dibalik. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: C",
+      "pembahasan": "Nomor 2 · Bagian A Diketahui (misalkan) p = lampu hijau · q = mesin siap P1: p → q P2: ~q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: p → q dan ~q, maka ~p.\n2. Jadi lampu indikator tidak menyala hijau. Cek opsi\n✗ A. Lampu indikator menyala hijau. Bertentangan dengan modus tollens. Silogisme 1B\n✗ B. Lampu indikator menyala merah. Belum tentu; lampu bisa mati atau warna lain.\n✓ C. Lampu indikator tidak menyala hijau. Sesuai hasil penyelesaian.\n✗ D. Setiap kali mesin siap digunakan, lampu indikator menyala hijau. Arah P1 dibalik.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: C",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -96,7 +97,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 5 Silogisme 2"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 3 · Bagian A Diketahui (misalkan) p = gerbang dibuka · q = sistem berfungsi P1: 'p hanya jika q' = p → q P2: ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Ubah 'hanya jika': yang di depan kata 'hanya jika' menjadi syarat awal panah, p → q.\n2. Modus tollens: ~q, maka ~p.\n3. Jadi gerbang tol tidak dibuka. Cek opsi ✗ A. Gerbang tol tetap dibuka pagi ini dengan pembayaran tunai. Bertentangan dengan premis. ✓ B. Gerbang tol tidak dibuka pagi ini. Sesuai hasil penyelesaian. ✗ C. Setiap kali sistem pembayaran elektronik berfungsi, gerbang tol pasti dibuka. Salah arah; 'hanya jika' berarti p → q. ✗ D. Sistem pembayaran elektronik segera diperbaiki. Informasi baru. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: B Silogisme 1B",
+      "pembahasan": "Nomor 3 · Bagian A Diketahui (misalkan) p = gerbang dibuka · q = sistem berfungsi P1: 'p hanya jika q' = p → q P2: ~q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Ubah 'hanya jika': yang di depan kata 'hanya jika' menjadi syarat awal panah, p → q.\n2. Modus tollens: ~q, maka ~p.\n3. Jadi gerbang tol tidak dibuka. Cek opsi\n✗ A. Gerbang tol tetap dibuka pagi ini dengan pembayaran tunai. Bertentangan dengan premis.\n✓ B. Gerbang tol tidak dibuka pagi ini. Sesuai hasil penyelesaian.\n✗ C. Setiap kali sistem pembayaran elektronik berfungsi, gerbang tol pasti dibuka. Salah arah; 'hanya jika' berarti p → q.\n✗ D. Sistem pembayaran elektronik segera diperbaiki. Informasi baru.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: B Silogisme 1B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -128,7 +129,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 4 · Bagian A Diketahui (misalkan) p = pendaftaran dibuka · q = isi data diri · r = nomor ujian terbit · s = cetak kartu P1: p → q P2: q → r P3: r → s P4: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Rantai: p → q → r → s, jadi p → s.\n2. p benar, maka s benar.\n3. Jadi peserta dapat mencetak kartu ujian. Cek opsi ✓ A. Peserta dapat mencetak kartu ujian. Sesuai hasil penyelesaian. ✗ B. Sistem tidak menerbitkan nomor ujian. Bertentangan dengan rantai. ✗ C. Peserta tidak mengisi data diri. Bertentangan dengan rantai. ✗ D. Peserta dinyatakan lulus ujian. Informasi baru. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: A",
+      "pembahasan": "Nomor 4 · Bagian A Diketahui (misalkan) p = pendaftaran dibuka · q = isi data diri · r = nomor ujian terbit · s = cetak kartu P1: p → q P2: q → r P3: r → s P4: p\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Rantai: p → q → r → s, jadi p → s.\n2. p benar, maka s benar.\n3. Jadi peserta dapat mencetak kartu ujian. Cek opsi\n✓ A. Peserta dapat mencetak kartu ujian. Sesuai hasil penyelesaian.\n✗ B. Sistem tidak menerbitkan nomor ujian. Bertentangan dengan rantai.\n✗ C. Peserta tidak mengisi data diri. Bertentangan dengan rantai.\n✗ D. Peserta dinyatakan lulus ujian. Informasi baru.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: A",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -158,7 +159,7 @@
         "E": "Hasil uji laboratorium Maya negatif dan gejalanya tidak muncul selama lima hari. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Silogisme 2"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 5 · Bagian A Diketahui (misalkan) p = hasil lab negatif · q = gejala tidak muncul 5 hari · r = dinyatakan sembuh P1: (p ∧ q) → r P2: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: ~r, maka ~(p ∧ q).\n2. Hukum De Morgan: ~(p ∧ q) = ~p ∨ ~q. Silogisme 1B\n3. Jadi hasil lab tidak negatif ATAU gejala muncul (minimal salah satu). Cek opsi ✗ A. Hasil uji laboratorium Maya tidak negatif. Belum tentu; cukup salah satu syarat gagal. ✗ B. Gejala Maya muncul dalam lima hari tersebut. Belum tentu; cukup salah satu syarat gagal. ✗ C. Hasil uji laboratorium Maya tidak negatif dan gejalanya muncul dalam lima hari tersebut. Terlalu kuat; tidak harus dua-duanya gagal. ✓ D. Hasil uji laboratorium Maya tidak negatif atau gejalanya muncul dalam lima hari tersebut. Sesuai hasil penyelesaian. ✗ E. Hasil uji laboratorium Maya negatif dan gejalanya tidak muncul selama lima hari. Bertentangan dengan modus tollens. ✓ Jawaban: D",
+      "pembahasan": "Nomor 5 · Bagian A Diketahui (misalkan) p = hasil lab negatif · q = gejala tidak muncul 5 hari · r = dinyatakan sembuh P1: (p ∧ q) → r P2: ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: ~r, maka ~(p ∧ q).\n2. Hukum De Morgan: ~(p ∧ q) = ~p ∨ ~q. Silogisme 1B\n3. Jadi hasil lab tidak negatif ATAU gejala muncul (minimal salah satu). Cek opsi\n✗ A. Hasil uji laboratorium Maya tidak negatif. Belum tentu; cukup salah satu syarat gagal.\n✗ B. Gejala Maya muncul dalam lima hari tersebut. Belum tentu; cukup salah satu syarat gagal.\n✗ C. Hasil uji laboratorium Maya tidak negatif dan gejalanya muncul dalam lima hari tersebut. Terlalu kuat; tidak harus dua-duanya gagal.\n✓ D. Hasil uji laboratorium Maya tidak negatif atau gejalanya muncul dalam lima hari tersebut. Sesuai hasil penyelesaian.\n✗ E. Hasil uji laboratorium Maya negatif dan gejalanya tidak muncul selama lima hari. Bertentangan dengan modus tollens. ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -190,7 +191,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 6 · Bagian A Diketahui (misalkan) p = anggaran disetujui · q = pengadaan dimulai · r = alat tiba bulan depan P1: p → q P2: q → r P3: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P2 (kontra) ~r → ~q P1 (kontra) ~q → ~p Jadi ~r → ~p\n1. ~r, maka ~q (modus tollens P2).\n2. ~q, maka ~p (modus tollens P1).\n3. Jadi ~p ∧ ~q. Cek opsi ✓ A. Anggaran tidak disetujui dan pengadaan peralatan tidak dimulai. Sesuai hasil penyelesaian. ✗ B. Anggaran disetujui, tetapi pengadaan peralatan belum dimulai. Bertentangan dengan P1. ✗ C. Pengadaan peralatan dimulai, tetapi peralatan terlambat tiba. Bertentangan dengan P2. ✗ D. Anggaran tidak disetujui, tetapi pengadaan peralatan sudah dimulai. Bertentangan; q pasti salah. Silogisme 1B ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: A",
+      "pembahasan": "Nomor 6 · Bagian A Diketahui (misalkan) p = anggaran disetujui · q = pengadaan dimulai · r = alat tiba bulan depan P1: p → q P2: q → r P3: ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P2 (kontra) ~r → ~q P1 (kontra) ~q → ~p Jadi ~r → ~p\n1. ~r, maka ~q (modus tollens P2).\n2. ~q, maka ~p (modus tollens P1).\n3. Jadi ~p ∧ ~q. Cek opsi\n✓ A. Anggaran tidak disetujui dan pengadaan peralatan tidak dimulai. Sesuai hasil penyelesaian.\n✗ B. Anggaran disetujui, tetapi pengadaan peralatan belum dimulai. Bertentangan dengan P1.\n✗ C. Pengadaan peralatan dimulai, tetapi peralatan terlambat tiba. Bertentangan dengan P2.\n✗ D. Anggaran tidak disetujui, tetapi pengadaan peralatan sudah dimulai. Bertentangan; q pasti salah. Silogisme 1B\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: A",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -221,7 +222,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 7 · Bagian A Diketahui (misalkan) p = pameran dibuka · q = izin terbit · r = proposal diverifikasi P1: p → q P2: q → r P3: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → q → r, kontraposisinya ~r → ~q → ~p.\n2. ~r benar, maka ~p.\n3. Jadi pameran produk tidak dibuka. Cek opsi ✗ A. Pameran produk dibuka tanpa izin keramaian. Bertentangan dengan P1. ✗ B. Izin keramaian terbit. Bertentangan dengan P2. ✓ C. Pameran produk tidak dibuka. Sesuai hasil penyelesaian. ✗ D. Pameran produk pasti dibuka setelah proposal diverifikasi. Salah arah; verifikasi hanya syarat. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: C",
+      "pembahasan": "Nomor 7 · Bagian A Diketahui (misalkan) p = pameran dibuka · q = izin terbit · r = proposal diverifikasi P1: p → q P2: q → r P3: ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → q → r, kontraposisinya ~r → ~q → ~p.\n2. ~r benar, maka ~p.\n3. Jadi pameran produk tidak dibuka. Cek opsi\n✗ A. Pameran produk dibuka tanpa izin keramaian. Bertentangan dengan P1.\n✗ B. Izin keramaian terbit. Bertentangan dengan P2.\n✓ C. Pameran produk tidak dibuka. Sesuai hasil penyelesaian.\n✗ D. Pameran produk pasti dibuka setelah proposal diverifikasi. Salah arah; verifikasi hanya syarat.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: C",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -251,7 +252,7 @@
         "E": "Belum dapat dipastikan apakah Dewi memperoleh sertifikat."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 8 · Bagian A Diketahui (misalkan) p = selesai seluruh modul · q = dapat sertifikat P1: p → q P2: ~p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Bentuknya p → q dan ~p. Ini BUKAN modus tollens. Silogisme 1B\n2. Jika p salah, q boleh benar boleh salah (sertifikat bisa diperoleh dengan cara lain).\n3. Jadi belum dapat dipastikan. Cek opsi ✗ A. Dewi tidak memperoleh sertifikat. Menyangkal anteseden (invers), tidak sah. ✗ B. Dewi memperoleh sertifikat. Belum tentu; premis tidak mengatur peserta yang tidak menyelesaikan modul (invers). ✗ C. Dewi mengulang modul yang belum selesai. Informasi baru. ✗ D. Semua peserta yang tidak menyelesaikan seluruh modul tidak memperoleh sertifikat. Invers P1, tidak dijamin. ✓ E. Belum dapat dipastikan apakah Dewi memperoleh sertifikat. Sesuai hasil penyelesaian. ✓ Jawaban: E",
+      "pembahasan": "Nomor 8 · Bagian A Diketahui (misalkan) p = selesai seluruh modul · q = dapat sertifikat P1: p → q P2: ~p\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Bentuknya p → q dan ~p. Ini BUKAN modus tollens. Silogisme 1B\n2. Jika p salah, q boleh benar boleh salah (sertifikat bisa diperoleh dengan cara lain).\n3. Jadi belum dapat dipastikan. Cek opsi\n✗ A. Dewi tidak memperoleh sertifikat. Menyangkal anteseden (invers), tidak sah.\n✗ B. Dewi memperoleh sertifikat. Belum tentu; premis tidak mengatur peserta yang tidak menyelesaikan modul (invers).\n✗ C. Dewi mengulang modul yang belum selesai. Informasi baru.\n✗ D. Semua peserta yang tidak menyelesaikan seluruh modul tidak memperoleh sertifikat. Invers P1, tidak dijamin.\n✓ E. Belum dapat dipastikan apakah Dewi memperoleh sertifikat. Sesuai hasil penyelesaian. ✓\nJawaban: E",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -282,7 +283,7 @@
         "E": "Kelengkapan dokumen pendukung Desa Randu belum dapat dipastikan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Silogisme 2"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 9 · Bagian A Diketahui (misalkan) p = dokumen lengkap · q = dana cair P1: p → q P2: q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Bentuknya p → q dan q. Ini BUKAN modus ponens.\n2. q bisa benar karena alasan lain, jadi p tidak dapat dipastikan.\n3. Jadi kelengkapan dokumen Desa Randu belum dapat dipastikan. Cek opsi ✗ A. Seluruh dokumen pendukung Desa Randu lengkap. Membenarkan konsekuen, tidak sah. ✗ B. Sebagian dokumen pendukung Desa Randu tidak lengkap. Belum tentu; dana cair tidak membuktikan dokumen lengkap, tetapi juga tidak membuktikan tidak lengkap. ✗ C. Dana kegiatan Desa Randu dicairkan secara tidak sah. Informasi baru. ✗ D. Setiap dana kegiatan yang cair pasti berasal dari dokumen yang lengkap. Arah P1 dibalik. ✓ E. Kelengkapan dokumen pendukung Desa Randu belum dapat dipastikan. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme 1B",
+      "pembahasan": "Nomor 9 · Bagian A Diketahui (misalkan) p = dokumen lengkap · q = dana cair P1: p → q P2: q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Bentuknya p → q dan q. Ini BUKAN modus ponens.\n2. q bisa benar karena alasan lain, jadi p tidak dapat dipastikan.\n3. Jadi kelengkapan dokumen Desa Randu belum dapat dipastikan. Cek opsi\n✗ A. Seluruh dokumen pendukung Desa Randu lengkap. Membenarkan konsekuen, tidak sah.\n✗ B. Sebagian dokumen pendukung Desa Randu tidak lengkap. Belum tentu; dana cair tidak membuktikan dokumen lengkap, tetapi juga tidak membuktikan tidak lengkap.\n✗ C. Dana kegiatan Desa Randu dicairkan secara tidak sah. Informasi baru.\n✗ D. Setiap dana kegiatan yang cair pasti berasal dari dokumen yang lengkap. Arah P1 dibalik.\n✓ E. Kelengkapan dokumen pendukung Desa Randu belum dapat dipastikan. Sesuai hasil penyelesaian. ✓\nJawaban: E Silogisme 1B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -314,7 +315,7 @@
         "E": "Pintu dibuka petugas keamanan tanpa kartu akses yang valid."
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 10 · Bagian A Diketahui (misalkan) p = pintu terbuka · q = kartu valid · r = PIN benar P1: 'p hanya jika (q ∧ r)' = p → (q ∧ r) P2: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus ponens: p benar, maka q ∧ r benar.\n2. Jadi kartu akses valid dan PIN benar. Cek opsi ✗ A. Kartu akses valid, tetapi kode PIN salah. Bertentangan; keduanya wajib terpenuhi. ✗ B. Kode PIN benar, tetapi kartu akses tidak valid. Bertentangan; keduanya wajib terpenuhi. ✗ C. Setiap kali kartu akses valid dan kode PIN benar, pintu pasti terbuka. Salah arah; itu hanya syarat. ✓ D. Kartu akses valid dan kode PIN benar. Sesuai hasil penyelesaian. ✗ E. Pintu dibuka petugas keamanan tanpa kartu akses yang valid. Bertentangan dengan premis. ✓ Jawaban: D",
+      "pembahasan": "Nomor 10 · Bagian A Diketahui (misalkan) p = pintu terbuka · q = kartu valid · r = PIN benar P1: 'p hanya jika (q ∧ r)' = p → (q ∧ r) P2: p\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus ponens: p benar, maka q ∧ r benar.\n2. Jadi kartu akses valid dan PIN benar. Cek opsi\n✗ A. Kartu akses valid, tetapi kode PIN salah. Bertentangan; keduanya wajib terpenuhi.\n✗ B. Kode PIN benar, tetapi kartu akses tidak valid. Bertentangan; keduanya wajib terpenuhi.\n✗ C. Setiap kali kartu akses valid dan kode PIN benar, pintu pasti terbuka. Salah arah; itu hanya syarat.\n✓ D. Kartu akses valid dan kode PIN benar. Sesuai hasil penyelesaian.\n✗ E. Pintu dibuka petugas keamanan tanpa kartu akses yang valid. Bertentangan dengan premis. ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -344,7 +345,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 11 · Bagian A Diketahui (misalkan) p = bendungan dibuka · q = banjir naik · r = jalur wisata ditutup P1: p → (q ∧ r) P2: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~r membuat (q ∧ r) salah.\n2. Modus tollens: maka ~p.\n3. Tentang q (banjir) tidak ada kepastian. Cek opsi ✗ A. Banjir di hilir tidak meningkat. Belum tentu; banjir bisa naik karena sebab lain. ✓ B. Bendungan tidak dibuka. Sesuai hasil penyelesaian. ✗ C. Banjir di hilir meningkat. Belum tentu; bendungan tidak dibuka, jadi keadaan banjir di hilir tidak dapat dipastikan. Silogisme 1B ✗ D. Bendungan dibuka, tetapi banjir di hilir tidak meningkat. Bertentangan dengan P1. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: B",
+      "pembahasan": "Nomor 11 · Bagian A Diketahui (misalkan) p = bendungan dibuka · q = banjir naik · r = jalur wisata ditutup P1: p → (q ∧ r) P2: ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~r membuat (q ∧ r) salah.\n2. Modus tollens: maka ~p.\n3. Tentang q (banjir) tidak ada kepastian. Cek opsi\n✗ A. Banjir di hilir tidak meningkat. Belum tentu; banjir bisa naik karena sebab lain.\n✓ B. Bendungan tidak dibuka. Sesuai hasil penyelesaian.\n✗ C. Banjir di hilir meningkat. Belum tentu; bendungan tidak dibuka, jadi keadaan banjir di hilir tidak dapat dipastikan. Silogisme 1B\n✗ D. Bendungan dibuka, tetapi banjir di hilir tidak meningkat. Bertentangan dengan P1.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -375,7 +376,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 12 · Bagian A Diketahui (misalkan) p = seluruh instruktur hadir · q = pelatihan ditunda P1: 'q, kecuali jika p' = ~p → q P2: ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Ubah 'kecuali jika': 'q, kecuali jika p' berarti 'jika tidak p, maka q'.\n2. ~p → q dan ~q, maka p (modus tollens).\n3. Jadi seluruh instruktur hadir. Cek opsi ✓ A. Seluruh instruktur hadir. Sesuai hasil penyelesaian. ✗ B. Ada instruktur yang tidak hadir. Bertentangan dengan modus tollens. ✗ C. Pelatihan tahap lanjutan dibatalkan. Informasi baru. ✗ D. Ada instruktur yang tidak hadir, tetapi pelatihan tetap berjalan. Bertentangan dengan P1. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: A",
+      "pembahasan": "Nomor 12 · Bagian A Diketahui (misalkan) p = seluruh instruktur hadir · q = pelatihan ditunda P1: 'q, kecuali jika p' = ~p → q P2: ~q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Ubah 'kecuali jika': 'q, kecuali jika p' berarti 'jika tidak p, maka q'.\n2. ~p → q dan ~q, maka p (modus tollens).\n3. Jadi seluruh instruktur hadir. Cek opsi\n✓ A. Seluruh instruktur hadir. Sesuai hasil penyelesaian.\n✗ B. Ada instruktur yang tidak hadir. Bertentangan dengan modus tollens.\n✗ C. Pelatihan tahap lanjutan dibatalkan. Informasi baru.\n✗ D. Ada instruktur yang tidak hadir, tetapi pelatihan tetap berjalan. Bertentangan dengan P1.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: A",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -405,7 +406,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Silogisme 2"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 13 · Bagian A Diketahui (misalkan) p = pompa menyala · q = tekanan naik · r = katup terbuka P1: p → q P2: q → r P3: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r Silogisme 1B\n1. Rantai: p → q → r.\n2. p benar, maka r benar.\n3. Jadi katup pengaman terbuka. Cek opsi ✗ A. Tekanan air tidak meningkat. Bertentangan dengan P1. ✓ B. Katup pengaman terbuka. Sesuai hasil penyelesaian. ✗ C. Katup pengaman tertutup. Bertentangan dengan rantai. ✗ D. Pompa hidran dinyalakan karena katup pengaman terbuka. Sebab-akibat dibalik. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: B",
+      "pembahasan": "Nomor 13 · Bagian A Diketahui (misalkan) p = pompa menyala · q = tekanan naik · r = katup terbuka P1: p → q P2: q → r P3: p\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r Silogisme 1B\n1. Rantai: p → q → r.\n2. p benar, maka r benar.\n3. Jadi katup pengaman terbuka. Cek opsi\n✗ A. Tekanan air tidak meningkat. Bertentangan dengan P1.\n✓ B. Katup pengaman terbuka. Sesuai hasil penyelesaian.\n✗ C. Katup pengaman tertutup. Bertentangan dengan rantai.\n✗ D. Pompa hidran dinyalakan karena katup pengaman terbuka. Sebab-akibat dibalik.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -437,7 +438,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 14 · Bagian A Diketahui (misalkan) p = lulus seleksi · q = nilai tulis capai batas · r = ikut seluruh bimbingan P1: p → q P2: q → r P3: p (Raka lulus) Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. 'Hanya jika' diubah menjadi panah: p → q, q → r.\n2. Rantai: p → q → r. p benar, maka r benar.\n3. Jadi Raka mengikuti seluruh sesi bimbingan. Cek opsi ✗ A. Raka hanya mengikuti sebagian sesi bimbingan. Bertentangan dengan rantai. ✓ B. Raka mengikuti seluruh sesi bimbingan. Sesuai hasil penyelesaian. ✗ C. Nilai ujian tulis Raka tidak mencapai batas minimum. Bertentangan dengan P1. Silogisme 1B ✗ D. Setiap peserta yang mengikuti seluruh sesi bimbingan pasti lulus seleksi. Salah arah; bimbingan hanya syarat. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: B",
+      "pembahasan": "Nomor 14 · Bagian A Diketahui (misalkan) p = lulus seleksi · q = nilai tulis capai batas · r = ikut seluruh bimbingan P1: p → q P2: q → r P3: p (Raka lulus)\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. 'Hanya jika' diubah menjadi panah: p → q, q → r.\n2. Rantai: p → q → r. p benar, maka r benar.\n3. Jadi Raka mengikuti seluruh sesi bimbingan. Cek opsi\n✗ A. Raka hanya mengikuti sebagian sesi bimbingan. Bertentangan dengan rantai.\n✓ B. Raka mengikuti seluruh sesi bimbingan. Sesuai hasil penyelesaian.\n✗ C. Nilai ujian tulis Raka tidak mencapai batas minimum. Bertentangan dengan P1. Silogisme 1B\n✗ D. Setiap peserta yang mengikuti seluruh sesi bimbingan pasti lulus seleksi. Salah arah; bimbingan hanya syarat.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -468,7 +469,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 15 · Bagian A Diketahui (misalkan) p = bahan baku naik · q = naikkan harga jual · r = kurangi produksi P1: p → (q ∨ r) P2: ~q ∧ ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~q ∧ ~r sama dengan ~(q ∨ r) (De Morgan).\n2. Modus tollens: maka ~p.\n3. Jadi harga bahan baku tidak naik. Cek opsi ✗ A. Harga bahan baku naik. Bertentangan dengan modus tollens. ✗ B. Harga bahan baku turun. Belum tentu; 'tidak naik' bisa juga tetap. ✗ C. Perusahaan menambah volume produksi. Belum tentu; 'tidak mengurangi' bisa juga tetap. ✓ D. Harga bahan baku tidak naik. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: D",
+      "pembahasan": "Nomor 15 · Bagian A Diketahui (misalkan) p = bahan baku naik · q = naikkan harga jual · r = kurangi produksi P1: p → (q ∨ r) P2: ~q ∧ ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~q ∧ ~r sama dengan ~(q ∨ r) (De Morgan).\n2. Modus tollens: maka ~p.\n3. Jadi harga bahan baku tidak naik. Cek opsi\n✗ A. Harga bahan baku naik. Bertentangan dengan modus tollens.\n✗ B. Harga bahan baku turun. Belum tentu; 'tidak naik' bisa juga tetap.\n✗ C. Perusahaan menambah volume produksi. Belum tentu; 'tidak mengurangi' bisa juga tetap.\n✓ D. Harga bahan baku tidak naik. Sesuai hasil penyelesaian.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -498,7 +499,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 16 · Bagian A Diketahui (misalkan) p = terima tunjangan · q = hadir ≥ 90% · r = sedang disanksi P1: p → (q ∧ ~r) P2: r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. r benar membuat (q ∧ ~r) salah.\n2. Modus tollens: ~p. Silogisme 1B\n3. Jadi Pak Wira tidak menerima tunjangan kinerja. Cek opsi ✗ A. Pak Wira hadir kurang dari 90 persen. Belum tentu; kehadirannya tidak diketahui. ✗ B. Pak Wira hadir sekurang-kurangnya 90 persen. Belum tentu; kehadiran Pak Wira tidak dibahas, yang pasti hanya ia tidak menerima tunjangan. ✓ C. Pak Wira tidak menerima tunjangan kinerja. Sesuai hasil penyelesaian. ✗ D. Pak Wira menerima tunjangan kinerja karena kehadirannya baik. Bertentangan dengan P1. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: C",
+      "pembahasan": "Nomor 16 · Bagian A Diketahui (misalkan) p = terima tunjangan · q = hadir ≥ 90% · r = sedang disanksi P1: p → (q ∧ ~r) P2: r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. r benar membuat (q ∧ ~r) salah.\n2. Modus tollens: ~p. Silogisme 1B\n3. Jadi Pak Wira tidak menerima tunjangan kinerja. Cek opsi\n✗ A. Pak Wira hadir kurang dari 90 persen. Belum tentu; kehadirannya tidak diketahui.\n✗ B. Pak Wira hadir sekurang-kurangnya 90 persen. Belum tentu; kehadiran Pak Wira tidak dibahas, yang pasti hanya ia tidak menerima tunjangan.\n✓ C. Pak Wira tidak menerima tunjangan kinerja. Sesuai hasil penyelesaian.\n✗ D. Pak Wira menerima tunjangan kinerja karena kehadirannya baik. Bertentangan dengan P1.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: C",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -529,7 +530,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Silogisme 2"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 17 · Bagian A Diketahui (misalkan) p = dana cukup · q = izin lengkap · r = konstruksi dimulai P1: (p ∧ q) → r P2: ~r P3: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: ~(p ∧ q) = ~p ∨ ~q.\n2. p benar, jadi ~p gugur. Tersisa ~q.\n3. Jadi izin Proyek Taman Kota tidak lengkap. Cek opsi ✗ A. Izin Proyek Taman Kota lengkap. Bertentangan dengan hasil. ✗ B. Dana Proyek Taman Kota tidak cukup. Bertentangan dengan premis. ✓ C. Izin Proyek Taman Kota tidak lengkap. Sesuai hasil penyelesaian. ✗ D. Dana Proyek Taman Kota tidak cukup dan izinnya tidak lengkap. Bertentangan; dana cukup. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: C Silogisme 1B",
+      "pembahasan": "Nomor 17 · Bagian A Diketahui (misalkan) p = dana cukup · q = izin lengkap · r = konstruksi dimulai P1: (p ∧ q) → r P2: ~r P3: p\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: ~(p ∧ q) = ~p ∨ ~q.\n2. p benar, jadi ~p gugur. Tersisa ~q.\n3. Jadi izin Proyek Taman Kota tidak lengkap. Cek opsi\n✗ A. Izin Proyek Taman Kota lengkap. Bertentangan dengan hasil.\n✗ B. Dana Proyek Taman Kota tidak cukup. Bertentangan dengan premis.\n✓ C. Izin Proyek Taman Kota tidak lengkap. Sesuai hasil penyelesaian.\n✗ D. Dana Proyek Taman Kota tidak cukup dan izinnya tidak lengkap. Bertentangan; dana cukup.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: C Silogisme 1B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -561,7 +562,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 18 · Bagian A Diketahui (misalkan) p = verifikasi selesai · q = bantuan dihentikan · r = semua desa sudah unggah P1: 'q, kecuali jika p' = ~p → q P2: p → r P3: ~r (Desa Mulya belum unggah) Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P2 (kontra) ~r → ~p P1 ~p → q Jadi ~r → q\n1. ~r, maka ~p (modus tollens P2).\n2. ~p, maka q (modus ponens P1).\n3. Jadi penyaluran bantuan dihentikan. Cek opsi ✗ A. Verifikasi data telah selesai. Bertentangan dengan P2. ✗ B. Penyaluran bantuan tetap berjalan. Bertentangan dengan P1. ✗ C. Semua desa penerima selain Desa Mulya telah mengunggah laporan. Informasi baru. ✓ D. Penyaluran bantuan dihentikan. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: D",
+      "pembahasan": "Nomor 18 · Bagian A Diketahui (misalkan) p = verifikasi selesai · q = bantuan dihentikan · r = semua desa sudah unggah P1: 'q, kecuali jika p' = ~p → q P2: p → r P3: ~r (Desa Mulya belum unggah)\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P2 (kontra) ~r → ~p P1 ~p → q Jadi ~r → q\n1. ~r, maka ~p (modus tollens P2).\n2. ~p, maka q (modus ponens P1).\n3. Jadi penyaluran bantuan dihentikan. Cek opsi\n✗ A. Verifikasi data telah selesai. Bertentangan dengan P2.\n✗ B. Penyaluran bantuan tetap berjalan. Bertentangan dengan P1.\n✗ C. Semua desa penerima selain Desa Mulya telah mengunggah laporan. Informasi baru.\n✓ D. Penyaluran bantuan dihentikan. Sesuai hasil penyelesaian.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -591,7 +592,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 19 · Bagian A Diketahui (misalkan) p = Pandu jaga · q = Qori jaga · r = Rangga jaga P1: p → ~q P2: ~q → r P3: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P2 (kontra) ~r → q P1 (kontra) q → ~p Silogisme 1B Jadi ~r → ~p\n1. ~r, maka q (modus tollens P2).\n2. q, maka ~p (modus tollens P1).\n3. Jadi Qori berjaga dan Pandu tidak. Cek opsi ✓ A. Qori berjaga dan Pandu tidak berjaga. Sesuai hasil penyelesaian. ✗ B. Pandu berjaga dan Qori tidak berjaga. Bertentangan dengan hasil. ✗ C. Qori dan Pandu sama-sama berjaga. Bertentangan dengan P1. ✗ D. Qori dan Pandu sama-sama tidak berjaga. Bertentangan; Qori pasti berjaga. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: A",
+      "pembahasan": "Nomor 19 · Bagian A Diketahui (misalkan) p = Pandu jaga · q = Qori jaga · r = Rangga jaga P1: p → ~q P2: ~q → r P3: ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P2 (kontra) ~r → q P1 (kontra) q → ~p Silogisme 1B Jadi ~r → ~p\n1. ~r, maka q (modus tollens P2).\n2. q, maka ~p (modus tollens P1).\n3. Jadi Qori berjaga dan Pandu tidak. Cek opsi\n✓ A. Qori berjaga dan Pandu tidak berjaga. Sesuai hasil penyelesaian.\n✗ B. Pandu berjaga dan Qori tidak berjaga. Bertentangan dengan hasil.\n✗ C. Qori dan Pandu sama-sama berjaga. Bertentangan dengan P1.\n✗ D. Qori dan Pandu sama-sama tidak berjaga. Bertentangan; Qori pasti berjaga.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: A",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -622,7 +623,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Silogisme 2"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 20 · Bagian A Diketahui (misalkan) p = antrean > 500 · q = layanan akhir pekan dibuka · r = petugas lembur P1: 'q jika p' = p → q P2: q → r P3: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Hati-hati urutan: 'q jika p' artinya p → q (yang setelah kata 'jika' adalah syarat).\n2. Kontraposisi rantai: ~r → ~q → ~p.\n3. Jadi antrean pekan ini tidak melebihi 500 pemohon. Cek opsi ✗ A. Antrean paspor pekan ini melebihi 500 pemohon. Bertentangan dengan hasil. ✗ B. Kantor imigrasi membuka layanan akhir pekan. Bertentangan dengan P2. ✗ C. Setiap kali layanan akhir pekan dibuka, antrean pasti melebihi 500 pemohon. Arah P1 dibalik. Silogisme 1B ✓ D. Antrean paspor pekan ini tidak melebihi 500 pemohon. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: D",
+      "pembahasan": "Nomor 20 · Bagian A Diketahui (misalkan) p = antrean > 500 · q = layanan akhir pekan dibuka · r = petugas lembur P1: 'q jika p' = p → q P2: q → r P3: ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Hati-hati urutan: 'q jika p' artinya p → q (yang setelah kata 'jika' adalah syarat).\n2. Kontraposisi rantai: ~r → ~q → ~p.\n3. Jadi antrean pekan ini tidak melebihi 500 pemohon. Cek opsi\n✗ A. Antrean paspor pekan ini melebihi 500 pemohon. Bertentangan dengan hasil.\n✗ B. Kantor imigrasi membuka layanan akhir pekan. Bertentangan dengan P2.\n✗ C. Setiap kali layanan akhir pekan dibuka, antrean pasti melebihi 500 pemohon. Arah P1 dibalik. Silogisme 1B\n✓ D. Antrean paspor pekan ini tidak melebihi 500 pemohon. Sesuai hasil penyelesaian.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -654,7 +655,7 @@
         "E": "Jika status Bendung Sidorejo tidak Siaga, curah hujan di hulu tidak melebihi 100 mm."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 21 · Bagian A Diketahui (misalkan) p = hujan hulu > 100 mm · q = debit naik · r = status Siaga P1: p → q P2: q → r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → r.\n2. Bentuk yang setara hanya kontraposisinya: ~r → ~p.\n3. Konvers (r → p) dan invers (~p → ~r) tidak setara. Cek opsi ✗ A. Jika status Bendung Sidorejo Siaga, curah hujan di hulu melebihi 100 mm. Konvers, tidak sah. ✗ B. Jika curah hujan di hulu tidak melebihi 100 mm, status Bendung Sidorejo tidak Siaga. Invers, tidak sah. ✗ C. Jika debit Sungai Wulan naik, curah hujan di hulu melebihi 100 mm. Konvers P1, tidak sah. ✗ D. Curah hujan di hulu melebihi 100 mm dan status Bendung Sidorejo Siaga. Belum tentu; premis tidak menyatakan fakta. ✓ E. Jika status Bendung Sidorejo tidak Siaga, curah hujan di hulu tidak melebihi 100 mm. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme 1B",
+      "pembahasan": "Nomor 21 · Bagian A Diketahui (misalkan) p = hujan hulu > 100 mm · q = debit naik · r = status Siaga P1: p → q P2: q → r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → r.\n2. Bentuk yang setara hanya kontraposisinya: ~r → ~p.\n3. Konvers (r → p) dan invers (~p → ~r) tidak setara. Cek opsi\n✗ A. Jika status Bendung Sidorejo Siaga, curah hujan di hulu melebihi 100 mm. Konvers, tidak sah.\n✗ B. Jika curah hujan di hulu tidak melebihi 100 mm, status Bendung Sidorejo tidak Siaga. Invers, tidak sah.\n✗ C. Jika debit Sungai Wulan naik, curah hujan di hulu melebihi 100 mm. Konvers P1, tidak sah.\n✗ D. Curah hujan di hulu melebihi 100 mm dan status Bendung Sidorejo Siaga. Belum tentu; premis tidak menyatakan fakta.\n✓ E. Jika status Bendung Sidorejo tidak Siaga, curah hujan di hulu tidak melebihi 100 mm. Sesuai hasil penyelesaian. ✓\nJawaban: E Silogisme 1B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -685,7 +686,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Silogisme 2"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 22 · Bagian A Diketahui (misalkan) p = ditandatangani kepala dinas · q = surat berlaku P1: ~p → ~q P2: q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: negasi dari ~q adalah q (benar), maka negasi dari ~p, yaitu p.\n2. Jadi SK Bu Sinta ditandatangani kepala dinas. Cek opsi ✓ A. Surat keputusan pengangkatan Bu Sinta ditandatangani kepala dinas. Sesuai hasil penyelesaian. ✗ B. Surat keputusan pengangkatan Bu Sinta tidak ditandatangani kepala dinas. Bertentangan dengan modus tollens. ✗ C. Setiap surat keputusan yang ditandatangani kepala dinas pasti berlaku. Invers P1, tidak dijamin. ✗ D. Surat keputusan itu berlaku karena dibubuhi stempel dinas. Informasi baru. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: A",
+      "pembahasan": "Nomor 22 · Bagian A Diketahui (misalkan) p = ditandatangani kepala dinas · q = surat berlaku P1: ~p → ~q P2: q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: negasi dari ~q adalah q (benar), maka negasi dari ~p, yaitu p.\n2. Jadi SK Bu Sinta ditandatangani kepala dinas. Cek opsi\n✓ A. Surat keputusan pengangkatan Bu Sinta ditandatangani kepala dinas. Sesuai hasil penyelesaian.\n✗ B. Surat keputusan pengangkatan Bu Sinta tidak ditandatangani kepala dinas. Bertentangan dengan modus tollens.\n✗ C. Setiap surat keputusan yang ditandatangani kepala dinas pasti berlaku. Invers P1, tidak dijamin.\n✗ D. Surat keputusan itu berlaku karena dibubuhi stempel dinas. Informasi baru.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: A",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -716,7 +717,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 23 · Bagian A Diketahui (misalkan) p = rapat warga · q = undangan disebar · r = balai disiapkan · s = posyandu pindah P1: p → q P2: q → r P3: r → s P4: ~s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. 'Bila', 'setiap kali', dan 'apabila' semuanya berarti 'jika'.\n2. Kontraposisi rantai: ~s → ~r → ~q → ~p. Silogisme 1B\n3. Jadi lurah tidak mengadakan rapat warga. Cek opsi ✗ A. Lurah mengadakan rapat warga, tetapi pengurus RT tidak menyebarkan undangan. Bertentangan dengan P1. ✓ B. Lurah tidak mengadakan rapat warga hari ini. Sesuai hasil penyelesaian. ✗ C. Karang taruna menyiapkan balai warga hari ini. Bertentangan dengan P3. ✗ D. Pengurus RT menyebarkan undangan, tetapi balai warga tidak disiapkan. Bertentangan dengan P2. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: B",
+      "pembahasan": "Nomor 23 · Bagian A Diketahui (misalkan) p = rapat warga · q = undangan disebar · r = balai disiapkan · s = posyandu pindah P1: p → q P2: q → r P3: r → s P4: ~s\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. 'Bila', 'setiap kali', dan 'apabila' semuanya berarti 'jika'.\n2. Kontraposisi rantai: ~s → ~r → ~q → ~p. Silogisme 1B\n3. Jadi lurah tidak mengadakan rapat warga. Cek opsi\n✗ A. Lurah mengadakan rapat warga, tetapi pengurus RT tidak menyebarkan undangan. Bertentangan dengan P1.\n✓ B. Lurah tidak mengadakan rapat warga hari ini. Sesuai hasil penyelesaian.\n✗ C. Karang taruna menyiapkan balai warga hari ini. Bertentangan dengan P3.\n✗ D. Pengurus RT menyebarkan undangan, tetapi balai warga tidak disiapkan. Bertentangan dengan P2.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -747,7 +748,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Silogisme 2"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 24 · Bagian A Diketahui (misalkan) p = target tercapai · q = patuh prosedur · r = SKP sangat baik · s = tambahan tunjangan P1: (p ∧ q) → r P2: r → s P3: s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Rantai: (p ∧ q) → r → s.\n2. Yang diketahui benar adalah ujung rantai (s). Dari ujung yang benar tidak bisa ditarik apa pun ke belakang.\n3. Jadi tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Penilaian SKP Bu Laras berpredikat sangat baik. Membenarkan konsekuen, tidak sah. ✗ B. Bu Laras menyelesaikan target kinerja dan mematuhi prosedur. Membenarkan konsekuen, tidak sah. ✗ C. Bu Laras tidak mematuhi prosedur. Belum tentu; berhak atas tunjangan tidak membuktikan apa pun tentang syaratnya (konvers). ✗ D. Penilaian SKP Bu Laras tidak berpredikat sangat baik. Belum tentu; SKP-nya bisa sangat baik, bisa juga tidak. ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme 1B",
+      "pembahasan": "Nomor 24 · Bagian A Diketahui (misalkan) p = target tercapai · q = patuh prosedur · r = SKP sangat baik · s = tambahan tunjangan P1: (p ∧ q) → r P2: r → s P3: s\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Rantai: (p ∧ q) → r → s.\n2. Yang diketahui benar adalah ujung rantai (s). Dari ujung yang benar tidak bisa ditarik apa pun ke belakang.\n3. Jadi tidak dapat ditarik kesimpulan. Cek opsi\n✗ A. Penilaian SKP Bu Laras berpredikat sangat baik. Membenarkan konsekuen, tidak sah.\n✗ B. Bu Laras menyelesaikan target kinerja dan mematuhi prosedur. Membenarkan konsekuen, tidak sah.\n✗ C. Bu Laras tidak mematuhi prosedur. Belum tentu; berhak atas tunjangan tidak membuktikan apa pun tentang syaratnya (konvers).\n✗ D. Penilaian SKP Bu Laras tidak berpredikat sangat baik. Belum tentu; SKP-nya bisa sangat baik, bisa juga tidak.\n✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓\nJawaban: E Silogisme 1B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -779,7 +780,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 25 · Bagian A Diketahui (misalkan) p = ijazah sesuai · q = pengalaman ≥ 2 tahun · r = memenuhi syarat P1: (p ∧ q) → r P2: p P3: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: ~(p ∧ q) = ~p ∨ ~q.\n2. p benar, jadi tersisa ~q.\n3. Jadi pengalaman kerja Pak Gilang kurang dari dua tahun. Cek opsi ✓ A. Pengalaman kerja Pak Gilang kurang dari dua tahun. Sesuai hasil penyelesaian. ✗ B. Ijazah Pak Gilang tidak sesuai. Bertentangan dengan premis. ✗ C. Ijazah Pak Gilang tidak sesuai dan pengalaman kerjanya kurang dari dua tahun. Bertentangan; ijazahnya sesuai. ✗ D. Pak Gilang memiliki pengalaman kerja minimal dua tahun. Bertentangan dengan hasil. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: A",
+      "pembahasan": "Nomor 25 · Bagian A Diketahui (misalkan) p = ijazah sesuai · q = pengalaman ≥ 2 tahun · r = memenuhi syarat P1: (p ∧ q) → r P2: p P3: ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: ~(p ∧ q) = ~p ∨ ~q.\n2. p benar, jadi tersisa ~q.\n3. Jadi pengalaman kerja Pak Gilang kurang dari dua tahun. Cek opsi\n✓ A. Pengalaman kerja Pak Gilang kurang dari dua tahun. Sesuai hasil penyelesaian.\n✗ B. Ijazah Pak Gilang tidak sesuai. Bertentangan dengan premis.\n✗ C. Ijazah Pak Gilang tidak sesuai dan pengalaman kerjanya kurang dari dua tahun. Bertentangan; ijazahnya sesuai.\n✗ D. Pak Gilang memiliki pengalaman kerja minimal dua tahun. Bertentangan dengan hasil.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: A",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -809,7 +810,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Silogisme 2 Bagian B Disjungsi dan Kombinasi Premis"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 26 · Bagian A Diketahui (misalkan) p = masuk rencana anggaran · q = tercantum di rencana kerja P1: 'p hanya jika q' = p → q P2: q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. 'Hanya jika' menunjukkan syarat wajib, bukan jaminan: p → q.\n2. Yang diketahui q (ujung panah). Ujung panah yang benar tidak memastikan pangkalnya.\n3. Jadi tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Usulan pembangunan pasar desa dimasukkan ke dalam rencana anggaran tahunan. Salah arah; 'hanya jika' berarti p → q. Silogisme 1B ✗ B. Usulan pembangunan pasar desa tidak dimasukkan ke dalam rencana anggaran tahunan. Belum tentu; tercantum dalam rencana kerja hanya syarat, bukan jaminan masuk atau tidak masuk anggaran. ✗ C. Semua usulan yang tercantum dalam rencana kerja dinas dimasukkan ke dalam rencana anggaran tahunan. Konvers P1, tidak sah. ✗ D. Usulan pembangunan pasar desa disetujui DPRD. Informasi baru. ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E Bagian B. Disjungsi dan Kombinasi Premis",
+      "pembahasan": "Nomor 26 · Bagian A Diketahui (misalkan) p = masuk rencana anggaran · q = tercantum di rencana kerja P1: 'p hanya jika q' = p → q P2: q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. 'Hanya jika' menunjukkan syarat wajib, bukan jaminan: p → q.\n2. Yang diketahui q (ujung panah). Ujung panah yang benar tidak memastikan pangkalnya.\n3. Jadi tidak dapat ditarik kesimpulan. Cek opsi\n✗ A. Usulan pembangunan pasar desa dimasukkan ke dalam rencana anggaran tahunan. Salah arah; 'hanya jika' berarti p → q. Silogisme 1B\n✗ B. Usulan pembangunan pasar desa tidak dimasukkan ke dalam rencana anggaran tahunan. Belum tentu; tercantum dalam rencana kerja hanya syarat, bukan jaminan masuk atau tidak masuk anggaran.\n✗ C. Semua usulan yang tercantum dalam rencana kerja dinas dimasukkan ke dalam rencana anggaran tahunan. Konvers P1, tidak sah.\n✗ D. Usulan pembangunan pasar desa disetujui DPRD. Informasi baru.\n✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓\nJawaban: E Bagian B. Disjungsi dan Kombinasi Premis",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -841,7 +842,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 27 · Bagian B Diketahui (misalkan) p = lewat surel · q = lewat portal P1: p ∨ q P2: ~p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Silogisme disjungtif: p ∨ q dan ~p, maka q.\n2. Jadi Sinta mengumpulkan lewat portal. Cek opsi ✗ A. Sinta mengumpulkan tugas melalui surel dan portal. Bertentangan; Sinta tidak memakai surel. ✗ B. Sinta belum mengumpulkan tugas. Bertentangan; kewajiban sudah dipenuhi. ✓ C. Sinta mengumpulkan tugas melalui portal. Sesuai hasil penyelesaian. ✗ D. Sinta mengumpulkan tugas secara langsung kepada panitia. Informasi baru. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: C Silogisme 1B",
+      "pembahasan": "Nomor 27 · Bagian B Diketahui (misalkan) p = lewat surel · q = lewat portal P1: p ∨ q P2: ~p\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Silogisme disjungtif: p ∨ q dan ~p, maka q.\n2. Jadi Sinta mengumpulkan lewat portal. Cek opsi\n✗ A. Sinta mengumpulkan tugas melalui surel dan portal. Bertentangan; Sinta tidak memakai surel.\n✗ B. Sinta belum mengumpulkan tugas. Bertentangan; kewajiban sudah dipenuhi.\n✓ C. Sinta mengumpulkan tugas melalui portal. Sesuai hasil penyelesaian.\n✗ D. Sinta mengumpulkan tugas secara langsung kepada panitia. Informasi baru.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: C Silogisme 1B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -872,7 +873,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Silogisme 2"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 28 · Bagian B Diketahui (misalkan) p = rapat Selasa · q = rapat Kamis P1: tepat satu dari p, q P2: ~p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Selasa gugur, tersisa Kamis.\n2. Jadi rapat diadakan hari Kamis. Cek opsi ✗ A. Rapat evaluasi triwulan diadakan pada hari Selasa dan Kamis. Melanggar 'tepat salah satu'. ✗ B. Rapat evaluasi triwulan tidak jadi diadakan. Bertentangan dengan P1. ✓ C. Rapat evaluasi triwulan diadakan pada hari Kamis. Sesuai hasil penyelesaian. ✗ D. Ruang rapat juga dipakai untuk kegiatan lain pada hari Kamis. Informasi baru. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: C",
+      "pembahasan": "Nomor 28 · Bagian B Diketahui (misalkan) p = rapat Selasa · q = rapat Kamis P1: tepat satu dari p, q P2: ~p\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Selasa gugur, tersisa Kamis.\n2. Jadi rapat diadakan hari Kamis. Cek opsi\n✗ A. Rapat evaluasi triwulan diadakan pada hari Selasa dan Kamis. Melanggar 'tepat salah satu'.\n✗ B. Rapat evaluasi triwulan tidak jadi diadakan. Bertentangan dengan P1.\n✓ C. Rapat evaluasi triwulan diadakan pada hari Kamis. Sesuai hasil penyelesaian.\n✗ D. Ruang rapat juga dipakai untuk kegiatan lain pada hari Kamis. Informasi baru.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: C",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -903,7 +904,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 29 · Bagian B Diketahui (misalkan) p = cuaca · q = material · r = perizinan P1: p ∨ q ∨ r P2: ~p dan ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Coret p dan q.\n2. Tersisa r.\n3. Jadi penyebabnya kendala perizinan. Cek opsi ✗ A. Keterlambatan proyek disebabkan oleh cuaca buruk dan kendala perizinan. Bertentangan; cuaca sudah dicoret. ✗ B. Keterlambatan proyek disebabkan oleh kekurangan tenaga kerja. Informasi baru. ✗ C. Keterlambatan proyek tidak memiliki penyebab. Bertentangan dengan P1. Silogisme 1B ✓ D. Keterlambatan proyek disebabkan oleh kendala perizinan. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: D",
+      "pembahasan": "Nomor 29 · Bagian B Diketahui (misalkan) p = cuaca · q = material · r = perizinan P1: p ∨ q ∨ r P2: ~p dan ~q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Coret p dan q.\n2. Tersisa r.\n3. Jadi penyebabnya kendala perizinan. Cek opsi\n✗ A. Keterlambatan proyek disebabkan oleh cuaca buruk dan kendala perizinan. Bertentangan; cuaca sudah dicoret.\n✗ B. Keterlambatan proyek disebabkan oleh kekurangan tenaga kerja. Informasi baru.\n✗ C. Keterlambatan proyek tidak memiliki penyebab. Bertentangan dengan P1. Silogisme 1B\n✓ D. Keterlambatan proyek disebabkan oleh kendala perizinan. Sesuai hasil penyelesaian.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -934,7 +935,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 30 · Bagian B Diketahui (misalkan) p = lulus tes tulis · q = lulus tes praktik · r = diterima P1: (p ∨ q) → r P2: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: ~(p ∨ q).\n2. De Morgan: ~(p ∨ q) = ~p ∧ ~q.\n3. Jadi Gita tidak lulus kedua tes. Cek opsi ✗ A. Gita tidak lulus tes tulis, tetapi lulus tes praktik. Bertentangan; lulus satu tes sudah cukup untuk diterima. ✓ B. Gita tidak lulus tes tulis dan tidak lulus tes praktik. Sesuai hasil penyelesaian. ✗ C. Gita lulus tes tulis, tetapi tidak lulus tes praktik. Bertentangan; lulus satu tes sudah cukup untuk diterima. ✗ D. Gita tidak mengikuti tes tulis maupun tes praktik. Belum tentu; tidak lulus ≠ tidak ikut. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: B",
+      "pembahasan": "Nomor 30 · Bagian B Diketahui (misalkan) p = lulus tes tulis · q = lulus tes praktik · r = diterima P1: (p ∨ q) → r P2: ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Modus tollens: ~(p ∨ q).\n2. De Morgan: ~(p ∨ q) = ~p ∧ ~q.\n3. Jadi Gita tidak lulus kedua tes. Cek opsi\n✗ A. Gita tidak lulus tes tulis, tetapi lulus tes praktik. Bertentangan; lulus satu tes sudah cukup untuk diterima.\n✓ B. Gita tidak lulus tes tulis dan tidak lulus tes praktik. Sesuai hasil penyelesaian.\n✗ C. Gita lulus tes tulis, tetapi tidak lulus tes praktik. Bertentangan; lulus satu tes sudah cukup untuk diterima.\n✗ D. Gita tidak mengikuti tes tulis maupun tes praktik. Belum tentu; tidak lulus ≠ tidak ikut.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -964,7 +965,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Silogisme 2"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 31 · Bagian B Diketahui (misalkan) p = berangkat 07.00 · q = berangkat 09.00 · r = Rika tiba sebelum rapat P1: tepat satu dari p, q P2: p → r P3: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~r, maka ~p (modus tollens).\n2. p gugur, tersisa q. Silogisme 1B\n3. Jadi kereta berangkat pukul 09.00. Cek opsi ✗ A. Kereta berangkat pukul 07.00. Bertentangan dengan modus tollens. ✗ B. Kereta berangkat pukul 07.00 dan pukul 09.00. Melanggar 'tidak keduanya'. ✓ C. Kereta berangkat pukul 09.00. Sesuai hasil penyelesaian. ✗ D. Rapat dimulai pukul 09.00. Informasi baru. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: C",
+      "pembahasan": "Nomor 31 · Bagian B Diketahui (misalkan) p = berangkat 07.00 · q = berangkat 09.00 · r = Rika tiba sebelum rapat P1: tepat satu dari p, q P2: p → r P3: ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~r, maka ~p (modus tollens).\n2. p gugur, tersisa q. Silogisme 1B\n3. Jadi kereta berangkat pukul 09.00. Cek opsi\n✗ A. Kereta berangkat pukul 07.00. Bertentangan dengan modus tollens.\n✗ B. Kereta berangkat pukul 07.00 dan pukul 09.00. Melanggar 'tidak keduanya'.\n✓ C. Kereta berangkat pukul 09.00. Sesuai hasil penyelesaian.\n✗ D. Rapat dimulai pukul 09.00. Informasi baru.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: C",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -996,7 +997,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 32 · Bagian B Diketahui (misalkan) p = berkas lengkap · q = memenuhi usia · r = ditolak P1: r → (~p ∨ ~q) P2: r P3: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. r benar, maka ~p ∨ ~q (modus ponens).\n2. p benar, jadi ~p gugur. Tersisa ~q.\n3. Jadi Pak Jaya tidak memenuhi persyaratan usia. Cek opsi ✓ A. Pak Jaya tidak memenuhi persyaratan usia. Sesuai hasil penyelesaian. ✗ B. Pak Jaya memenuhi persyaratan usia. Bertentangan dengan hasil. ✗ C. Berkas Pak Jaya tidak lengkap. Bertentangan dengan premis. ✗ D. Berkas Pak Jaya tidak lengkap dan Pak Jaya tidak memenuhi persyaratan usia. Bertentangan; berkasnya lengkap. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: A Silogisme 1B",
+      "pembahasan": "Nomor 32 · Bagian B Diketahui (misalkan) p = berkas lengkap · q = memenuhi usia · r = ditolak P1: r → (~p ∨ ~q) P2: r P3: p\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. r benar, maka ~p ∨ ~q (modus ponens).\n2. p benar, jadi ~p gugur. Tersisa ~q.\n3. Jadi Pak Jaya tidak memenuhi persyaratan usia. Cek opsi\n✓ A. Pak Jaya tidak memenuhi persyaratan usia. Sesuai hasil penyelesaian.\n✗ B. Pak Jaya memenuhi persyaratan usia. Bertentangan dengan hasil.\n✗ C. Berkas Pak Jaya tidak lengkap. Bertentangan dengan premis.\n✗ D. Berkas Pak Jaya tidak lengkap dan Pak Jaya tidak memenuhi persyaratan usia. Bertentangan; berkasnya lengkap.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: A Silogisme 1B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1027,7 +1028,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 33 · Bagian B Diketahui (misalkan) p = penjualan naik · q = promosi ditekan · r = target tercapai P1: p ∨ q P2: p → r P3: ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~q, maka p (silogisme disjungtif).\n2. p, maka r (modus ponens).\n3. Jadi target bulanan tercapai. Cek opsi ✓ A. Target bulanan Toko Sentosa tercapai. Sesuai hasil penyelesaian. ✗ B. Target bulanan Toko Sentosa tidak tercapai. Bertentangan dengan hasil. ✗ C. Penjualan Toko Sentosa turun. Bertentangan; penjualan pasti naik. ✗ D. Biaya promosi Toko Sentosa dinaikkan. Belum tentu; tidak ditekan ≠ dinaikkan. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: A",
+      "pembahasan": "Nomor 33 · Bagian B Diketahui (misalkan) p = penjualan naik · q = promosi ditekan · r = target tercapai P1: p ∨ q P2: p → r P3: ~q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~q, maka p (silogisme disjungtif).\n2. p, maka r (modus ponens).\n3. Jadi target bulanan tercapai. Cek opsi\n✓ A. Target bulanan Toko Sentosa tercapai. Sesuai hasil penyelesaian.\n✗ B. Target bulanan Toko Sentosa tidak tercapai. Bertentangan dengan hasil.\n✗ C. Penjualan Toko Sentosa turun. Bertentangan; penjualan pasti naik.\n✗ D. Biaya promosi Toko Sentosa dinaikkan. Belum tentu; tidak ditekan ≠ dinaikkan.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: A",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1057,7 +1058,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 34 · Bagian B Diketahui (misalkan) p = melintas di jalur khusus · q = bus · r = ambulans P1: p → q ∨ r P2: Kendaraan K → p dan Kendaraan K → ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. K di jalur khusus, maka K bus atau ambulans.\n2. K bukan bus, tersisa ambulans. Cek opsi ✗ A. Kendaraan K adalah bus dan ambulans. Bertentangan; K bukan bus. ✓ B. Kendaraan K adalah ambulans. Sesuai hasil penyelesaian. ✗ C. Kendaraan K bukan ambulans. Bertentangan dengan hasil. Silogisme 1B ✗ D. Semua ambulans melintas di jalur khusus. Arah P1 dibalik. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: B",
+      "pembahasan": "Nomor 34 · Bagian B Diketahui (misalkan) p = melintas di jalur khusus · q = bus · r = ambulans P1: p → q ∨ r P2: Kendaraan K → p dan Kendaraan K → ~q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. K di jalur khusus, maka K bus atau ambulans.\n2. K bukan bus, tersisa ambulans. Cek opsi\n✗ A. Kendaraan K adalah bus dan ambulans. Bertentangan; K bukan bus.\n✓ B. Kendaraan K adalah ambulans. Sesuai hasil penyelesaian.\n✗ C. Kendaraan K bukan ambulans. Bertentangan dengan hasil. Silogisme 1B\n✗ D. Semua ambulans melintas di jalur khusus. Arah P1 dibalik.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1088,7 +1089,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Silogisme 2"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 35 · Bagian B Diketahui (misalkan) p = jalur utara dibuka · q = macet berkurang · r = jalur selatan dibuka · s = waktu tempuh berkurang P1: p → q P2: r → s P3: p ∨ r P4: ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~q, maka ~p (modus tollens P1).\n2. p ∨ r dan ~p, maka r.\n3. r, maka s. Jadi r ∧ s. Cek opsi ✗ A. Jalur utara dibuka dan waktu tempuh bus berkurang. Bertentangan; jalur utara pasti tidak dibuka. ✗ B. Kedua jalur dibuka. Bertentangan; jalur utara pasti tidak dibuka. ✗ C. Jalur selatan dibuka, tetapi waktu tempuh bus tidak berkurang. Bertentangan dengan P2. ✓ D. Jalur selatan dibuka dan waktu tempuh bus berkurang. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: D",
+      "pembahasan": "Nomor 35 · Bagian B Diketahui (misalkan) p = jalur utara dibuka · q = macet berkurang · r = jalur selatan dibuka · s = waktu tempuh berkurang P1: p → q P2: r → s P3: p ∨ r P4: ~q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~q, maka ~p (modus tollens P1).\n2. p ∨ r dan ~p, maka r.\n3. r, maka s. Jadi r ∧ s. Cek opsi\n✗ A. Jalur utara dibuka dan waktu tempuh bus berkurang. Bertentangan; jalur utara pasti tidak dibuka.\n✗ B. Kedua jalur dibuka. Bertentangan; jalur utara pasti tidak dibuka.\n✗ C. Jalur selatan dibuka, tetapi waktu tempuh bus tidak berkurang. Bertentangan dengan P2.\n✓ D. Jalur selatan dibuka dan waktu tempuh bus berkurang. Sesuai hasil penyelesaian.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1119,7 +1120,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 36 · Bagian B Diketahui (misalkan) p, q = undefined · r = Ari, Beni, Citra jadi pembawa acara; s = Citra pencatat P1: tepat satu dari p, q, r P2: ~p P3: q → s P4: ~s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~s, maka ~q (modus tollens). Silogisme 1B\n2. Ari dan Beni gugur, tersisa Citra. Cek opsi ✗ A. Beni ditunjuk sebagai pembawa acara. Bertentangan dengan modus tollens. ✗ B. Ari ditunjuk sebagai pembawa acara. Bertentangan dengan premis. ✗ C. Beni dan Citra ditunjuk bersama-sama sebagai pembawa acara. Melanggar 'tepat satu'. ✓ D. Citra ditunjuk sebagai pembawa acara. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: D",
+      "pembahasan": "Nomor 36 · Bagian B Diketahui (misalkan) p, q = undefined · r = Ari, Beni, Citra jadi pembawa acara; s = Citra pencatat P1: tepat satu dari p, q, r P2: ~p P3: q → s P4: ~s\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~s, maka ~q (modus tollens). Silogisme 1B\n2. Ari dan Beni gugur, tersisa Citra. Cek opsi\n✗ A. Beni ditunjuk sebagai pembawa acara. Bertentangan dengan modus tollens.\n✗ B. Ari ditunjuk sebagai pembawa acara. Bertentangan dengan premis.\n✗ C. Beni dan Citra ditunjuk bersama-sama sebagai pembawa acara. Melanggar 'tepat satu'.\n✓ D. Citra ditunjuk sebagai pembawa acara. Sesuai hasil penyelesaian.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1150,7 +1151,7 @@
         "E": "Dedi hadir."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 37 · Bagian B Diketahui (misalkan) p, q, r = undefined · s = Andi, Budi, Cici, Dedi hadir P1: p → q P2: q → ~r P3: r ∨ s P4: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → ~r Jadi p → ~r\n1. p → q → ~r, jadi ~r.\n2. r ∨ s dan ~r, maka s.\n3. Jadi Dedi hadir. Cek opsi ✗ A. Cici hadir. Bertentangan dengan rantai. ✗ B. Budi tidak hadir. Bertentangan dengan P1. ✗ C. Dedi tidak hadir. Bertentangan dengan P3. ✗ D. Cici dan Dedi sama-sama hadir. Bertentangan; Cici pasti tidak hadir. Silogisme 1B ✓ E. Dedi hadir. Sesuai hasil penyelesaian. ✓ Jawaban: E",
+      "pembahasan": "Nomor 37 · Bagian B Diketahui (misalkan) p, q, r = undefined · s = Andi, Budi, Cici, Dedi hadir P1: p → q P2: q → ~r P3: r ∨ s P4: p\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → ~r Jadi p → ~r\n1. p → q → ~r, jadi ~r.\n2. r ∨ s dan ~r, maka s.\n3. Jadi Dedi hadir. Cek opsi\n✗ A. Cici hadir. Bertentangan dengan rantai.\n✗ B. Budi tidak hadir. Bertentangan dengan P1.\n✗ C. Dedi tidak hadir. Bertentangan dengan P3.\n✗ D. Cici dan Dedi sama-sama hadir. Bertentangan; Cici pasti tidak hadir. Silogisme 1B\n✓ E. Dedi hadir. Sesuai hasil penyelesaian. ✓\nJawaban: E",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1181,7 +1182,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 38 · Bagian B Diketahui (misalkan) p = tim darat · q = tim udara · r = logistik lewat jalan raya P1: tepat satu dari p, q P2: p → r P3: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~r, maka ~p.\n2. Tepat satu yang dikerahkan dan p gugur, jadi q.\n3. Jadi q ∧ ~p. Cek opsi ✗ A. Tim darat dikerahkan dan tim udara tidak dikerahkan. Bertentangan dengan modus tollens. ✓ B. Tim udara dikerahkan dan tim darat tidak dikerahkan. Sesuai hasil penyelesaian. ✗ C. Tim darat dan tim udara dikerahkan bersama-sama. Melanggar 'tepat salah satu'. ✗ D. Tidak ada tim yang dikerahkan. Bertentangan dengan P1. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: B",
+      "pembahasan": "Nomor 38 · Bagian B Diketahui (misalkan) p = tim darat · q = tim udara · r = logistik lewat jalan raya P1: tepat satu dari p, q P2: p → r P3: ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~r, maka ~p.\n2. Tepat satu yang dikerahkan dan p gugur, jadi q.\n3. Jadi q ∧ ~p. Cek opsi\n✗ A. Tim darat dikerahkan dan tim udara tidak dikerahkan. Bertentangan dengan modus tollens.\n✓ B. Tim udara dikerahkan dan tim darat tidak dikerahkan. Sesuai hasil penyelesaian.\n✗ C. Tim darat dan tim udara dikerahkan bersama-sama. Melanggar 'tepat salah satu'.\n✗ D. Tidak ada tim yang dikerahkan. Bertentangan dengan P1.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1211,7 +1212,7 @@
         "E": "Gina lolos seleksi. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Silogisme 2"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 39 · Bagian B Diketahui (misalkan) p, q = undefined · r = Eko, Fani, Gina lolos P1: p ∨ q ∨ r P2: p → q P3: ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~q, maka ~p (modus tollens).\n2. p dan q gugur, tersisa r. Silogisme 1B\n3. Jadi Gina lolos. Cek opsi ✗ A. Eko lolos seleksi. Bertentangan dengan modus tollens. ✗ B. Gina tidak lolos seleksi. Bertentangan dengan P1. ✗ C. Eko dan Gina sama-sama lolos seleksi. Bertentangan; Eko pasti tidak lolos. ✗ D. Tidak ada calon yang lolos seleksi. Bertentangan dengan P1. ✓ E. Gina lolos seleksi. Sesuai hasil penyelesaian. ✓ Jawaban: E",
+      "pembahasan": "Nomor 39 · Bagian B Diketahui (misalkan) p, q = undefined · r = Eko, Fani, Gina lolos P1: p ∨ q ∨ r P2: p → q P3: ~q\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~q, maka ~p (modus tollens).\n2. p dan q gugur, tersisa r. Silogisme 1B\n3. Jadi Gina lolos. Cek opsi\n✗ A. Eko lolos seleksi. Bertentangan dengan modus tollens.\n✗ B. Gina tidak lolos seleksi. Bertentangan dengan P1.\n✗ C. Eko dan Gina sama-sama lolos seleksi. Bertentangan; Eko pasti tidak lolos.\n✗ D. Tidak ada calon yang lolos seleksi. Bertentangan dengan P1.\n✓ E. Gina lolos seleksi. Sesuai hasil penyelesaian. ✓\nJawaban: E",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1243,7 +1244,7 @@
         "E": "Rina membeli teh."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 40 · Bagian B Diketahui (misalkan) p = kopi · q = teh · r = roti P1: p ∨ q P2: p → ~r P3: r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. r benar, maka ~p (modus tollens P2).\n2. p ∨ q dan ~p, maka q.\n3. Jadi Rina membeli teh. Cek opsi ✗ A. Rina membeli kopi. Bertentangan dengan modus tollens. ✗ B. Rina membeli kopi dan teh. Bertentangan; Rina tidak membeli kopi. ✗ C. Rina tidak membeli teh. Bertentangan dengan hasil. ✗ D. Rina hanya membeli roti. Bertentangan; Rina juga membeli teh. ✓ E. Rina membeli teh. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme 1B",
+      "pembahasan": "Nomor 40 · Bagian B Diketahui (misalkan) p = kopi · q = teh · r = roti P1: p ∨ q P2: p → ~r P3: r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. r benar, maka ~p (modus tollens P2).\n2. p ∨ q dan ~p, maka q.\n3. Jadi Rina membeli teh. Cek opsi\n✗ A. Rina membeli kopi. Bertentangan dengan modus tollens.\n✗ B. Rina membeli kopi dan teh. Bertentangan; Rina tidak membeli kopi.\n✗ C. Rina tidak membeli teh. Bertentangan dengan hasil.\n✗ D. Rina hanya membeli roti. Bertentangan; Rina juga membeli teh.\n✓ E. Rina membeli teh. Sesuai hasil penyelesaian. ✓\nJawaban: E Silogisme 1B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1274,7 +1275,7 @@
         "E": "Rizal tidak mendapat tunjangan apa pun."
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 41 · Bagian B Diketahui (misalkan) p = kantor pusat · q = tunjangan transportasi · r = kantor wilayah · s = tunjangan kemahalan P1: p → q P2: r → s P3: p ∨ r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Kalau p, maka q. Kalau r, maka s.\n2. Salah satu dari p atau r pasti terjadi, jadi salah satu dari q atau s pasti terjadi.\n3. Kesimpulan: q ∨ s (dilema konstruktif). Cek opsi ✗ A. Rizal mendapat tunjangan transportasi dan tunjangan kemahalan. Terlalu kuat; belum tentu keduanya. ✗ B. Rizal mendapat tunjangan transportasi. Belum tentu; ia bisa di kantor wilayah. ✓ C. Rizal mendapat tunjangan transportasi atau tunjangan kemahalan. Sesuai hasil penyelesaian. ✗ D. Rizal mendapat tunjangan kemahalan. Belum tentu; ia bisa di kantor pusat. ✗ E. Rizal tidak mendapat tunjangan apa pun. Bertentangan dengan premis. ✓ Jawaban: C",
+      "pembahasan": "Nomor 41 · Bagian B Diketahui (misalkan) p = kantor pusat · q = tunjangan transportasi · r = kantor wilayah · s = tunjangan kemahalan P1: p → q P2: r → s P3: p ∨ r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Kalau p, maka q. Kalau r, maka s.\n2. Salah satu dari p atau r pasti terjadi, jadi salah satu dari q atau s pasti terjadi.\n3. Kesimpulan: q ∨ s (dilema konstruktif). Cek opsi\n✗ A. Rizal mendapat tunjangan transportasi dan tunjangan kemahalan. Terlalu kuat; belum tentu keduanya.\n✗ B. Rizal mendapat tunjangan transportasi. Belum tentu; ia bisa di kantor wilayah.\n✓ C. Rizal mendapat tunjangan transportasi atau tunjangan kemahalan. Sesuai hasil penyelesaian.\n✗ D. Rizal mendapat tunjangan kemahalan. Belum tentu; ia bisa di kantor pusat.\n✗ E. Rizal tidak mendapat tunjangan apa pun. Bertentangan dengan premis. ✓\nJawaban: C",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1304,7 +1305,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Silogisme 2"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 42 · Bagian B Diketahui (misalkan) p = ruang dikalibrasi · q = sesi 1 tepat waktu · r = sesi 2 tidak menunggu · s = server cadangan menyala P1: p → q P2: q → r P3: p ∨ s P4: ~s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Mulai dari fakta: ~s dan p ∨ s, maka p.\n2. p → q → r, jadi r. Silogisme 1B\n3. Jadi peserta sesi kedua tidak perlu menunggu. Cek opsi ✓ A. Peserta sesi kedua tidak perlu menunggu di ruang transit. Sesuai hasil penyelesaian. ✗ B. Ruang CAT belum dikalibrasi. Bertentangan dengan P3–P4. ✗ C. Ujian sesi pertama terlambat dimulai. Bertentangan dengan rantai. ✗ D. Server cadangan dinyalakan. Bertentangan dengan P4. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: A",
+      "pembahasan": "Nomor 42 · Bagian B Diketahui (misalkan) p = ruang dikalibrasi · q = sesi 1 tepat waktu · r = sesi 2 tidak menunggu · s = server cadangan menyala P1: p → q P2: q → r P3: p ∨ s P4: ~s\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Mulai dari fakta: ~s dan p ∨ s, maka p.\n2. p → q → r, jadi r. Silogisme 1B\n3. Jadi peserta sesi kedua tidak perlu menunggu. Cek opsi\n✓ A. Peserta sesi kedua tidak perlu menunggu di ruang transit. Sesuai hasil penyelesaian.\n✗ B. Ruang CAT belum dikalibrasi. Bertentangan dengan P3–P4.\n✗ C. Ujian sesi pertama terlambat dimulai. Bertentangan dengan rantai.\n✗ D. Server cadangan dinyalakan. Bertentangan dengan P4.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: A",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1336,7 +1337,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 43 · Bagian B Diketahui (misalkan) p = bendahara · q = ikut uji sertifikasi · r = tercatat · s = pejabat pengadaan P1: p → q P2: q → r P3: ~r P4: p ∨ s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Kontraposisi rantai: ~r → ~q → ~p.\n2. p ∨ s dan ~p, maka s.\n3. Jadi Pak Arif pejabat pengadaan. Cek opsi ✗ A. Pak Arif ditunjuk sebagai bendahara pengeluaran. Bertentangan dengan modus tollens. ✗ B. Pak Arif ditunjuk sebagai bendahara pengeluaran dan pejabat pengadaan. Bertentangan; p pasti salah. ✓ C. Pak Arif ditunjuk sebagai pejabat pengadaan. Sesuai hasil penyelesaian. ✗ D. Pak Arif mengikuti uji sertifikasi bendahara. Bertentangan dengan P2. Silogisme 1B ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: C",
+      "pembahasan": "Nomor 43 · Bagian B Diketahui (misalkan) p = bendahara · q = ikut uji sertifikasi · r = tercatat · s = pejabat pengadaan P1: p → q P2: q → r P3: ~r P4: p ∨ s\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Kontraposisi rantai: ~r → ~q → ~p.\n2. p ∨ s dan ~p, maka s.\n3. Jadi Pak Arif pejabat pengadaan. Cek opsi\n✗ A. Pak Arif ditunjuk sebagai bendahara pengeluaran. Bertentangan dengan modus tollens.\n✗ B. Pak Arif ditunjuk sebagai bendahara pengeluaran dan pejabat pengadaan. Bertentangan; p pasti salah.\n✓ C. Pak Arif ditunjuk sebagai pejabat pengadaan. Sesuai hasil penyelesaian.\n✗ D. Pak Arif mengikuti uji sertifikasi bendahara. Bertentangan dengan P2. Silogisme 1B\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: C",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1367,7 +1368,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19 Silogisme 2"
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 44 · Bagian B Diketahui (misalkan) p, q = undefined · r = Hana, Irfan, Joko dimutasi; s = Irfan kasi · t = Hana kasi P1: tepat satu dari p, q, r P2: p → s P3: r → t P4: ~s dan ~t Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~s, maka ~p. ~t, maka ~r.\n2. Hana dan Joko gugur, tersisa Irfan. Cek opsi ✗ A. Hana dimutasi ke kantor cabang. Bertentangan dengan modus tollens. ✓ B. Irfan dimutasi ke kantor cabang. Sesuai hasil penyelesaian. ✗ C. Joko dimutasi ke kantor cabang. Bertentangan dengan modus tollens. ✗ D. Hana dan Joko dimutasi ke kantor cabang. Melanggar 'tepat satu'. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: B",
+      "pembahasan": "Nomor 44 · Bagian B Diketahui (misalkan) p, q = undefined · r = Hana, Irfan, Joko dimutasi; s = Irfan kasi · t = Hana kasi P1: tepat satu dari p, q, r P2: p → s P3: r → t P4: ~s dan ~t\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. ~s, maka ~p. ~t, maka ~r.\n2. Hana dan Joko gugur, tersisa Irfan. Cek opsi\n✗ A. Hana dimutasi ke kantor cabang. Bertentangan dengan modus tollens.\n✓ B. Irfan dimutasi ke kantor cabang. Sesuai hasil penyelesaian.\n✗ C. Joko dimutasi ke kantor cabang. Bertentangan dengan modus tollens.\n✗ D. Hana dan Joko dimutasi ke kantor cabang. Melanggar 'tepat satu'.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1398,7 +1399,7 @@
         "E": "Tidak dapat ditarik kesimpulan. Bagian C Variasi Tipe Pertanyaan"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 45 · Bagian B Diketahui (misalkan) p = didampingi keluarga · q = didampingi petugas · r = tercatat di buku P1: Lansia Kloter 12 → p ∨ q P2: q → r, kontraposisinya ~r → ~q P3: Mbah Sarmi → lansia dan → ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Mbah Sarmi → ~r → ~q.\n2. p ∨ q dan ~q, maka p. Silogisme 1B\n3. Jadi Mbah Sarmi didampingi keluarga. Cek opsi ✗ A. Mbah Sarmi didampingi oleh petugas kloter. Bertentangan; q → r. ✗ B. Mbah Sarmi didampingi oleh keluarga dan petugas kloter. Bertentangan; q pasti salah. ✗ C. Mbah Sarmi tidak didampingi siapa pun. Bertentangan dengan P1. ✓ D. Mbah Sarmi didampingi oleh keluarga. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: D Bagian C. Variasi Tipe Pertanyaan",
+      "pembahasan": "Nomor 45 · Bagian B Diketahui (misalkan) p = didampingi keluarga · q = didampingi petugas · r = tercatat di buku P1: Lansia Kloter 12 → p ∨ q P2: q → r, kontraposisinya ~r → ~q P3: Mbah Sarmi → lansia dan → ~r\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Mbah Sarmi → ~r → ~q.\n2. p ∨ q dan ~q, maka p. Silogisme 1B\n3. Jadi Mbah Sarmi didampingi keluarga. Cek opsi\n✗ A. Mbah Sarmi didampingi oleh petugas kloter. Bertentangan; q → r.\n✗ B. Mbah Sarmi didampingi oleh keluarga dan petugas kloter. Bertentangan; q pasti salah.\n✗ C. Mbah Sarmi tidak didampingi siapa pun. Bertentangan dengan P1.\n✓ D. Mbah Sarmi didampingi oleh keluarga. Sesuai hasil penyelesaian.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: D Bagian C. Variasi Tipe Pertanyaan",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1429,7 +1430,7 @@
         "E": "Truk T3 mengangkut bahan kimia."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 46 · Bagian C Diketahui (misalkan) p = mengangkut bahan kimia · q = diperiksa P1: p → q, kontraposisinya ~q → ~p P2: T3 → ~q Ditanyakan: pernyataan yang bertentangan (pasti salah). Penyelesaian P2 T3 → ~q P1 (kontra) ~q → ~p Jadi T3 → ~p\n1. T3 → ~q → ~p, jadi T3 pasti tidak mengangkut bahan kimia.\n2. Pernyataan yang bertentangan adalah kebalikannya: T3 mengangkut bahan kimia. Cek opsi ✗ A. Truk T3 tidak mengangkut bahan kimia. Sejalan; justru ini kesimpulannya. ✗ B. Truk T3 mengangkut bahan pangan. Mungkin terjadi, tidak bertentangan. ✗ C. Ada truk yang tidak diperiksa sebelum berangkat. Pasti benar (Truk T3). ✗ D. Ada truk yang diperiksa sebelum berangkat, tetapi tidak mengangkut bahan kimia. Mungkin terjadi, tidak bertentangan. Silogisme 1B ✓ E. Truk T3 mengangkut bahan kimia. Sesuai hasil penyelesaian. ✓ Jawaban: E",
+      "pembahasan": "Nomor 46 · Bagian C Diketahui (misalkan) p = mengangkut bahan kimia · q = diperiksa P1: p → q, kontraposisinya ~q → ~p P2: T3 → ~q\nDitanyakan: pernyataan yang bertentangan (pasti salah). Penyelesaian P2 T3 → ~q P1 (kontra) ~q → ~p Jadi T3 → ~p\n1. T3 → ~q → ~p, jadi T3 pasti tidak mengangkut bahan kimia.\n2. Pernyataan yang bertentangan adalah kebalikannya: T3 mengangkut bahan kimia. Cek opsi\n✗ A. Truk T3 tidak mengangkut bahan kimia. Sejalan; justru ini kesimpulannya.\n✗ B. Truk T3 mengangkut bahan pangan. Mungkin terjadi, tidak bertentangan.\n✗ C. Ada truk yang tidak diperiksa sebelum berangkat. Pasti benar (Truk T3).\n✗ D. Ada truk yang diperiksa sebelum berangkat, tetapi tidak mengangkut bahan kimia. Mungkin terjadi, tidak bertentangan. Silogisme 1B\n✓ E. Truk T3 mengangkut bahan kimia. Sesuai hasil penyelesaian. ✓\nJawaban: E",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1459,8 +1460,8 @@
         "D": "Tim Elang kalah melalui adu penalti di semifinal.",
         "E": "Tim Elang tidak lolos ke final. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 20 Silogisme 2"
       },
-      "jawaban": "E",
-      "pembahasan": "Nomor 47 · Bagian C Diketahui (misalkan) p = Elang menang semifinal · q = Rajawali lolos final P1: p → ~q P2: q Ditanyakan: pernyataan yang bertentangan (pasti salah). Penyelesaian\n1. q benar, maka ~p (modus tollens).\n2. Pernyataan yang bertentangan adalah p: Elang menang semifinal. Cek opsi ✗ A. Tim Elang tidak memenangi laga semifinal. Sejalan; justru ini kesimpulannya. ✗ B. Tim Rajawali akan bertanding di laga final. Sejalan dengan premis. ✓ C. Tim Elang memenangi laga semifinal. Sesuai hasil penyelesaian. ✗ D. Tim Elang kalah melalui adu penalti di semifinal. Mungkin terjadi, tidak bertentangan. ✗ E. Tim Elang tidak lolos ke final. Mungkin terjadi, tidak bertentangan. ✓ Jawaban: C",
+      "jawaban": "C",
+      "pembahasan": "Nomor 47 · Bagian C Diketahui (misalkan) p = Elang menang semifinal · q = Rajawali lolos final P1: p → ~q P2: q\nDitanyakan: pernyataan yang bertentangan (pasti salah). Penyelesaian\n1. q benar, maka ~p (modus tollens).\n2. Pernyataan yang bertentangan adalah p: Elang menang semifinal. Cek opsi\n✗ A. Tim Elang tidak memenangi laga semifinal. Sejalan; justru ini kesimpulannya.\n✗ B. Tim Rajawali akan bertanding di laga final. Sejalan dengan premis.\n✓ C. Tim Elang memenangi laga semifinal. Sesuai hasil penyelesaian.\n✗ D. Tim Elang kalah melalui adu penalti di semifinal. Mungkin terjadi, tidak bertentangan.\n✗ E. Tim Elang tidak lolos ke final. Mungkin terjadi, tidak bertentangan. ✓\nJawaban: C",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1491,7 +1492,7 @@
         "E": "Semua pelamar dari Provinsi M diterima sebagai peserta program magang."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 48 · Bagian C Diketahui (misalkan) p = usia < 18 · q = diterima magang · r = dari Provinsi M P1: Pelamar p → ~q P2: Sebagian pelamar → r Ditanyakan: pernyataan yang mungkin benar, tetapi tidak pasti. Penyelesaian\n1. Pilah tiap opsi menjadi tiga: pasti benar, pasti salah, atau mungkin.\n2. Opsi yang menyatakan ada pelamar p yang diterima melanggar P1, jadi pasti salah. Silogisme 1B\n3. 'Semua pelamar r diterima' bisa terjadi jika tidak ada pelamar r yang berusia < 18, tetapi tidak dijamin. Jadi mungkin. Cek opsi ✗ A. Tidak ada pelamar berusia di bawah 18 tahun yang diterima sebagai peserta program magang. Pasti benar (sama dengan P1). ✗ B. Sebagian pelamar berusia di bawah 18 tahun diterima sebagai peserta program magang. Pasti salah (melanggar P1). ✗ C. Ada pelamar dari Provinsi M berusia di bawah 18 tahun yang diterima sebagai peserta program magang. Pasti salah (melanggar P1). ✗ D. Tidak ada pelamar yang berasal dari Provinsi M. Pasti salah (melanggar P2). ✓ E. Semua pelamar dari Provinsi M diterima sebagai peserta program magang. Sesuai hasil penyelesaian. ✓ Jawaban: E",
+      "pembahasan": "Nomor 48 · Bagian C Diketahui (misalkan) p = usia < 18 · q = diterima magang · r = dari Provinsi M P1: Pelamar p → ~q P2: Sebagian pelamar → r\nDitanyakan: pernyataan yang mungkin benar, tetapi tidak pasti. Penyelesaian\n1. Pilah tiap opsi menjadi tiga: pasti benar, pasti salah, atau mungkin.\n2. Opsi yang menyatakan ada pelamar p yang diterima melanggar P1, jadi pasti salah. Silogisme 1B\n3. 'Semua pelamar r diterima' bisa terjadi jika tidak ada pelamar r yang berusia < 18, tetapi tidak dijamin. Jadi mungkin. Cek opsi\n✗ A. Tidak ada pelamar berusia di bawah 18 tahun yang diterima sebagai peserta program magang. Pasti benar (sama dengan P1).\n✗ B. Sebagian pelamar berusia di bawah 18 tahun diterima sebagai peserta program magang. Pasti salah (melanggar P1).\n✗ C. Ada pelamar dari Provinsi M berusia di bawah 18 tahun yang diterima sebagai peserta program magang. Pasti salah (melanggar P1).\n✗ D. Tidak ada pelamar yang berasal dari Provinsi M. Pasti salah (melanggar P2).\n✓ E. Semua pelamar dari Provinsi M diterima sebagai peserta program magang. Sesuai hasil penyelesaian. ✓\nJawaban: E",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1522,7 +1523,7 @@
         "E": "Pasokan listrik tidak padam, genset tidak menyala, dan solar berkurang. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 21 Silogisme 2"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 49 · Bagian C Diketahui (misalkan) p = listrik padam · q = genset menyala · r = solar berkurang P1: p → q P2: q → r P3: ~r Ditanyakan: keadaan yang tidak melanggar premis. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. ~r, maka ~q. ~q, maka ~p.\n2. Keadaan yang sah hanya ~p ∧ ~q ∧ ~r.\n3. Cocokkan dengan opsi. Cek opsi ✗ A. Pasokan listrik padam dan genset menyala. Tidak mungkin; genset menyala berarti solar berkurang. ✗ B. Pasokan listrik padam, tetapi genset tidak menyala. Tidak mungkin; melanggar P1. ✗ C. Pasokan listrik tidak padam, tetapi genset menyala. Tidak mungkin; genset menyala berarti solar berkurang. Silogisme 1B ✓ D. Pasokan listrik tidak padam dan genset tidak menyala. Sesuai hasil penyelesaian. ✗ E. Pasokan listrik tidak padam, genset tidak menyala, dan solar berkurang. Tidak mungkin; melanggar P3. ✓ Jawaban: D",
+      "pembahasan": "Nomor 49 · Bagian C Diketahui (misalkan) p = listrik padam · q = genset menyala · r = solar berkurang P1: p → q P2: q → r P3: ~r\nDitanyakan: keadaan yang tidak melanggar premis. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. ~r, maka ~q. ~q, maka ~p.\n2. Keadaan yang sah hanya ~p ∧ ~q ∧ ~r.\n3. Cocokkan dengan opsi. Cek opsi\n✗ A. Pasokan listrik padam dan genset menyala. Tidak mungkin; genset menyala berarti solar berkurang.\n✗ B. Pasokan listrik padam, tetapi genset tidak menyala. Tidak mungkin; melanggar P1.\n✗ C. Pasokan listrik tidak padam, tetapi genset menyala. Tidak mungkin; genset menyala berarti solar berkurang. Silogisme 1B\n✓ D. Pasokan listrik tidak padam dan genset tidak menyala. Sesuai hasil penyelesaian.\n✗ E. Pasokan listrik tidak padam, genset tidak menyala, dan solar berkurang. Tidak mungkin; melanggar P3. ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1554,7 +1555,7 @@
         "E": "Jika sebuah laporan tidak ditandatangani, laporan itu tidak disusun lengkap."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 50 · Bagian C Diketahui (misalkan) p = disusun lengkap · q = diperiksa · r = ditandatangani · s = diarsipkan Rantai: p → q → r → s Ditanyakan: kesimpulan yang TIDAK dapat ditarik. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Yang sah: arah maju (p → r, p → s) dan kontraposisinya (~s → ~q, ~r → ~p).\n2. Yang tidak sah: arah mundur s → p (konvers). Cek opsi ✗ A. Jika sebuah laporan disusun lengkap, laporan itu ditandatangani. Dapat ditarik (rantai maju). ✓ B. Jika sebuah laporan diarsipkan, laporan itu disusun lengkap. Sesuai hasil penyelesaian. ✗ C. Jika sebuah laporan disusun lengkap, laporan itu diarsipkan. Dapat ditarik (rantai maju). ✗ D. Jika sebuah laporan tidak diarsipkan, laporan itu tidak diperiksa atasan. Dapat ditarik (kontraposisi). ✗ E. Jika sebuah laporan tidak ditandatangani, laporan itu tidak disusun lengkap. Dapat ditarik (kontraposisi). ✓ Jawaban: B Silogisme 1B",
+      "pembahasan": "Nomor 50 · Bagian C Diketahui (misalkan) p = disusun lengkap · q = diperiksa · r = ditandatangani · s = diarsipkan Rantai: p → q → r → s\nDitanyakan: kesimpulan yang TIDAK dapat ditarik. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Yang sah: arah maju (p → r, p → s) dan kontraposisinya (~s → ~q, ~r → ~p).\n2. Yang tidak sah: arah mundur s → p (konvers). Cek opsi\n✗ A. Jika sebuah laporan disusun lengkap, laporan itu ditandatangani. Dapat ditarik (rantai maju).\n✓ B. Jika sebuah laporan diarsipkan, laporan itu disusun lengkap. Sesuai hasil penyelesaian.\n✗ C. Jika sebuah laporan disusun lengkap, laporan itu diarsipkan. Dapat ditarik (rantai maju).\n✗ D. Jika sebuah laporan tidak diarsipkan, laporan itu tidak diperiksa atasan. Dapat ditarik (kontraposisi).\n✗ E. Jika sebuah laporan tidak ditandatangani, laporan itu tidak disusun lengkap. Dapat ditarik (kontraposisi). ✓\nJawaban: B Silogisme 1B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1585,7 +1586,7 @@
         "E": "Toko memberikan garansi dan pelanggan tidak merasa puas."
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 51 · Bagian C Diketahui (misalkan) p = toko beri garansi · q = pelanggan puas (p → q) salah Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Implikasi p → q hanya salah jika p benar dan q salah.\n2. Jadi negasinya: p ∧ ~q. Cek opsi ✗ A. Toko memberikan garansi dan pelanggan merasa puas. Membuat pernyataan itu benar. ✗ B. Toko tidak memberikan garansi dan pelanggan merasa puas. Membuat pernyataan itu benar. ✗ C. Toko tidak memberikan garansi dan pelanggan tidak merasa puas. Membuat pernyataan itu benar. ✗ D. Toko tidak memberikan garansi. Bertentangan; p pasti benar. ✓ E. Toko memberikan garansi dan pelanggan tidak merasa puas. Sesuai hasil penyelesaian. ✓ Jawaban: E",
+      "pembahasan": "Nomor 51 · Bagian C Diketahui (misalkan) p = toko beri garansi · q = pelanggan puas (p → q) salah\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Implikasi p → q hanya salah jika p benar dan q salah.\n2. Jadi negasinya: p ∧ ~q. Cek opsi\n✗ A. Toko memberikan garansi dan pelanggan merasa puas. Membuat pernyataan itu benar.\n✗ B. Toko tidak memberikan garansi dan pelanggan merasa puas. Membuat pernyataan itu benar.\n✗ C. Toko tidak memberikan garansi dan pelanggan tidak merasa puas. Membuat pernyataan itu benar.\n✗ D. Toko tidak memberikan garansi. Bertentangan; p pasti benar.\n✓ E. Toko memberikan garansi dan pelanggan tidak merasa puas. Sesuai hasil penyelesaian. ✓\nJawaban: E",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1615,7 +1616,7 @@
         "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 22 Silogisme 2"
       },
       "jawaban": "D",
-      "pembahasan": "Nomor 52 · Bagian C Diketahui (misalkan) p = peserta seleksi · q = membawa kartu ujian 'p → q' salah Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Negasi 'Semua p adalah q' adalah 'Sebagian p bukan q'.\n2. Bukan 'semua p bukan q', karena cukup satu orang yang tidak membawa. Cek opsi ✗ A. Semua peserta seleksi tidak membawa kartu ujian. Terlalu kuat; cukup ada yang tidak membawa. ✗ B. Sebagian peserta seleksi membawa kartu ujian. Belum tentu; bisa saja semua peserta tidak membawa kartu ujian. ✗ C. Semua yang membawa kartu ujian bukan peserta seleksi. Belum tentu; premis tidak membahas orang yang membawa kartu ujian. Silogisme 1B ✓ D. Sebagian peserta seleksi tidak membawa kartu ujian. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: D",
+      "pembahasan": "Nomor 52 · Bagian C Diketahui (misalkan) p = peserta seleksi · q = membawa kartu ujian 'p → q' salah\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Negasi 'Semua p adalah q' adalah 'Sebagian p bukan q'.\n2. Bukan 'semua p bukan q', karena cukup satu orang yang tidak membawa. Cek opsi\n✗ A. Semua peserta seleksi tidak membawa kartu ujian. Terlalu kuat; cukup ada yang tidak membawa.\n✗ B. Sebagian peserta seleksi membawa kartu ujian. Belum tentu; bisa saja semua peserta tidak membawa kartu ujian.\n✗ C. Semua yang membawa kartu ujian bukan peserta seleksi. Belum tentu; premis tidak membahas orang yang membawa kartu ujian. Silogisme 1B\n✓ D. Sebagian peserta seleksi tidak membawa kartu ujian. Sesuai hasil penyelesaian.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: D",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1647,7 +1648,7 @@
         "E": "Tidak dapat ditarik kesimpulan."
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 53 · Bagian C Diketahui (misalkan) p = kendaraan dinas Kantor Camat Sukadana · q = sudah bayar pajak 'Sebagian p → q' salah Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Negasi 'Sebagian p adalah q' adalah 'Tidak ada p yang q'.\n2. Artinya semua p belum membayar pajak. Cek opsi ✓ A. Semua kendaraan dinas di kantor itu belum membayar pajak tahunan. Sesuai hasil penyelesaian. ✗ B. Semua kendaraan dinas di kantor itu sudah membayar pajak tahunan. Bertentangan. ✗ C. Sebagian kendaraan dinas di kantor itu sudah membayar pajak tahunan. Bertentangan; ini pernyataan yang salah itu sendiri. ✗ D. Semua kendaraan yang belum membayar pajak tahunan adalah kendaraan dinas di kantor itu. Tidak didukung. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓ Jawaban: A",
+      "pembahasan": "Nomor 53 · Bagian C Diketahui (misalkan) p = kendaraan dinas Kantor Camat Sukadana · q = sudah bayar pajak 'Sebagian p → q' salah\nDitanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Negasi 'Sebagian p adalah q' adalah 'Tidak ada p yang q'.\n2. Artinya semua p belum membayar pajak. Cek opsi\n✓ A. Semua kendaraan dinas di kantor itu belum membayar pajak tahunan. Sesuai hasil penyelesaian.\n✗ B. Semua kendaraan dinas di kantor itu sudah membayar pajak tahunan. Bertentangan.\n✗ C. Sebagian kendaraan dinas di kantor itu sudah membayar pajak tahunan. Bertentangan; ini pernyataan yang salah itu sendiri.\n✗ D. Semua kendaraan yang belum membayar pajak tahunan adalah kendaraan dinas di kantor itu. Tidak didukung.\n✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti (lihat jawaban). ✓\nJawaban: A",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1677,7 +1678,7 @@
         "E": "Tidak ada anggota tim SAR gabungan yang belum lulus pelatihan penyelamatan di air. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 23 Silogisme 2"
       },
       "jawaban": "A",
-      "pembahasan": "Nomor 54 · Bagian C Diketahui (misalkan) p = anggota SAR · q = lulus pelatihan air · r = punya brevet · s = relawan PMI P1: p → q P2: q → r P3: Sebagian p → s (setara: Sebagian s → p) Ditanyakan: kesimpulan yang TIDAK dapat ditarik. Penyelesaian P1 p → q P2 q → r Jadi p → r Silogisme 1B\n1. Yang sah: p → r; sebagian s → r; sebagian r adalah s.\n2. 'Sebagian r bukan p' tidak dijamin, karena bisa saja semua pemilik brevet adalah anggota SAR. Cek opsi ✓ A. Sebagian pemilik brevet selam bukan anggota tim SAR gabungan. Sesuai hasil penyelesaian. ✗ B. Semua anggota tim SAR gabungan memiliki brevet selam. Dapat ditarik: p → q → r. ✗ C. Sebagian relawan PMI memiliki brevet selam. Dapat ditarik: sebagian s → p → r. ✗ D. Sebagian pemilik brevet selam adalah relawan PMI. Dapat ditarik (dibalik dari opsi sebelumnya, sah untuk 'sebagian'). ✗ E. Tidak ada anggota tim SAR gabungan yang belum lulus pelatihan penyelamatan di air. Dapat ditarik (sama dengan P1). ✓ Jawaban: A",
+      "pembahasan": "Nomor 54 · Bagian C Diketahui (misalkan) p = anggota SAR · q = lulus pelatihan air · r = punya brevet · s = relawan PMI P1: p → q P2: q → r P3: Sebagian p → s (setara: Sebagian s → p)\nDitanyakan: kesimpulan yang TIDAK dapat ditarik. Penyelesaian P1 p → q P2 q → r Jadi p → r Silogisme 1B\n1. Yang sah: p → r; sebagian s → r; sebagian r adalah s.\n2. 'Sebagian r bukan p' tidak dijamin, karena bisa saja semua pemilik brevet adalah anggota SAR. Cek opsi\n✓ A. Sebagian pemilik brevet selam bukan anggota tim SAR gabungan. Sesuai hasil penyelesaian.\n✗ B. Semua anggota tim SAR gabungan memiliki brevet selam. Dapat ditarik: p → q → r.\n✗ C. Sebagian relawan PMI memiliki brevet selam. Dapat ditarik: sebagian s → p → r.\n✗ D. Sebagian pemilik brevet selam adalah relawan PMI. Dapat ditarik (dibalik dari opsi sebelumnya, sah untuk 'sebagian').\n✗ E. Tidak ada anggota tim SAR gabungan yang belum lulus pelatihan penyelamatan di air. Dapat ditarik (sama dengan P1). ✓\nJawaban: A",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1709,7 +1710,7 @@
         "E": "Akun SSCASN Lia sudah terverifikasi."
       },
       "jawaban": "B",
-      "pembahasan": "Nomor 55 · Bagian C Diketahui (misalkan) p = nilai SKD lolos ambang · q = dipanggil SKB · r = terima jadwal P1: p → q P2: q → r P3: ~r Ditanyakan: pernyataan yang pasti salah. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Kontraposisi rantai: ~r → ~q → ~p.\n2. Jadi p pasti salah. Cek opsi ✗ A. Lia tidak dipanggil mengikuti SKB. Pasti benar. ✓ B. Nilai SKD Lia melampaui nilai ambang batas. Sesuai hasil penyelesaian. ✗ C. Nilai SKD Lia tidak melampaui nilai ambang batas. Pasti benar. Silogisme 1B ✗ D. Lia mengikuti seleksi di instansi lain. Mungkin terjadi. ✗ E. Akun SSCASN Lia sudah terverifikasi. Mungkin terjadi. ✓ Jawaban: B",
+      "pembahasan": "Nomor 55 · Bagian C Diketahui (misalkan) p = nilai SKD lolos ambang · q = dipanggil SKB · r = terima jadwal P1: p → q P2: q → r P3: ~r\nDitanyakan: pernyataan yang pasti salah. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Kontraposisi rantai: ~r → ~q → ~p.\n2. Jadi p pasti salah. Cek opsi\n✗ A. Lia tidak dipanggil mengikuti SKB. Pasti benar.\n✓ B. Nilai SKD Lia melampaui nilai ambang batas. Sesuai hasil penyelesaian.\n✗ C. Nilai SKD Lia tidak melampaui nilai ambang batas. Pasti benar. Silogisme 1B\n✗ D. Lia mengikuti seleksi di instansi lain. Mungkin terjadi.\n✗ E. Akun SSCASN Lia sudah terverifikasi. Mungkin terjadi. ✓\nJawaban: B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1740,7 +1741,7 @@
         "E": "Rapat dihadiri lebih dari separuh anggota dan dinyatakan kuorum. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 24 Silogisme 2"
       },
       "jawaban": "C",
-      "pembahasan": "Nomor 56 · Bagian C Diketahui (misalkan) p = hadir > separuh · q = kuorum · r = keputusan lewat voting P1: p → q P2: q → r P3: ~r Ditanyakan: keadaan yang tidak melanggar premis. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. ~r → ~q → ~p.\n2. Kehadiran 'tepat separuh' berarti tidak lebih dari separuh (~p), jadi sesuai.\n3. Opsi lain memuat p atau q yang pasti salah. Cek opsi ✗ A. Rapat dihadiri lebih dari separuh anggota. Tidak mungkin; p pasti salah. ✗ B. Rapat dinyatakan kuorum. Tidak mungkin; q pasti salah. ✓ C. Rapat dihadiri tepat separuh anggota. Sesuai hasil penyelesaian. ✗ D. Rapat dinyatakan kuorum, tetapi tidak dihadiri lebih dari separuh anggota. Tidak mungkin; q pasti salah. ✗ E. Rapat dihadiri lebih dari separuh anggota dan dinyatakan kuorum. Tidak mungkin. ✓ Jawaban: C Silogisme 1B",
+      "pembahasan": "Nomor 56 · Bagian C Diketahui (misalkan) p = hadir > separuh · q = kuorum · r = keputusan lewat voting P1: p → q P2: q → r P3: ~r\nDitanyakan: keadaan yang tidak melanggar premis. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. ~r → ~q → ~p.\n2. Kehadiran 'tepat separuh' berarti tidak lebih dari separuh (~p), jadi sesuai.\n3. Opsi lain memuat p atau q yang pasti salah. Cek opsi\n✗ A. Rapat dihadiri lebih dari separuh anggota. Tidak mungkin; p pasti salah.\n✗ B. Rapat dinyatakan kuorum. Tidak mungkin; q pasti salah.\n✓ C. Rapat dihadiri tepat separuh anggota. Sesuai hasil penyelesaian.\n✗ D. Rapat dinyatakan kuorum, tetapi tidak dihadiri lebih dari separuh anggota. Tidak mungkin; q pasti salah.\n✗ E. Rapat dihadiri lebih dari separuh anggota dan dinyatakan kuorum. Tidak mungkin. ✓\nJawaban: C Silogisme 1B",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1772,7 +1773,7 @@
         "E": "Sebagian peserta simulasi evakuasi bukan petugas Pos Utara. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 25"
       },
       "jawaban": "E",
-      "pembahasan": "Nomor 57 · Bagian C Diketahui (misalkan) p = petugas Pos Utara · q = punya sertifikat P3K · r = ikut simulasi P1: p → q P2: 'Tidak ada q yang belum r' = q → r Ditanyakan: pernyataan yang mungkin benar, tetapi tidak pasti. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → q → r.\n2. Pastikan status tiap opsi: pasti benar, pasti salah, atau mungkin.\n3. Peserta simulasi (r) bisa saja ada yang bukan p, bisa juga tidak. Jadi 'mungkin'. Cek opsi ✗ A. Semua petugas Pos Utara telah mengikuti simulasi evakuasi. Pasti benar (p → q → r). ✗ B. Sebagian petugas Pos Utara belum mengikuti simulasi evakuasi. Pasti salah. ✗ C. Sebagian pemilik sertifikat pertolongan pertama belum mengikuti simulasi evakuasi. Pasti salah (melanggar P2). ✗ D. Tidak ada petugas Pos Utara yang belum memiliki sertifikat pertolongan pertama. Pasti benar (sama dengan P1). ✓ E. Sebagian peserta simulasi evakuasi bukan petugas Pos Utara. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme 1B Penutup 2–3 hari supaya polanya benar-benar menempel. Grup belajar WhatsApp: link ada di folder Google Drive paket ini.",
+      "pembahasan": "Nomor 57 · Bagian C Diketahui (misalkan) p = petugas Pos Utara · q = punya sertifikat P3K · r = ikut simulasi P1: p → q P2: 'Tidak ada q yang belum r' = q → r\nDitanyakan: pernyataan yang mungkin benar, tetapi tidak pasti. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → q → r.\n2. Pastikan status tiap opsi: pasti benar, pasti salah, atau mungkin.\n3. Peserta simulasi (r) bisa saja ada yang bukan p, bisa juga tidak. Jadi 'mungkin'. Cek opsi\n✗ A. Semua petugas Pos Utara telah mengikuti simulasi evakuasi. Pasti benar (p → q → r).\n✗ B. Sebagian petugas Pos Utara belum mengikuti simulasi evakuasi. Pasti salah.\n✗ C. Sebagian pemilik sertifikat pertolongan pertama belum mengikuti simulasi evakuasi. Pasti salah (melanggar P2).\n✗ D. Tidak ada petugas Pos Utara yang belum memiliki sertifikat pertolongan pertama. Pasti benar (sama dengan P1).\n✓ E. Sebagian peserta simulasi evakuasi bukan petugas Pos Utara. Sesuai hasil penyelesaian. ✓\nJawaban: E Silogisme 1B Penutup 2–3 hari supaya polanya benar-benar menempel. Grup belajar WhatsApp: link ada di folder Google Drive paket ini.",
       "tkpScores": null,
       "source": {
         "pdf": "Silogisme #2 (53 Soal).pdf",
@@ -1797,6 +1798,6 @@
     "importedQuestions": 57,
     "heldQuestions": 0,
     "heldItems": [],
-    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+    "note": "Pencocokan visual halaman soal dan pembahasan, jumlah soal, serta seluruh kunci terhadap PDF selesai. Diimpor ke bank lokal tanpa deployment; publikasi produksi tetap pending."
   }
 }
