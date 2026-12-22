@@ -92,6 +92,7 @@ type ChatMessage = {
 
 type LobbyTab = 'rooms' | 'friends';
 type TopicFilter = 'ALL' | 'YUDI' | Kategori | `SOURCE:${string}`;
+type MixSelection = { id: string; sourceId: string; kategori: Kategori | 'ALL'; subtopic: string; count: number };
 
 const CORE_TOPIC_OPTIONS: { id: TopicFilter; label: string }[] = [
   { id: 'ALL', label: 'Semua SKD' },
@@ -106,6 +107,12 @@ function isYudiQuestion(q: Question): boolean {
 
 function getQuestionSourceId(q: Question): string {
   return q.source?.collectionId?.trim() || (q as { sourceCollection?: string }).sourceCollection?.trim() || (isYudiQuestion(q) ? 'cpns-by-yudi' : '');
+}
+
+function stableQuestionScore(questionId: string, seed: string): number {
+  let hash = 2166136261;
+  for (const char of `${seed}:${questionId}`) hash = Math.imul(hash ^ char.charCodeAt(0), 16777619);
+  return hash >>> 0;
 }
 
 function extractAccountIdFromEmail(email?: string | null): string | null {
@@ -139,6 +146,12 @@ export default function StudyRoomLobby({
   const [isPublic, setIsPublic] = useState(true);
   const [topicFilter, setTopicFilter] = useState<TopicFilter>('ALL');
   const [subtopicFilter, setSubtopicFilter] = useState<string | null>(null);
+  const [mixSelections, setMixSelections] = useState<MixSelection[]>([]);
+  const [mixSourceDraft, setMixSourceDraft] = useState('*');
+  const [mixCategoryDraft, setMixCategoryDraft] = useState<Kategori | 'ALL'>('ALL');
+  const [mixSubtopicDraft, setMixSubtopicDraft] = useState('');
+  const [mixCountDraft, setMixCountDraft] = useState(5);
+  const [mixMode, setMixMode] = useState(false);
   const [participants, setParticipants] = useState<Participant[]>([]);
   const [openRooms, setOpenRooms] = useState<OpenRoomListing[]>([]);
   const [error, setError] = useState('');
@@ -209,6 +222,7 @@ export default function StudyRoomLobby({
   const revealedRef = useRef(false);
   const topicFilterRef = useRef<TopicFilter>('ALL');
   const subtopicFilterRef = useRef<string | null>(null);
+  const mixSelectionsRef = useRef<MixSelection[]>([]);
   const answerStateRef = useRef<Record<string, string>>({});
   const nicknameRef = useRef(nickname);
 
@@ -262,6 +276,21 @@ export default function StudyRoomLobby({
   }, [allRoomQuestions]);
 
   const sourceTopicOptions = topicOptions.filter((option) => option.id === 'YUDI' || String(option.id).startsWith('SOURCE:'));
+  const mixSourceOptions = [
+    { id: '*', label: 'Semua sumber' },
+    ...sourceTopicOptions.map((option) => ({
+      id: option.id === 'YUDI' ? 'cpns-by-yudi' : String(option.id).slice('SOURCE:'.length),
+      label: option.label,
+    })),
+  ];
+  const mixDraftPool = useMemo(() => allRoomQuestions.filter((q) =>
+    (mixSourceDraft === '*' || getQuestionSourceId(q) === mixSourceDraft) &&
+    (mixCategoryDraft === 'ALL' || q.kategori === mixCategoryDraft)
+  ), [allRoomQuestions, mixSourceDraft, mixCategoryDraft]);
+  const mixMaterialOptions = useMemo(() => Array.from(new Map(mixDraftPool.map((q) => {
+    const label = (q.subkategori || q.kategori).trim();
+    return [`${q.kategori}::${label}`, { key: `${q.kategori}::${label}`, label, kategori: q.kategori }] as const;
+  })).values()).sort((a, b) => a.label.localeCompare(b.label, 'id')), [mixDraftPool]);
 
   const topicPool = useMemo(() => {
     if (topicFilter === 'ALL') return allRoomQuestions;
@@ -292,13 +321,32 @@ export default function StudyRoomLobby({
   }, [topicPool]);
 
   const playableQuestions = useMemo(() => {
+    if (mixMode && mixSelections.length > 0) {
+      const selected: Question[] = [];
+      const usedIds = new Set<string>();
+      for (const selection of mixSelections) {
+        const pool = allRoomQuestions.filter((q) => {
+          const sourceMatches = selection.sourceId === '*' || getQuestionSourceId(q) === selection.sourceId;
+          const topicMatches = selection.kategori === 'ALL' || q.kategori === selection.kategori;
+          const subtopicMatches = !selection.subtopic || `${q.kategori}::${(q.subkategori || q.kategori).trim()}` === selection.subtopic;
+          return sourceMatches && topicMatches && subtopicMatches && !usedIds.has(q.id);
+        });
+        // Stable per selection so every room member gets the same question sequence.
+        pool.sort((a, b) => stableQuestionScore(a.id, selection.id) - stableQuestionScore(b.id, selection.id));
+        for (const question of pool.slice(0, selection.count)) {
+          selected.push(question);
+          usedIds.add(question.id);
+        }
+      }
+      return selected;
+    }
     if (!subtopicFilter || subtopicFilter === 'ALL') return topicPool;
     const filtered = topicPool.filter((q) => {
       const label = (q.subkategori || q.kategori).trim();
       return `${q.kategori}::${label}` === subtopicFilter;
     });
     return filtered.length > 0 ? filtered : topicPool;
-  }, [topicPool, subtopicFilter]);
+  }, [topicPool, subtopicFilter, mixMode, mixSelections, allRoomQuestions]);
 
   const currentQuestion = playableQuestions[currentIndex] ?? null;
   const currentExplanationSections = useMemo(
@@ -351,6 +399,10 @@ export default function StudyRoomLobby({
   useEffect(() => {
     subtopicFilterRef.current = subtopicFilter;
   }, [subtopicFilter]);
+
+  useEffect(() => {
+    mixSelectionsRef.current = mixSelections;
+  }, [mixSelections]);
 
   useEffect(() => {
     answerStateRef.current = answerState;
@@ -515,6 +567,64 @@ export default function StudyRoomLobby({
 
   const send = (event: string, payload: unknown) =>
     channelRef.current?.send({ type: 'broadcast', event, payload });
+
+  // Mobile browsers may suspend realtime while another app is in front. Keep the
+  // room screen mounted and re-publish presence/request the authoritative state on resume.
+  useEffect(() => {
+    if (mode === 'choose' || !roomCode) return;
+    let recoveryTimer = 0;
+    const recoverRoom = () => {
+      if (document.visibilityState !== 'visible' || !navigator.onLine) return;
+      window.clearTimeout(recoveryTimer);
+      recoveryTimer = window.setTimeout(() => {
+        const channel = channelRef.current;
+        if (!channel) return;
+        const uid = userIdRef.current;
+        const participant: Participant = {
+          userId: uid,
+          nickname: nicknameRef.current || 'Pejuang',
+          isHost: uid === hostIdRef.current,
+          isReady: participantsRef.current.find((item) => item.userId === uid)?.isReady ?? true,
+        };
+        void channel.track(participant).then((status) => {
+          if (channelRef.current !== channel || status !== 'ok') return;
+          setRoomRealtimeStatus('connected');
+          if (uid === hostIdRef.current) {
+            void channel.send({
+              type: 'broadcast',
+              event: 'room_state',
+              payload: {
+                hostId: hostIdRef.current,
+                participants: participantsRef.current,
+                mode: modeRef.current === 'exam' ? 'exam' : 'waiting',
+                currentIndex: currentIndexRef.current,
+                revealed: revealedRef.current,
+                topicFilter: topicFilterRef.current,
+                subtopicFilter: subtopicFilterRef.current,
+                mixSelections: mixSelectionsRef.current,
+                answerState: answerStateRef.current,
+              },
+            });
+          } else {
+            void channel.send({
+              type: 'broadcast',
+              event: 'room_sync_request',
+              payload: { userId: uid, micEnabled: micEnabledRef.current },
+            });
+          }
+        }).catch(() => setRoomRealtimeStatus('connecting'));
+      }, 350);
+    };
+    document.addEventListener('visibilitychange', recoverRoom);
+    window.addEventListener('pageshow', recoverRoom);
+    window.addEventListener('online', recoverRoom);
+    return () => {
+      window.clearTimeout(recoveryTimer);
+      document.removeEventListener('visibilitychange', recoverRoom);
+      window.removeEventListener('pageshow', recoverRoom);
+      window.removeEventListener('online', recoverRoom);
+    };
+  }, [mode, roomCode]);
 
   const closeVoicePeer = (peerUserId: string) => {
     peerConnectionsRef.current.get(peerUserId)?.close();
@@ -1008,12 +1118,16 @@ export default function StudyRoomLobby({
           const presence = channel.presenceState() as Record<string, Array<Record<string, unknown>>>;
           const onlineIds = new Set(Object.values(presence).flatMap((metas) => metas.map((meta) => meta.userId).filter((id): id is string => typeof id === 'string')));
           if (hostIdRef.current && !onlineIds.has(hostIdRef.current)) {
-            setError('Host terputus dari room. Room ditutup agar peserta tidak tertahan di lobby.');
-            cleanupMedia();
-            leaveParty(false);
-            if (channelRef.current === channel) channelRef.current = null;
-            void channel.unsubscribe();
-            setMode('choose');
+            // Keep members in the room while the host is offline. A host leave is
+            // not a room-close signal; only the explicit room_closed broadcast closes it.
+            setError('Host sedang offline. Room tetap terbuka dan akan tersambung kembali saat host masuk.');
+            const stillOnline = participantsRef.current.filter((participant) => onlineIds.has(participant.userId));
+            const hostPlaceholder = participantsRef.current.find((participant) => participant.userId === hostIdRef.current);
+            participantsRef.current = hostPlaceholder ? [...stillOnline, { ...hostPlaceholder, isReady: false }] : stillOnline;
+            setParticipants(participantsRef.current);
+            peerConnectionsRef.current.forEach((_pc, peerId) => {
+              if (!onlineIds.has(peerId)) closeVoicePeer(peerId);
+            });
             return;
           }
           participantsRef.current = participantsRef.current.filter((participant) => onlineIds.has(participant.userId));
@@ -1032,6 +1146,7 @@ export default function StudyRoomLobby({
           revealed: boolean;
           topicFilter?: TopicFilter;
           subtopicFilter?: string | null;
+          mixSelections?: MixSelection[];
           answerState?: Record<string, string>;
           screenPresenter?: string | null;
         };
@@ -1044,6 +1159,11 @@ export default function StudyRoomLobby({
         setRoomRealtimeStatus('connected');
         if (state.topicFilter) setTopicFilter(state.topicFilter);
         if (state.subtopicFilter !== undefined) setSubtopicFilter(state.subtopicFilter);
+        if (state.mixSelections) {
+          mixSelectionsRef.current = state.mixSelections;
+          setMixSelections(state.mixSelections);
+          setMixMode(state.mixSelections.length > 0);
+        }
         setCurrentIndex(state.currentIndex ?? 0);
         setRevealed(Boolean(state.revealed));
         if (state.answerState) setAnswerState(state.answerState);
@@ -1091,6 +1211,9 @@ export default function StudyRoomLobby({
       .on('broadcast', { event: 'topic_change' }, ({ payload }) => {
         const { topic } = payload as { topic: TopicFilter };
         setTopicFilter(topic);
+        setMixMode(false);
+        setMixSelections([]);
+        mixSelectionsRef.current = [];
         setSubtopicFilter(null);
         setCurrentIndex(0);
         setSelectedOption(null);
@@ -1105,6 +1228,15 @@ export default function StudyRoomLobby({
         setRevealed(false);
         setAnswerState({});
         setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
+      })
+      .on('broadcast', { event: 'mix_change' }, ({ payload }) => {
+        const selections = (payload as { selections?: MixSelection[] }).selections ?? [];
+        setMixSelections(selections);
+        setMixMode(selections.length > 0);
+        setCurrentIndex(0);
+        setSelectedOption(null);
+        setRevealed(false);
+        setAnswerState({});
       })
       .on('broadcast', { event: 'arena_team' }, ({ payload }) => {
         const { userId, team } = payload as { userId: string; team: 'A' | 'B' | null };
@@ -1129,6 +1261,7 @@ export default function StudyRoomLobby({
             revealed: revealedRef.current,
             topicFilter: topicFilterRef.current,
             subtopicFilter: subtopicFilterRef.current,
+            mixSelections: mixSelectionsRef.current,
             answerState: answerStateRef.current,
             screenPresenter: isSharingRef.current ? nicknameRef.current : null,
           });
@@ -1169,6 +1302,7 @@ export default function StudyRoomLobby({
             revealed: revealedRef.current,
             topicFilter: topicFilterRef.current,
             subtopicFilter: subtopicFilterRef.current,
+            mixSelections: mixSelectionsRef.current,
             answerState: answerStateRef.current,
             screenPresenter: isSharingRef.current ? nicknameRef.current : null,
           });
@@ -1453,6 +1587,7 @@ export default function StudyRoomLobby({
                 participants: [me],
                 currentIndex: 0,
                 revealed: false,
+                mixSelections,
               },
             });
           } catch {
@@ -1591,6 +1726,9 @@ export default function StudyRoomLobby({
 
   const handleChangeTopicInLobby = (nextTopic: TopicFilter) => {
     if (!canControlRoom) return;
+    setMixMode(false);
+    setMixSelections([]);
+    mixSelectionsRef.current = [];
     setTopicFilter(nextTopic);
     setSubtopicFilter(null);
     setCurrentIndex(0);
@@ -1598,6 +1736,40 @@ export default function StudyRoomLobby({
     setRevealed(false);
     setAnswerState({});
     send('topic_change', { topic: nextTopic });
+    send('mix_change', { selections: [] });
+  };
+
+  const addMixSelection = () => {
+    if (mixCountDraft < 5) {
+      setError('Minimal 5 soal untuk setiap pilihan materi.');
+      return;
+    }
+    const available = mixDraftPool.filter((q) => !mixSubtopicDraft || `${q.kategori}::${(q.subkategori || q.kategori).trim()}` === mixSubtopicDraft).length;
+    if (mixCountDraft > available) {
+      setError(`Pilihan ini hanya punya ${available} soal. Kurangi jumlahnya.`);
+      return;
+    }
+    const selection: MixSelection = {
+      id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+      sourceId: mixSourceDraft,
+      kategori: mixCategoryDraft,
+      subtopic: mixSubtopicDraft,
+      count: mixCountDraft,
+    };
+    const next = [...mixSelections, selection];
+    setMixSelections(next);
+    mixSelectionsRef.current = next;
+    setMixMode(true);
+    setError('');
+    if (canControlRoom) send('mix_change', { selections: next });
+  };
+
+  const removeMixSelection = (id: string) => {
+    const next = mixSelections.filter((item) => item.id !== id);
+    setMixSelections(next);
+    mixSelectionsRef.current = next;
+    setMixMode(next.length > 0);
+    if (canControlRoom) send('mix_change', { selections: next });
   };
 
   const handleSelectSubtopic = (nextSubtopic: string | null) => {
@@ -1862,7 +2034,7 @@ export default function StudyRoomLobby({
                         <button
                           key={opt.id}
                           type="button"
-                          onClick={() => setTopicFilter(opt.id)}
+                          onClick={() => { setMixMode(false); setTopicFilter(opt.id); }}
                           className={`px-3.5 py-1.5 rounded-full border text-xs font-semibold transition-colors cursor-pointer ${
                             active
                               ? 'bg-primary text-on-primary border-primary'
@@ -1887,7 +2059,7 @@ export default function StudyRoomLobby({
                             <button
                               key={opt.id}
                               type="button"
-                              onClick={() => setTopicFilter(opt.id)}
+                              onClick={() => { setMixMode(false); setTopicFilter(opt.id); }}
                               className={`px-3.5 py-1.5 rounded-full border text-xs font-semibold transition-colors cursor-pointer ${active ? 'bg-violet-600 text-white border-violet-600' : 'bg-violet-50 border-violet-200 text-violet-800 hover:bg-violet-100'}`}
                             >
                               {opt.label} <span className="tabular-nums opacity-80">({opt.count.toLocaleString('id-ID')})</span>
@@ -1897,6 +2069,36 @@ export default function StudyRoomLobby({
                       </div>
                     </div>
                   )}
+                </div>
+
+                <div className="rounded-2xl border border-violet-200 bg-violet-50/60 p-3.5 flex flex-col gap-2.5">
+                  <div>
+                    <span className="block text-xs font-bold text-violet-950">Racik soal dari sumber &amp; materi</span>
+                    <span className="text-[11px] text-violet-800">Tentukan jumlah tiap materi. Minimal 5 soal per pilihan.</span>
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <select aria-label="Sumber soal" value={mixSourceDraft} onChange={(event) => { setMixSourceDraft(event.target.value); setMixSubtopicDraft(''); }} className="min-h-10 rounded-xl border border-violet-200 bg-white px-3 text-xs text-ink">
+                      {mixSourceOptions.map((option) => <option key={option.id} value={option.id}>{option.label}</option>)}
+                    </select>
+                    <select aria-label="Materi soal" value={mixCategoryDraft} onChange={(event) => { setMixCategoryDraft(event.target.value as Kategori | 'ALL'); setMixSubtopicDraft(''); }} className="min-h-10 rounded-xl border border-violet-200 bg-white px-3 text-xs text-ink">
+                      {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((category) => <option key={category} value={category}>{category === 'ALL' ? 'Semua materi' : category}</option>)}
+                    </select>
+                    <select aria-label="Topik soal" value={mixSubtopicDraft} onChange={(event) => setMixSubtopicDraft(event.target.value)} className="min-h-10 rounded-xl border border-violet-200 bg-white px-3 text-xs text-ink">
+                      <option value="">Semua topik</option>
+                      {mixMaterialOptions.map((option) => <option key={option.key} value={option.key}>{option.kategori} · {option.label}</option>)}
+                    </select>
+                    <div className="flex gap-2">
+                      <input aria-label="Jumlah soal" type="number" min={5} max={500} value={mixCountDraft} onChange={(event) => setMixCountDraft(Math.max(5, Number(event.target.value) || 5))} className="min-h-10 w-24 rounded-xl border border-violet-200 bg-white px-3 text-xs text-ink" />
+                      <button type="button" onClick={addMixSelection} className="min-h-10 flex-1 rounded-xl bg-violet-600 px-3 text-xs font-bold text-white">Tambah materi</button>
+                    </div>
+                  </div>
+                  {mixSelections.length > 0 && <div className="flex flex-col gap-1.5">
+                    {mixSelections.map((selection) => <div key={selection.id} className="flex items-center justify-between gap-2 rounded-xl bg-white px-3 py-2 text-[11px] text-violet-950">
+                      <span className="min-w-0 truncate">{mixSourceOptions.find((option) => option.id === selection.sourceId)?.label} · {selection.subtopic ? selection.subtopic.split('::')[1] : selection.kategori === 'ALL' ? 'Semua materi' : selection.kategori} · {selection.count} soal</span>
+                      <button type="button" aria-label="Hapus pilihan materi" onClick={() => removeMixSelection(selection.id)} className="rounded-full p-1 text-violet-700 hover:bg-violet-100"><X className="h-3.5 w-3.5" /></button>
+                    </div>)}
+                    <p className="text-[11px] font-semibold text-violet-900">Total: {mixSelections.reduce((sum, selection) => sum + selection.count, 0)} soal</p>
+                  </div>}
                 </div>
 
                 {/* Maks Peserta */}

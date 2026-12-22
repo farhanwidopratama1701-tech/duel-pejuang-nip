@@ -224,7 +224,16 @@ export function subscribeOpenRooms(
     emitRooms();
   }
 
-  const pruneTimer = setInterval(emitRooms, 10_000);
+  // Presence sync is the fast path. Ask hosts to re-announce periodically as
+  // well: mobile browsers can suspend presence heartbeats while backgrounded,
+  // and the resumed client may otherwise keep a stale lobby until a new room
+  // is created. Hosts answer this broadcast with their current room snapshot.
+  const pruneTimer = setInterval(() => {
+    if (sharedChannel === ch && sharedChannelSubscribed) {
+      ch.send({ type: 'broadcast', event: 'open_rooms_request', payload: {} }).catch(() => {});
+    }
+    emitRooms();
+  }, 5_000);
   let wasHidden = false;
   const recoverOnResume = () => {
     if (document.visibilityState !== 'visible') {

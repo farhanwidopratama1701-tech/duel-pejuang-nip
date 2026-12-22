@@ -8,18 +8,19 @@ import { isPlayableQuestion } from '@/lib/gameLogic';
 import type { Question } from '@/lib/types';
 
 describe('17-module Static Sharded Bank Soal & Manifest', () => {
-  it('exposes a complete 85.000-question catalog across all 17 modules', () => {
+  it('exposes the complete source-expanded catalog across all 17 modules', () => {
     const manifest = getStudyCatalogManifest();
     expect(manifest).not.toBeNull();
     expect(manifest?.ok).toBe(true);
-    expect(manifest?.total).toBe(85000);
-    expect(manifest?.skdTotal).toBe(15000);
+    expect(manifest?.total).toBe(88025);
+    expect(manifest?.skdTotal).toBe(18025);
     expect(manifest?.moduleCount).toBe(17);
     expect(manifest?.perModuleTarget).toBe(5000);
 
     for (const card of ALL_STUDY_CATALOG_CARDS) {
-      expect(manifest?.modules[card.slug], `Missing count for ${card.slug}`).toBe(5000);
-      expect(getStudyModuleCount(card.slug)).toBe(5000);
+      const moduleCount = manifest?.modules[card.slug];
+      expect(moduleCount, `Missing count for ${card.slug}`).toBeGreaterThanOrEqual(5000);
+      expect(getStudyModuleCount(card.slug)).toBe(moduleCount);
       const samples = manifest?.sampleByModule[card.slug] ?? [];
       expect(samples.length).toBeGreaterThanOrEqual(4);
       for (const s of samples) {
@@ -49,7 +50,7 @@ describe('17-module Static Sharded Bank Soal & Manifest', () => {
       const filePath = path.join(packsDir, `${slug}.json`);
       expect(fs.existsSync(filePath), `Missing shard ${filePath}`).toBe(true);
       const parsed = JSON.parse(fs.readFileSync(filePath, 'utf8')) as Question[];
-      expect(parsed).toHaveLength(5000);
+      expect(parsed).toHaveLength(getStudyModuleCount(slug));
       expect(parsed.every((q) => isPlayableQuestion(q))).toBe(true);
       if (slug === 'pppk-manajerial') {
         expect(parsed.every((q) => q.scoreScale === '1-4' && q.pilihan.E === '')).toBe(true);

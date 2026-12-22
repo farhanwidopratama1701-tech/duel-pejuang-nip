@@ -55,6 +55,7 @@ export default function WaitingRoom({
   const [isPublicRoom, setIsPublicRoom] = useState(true);
   const startLockRef = useRef(false);
   const publisherRef = useRef<ReturnType<typeof startOpenRoomPublisher> | null>(null);
+  const latestListingRef = useRef({ hostName: '', playerCount: 0 });
 
   const triggerStart = (fillWithBots: boolean) => {
     if (startLockRef.current) return;
@@ -99,9 +100,9 @@ export default function WaitingRoom({
       kind: 'arena',
       roomCode,
       hostUserId: myUserId,
-      hostName,
+      hostName: latestListingRef.current.hostName,
       battleMode,
-      playerCount: totalHuman,
+      playerCount: latestListingRef.current.playerCount,
       maxPlayers: totalSlots,
     });
     publisherRef.current = pub;
@@ -111,7 +112,15 @@ export default function WaitingRoom({
         publisherRef.current = null;
       }
     };
-  }, [isHost, isPublicRoom, startingMode, roomCode, myUserId, hostName, battleMode, totalHuman, totalSlots]);
+  }, [isHost, isPublicRoom, startingMode, roomCode, myUserId, battleMode, totalSlots]);
+
+  // Keep the existing publication alive as players join or change names.
+  // Recreating it on each member update emits a close event, which can make
+  // other devices briefly remove the room from the public list.
+  useEffect(() => {
+    latestListingRef.current = { hostName, playerCount: totalHuman };
+    publisherRef.current?.update({ hostName, playerCount: totalHuman });
+  }, [hostName, totalHuman]);
 
   const handleCopy = () => {
     navigator.clipboard.writeText(roomCode).then(() => {

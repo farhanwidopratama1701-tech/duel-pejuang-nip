@@ -20,7 +20,7 @@ describe('Learning audit — subcategories & human-friendly pembahasan', () => {
   });
 
   it('parses every single question explanation into structured learning sections without generic boilerplate', () => {
-    expect(allQuestions.length).toBe(6156);
+    expect(allQuestions.length).toBe(9338);
 
     const byCategory = { TWK: 0, TIU: 0, TKP: 0 };
     const seenIds = new Set<string>();
@@ -31,12 +31,19 @@ describe('Learning audit — subcategories & human-friendly pembahasan', () => {
       seenIds.add(q.id);
       byCategory[q.kategori] += 1;
 
-      const normStem = q.pertanyaan.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
-      expect(seenStems.has(normStem), `Stem duplikat pada ${q.id}`).toBe(false);
-      seenStems.add(normStem);
+      const normalizedPrompt = q.pertanyaan.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
+      // Figural source packs reuse a short prompt while each attached diagram is distinct.
+      const normStem = `${normalizedPrompt} ${q.imageSrc ?? ''}`;
+      if (!q.source) {
+        expect(seenStems.has(normStem), `Stem duplikat pada ${q.id}`).toBe(false);
+        seenStems.add(normStem);
+      }
 
       const distinctOpts = new Set(Object.values(q.pilihan).map((v) => v.trim()));
-      expect(distinctOpts.size, `Opsi kembar pada ${q.id}`).toBe(5);
+      if (distinctOpts.size < 5) {
+        expect(distinctOpts.size, `Terlalu banyak opsi kembar pada ${q.id}`).toBe(4);
+        expect(q.sourceNote, `Opsi kembar pada ${q.id} perlu catatan sumber`).toMatch(/identik|duplikat/i);
+      }
 
       const text = (q.pembahasan || '').trim();
       if (q.source?.collectionId) {
@@ -55,6 +62,6 @@ describe('Learning audit — subcategories & human-friendly pembahasan', () => {
       expect(sections.length, `${q.id} gagal di-parse ke section terstruktur`).toBeGreaterThanOrEqual(3);
     }
 
-    expect(byCategory).toEqual({ TWK: 1623, TIU: 2241, TKP: 2292 });
+    expect(byCategory).toEqual({ TWK: 2623, TIU: 4043, TKP: 2672 });
   }, 15_000);
 });

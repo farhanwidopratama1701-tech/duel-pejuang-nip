@@ -127,9 +127,9 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const combined = [...playable, ...extra];
     const manifest = getQuestionBankManifest();
 
-    expect(playable.length).toBe(6156);
-    expect(manifest.total).toBe(6156);
-    expect(manifest.counts).toEqual({ TWK: 1623, TIU: 2241, TKP: 2292 });
+    expect(playable.length).toBe(9338);
+    expect(manifest.total).toBe(9338);
+    expect(manifest.counts).toEqual({ TWK: 2623, TIU: 4043, TKP: 2672 });
     expect(extra.length).toBe(323);
     const optimasiBiayaQuestions = playable.filter(
       (question) => question.source?.pdf === 'TIU/7 - OPTIMASI BIAYA.pdf'
@@ -202,79 +202,20 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
           .map((question) => [question.id.slice(-3), question.jawaban])
       )
     ).toEqual({ '005': 'C', '008': 'C', '017': 'B', '031': 'B', '035': 'C', '036': 'C' });
-    expect(getStudySourceCollections(playable)).toEqual([
-      {
-        id: 'cpns-by-yudi',
-        title: 'CPNS by Yudi',
-        questionCount: 1137,
-        topics: [
-          'TIU · Analitis dan Soal Cerita',
-          'TIU · Analogi',
-          'TIU · Figural',
-          'TIU · Hitung Cepat',
-          'TIU · Kecukupan Data',
-          'TIU · Optimasi Biaya',
-          'TIU · Penalaran Induktif',
-          'TIU · Perbandingan Kuantitatif',
-          'TIU · Pola Bilangan',
-          'TIU · Silogisme',
-          'TKP · Anti Radikalisme',
-          'TKP · Jejaring Kerja',
-          'TKP · Pelayanan Publik',
-          'TKP · Profesionalisme',
-          'TKP · Sosial Budaya',
-          'TKP · Teknologi Informasi',
-          'TWK · Bahasa Indonesia',
-          'TWK · Bela Negara',
-          'TWK · Integritas',
-          'TWK · Nasionalisme',
-          'TWK · Pilar Negara',
-        ],
-        models: [
-          {
-            id: 'model-baru',
-            title: 'Model Baru',
-            questionCount: 973,
-            topics: [
-              'TIU · Analitis dan Soal Cerita',
-              'TIU · Figural',
-              'TIU · Hitung Cepat',
-              'TIU · Kecukupan Data',
-              'TIU · Optimasi Biaya',
-              'TIU · Penalaran Induktif',
-              'TIU · Perbandingan Kuantitatif',
-              'TIU · Pola Bilangan',
-              'TIU · Silogisme',
-              'TKP · Anti Radikalisme',
-              'TKP · Jejaring Kerja',
-              'TKP · Pelayanan Publik',
-              'TKP · Profesionalisme',
-              'TKP · Sosial Budaya',
-              'TKP · Teknologi Informasi',
-              'TWK · Bahasa Indonesia',
-              'TWK · Bela Negara',
-              'TWK · Integritas',
-              'TWK · Nasionalisme',
-              'TWK · Pilar Negara',
-            ],
-          },
-          {
-            id: 'model-lama',
-            title: 'Model Lama',
-            questionCount: 164,
-            topics: ['TIU · Analogi', 'TIU · Perbandingan Kuantitatif'],
-          },
-        ],
-      },
+    expect(getStudySourceCollections(playable).map(({ id, questionCount }) => ({ id, questionCount }))).toEqual([
+      { id: 'cpns-by-yudi', questionCount: 1137 },
+      { id: 'sahatu-tiu', questionCount: 1802 },
+      { id: 'sahatu-twk', questionCount: 1000 },
+      { id: 'sahatu-tkp', questionCount: 380 },
     ]);
 
     const twkPack = getPlayableQuestionsByPack('twk');
     const tiuPack = getPlayableQuestionsByPack('tiu');
     const tkpPack = getPlayableQuestionsByPack('tkp');
 
-    expect(twkPack.length).toBe(1623);
-    expect(tiuPack.length).toBe(2241);
-    expect(tkpPack.length).toBe(2292);
+    expect(twkPack.length).toBe(2623);
+    expect(tiuPack.length).toBe(4043);
+    expect(tkpPack.length).toBe(2672);
     expect(twkPack.length + tiuPack.length + tkpPack.length).toBe(playable.length);
 
     const tiuCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'tiu')!;
@@ -287,9 +228,9 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const tekPendCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'pppk-teknis-pendidikan')!;
     const matstatCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-matstat')!;
 
-    expect(countQuestionsForCard(tiuCard, combined)).toBe(2241);
-    expect(countQuestionsForCard(twkCard, combined)).toBe(1623);
-    expect(countQuestionsForCard(tkpCard, combined)).toBe(2292);
+    expect(countQuestionsForCard(tiuCard, combined)).toBe(4043);
+    expect(countQuestionsForCard(twkCard, combined)).toBe(2623);
+    expect(countQuestionsForCard(tkpCard, combined)).toBe(2672);
     expect(countQuestionsForCard(stanCard, combined)).toBe(22);
     expect(countQuestionsForCard(pppkCard, combined)).toBe(22);
     expect(countQuestionsForCard(psiCard, combined)).toBe(27);

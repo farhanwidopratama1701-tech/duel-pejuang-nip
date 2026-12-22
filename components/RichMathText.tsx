@@ -32,6 +32,21 @@ function StackedFraction({ num, den }: { num: string; den: string }) {
 const FRACTION_REGEX =
   /(?<![A-Za-z0-9/])(\([^()]{1,24}\)|\d{1,5})\s*\/\s*(\d{1,5})(?![A-Za-z0-9/])/g;
 
+
+const SUPERSCRIPT_DIGITS: Record<string, string> = {
+  '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5',
+  '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '⁺': '+', '⁻': '-', '⁼': '=',
+};
+
+function normalizeCalculationSuperscripts(text: string): string {
+  // Parenthesized superscript groups are often PDF-rendered arithmetic such as
+  // (18 - 4)/(3 - 1), not powers. Restore those groups to normal-sized math.
+  return text.replace(/⁽([⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼\s−]+)⁾/g, (_match, body: string) => {
+    const plain = Array.from(body as string, (char) => SUPERSCRIPT_DIGITS[char] ?? (char === '−' ? '-' : char)).join('');
+    return `(${plain})`;
+  });
+}
+
 function shouldSkipFractionContext(fullText: string, matchStart: number, num: string, den: string): boolean {
   // Skip large 4-digit denominator that looks like a regulation/year (e.g. 20/2023, 1945/2024)
   if (/^\d{4}$/.test(den) && Number(den) >= 1900 && Number(den) <= 2100 && !num.startsWith('(')) {
@@ -51,7 +66,9 @@ function shouldSkipFractionContext(fullText: string, matchStart: number, num: st
  * Inline renderer that turns numeric fractions into stacked vertical fractions.
  */
 export function renderMathInline(text: string, keyPrefix = 'm'): React.ReactNode {
-  if (!text || !text.includes('/')) return text;
+  if (!text) return text;
+  text = normalizeCalculationSuperscripts(text);
+  if (!text.includes('/')) return text;
 
   const nodes: React.ReactNode[] = [];
   let lastIndex = 0;
@@ -129,6 +146,15 @@ function splitBlocks(text: string): Block[] {
   return blocks;
 }
 
+function splitExplanationParagraphs(text: string): string[] {
+  // Imported explanations commonly use a middle dot as a paragraph separator.
+  return text
+    .replace(/\s+·\s+/g, '\n\n')
+    .split(/\n\s*\n/)
+    .map((paragraph) => paragraph.trim())
+    .filter(Boolean);
+}
+
 interface RichMathTextProps {
   text: string;
   className?: string;
@@ -154,9 +180,13 @@ export default function RichMathText({ text, className = '', compact = false }: 
 
   if (!hasTable) {
     return (
-      <span className={`whitespace-pre-line ${className}`}>
-        {renderMathInline(text, 't')}
-      </span>
+      <div className={`flex flex-col gap-2 whitespace-pre-line ${className}`}>
+        {splitExplanationParagraphs(text).map((paragraph, index) => (
+          <p key={`paragraph-${index}`} className="leading-relaxed">
+            {renderMathInline(paragraph, `t-${index}`)}
+          </p>
+        ))}
+      </div>
     );
   }
 

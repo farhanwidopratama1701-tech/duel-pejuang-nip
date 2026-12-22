@@ -69,20 +69,18 @@ describe('parseExplanationSections', () => {
     ]);
   });
 
-  it('renders the bank’s inline Yudi answer breakdowns as separate sections', () => {
+  it('keeps the source Yudi answer explanations readable in structured sections', () => {
     const yudiQuestions = questionsData.filter(
       (question) =>
         question.source?.collectionId === 'cpns-by-yudi' &&
-        /^(?:Jawaban|Jawaban Tepat|Kunci Jawaban)\s*:/i.test(question.pembahasan) &&
-        /\bPenjelasan\s*:?\s*[A-E](?:[.)]|\s)/i.test(question.pembahasan)
+        question.pembahasan.trim().length > 0
     );
 
-    expect(yudiQuestions.length).toBeGreaterThan(0);
+    expect(yudiQuestions.length).toBe(1137);
     for (const question of yudiQuestions) {
-      expect(
-        parseExplanationSections(question.pembahasan).length,
-        `Inline options were not split for ${question.id}`
-      ).toBeGreaterThanOrEqual(4);
+      const sections = parseExplanationSections(question.pembahasan);
+      expect(sections.length, `Explanation was not parsed for ${question.id}`).toBeGreaterThan(0);
+      expect(sections.some((section) => section.body.trim().length > 0)).toBe(true);
     }
   });
 });

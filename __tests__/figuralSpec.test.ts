@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, it, expect } from 'vitest';
 import questionsData from '@/data/questions.json';
 import {
@@ -18,7 +20,11 @@ describe('figural visual coverage & parser', () => {
 
     for (const q of serialAndAnalogi) {
       const spec = FIGURAL_PROMPT_SPECS[q.id];
-      expect(spec, `Missing figural diagram for ${q.id}`).toBeDefined();
+      if (!spec) {
+        expect(q.imageSrc, `Missing visual for ${q.id}`).toBeTruthy();
+        expect(fs.existsSync(path.resolve(process.cwd(), 'public', q.imageSrc!.replace(/^\//, ''))), `Missing visual asset for ${q.id}`).toBe(true);
+        continue;
+      }
       if (spec.kind === 'sequence') {
         expect(spec.steps.length).toBeGreaterThanOrEqual(3);
       } else {
