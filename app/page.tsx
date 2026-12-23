@@ -45,6 +45,7 @@ import {
   type TryoutFocusCluster,
   type TryoutMode,
   type TryoutSourcePool,
+  type TryoutSourceSelection,
   type TryoutParticipant,
   type TryoutQuestion,
   type TryoutResult,
@@ -1701,7 +1702,8 @@ export default function Home() {
       modeArg?: TryoutMode,
       focusCluster: TryoutFocusCluster = 'all',
       akbarEdition?: string,
-      sourcePool: TryoutSourcePool = 'all'
+      sourcePool: TryoutSourcePool = 'all',
+      sourceSelection?: TryoutSourceSelection
     ) => {
       if (startingTryoutRef.current) return;
       startingTryoutRef.current = true;
@@ -1722,7 +1724,7 @@ export default function Home() {
 
         // Ambil dari server API hanya untuk mode SKD umum / Akbar; mode Yudi & Campuran langsung pakai bank lokal
         let selected: TryoutQuestion[] | null = null;
-        if (effectiveSourcePool === 'all') {
+        if (effectiveSourcePool === 'all' && !sourceSelection) {
           selected = await startTryoutExamFromServer(userId, targetMode, focusCluster, akbarEdition);
         }
         if (!selected || selected.length === 0) {
@@ -1736,7 +1738,8 @@ export default function Home() {
                   userId,
                   targetMode,
                   focusCluster,
-                  effectiveSourcePool
+                  effectiveSourcePool,
+                  sourceSelection
                 );
           }
         }
@@ -2074,6 +2077,7 @@ export default function Home() {
             initialJoinCode={invitedStudyRoomCode}
             onInitialJoinCodeConsumed={() => setInvitedStudyRoomCode('')}
             onOpenProfile={() => setIsProfileModalOpen(true)}
+            onStartTryoutRoom={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}
             onBack={() => dispatch({ type: 'GOTO', view: 'study' })}
           />
         </PageTransition>
@@ -2086,8 +2090,8 @@ export default function Home() {
         <PageTransition key="tryout-menu">
           <TryoutMenuView
             profile={profile}
-            onStartSolo={(mode, focusCluster, sourcePool) =>
-              handleStartTryout(mode, focusCluster, undefined, sourcePool)
+            onStartSolo={(mode, focusCluster, sourcePool, sourceSelection) =>
+              handleStartTryout(mode, focusCluster, undefined, sourcePool, sourceSelection)
             }
             onStartAkbar={(editionKey) => handleStartTryout('full', 'all', editionKey)}
             onResumeSolo={handleResumeTryout}

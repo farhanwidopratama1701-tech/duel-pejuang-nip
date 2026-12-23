@@ -16,6 +16,7 @@ import {
   TryoutTrackCategory,
   TryoutFocusCluster,
   TryoutSourcePool,
+  TryoutSourceSelection,
   TRYOUT_SOURCE_INFO,
   TRYOUT_FOCUS_BY_MODE,
   TRYOUT_MODE_INFO,
@@ -37,7 +38,7 @@ import { playSound } from '@/lib/soundEffects';
 
 interface TryoutMenuViewProps {
   profile: PlayerProfile;
-  onStartSolo: (mode: TryoutMode, focusCluster?: TryoutFocusCluster, sourcePool?: TryoutSourcePool) => void;
+  onStartSolo: (mode: TryoutMode, focusCluster?: TryoutFocusCluster, sourcePool?: TryoutSourcePool, sourceSelection?: TryoutSourceSelection) => void;
   onStartAkbar?: (editionKey: string) => void;
   onResumeSolo?: (autosave: TryoutAutosave) => void;
   onOpenHistoryReview?: (sesi: TryoutSesiRingkas) => Promise<void> | void;
@@ -321,6 +322,7 @@ export default function TryoutMenuView({
   const [selectedMode, setSelectedMode] = useState<TryoutMode>('full');
   const [selectedFocus, setSelectedFocus] = useState<TryoutFocusCluster>('all');
   const [selectedSource, setSelectedSource] = useState<TryoutSourcePool>('all');
+  const [sourceSelection, setSourceSelection] = useState<TryoutSourceSelection>({ TWK: 'model-lama', TIU: 'model-lama', TKP: 'model-lama' });
   const [riwayat, setRiwayat] = useState<TryoutSesiRingkas[]>([]);
   const [autosave, setAutosave] = useState<TryoutAutosave | null>(null);
   const [openingHistoryIdx, setOpeningHistoryIdx] = useState<number | null>(null);
@@ -579,52 +581,40 @@ export default function TryoutMenuView({
               </div>
             )}
 
-            {/* Sumber Soal SKD: bank lama, Yudi, dan paket Sahatu/Tegar */}
+            {/* Sumber soal dipilih terpisah untuk tiap pilar SKD. */}
             {isSkdSelected && (
               <div className="mt-3 pt-3 border-t border-line">
                 <div className="flex items-center justify-between gap-2 mb-2">
                   <p className="inline-flex items-center gap-1.5 text-[10px] font-extrabold uppercase tracking-wider text-ink-2">
                     <Layers className="w-3.5 h-3.5 text-primary" />
-                    Sumber Soal Tryout
+                    Sumber Soal per Subtes
                   </p>
                   <span className="text-[10px] font-bold text-primary bg-primary-soft px-2 py-0.5 rounded-full">
                     Tetap {activeModeCfg.composition.TOTAL} soal
                   </span>
                 </div>
-                <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
-                  {(['all', 'yudi', 'mixed', 'sahatu-tiu', 'sahatu-twk'] as TryoutSourcePool[]).map((srcKey) => {
-                    const info = TRYOUT_SOURCE_INFO[srcKey];
-                    const isSrcActive = selectedSource === srcKey;
-                    return (
-                      <button
-                        key={srcKey}
-                        type="button"
-                        aria-pressed={isSrcActive}
-                        onClick={() => {
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                  {(['TWK', 'TIU', 'TKP'] as const).map((pilar) => (
+                    <label key={pilar} className="rounded-xl border border-line bg-surface-2 p-2">
+                      <span className="block mb-1 font-display font-extrabold text-[11px] text-ink">{pilar}</span>
+                      <select
+                        value={sourceSelection[pilar]}
+                        onChange={(event) => {
                           playSound('click');
                           onClearStartError?.();
-                          setSelectedSource(srcKey);
+                          setSourceSelection((current) => ({ ...current, [pilar]: event.target.value as typeof current[typeof pilar] }));
                         }}
-                        className={`min-h-[40px] rounded-xl border px-2.5 py-2 text-center transition-all cursor-pointer ${
-                          isSrcActive
-                            ? srcKey === 'yudi'
-                              ? 'border-warning bg-warning-soft text-on-warning-soft shadow-sm'
-                              : srcKey === 'mixed' || srcKey.startsWith('sahatu-')
-                                ? 'border-primary bg-primary-soft text-on-primary-soft shadow-sm'
-                                : 'border-primary bg-primary-soft text-on-primary-soft shadow-sm'
-                            : 'border-line bg-surface-2 text-ink-2 hover:bg-primary-soft/60'
-                        }`}
+                        className="w-full rounded-lg border border-line bg-background px-2 py-2 text-[11px] font-semibold text-ink"
                       >
-                        <p className="font-display font-extrabold text-[11px] leading-tight truncate">
-                          {info.shortLabel}
-                        </p>
-                      </button>
-                    );
-                  })}
+                        <option value="model-lama">Model Lama</option>
+                        <option value="yudi">CPNS by Yudi</option>
+                        <option value="mixed">Campuran</option>
+                        <option value="tegar">Tegar / Sahatu</option>
+                      </select>
+                    </label>
+                  ))}
                 </div>
-                <p className="text-[10px] text-ink-2 mt-1.5 leading-snug">
-                  {TRYOUT_SOURCE_INFO[selectedSource].hint}
-                </p>
+                <p className="text-[10px] text-ink-2 mt-1.5 leading-snug">Paket full tetap 30 TWK, 35 TIU, 45 TKP. Urutan: TWK, lalu TIU, lalu TKP.</p>
               </div>
             )}
 
@@ -745,7 +735,8 @@ export default function TryoutMenuView({
                     onStartSolo(
                       selectedMode,
                       activeFocusOption?.id ?? 'all',
-                      isSkdSelected || selectedMode === 'skb-komputer' ? selectedSource : 'all'
+                      isSkdSelected || selectedMode === 'skb-komputer' ? selectedSource : 'all',
+                      isSkdSelected ? sourceSelection : undefined
                     );
                   }}
                   className="px-2.5 py-1 rounded-lg bg-red-500/25 hover:bg-red-500/40 text-red-100 font-display font-black text-[11px] flex-shrink-0 cursor-pointer"
@@ -764,7 +755,8 @@ export default function TryoutMenuView({
                 onStartSolo(
                   selectedMode,
                   activeFocusOption?.id ?? 'all',
-                  isSkdSelected || selectedMode === 'skb-komputer' ? selectedSource : 'all'
+                  isSkdSelected || selectedMode === 'skb-komputer' ? selectedSource : 'all',
+                  isSkdSelected ? sourceSelection : undefined
                 );
               }}
               whileTap={!isStartingSolo ? { y: 4 } : undefined}

@@ -5,10 +5,10 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X, AlertCircle, Globe, Lock } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
 import { subscribeOpenRooms, startOpenRoomPublisher, type OpenRoomListing } from '@/lib/openRoomsSupabase';
-import { generateTryoutRoomCode, selectStratifiedPilarQuestions } from '@/lib/tryoutLogic';
+import { generateTryoutRoomCode, selectQuestionsLocal } from '@/lib/tryoutLogic';
 import { isPlayableQuestion, getOrCreateUserId } from '@/lib/gameLogic';
 import { detectDevice } from '@/lib/presenceSupabase';
-import { SOAL_COMPOSITION, type TryoutParticipant, type TryoutQuestion } from '@/lib/tryoutTypes';
+import { type TryoutParticipant, type TryoutQuestion, type TryoutSourceSelection } from '@/lib/tryoutTypes';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import PlayerAvatar from '../PlayerAvatar';
 import RoomInvitePicker from '../RoomInvitePicker';
@@ -54,6 +54,7 @@ export default function TryoutRoomLobby({
   const [isJoining, setIsJoining] = useState(false);
   const [isStartingExam, setIsStartingExam] = useState(false);
   const [secondsPerQuestion, setSecondsPerQuestion] = useState(60);
+  const [sourceSelection, setSourceSelection] = useState<TryoutSourceSelection>({ TWK: 'model-lama', TIU: 'model-lama', TKP: 'model-lama' });
   const [openTryoutRooms, setOpenTryoutRooms] = useState<OpenRoomListing[]>([]);
   const [isPublicRoom, setIsPublicRoom] = useState(true);
   const channelRef = useRef<RealtimeChannel | null>(null);
@@ -471,10 +472,7 @@ export default function TryoutRoomLobby({
   const handleHostStart = () => {
     if (actionLockRef.current || isStartingExam || !channelRef.current) return;
     const playable = allQuestionsRef.current.filter(isPlayableQuestion);
-    const twk = selectStratifiedPilarQuestions(playable, 'TWK', SOAL_COMPOSITION.TWK).picked;
-    const tiu = selectStratifiedPilarQuestions(playable, 'TIU', SOAL_COMPOSITION.TIU).picked;
-    const tkp = selectStratifiedPilarQuestions(playable, 'TKP', SOAL_COMPOSITION.TKP).picked;
-    const selected = [...twk, ...tiu, ...tkp];
+    const selected = selectQuestionsLocal(playable, ensureClientUserId(), 'full', 'all', 'all', sourceSelection);
     if (selected.length === 0) {
       setError('Bank soal tidak tersedia untuk memulai ujian. Silakan muat ulang halaman.');
       return;
@@ -616,6 +614,23 @@ export default function TryoutRoomLobby({
                 </button>
               ))}
             </div>
+          </motion.div>
+
+          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.12 }} className="bg-surface rounded-2xl border border-line p-4">
+            <label className="font-display font-extrabold text-ink-2 text-xs uppercase tracking-wider block mb-1.5">Sumber Soal per Subtes</label>
+            <p className="mb-3 text-[11px] text-ink-2">Pilihan host dipakai untuk semua peserta: 30 TWK, 35 TIU, 45 TKP.</p>
+            <div className="grid grid-cols-3 gap-2">
+              {(['TWK', 'TIU', 'TKP'] as const).map((pilar) => <label key={pilar} className="min-w-0">
+                <span className="mb-1 block text-[11px] font-bold text-ink">{pilar}</span>
+                <select value={sourceSelection[pilar]} onChange={(event) => setSourceSelection((current) => ({ ...current, [pilar]: event.target.value as typeof current[typeof pilar] }))} className="w-full rounded-lg border border-line bg-background px-2 py-2 text-[11px] font-semibold text-ink">
+                  <option value="model-lama">Model Lama</option>
+                  <option value="yudi">Yudi</option>
+                  <option value="mixed">Campuran</option>
+                  <option value="tegar">Tegar</option>
+                </select>
+              </label>)}
+            </div>
+            <p className="mt-2 text-[10px] text-ink-2">Saat ujian, nomor tetap TWK 1–30, TIU 31–65, lalu TKP 66–110.</p>
           </motion.div>
 
           {/* Tombol buat / gabung */}

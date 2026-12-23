@@ -36,6 +36,8 @@ export type TryoutFocusCluster =
   | 'tkp_profesional'
   | 'tkp_sosbud';
 export type TryoutSourcePool = 'all' | 'yudi' | 'mixed' | 'sahatu-tiu' | 'sahatu-twk' | 'irittech';
+export type TryoutPilarSource = 'model-lama' | 'yudi' | 'mixed' | 'tegar';
+export type TryoutSourceSelection = Record<TryoutKategori, TryoutPilarSource>;
 export type AnswerStatus = 'unanswered' | 'answered' | 'flagged';
 
 export const TRYOUT_SOURCE_INFO: Record<
