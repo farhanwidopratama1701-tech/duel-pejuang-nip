@@ -24,7 +24,7 @@ interface TryoutRoomExamViewProps {
   channel: RealtimeChannel;
   initialParticipants?: TryoutParticipant[];
   startedAtMs?: number;
-  secondsPerQuestion?: number;
+  durationSeconds?: number;
   onFinish: (result: TryoutResult, participants: TryoutParticipant[]) => void;
   onExit: () => void;
 }
@@ -82,7 +82,7 @@ export default function TryoutRoomExamView({
   channel,
   initialParticipants = [],
   startedAtMs,
-  secondsPerQuestion = 60,
+  durationSeconds = EXAM_DURATION_SECONDS,
   onFinish,
   onExit,
 }: TryoutRoomExamViewProps) {
@@ -108,8 +108,8 @@ export default function TryoutRoomExamView({
 
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const deadlineMsRef = useRef<number>(0);
-  const timeLeftRef = useRef(secondsPerQuestion);
-  const [timeLeft, setTimeLeft] = useState(secondsPerQuestion);
+  const timeLeftRef = useRef(durationSeconds);
+  const [timeLeft, setTimeLeft] = useState(durationSeconds);
   const [showNavPanel, setShowNavPanel] = useState(false);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [showExitModal, setShowExitModal] = useState(false);
@@ -134,7 +134,7 @@ export default function TryoutRoomExamView({
     if (timerRef.current) clearInterval(timerRef.current);
     dispatch({ type: 'SUBMIT' });
 
-    const durasiDetik = Math.max(1, EXAM_DURATION_SECONDS - timeLeftRef.current);
+    const durasiDetik = Math.max(1, durationSeconds - timeLeftRef.current);
     const sid = sessionIdRef.current || generateSessionId();
     const myResult = hitungHasilSesi(
       questions, answersRef.current, nickname, durasiDetik, sid
@@ -207,14 +207,6 @@ export default function TryoutRoomExamView({
           ];
         });
       })
-      .on('broadcast', { event: 'room_question_sync' }, ({ payload }) => {
-        const sync = payload as { currentIndex: number; startedAtMs: number };
-        dispatch({ type: 'NAVIGATE', index: sync.currentIndex });
-        deadlineMsRef.current = sync.startedAtMs + secondsPerQuestion * 1000;
-        timeLeftRef.current = secondsPerQuestion;
-        setTimeLeft(secondsPerQuestion);
-        setSlideDir('right');
-      })
       .on('broadcast', { event: 'result_reveal' }, ({ payload }) => {
         if (revealedRef.current) return;
         revealedRef.current = true;
@@ -222,7 +214,7 @@ export default function TryoutRoomExamView({
         if (timerRef.current) clearInterval(timerRef.current);
 
         const { participants: all } = payload as { participants: TryoutParticipant[] };
-        const durasiDetik = Math.max(1, EXAM_DURATION_SECONDS - timeLeftRef.current);
+        const durasiDetik = Math.max(1, durationSeconds - timeLeftRef.current);
         const sid = sessionIdRef.current || generateSessionId();
         const myResult = hitungHasilSesi(
           questions, answersRef.current, nickname, durasiDetik, sid
@@ -236,7 +228,7 @@ export default function TryoutRoomExamView({
     return () => {
       channel.unsubscribe();
     };
-  }, [channel, questions, nickname, userId, secondsPerQuestion]);
+  }, [channel, questions, nickname, userId, durationSeconds]);
 
   // ── Wall-clock Timer + visibilitychange ─────────────────
   useEffect(() => {
@@ -244,7 +236,7 @@ export default function TryoutRoomExamView({
       sessionIdRef.current = generateSessionId();
     }
     const baseStart = startedAtMs ?? Date.now();
-    deadlineMsRef.current = baseStart + secondsPerQuestion * 1000;
+    deadlineMsRef.current = baseStart + durationSeconds * 1000;
 
     const syncClock = () => {
       if (finishedRef.current) return;
@@ -263,7 +255,7 @@ export default function TryoutRoomExamView({
       if (timerRef.current) clearInterval(timerRef.current);
       document.removeEventListener('visibilitychange', syncClock);
     };
-  }, [startedAtMs, handleSubmit, secondsPerQuestion]);
+  }, [startedAtMs, handleSubmit, durationSeconds]);
 
   // ── Broadcast progress tiap 5 detik ───────────────────
   useEffect(() => {
@@ -286,7 +278,7 @@ export default function TryoutRoomExamView({
     const finalizeAndReveal = () => {
       if (revealedRef.current) return;
       revealedRef.current = true;
-      const durasiDetik = Math.max(1, EXAM_DURATION_SECONDS - timeLeftRef.current);
+      const durasiDetik = Math.max(1, durationSeconds - timeLeftRef.current);
       const sid = sessionIdRef.current || generateSessionId();
       const myResult = hitungHasilSesi(
         questions, answersRef.current, nickname, durasiDetik, sid
@@ -316,25 +308,15 @@ export default function TryoutRoomExamView({
       const grace = setTimeout(finalizeAndReveal, 4000);
       return () => clearTimeout(grace);
     }
-  }, [isHost, participants, state.isSubmitted, timeLeft, questions, nickname, userId, channel]);
+  }, [isHost, participants, state.isSubmitted, timeLeft, questions, nickname, userId, channel, durationSeconds]);
 
   const navigate = useCallback((newIdx: number) => {
     setSlideDir(newIdx > state.currentIndex ? 'right' : 'left');
     dispatch({ type: 'NAVIGATE', index: newIdx });
-    deadlineMsRef.current = Date.now() + secondsPerQuestion * 1000;
-    timeLeftRef.current = secondsPerQuestion;
-    setTimeLeft(secondsPerQuestion);
-    if (isHost) {
-      channel.send({
-        type: 'broadcast',
-        event: 'room_question_sync',
-        payload: { currentIndex: newIdx, startedAtMs: Date.now() },
-      });
-    }
     if (scrollContainerRef.current) {
       scrollContainerRef.current.scrollTo({ top: 0, behavior: 'auto' });
     }
-  }, [state.currentIndex, isHost, channel, secondsPerQuestion]);
+  }, [state.currentIndex]);
 
   const answered = state.answers.filter((a) => a.answer !== null).length;
   const currentQ  = questions[state.currentIndex];

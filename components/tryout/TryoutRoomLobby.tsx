@@ -8,7 +8,7 @@ import { subscribeOpenRooms, startOpenRoomPublisher, type OpenRoomListing } from
 import { generateTryoutRoomCode, selectQuestionsLocal } from '@/lib/tryoutLogic';
 import { isPlayableQuestion, getOrCreateUserId } from '@/lib/gameLogic';
 import { detectDevice } from '@/lib/presenceSupabase';
-import { type TryoutParticipant, type TryoutQuestion, type TryoutSourceSelection } from '@/lib/tryoutTypes';
+import { EXAM_DURATION_SECONDS, type TryoutParticipant, type TryoutQuestion, type TryoutSourceSelection } from '@/lib/tryoutTypes';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import PlayerAvatar from '../PlayerAvatar';
 import RoomInvitePicker from '../RoomInvitePicker';
@@ -25,7 +25,7 @@ interface TryoutRoomLobbyProps {
     isHost: boolean,
     participants: TryoutParticipant[],
     startedAtMs?: number,
-    secondsPerQuestion?: number
+    durationSeconds?: number
   ) => void;
   onBack: () => void;
   allQuestions: TryoutQuestion[];
@@ -53,7 +53,7 @@ export default function TryoutRoomLobby({
   const [isCreating, setIsCreating] = useState(false);
   const [isJoining, setIsJoining] = useState(false);
   const [isStartingExam, setIsStartingExam] = useState(false);
-  const [secondsPerQuestion, setSecondsPerQuestion] = useState(60);
+  const durationSeconds = EXAM_DURATION_SECONDS;
   const [sourceSelection, setSourceSelection] = useState<TryoutSourceSelection>({ TWK: 'model-lama', TIU: 'model-lama', TKP: 'model-lama' });
   const [openTryoutRooms, setOpenTryoutRooms] = useState<OpenRoomListing[]>([]);
   const [isPublicRoom, setIsPublicRoom] = useState(true);
@@ -394,11 +394,11 @@ export default function TryoutRoomLobby({
         clearPendingTimeout();
         actionLockRef.current = false;
         setIsJoining(false);
-        const { questionIds, participants: roster, startedAtMs, secondsPerQuestion: remoteSeconds } = payload as {
+        const { questionIds, participants: roster, startedAtMs, durationSeconds: remoteDuration } = payload as {
           questionIds: string[];
           participants?: TryoutParticipant[];
           startedAtMs?: number;
-          secondsPerQuestion?: number;
+          durationSeconds?: number;
         };
         const playablePool = allQuestionsRef.current.filter(isPlayableQuestion);
         const byId = new Map(playablePool.map((q) => [q.id, q]));
@@ -414,7 +414,7 @@ export default function TryoutRoomLobby({
           false,
           roster && roster.length > 0 ? roster : participantsRef.current,
           startedAtMs,
-          remoteSeconds
+          remoteDuration
         );
       })
       .subscribe((status) => {
@@ -492,11 +492,11 @@ export default function TryoutRoomLobby({
     channelRef.current.send({
       type: 'broadcast',
       event: 'exam_start',
-      payload: { questionIds, participants: roster, startedAtMs, secondsPerQuestion },
+      payload: { questionIds, participants: roster, startedAtMs, durationSeconds },
     });
 
     handingOffChannelRef.current = true;
-    onStartExam(selected, roomCode, channelRef.current, uid, true, roster, startedAtMs, secondsPerQuestion);
+    onStartExam(selected, roomCode, channelRef.current, uid, true, roster, startedAtMs, durationSeconds);
   };
 
   // ── Kick peserta (host only) ───────────────────────────
@@ -594,26 +594,9 @@ export default function TryoutRoomLobby({
           </motion.div>
 
           <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="bg-surface rounded-2xl border border-line p-4">
-            <label className="font-display font-extrabold text-ink-2 text-xs uppercase tracking-wider block mb-2.5">
-              Timer Diskusi Per Soal
-            </label>
-            <div className="flex gap-2">
-              {[30, 60, 120, 180].map((seconds) => (
-                <button
-                  key={seconds}
-                  type="button"
-                  disabled={isCreating || isJoining}
-                  onClick={() => setSecondsPerQuestion(seconds)}
-                  className={`flex-1 min-h-[44px] rounded-xl border font-display font-black text-xs ${
-                    secondsPerQuestion === seconds
-                      ? 'border-sky-400 bg-sky-500/20 text-sky-300'
-                      : 'border-line bg-surface-2 text-ink-2'
-                  }`}
-                >
-                  {seconds < 60 ? `${seconds} dtk` : `${seconds / 60} mnt`}
-                </button>
-              ))}
-            </div>
+            <p className="font-display font-extrabold text-ink-2 text-xs uppercase tracking-wider">Durasi Ujian</p>
+            <p className="mt-2 font-display text-xl font-black text-ink">100 menit</p>
+            <p className="mt-1 text-[11px] text-ink-2">Timer dimulai bersamaan saat host memulai tryout.</p>
           </motion.div>
 
           <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.12 }} className="bg-surface rounded-2xl border border-line p-4">

@@ -1886,7 +1886,7 @@ export default function Home() {
     isHost: boolean,
     participants: TryoutParticipant[],
     startedAtMs?: number,
-    secondsPerQuestion?: number
+    durationSeconds?: number
   ) => {
     dispatch({
       type: 'START_TRYOUT_ROOM_EXAM',
@@ -1897,7 +1897,7 @@ export default function Home() {
       isHost,
       participants,
       startedAtMs,
-      secondsPerQuestion,
+      durationSeconds,
     });
   }, []);
 
@@ -1920,7 +1920,7 @@ export default function Home() {
     battleMode, arenaFocus, arenaQuestionSeconds, myTeam, myUserId, isRoomHost, roomMembers,
     roomCode, isSabotaged, resultData,
     tryoutMode, tryoutQuestions, tryoutResult, tryoutReviewReturnView,
-    tryoutRoomChannel, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants, tryoutRoomStartedAtMs, tryoutRoomSecondsPerQuestion,
+    tryoutRoomChannel, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants, tryoutRoomStartedAtMs, tryoutRoomDurationSeconds,
   } = gameState;
 
   /** Navigate dari shell nav */
@@ -2148,7 +2148,7 @@ export default function Home() {
             channel={tryoutRoomChannel}
             initialParticipants={tryoutRoomParticipants}
             startedAtMs={tryoutRoomStartedAtMs}
-            secondsPerQuestion={tryoutRoomSecondsPerQuestion}
+            durationSeconds={tryoutRoomDurationSeconds}
             onFinish={handleRoomFinish}
             onExit={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
           />

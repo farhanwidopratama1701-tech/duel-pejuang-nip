@@ -19,6 +19,7 @@ import type {
   TryoutQuestion,
   TryoutResult,
 } from './tryoutTypes';
+import { EXAM_DURATION_SECONDS } from './tryoutTypes';
 
 export type View =
   | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
@@ -66,7 +67,7 @@ export interface GameState {
   tryoutRoomIsHost: boolean;
   tryoutRoomParticipants: TryoutParticipant[];
   tryoutRoomStartedAtMs?: number;
-  tryoutRoomSecondsPerQuestion: number;
+  tryoutRoomDurationSeconds: number;
 }
 
 export type GameAction =
@@ -144,7 +145,7 @@ export type GameAction =
       isHost: boolean;
       participants: TryoutParticipant[];
       startedAtMs?: number;
-      secondsPerQuestion?: number;
+      durationSeconds?: number;
     }
   | { type: 'TRYOUT_ROOM_FINISH'; result: TryoutResult; participants: TryoutParticipant[] };
 
@@ -288,7 +289,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         tryoutRoomIsHost: action.isHost,
         tryoutRoomParticipants: action.participants,
         tryoutRoomStartedAtMs: action.startedAtMs,
-        tryoutRoomSecondsPerQuestion: action.secondsPerQuestion ?? 60,
+        tryoutRoomDurationSeconds: action.durationSeconds ?? EXAM_DURATION_SECONDS,
       };
     case 'TRYOUT_ROOM_FINISH':
       return {
@@ -346,5 +347,5 @@ export const INITIAL_GAME_STATE: GameState = {
   tryoutRoomUserId: '',
   tryoutRoomIsHost: false,
   tryoutRoomParticipants: [],
-  tryoutRoomSecondsPerQuestion: 60,
+  tryoutRoomDurationSeconds: EXAM_DURATION_SECONDS,
 };
