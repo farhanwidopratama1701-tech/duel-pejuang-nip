@@ -2050,7 +2050,7 @@ export default function StudyRoomLobby({
                 Teman &amp; Ruang
               </h1>
               <p className="text-xs sm:text-sm text-ink-2 mt-0.5 truncate">
-                Diskusi soal bareng realtime, open mic, share screen &amp; daftar teman
+                Belajar, racik soal, dan cari room bareng.
               </p>
             </div>
           </div>
@@ -2201,7 +2201,7 @@ export default function StudyRoomLobby({
         {/* TAB 1: RUANG BELAJAR */}
         {lobbyTab === 'rooms' && (
           <>
-            <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_0.9fr] gap-4 items-start">
+            <div className={`grid grid-cols-1 gap-4 items-start ${roomCreationStep === 'study' || roomCreationStep === 'mix' ? 'lg:grid-cols-[1.25fr_0.9fr]' : ''}`}>
               {/* Create Room Card */}
               {roomCreationStep === 'study' || roomCreationStep === 'mix' ? (
               <motion.section
@@ -2348,16 +2348,7 @@ export default function StudyRoomLobby({
                   ← Ganti aktivitas
                 </button>
               </motion.section>
-              ) : (
-                <section className="flex min-h-[190px] flex-col items-center justify-center rounded-[24px] border border-dashed border-line bg-surface/70 p-5 text-center lg:col-span-2">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-primary-soft text-on-primary-soft"><Users className="h-5 w-5" /></span>
-                  <h2 className="mt-3 font-display text-base font-bold text-ink">Room siap dibuat kapan saja</h2>
-                  <p className="mt-1 max-w-md text-xs text-ink-2">Pilih aktivitas untuk mulai diskusi atau racik soal. Mau tryout CAT penuh? Pilih Simulasi CAT Bareng.</p>
-                  <button type="button" onClick={() => setRoomCreationStep('activity')} className="mt-4 inline-flex min-h-10 items-center gap-2 rounded-full bg-primary px-5 text-sm font-bold text-on-primary hover:brightness-105 cursor-pointer">
-                    <Sparkles className="h-4 w-4" /> Pilih Aktivitas
-                  </button>
-                </section>
-              )}
+              ) : null}
 
               {/* Right Column: Join with Code + Stats */}
               <div className="flex flex-col gap-4">
@@ -2392,24 +2383,6 @@ export default function StudyRoomLobby({
                   </div>
                 </section>
 
-                <div className="grid grid-cols-2 gap-3">
-                  <div className="rounded-[20px] border border-line bg-surface p-4">
-                    <p className="text-xs font-medium text-ink-2">Soal Siap</p>
-                    <p className="font-display text-2xl font-bold text-ink tabular-nums mt-1">
-                      {playableQuestions.length.toLocaleString('id-ID')}
-                    </p>
-                    <p className="text-[11px] text-ink-2 mt-0.5">
-                      {topicFilter === 'ALL' ? 'Semua kategori' : `Fokus ${topicFilter}`}
-                    </p>
-                  </div>
-                  <div className="rounded-[20px] border border-line bg-surface p-4">
-                    <p className="text-xs font-medium text-ink-2">Room Aktif</p>
-                    <p className="font-display text-2xl font-bold text-primary tabular-nums mt-1">
-                      {openRooms.length}
-                    </p>
-                    <p className="text-[11px] text-ink-2 mt-0.5">Siap bergabung</p>
-                  </div>
-                </div>
               </div>
             </div>
 
@@ -2428,7 +2401,7 @@ export default function StudyRoomLobby({
               </div>
 
               {openRooms.length === 0 ? (
-                <div className="rounded-[18px] bg-background border border-dashed border-line py-8 px-4 text-center">
+                <div className="rounded-[18px] bg-background border border-dashed border-line py-6 px-4 text-center">
                   <Globe className="w-7 h-7 text-ink-2/60 mx-auto mb-2" />
                   <p className="text-sm font-semibold text-ink">Belum ada room publik yang aktif</p>
                   <p className="text-xs text-ink-2 mt-1">
