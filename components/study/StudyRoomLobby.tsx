@@ -2050,7 +2050,7 @@ export default function StudyRoomLobby({
                 Teman &amp; Ruang
               </h1>
               <p className="text-xs sm:text-sm text-ink-2 mt-0.5 truncate">
-                Belajar, racik soal, dan cari room bareng.
+                Belajar dan cari room bareng.
               </p>
             </div>
           </div>
@@ -2068,7 +2068,7 @@ export default function StudyRoomLobby({
             </span>
             <div className="min-w-0">
               <p className="font-display text-sm font-bold text-ink">Mulai aktivitas bareng</p>
-              <p className="mt-0.5 text-xs text-ink-2">Diskusi, racik soal, atau simulasi CAT.</p>
+              <p className="mt-0.5 text-xs text-ink-2">Diskusi atau mulai simulasi CAT bersama.</p>
             </div>
           </div>
           <button
@@ -2115,26 +2115,16 @@ export default function StudyRoomLobby({
                     <X className="h-4 w-4" />
                   </button>
                 </div>
-                <div className="grid gap-3 md:grid-cols-3">
+                <div className="grid gap-3 md:grid-cols-2">
                   <button
                     type="button"
                     onClick={() => { setLobbyTab('rooms'); setMixMode(false); setRoomCreationStep('study'); }}
                     className="group rounded-2xl border border-line bg-background p-4 text-left transition hover:-translate-y-0.5 hover:border-primary/50 hover:bg-primary-soft/30 hover:shadow-md cursor-pointer"
                   >
                     <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-soft text-on-primary-soft"><BookOpen className="h-5 w-5" /></span>
-                    <span className="mt-3 block font-display text-base font-bold text-ink">Ruang Belajar</span>
-                    <span className="mt-1 block text-xs leading-relaxed text-ink-2">Diskusi materi, soal, suara, dan layar bareng.</span>
-                    <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-primary">Pilih mode <ArrowLeft className="h-3.5 w-3.5 rotate-180" /></span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => { setLobbyTab('rooms'); setMixMode(true); setRoomCreationStep('mix'); }}
-                    className="group rounded-2xl border border-violet-200 bg-gradient-to-br from-violet-50 to-white p-4 text-left transition hover:-translate-y-0.5 hover:border-violet-400 hover:shadow-md cursor-pointer"
-                  >
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-violet-100 text-violet-700"><Sparkles className="h-5 w-5" /></span>
-                    <span className="mt-3 block font-display text-base font-bold text-ink">Racik Soal Bareng</span>
-                    <span className="mt-1 block text-xs leading-relaxed text-ink-2">Pilih sumber, materi, subtopik, lalu bahas soal satu per satu.</span>
-                    <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-violet-700">Pilih mode <ArrowLeft className="h-3.5 w-3.5 rotate-180" /></span>
+                    <span className="mt-3 block font-display text-base font-bold text-ink">Ruang Belajar Bareng</span>
+                    <span className="mt-1 block text-xs leading-relaxed text-ink-2">Diskusi bebas atau racik paket soal bersama teman.</span>
+                    <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-primary">Atur ruang <ArrowLeft className="h-3.5 w-3.5 rotate-180" /></span>
                   </button>
                   <button
                     type="button"
@@ -2222,6 +2212,25 @@ export default function StudyRoomLobby({
                       ? 'Setelah room dibuat, host memilih sumber dan meracik soal bersama peserta.'
                       : 'Diskusi materi, soal, suara, dan layar bersama teman.'}
                   </p>
+                </div>
+
+                <div className="grid grid-cols-2 gap-2 rounded-2xl bg-surface-2 p-1.5" aria-label="Mode ruang belajar">
+                  <button
+                    type="button"
+                    aria-pressed={roomCreationStep === 'study'}
+                    onClick={() => { setMixMode(false); setRoomCreationStep('study'); }}
+                    className={`min-h-10 rounded-xl px-3 text-xs font-bold transition cursor-pointer ${roomCreationStep === 'study' ? 'bg-surface text-ink shadow-sm' : 'text-ink-2 hover:text-ink'}`}
+                  >
+                    Diskusi bebas
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed={roomCreationStep === 'mix'}
+                    onClick={() => { setMixMode(true); setRoomCreationStep('mix'); }}
+                    className={`min-h-10 rounded-xl px-3 text-xs font-bold transition cursor-pointer ${roomCreationStep === 'mix' ? 'bg-surface text-violet-800 shadow-sm' : 'text-ink-2 hover:text-ink'}`}
+                  >
+                    <span className="inline-flex items-center gap-1.5"><Sparkles className="h-3.5 w-3.5" /> Racik soal</span>
+                  </button>
                 </div>
 
                 {/* Fokus Materi */}
