@@ -154,7 +154,6 @@ export default function StudyRoomLobby({
   const [error, setError] = useState('');
   const [copied, setCopied] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
   const [answerState, setAnswerState] = useState<Record<string, string>>({});
   const [studyAnswers, setStudyAnswers] = useState<StudyAnswers>({});
@@ -344,11 +343,9 @@ export default function StudyRoomLobby({
   }, [topicPool, subtopicFilter, mixMode, mixSelections, mixQuestionIds, allRoomQuestions]);
 
   const currentQuestion = playableQuestions[currentIndex] ?? null;
+  const selectedOption = currentQuestion ? studyAnswers[currentQuestion.id] ?? null : null;
   const discussionScore = useMemo(() => scoreStudyDiscussion(playableQuestions, studyAnswers), [playableQuestions, studyAnswers]);
   useEffect(() => { finishedRef.current = discussionFinished; }, [discussionFinished]);
-  useEffect(() => {
-    setSelectedOption(currentQuestion ? studyAnswers[currentQuestion.id] ?? null : null);
-  }, [currentQuestion, studyAnswers]);
   const currentExplanationSections = useMemo(
     () => currentQuestion?.pembahasan ? parseExplanationSections(currentQuestion.pembahasan) : [],
     [currentQuestion],
@@ -1227,7 +1224,7 @@ export default function StudyRoomLobby({
         setMixQuestionIds(null);
         setSubtopicFilter(null);
         setCurrentIndex(0);
-        setSelectedOption(null);
+
         setRevealed(false);
         setAnswerState({});
       })
@@ -1238,7 +1235,7 @@ export default function StudyRoomLobby({
         if (subtopic !== null) setStudyAnswers({});
         setSubtopicFilter(subtopic);
         setCurrentIndex(0);
-        setSelectedOption(null);
+
         setRevealed(false);
         setAnswerState({});
         setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
@@ -1251,7 +1248,7 @@ export default function StudyRoomLobby({
         setMixSelections(selections);
         setMixMode(selections.length > 0);
         setCurrentIndex(0);
-        setSelectedOption(null);
+
         setRevealed(false);
         setAnswerState({});
       })
@@ -1380,7 +1377,7 @@ export default function StudyRoomLobby({
         const next = payload as { currentIndex: number; revealed: boolean };
         setCurrentIndex(next.currentIndex);
         setRevealed(next.revealed);
-        setSelectedOption(null);
+
         setAnswerState({});
         setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
       })
@@ -1394,7 +1391,7 @@ export default function StudyRoomLobby({
         setReviewIndex(null);
         setStudyAnswers({});
         setSubtopicFilter(null);
-        setSelectedOption(null);
+
         setRevealed(false);
         setAnswerState({});
         setMode('waiting');
@@ -1405,7 +1402,7 @@ export default function StudyRoomLobby({
         setStudyAnswers({});
         setSubtopicFilter(null);
         setCurrentIndex(0);
-        setSelectedOption(null);
+
         setRevealed(false);
         setAnswerState({});
         setMode('exam');
@@ -1770,7 +1767,7 @@ export default function StudyRoomLobby({
     setTopicFilter(nextTopic);
     setSubtopicFilter(null);
     setCurrentIndex(0);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     send('topic_change', { topic: nextTopic });
@@ -1825,7 +1822,7 @@ export default function StudyRoomLobby({
     setMixMode(true);
     setSubtopicFilter('ALL');
     setCurrentIndex(0);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     send('mix_change', { selections: mixSelections, questionIds });
@@ -1857,7 +1854,7 @@ export default function StudyRoomLobby({
     }
     setSubtopicFilter(nextSubtopic);
     setCurrentIndex(0);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
@@ -1882,7 +1879,7 @@ export default function StudyRoomLobby({
 
   const handleAnswer = (option: string) => {
     if (!currentQuestion || revealed) return;
-    setSelectedOption(option);
+
     setStudyAnswers((prev) => ({ ...prev, [currentQuestion.id]: option }));
     const uid = userIdRef.current;
     setAnswerState((prev) => ({ ...prev, [uid]: option }));
@@ -1918,7 +1915,7 @@ export default function StudyRoomLobby({
     setReviewIndex(null);
     setStudyAnswers({});
     setSubtopicFilter(null);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     setMode('waiting');
@@ -1929,7 +1926,7 @@ export default function StudyRoomLobby({
     if (!canControlRoom || currentIndex <= 0) return;
     const prevIndex = Math.max(0, currentIndex - 1);
     setCurrentIndex(prevIndex);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
@@ -1940,7 +1937,7 @@ export default function StudyRoomLobby({
     if (!canControlRoom) return;
     const nextIndex = Math.min(currentIndex + 1, playableQuestions.length - 1);
     setCurrentIndex(nextIndex);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
@@ -3144,7 +3141,7 @@ export default function StudyRoomLobby({
                               if (!allReady) return;
                               setSubtopicFilter(null);
                               setCurrentIndex(0);
-                              setSelectedOption(null);
+
                               setRevealed(false);
                               setAnswerState({});
                               setMode('exam');

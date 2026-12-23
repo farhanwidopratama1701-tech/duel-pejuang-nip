@@ -155,7 +155,7 @@ export default function TryoutRoomExamView({
       return prev.map((p) => (p.userId === userId ? { ...p, isSubmitted: true, result: myResult } : p));
     });
     setShowSubmitModal(false);
-  }, [questions, nickname, userId, channel]);
+  }, [questions, nickname, userId, channel, durationSeconds]);
 
   // ── Dengarkan event dari peserta lain ──────────────────
   useEffect(() => {

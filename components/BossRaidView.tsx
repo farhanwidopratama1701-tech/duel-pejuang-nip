@@ -245,7 +245,7 @@ export default function BossRaidView({
   const activeQuestion = raidState ? questionsById.get(raidState.questionIds[raidState.questionIndex]) : undefined;
   const explanationSections = useMemo(
     () => activeQuestion?.pembahasan ? parseExplanationSections(activeQuestion.pembahasan) : [],
-    [activeQuestion?.pembahasan],
+    [activeQuestion],
   );
   const myMember = members.find((member) => member.userId === myUserId);
   const myHp = raidState?.hpByPlayer[myUserId] ?? 100;
