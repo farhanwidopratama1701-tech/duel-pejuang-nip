@@ -97,6 +97,7 @@ type ChatMessage = {
 };
 
 type LobbyTab = 'rooms' | 'friends';
+type RoomCreationStep = 'closed' | 'activity' | 'study' | 'mix';
 type TopicFilter = 'ALL' | 'YUDI' | Kategori | `SOURCE:${string}`;
 
 const CORE_TOPIC_OPTIONS: { id: TopicFilter; label: string }[] = [
@@ -133,6 +134,7 @@ export default function StudyRoomLobby({
   onBack,
 }: StudyRoomLobbyProps) {
   const [lobbyTab, setLobbyTab] = useState<LobbyTab>('rooms');
+  const [roomCreationStep, setRoomCreationStep] = useState<RoomCreationStep>('closed');
   const [mode, setMode] = useState<'choose' | 'waiting' | 'exam'>('choose');
   const [roomCode, setRoomCode] = useState('');
   const [joinInput, setJoinInput] = useState('');
@@ -2048,7 +2050,7 @@ export default function StudyRoomLobby({
                 Teman &amp; Ruang
               </h1>
               <p className="text-xs sm:text-sm text-ink-2 mt-0.5 truncate">
-                Diskusi soal bareng realtime, open mic, share screen &amp; daftar teman
+                Belajar, racik soal, dan cari room bareng.
               </p>
             </div>
           </div>
@@ -2059,15 +2061,96 @@ export default function StudyRoomLobby({
           </span>
         </header>
 
-        <section className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-primary/25 bg-primary-soft/60 p-4">
-          <div className="min-w-0">
-            <p className="font-display text-sm font-bold text-ink">Mau ujian bareng dengan timer?</p>
-            <p className="mt-0.5 text-xs text-ink-2">Buka Tryout Bareng untuk paket 110 soal, room berkode, dan hasil bersama.</p>
+        <section className="flex flex-col gap-3 rounded-[24px] border border-primary/20 bg-gradient-to-r from-primary-soft/80 via-surface to-violet-50/70 p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
+          <div className="flex min-w-0 items-center gap-3">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-primary text-on-primary">
+              <Users className="h-5 w-5" />
+            </span>
+            <div className="min-w-0">
+              <p className="font-display text-sm font-bold text-ink">Mulai aktivitas bareng</p>
+              <p className="mt-0.5 text-xs text-ink-2">Diskusi, racik soal, atau simulasi CAT.</p>
+            </div>
           </div>
-          <button type="button" onClick={onStartTryoutRoom} className="inline-flex min-h-10 shrink-0 items-center justify-center gap-2 rounded-full bg-primary px-4 py-2 text-xs font-bold text-on-primary hover:opacity-90">
-            <Users className="h-4 w-4" /> Tryout Bareng
+          <button
+            type="button"
+            onClick={() => setRoomCreationStep('activity')}
+            className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-bold text-on-primary shadow-sm transition hover:brightness-105 cursor-pointer"
+          >
+            <Sparkles className="h-4 w-4" /> Buat Room
           </button>
         </section>
+
+        <AnimatePresence>
+          {roomCreationStep === 'activity' && (
+            <motion.div
+              className="fixed inset-0 z-[80] flex items-center justify-center bg-slate-950/45 p-4 backdrop-blur-sm"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onMouseDown={(event) => {
+                if (event.target === event.currentTarget) setRoomCreationStep('closed');
+              }}
+            >
+              <motion.section
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="room-activity-title"
+                className="w-full max-w-3xl rounded-[28px] border border-line bg-surface p-5 shadow-2xl sm:p-7"
+                initial={{ opacity: 0, y: 14, scale: 0.98 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: 10, scale: 0.98 }}
+              >
+                <div className="mb-5 flex items-start justify-between gap-4">
+                  <div>
+                    <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-primary">Buat room</p>
+                    <h2 id="room-activity-title" className="mt-1 font-display text-xl font-black text-ink sm:text-2xl">Pilih aktivitasnya</h2>
+                    <p className="mt-1 text-sm text-ink-2">Pengaturan room akan menyesuaikan pilihanmu.</p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setRoomCreationStep('closed')}
+                    aria-label="Tutup pilihan aktivitas"
+                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line bg-background text-ink-2 transition hover:bg-surface-2 hover:text-ink cursor-pointer"
+                  >
+                    <X className="h-4 w-4" />
+                  </button>
+                </div>
+                <div className="grid gap-3 md:grid-cols-3">
+                  <button
+                    type="button"
+                    onClick={() => { setLobbyTab('rooms'); setMixMode(false); setRoomCreationStep('study'); }}
+                    className="group rounded-2xl border border-line bg-background p-4 text-left transition hover:-translate-y-0.5 hover:border-primary/50 hover:bg-primary-soft/30 hover:shadow-md cursor-pointer"
+                  >
+                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-soft text-on-primary-soft"><BookOpen className="h-5 w-5" /></span>
+                    <span className="mt-3 block font-display text-base font-bold text-ink">Ruang Belajar</span>
+                    <span className="mt-1 block text-xs leading-relaxed text-ink-2">Diskusi materi, soal, suara, dan layar bareng.</span>
+                    <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-primary">Pilih mode <ArrowLeft className="h-3.5 w-3.5 rotate-180" /></span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => { setLobbyTab('rooms'); setMixMode(true); setRoomCreationStep('mix'); }}
+                    className="group rounded-2xl border border-violet-200 bg-gradient-to-br from-violet-50 to-white p-4 text-left transition hover:-translate-y-0.5 hover:border-violet-400 hover:shadow-md cursor-pointer"
+                  >
+                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-violet-100 text-violet-700"><Sparkles className="h-5 w-5" /></span>
+                    <span className="mt-3 block font-display text-base font-bold text-ink">Racik Soal Bareng</span>
+                    <span className="mt-1 block text-xs leading-relaxed text-ink-2">Pilih sumber, materi, subtopik, lalu bahas soal satu per satu.</span>
+                    <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-violet-700">Pilih mode <ArrowLeft className="h-3.5 w-3.5 rotate-180" /></span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={onStartTryoutRoom}
+                    className="group rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 to-white p-4 text-left transition hover:-translate-y-0.5 hover:border-sky-400 hover:shadow-md cursor-pointer"
+                  >
+                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-100 text-sky-700"><Users className="h-5 w-5" /></span>
+                    <span className="mt-3 block font-display text-base font-bold text-ink">Simulasi CAT Bareng</span>
+                    <span className="mt-1 block text-xs leading-relaxed text-ink-2">110 soal, 100 menit, dan hasil bersama di akhir.</span>
+                    <span className="mt-4 inline-flex items-center gap-1 text-xs font-bold text-sky-700">Lanjut ke Tryout CAT <ArrowLeft className="h-3.5 w-3.5 rotate-180" /></span>
+                  </button>
+                </div>
+              </motion.section>
+            </motion.div>
+          )}
+        </AnimatePresence>
 
         {/* Segmented Control Tabs */}
         <div
@@ -2118,27 +2201,31 @@ export default function StudyRoomLobby({
         {/* TAB 1: RUANG BELAJAR */}
         {lobbyTab === 'rooms' && (
           <>
-            <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_0.9fr] gap-4 items-start">
+            <div className={`grid grid-cols-1 gap-4 items-start ${roomCreationStep === 'study' || roomCreationStep === 'mix' ? 'lg:grid-cols-[1.25fr_0.9fr]' : ''}`}>
               {/* Create Room Card */}
+              {roomCreationStep === 'study' || roomCreationStep === 'mix' ? (
               <motion.section
                 initial={{ opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
                 className="rounded-[24px] border border-line bg-surface p-5 sm:p-6 flex flex-col gap-4"
               >
                 <div>
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-primary-soft text-on-primary-soft text-[11px] font-semibold">
-                    <Sparkles className="w-3 h-3" />
-                    Buat Room Baru
+                  <span className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${roomCreationStep === 'mix' ? 'bg-violet-100 text-violet-800' : 'bg-primary-soft text-on-primary-soft'}`}>
+                    {roomCreationStep === 'mix' ? <Sparkles className="w-3 h-3" /> : <BookOpen className="w-3 h-3" />}
+                    {roomCreationStep === 'mix' ? 'Racik Soal Bareng' : 'Ruang Belajar'}
                   </span>
                   <h2 className="font-display text-lg sm:text-xl font-bold text-ink mt-2 leading-tight">
-                    Diskusi Soal Bareng
+                    {roomCreationStep === 'mix' ? 'Siapkan room racik soal' : 'Siapkan ruang diskusi'}
                   </h2>
                   <p className="text-xs sm:text-sm text-ink-2 mt-0.5">
-                    Bisa open mic, dengar tanpa mic, dan bagikan layar seperti Zoom.
+                    {roomCreationStep === 'mix'
+                      ? 'Setelah room dibuat, host memilih sumber dan meracik soal bersama peserta.'
+                      : 'Diskusi materi, soal, suara, dan layar bersama teman.'}
                   </p>
                 </div>
 
                 {/* Fokus Materi */}
+                {roomCreationStep === 'study' ? (
                 <div className="flex flex-col gap-2">
                   <span className="text-xs font-semibold text-ink">Fokus Materi Soal</span>
                   <div className="flex flex-wrap gap-2">
@@ -2184,6 +2271,12 @@ export default function StudyRoomLobby({
                     </div>
                   )}
                 </div>
+                ) : (
+                  <div className="rounded-2xl border border-violet-200 bg-violet-50/70 p-4">
+                    <p className="text-sm font-bold text-violet-950">Racik bareng setelah room terbentuk</p>
+                    <p className="mt-1 text-xs leading-relaxed text-violet-800">Di dalam room, host bisa memilih beberapa sumber, materi, dan subtopik serta menentukan jumlah soal. Semua peserta melihat set soal yang sama.</p>
+                  </div>
+                )}
 
                 {/* Maks Peserta */}
                 <div className="flex items-center justify-between gap-3 pt-1">
@@ -2249,9 +2342,13 @@ export default function StudyRoomLobby({
                   disabled={playableQuestions.length === 0}
                   className="min-h-[48px] rounded-full bg-primary hover:bg-inverse px-5 font-semibold text-sm text-on-primary transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                 >
-                  Buat Room Belajar
+                  {roomCreationStep === 'mix' ? 'Buat Room Racik Soal' : 'Buat Room Belajar'}
+                </button>
+                <button type="button" onClick={() => setRoomCreationStep('activity')} className="min-h-9 text-xs font-semibold text-ink-2 hover:text-ink cursor-pointer">
+                  ← Ganti aktivitas
                 </button>
               </motion.section>
+              ) : null}
 
               {/* Right Column: Join with Code + Stats */}
               <div className="flex flex-col gap-4">
@@ -2286,24 +2383,6 @@ export default function StudyRoomLobby({
                   </div>
                 </section>
 
-                <div className="grid grid-cols-2 gap-3">
-                  <div className="rounded-[20px] border border-line bg-surface p-4">
-                    <p className="text-xs font-medium text-ink-2">Soal Siap</p>
-                    <p className="font-display text-2xl font-bold text-ink tabular-nums mt-1">
-                      {playableQuestions.length.toLocaleString('id-ID')}
-                    </p>
-                    <p className="text-[11px] text-ink-2 mt-0.5">
-                      {topicFilter === 'ALL' ? 'Semua kategori' : `Fokus ${topicFilter}`}
-                    </p>
-                  </div>
-                  <div className="rounded-[20px] border border-line bg-surface p-4">
-                    <p className="text-xs font-medium text-ink-2">Room Aktif</p>
-                    <p className="font-display text-2xl font-bold text-primary tabular-nums mt-1">
-                      {openRooms.length}
-                    </p>
-                    <p className="text-[11px] text-ink-2 mt-0.5">Siap bergabung</p>
-                  </div>
-                </div>
               </div>
             </div>
 
@@ -2322,7 +2401,7 @@ export default function StudyRoomLobby({
               </div>
 
               {openRooms.length === 0 ? (
-                <div className="rounded-[18px] bg-background border border-dashed border-line py-8 px-4 text-center">
+                <div className="rounded-[18px] bg-background border border-dashed border-line py-6 px-4 text-center">
                   <Globe className="w-7 h-7 text-ink-2/60 mx-auto mb-2" />
                   <p className="text-sm font-semibold text-ink">Belum ada room publik yang aktif</p>
                   <p className="text-xs text-ink-2 mt-1">
