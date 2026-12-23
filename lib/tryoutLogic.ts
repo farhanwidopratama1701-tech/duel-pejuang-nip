@@ -4,6 +4,7 @@ import {
   TryoutMode,
   TryoutFocusCluster,
   TryoutSourcePool,
+  TryoutSourceSelection,
   TryoutSectionScore,
   TRYOUT_FOCUS_BY_MODE,
   AnswerSlot,
@@ -758,7 +759,8 @@ export function selectQuestionsLocal(
   userId: string,  // userId unik per device, bukan nickname
   mode: TryoutMode = 'full',
   focusCluster: TryoutFocusCluster = 'all',
-  sourcePool: TryoutSourcePool = 'all'
+  sourcePool: TryoutSourcePool = 'all',
+  sourceSelection?: TryoutSourceSelection
 ): TryoutQuestion[] {
   const historyKey = `dpn_q_history_${userId}`;
   let history: string[] = [];
@@ -801,6 +803,7 @@ export function selectQuestionsLocal(
     );
     const sahatuTiuPool = skdPool.filter((q) => q.sourceCollection === 'sahatu-tiu');
     const sahatuTwkPool = skdPool.filter((q) => q.sourceCollection === 'sahatu-twk');
+    const sahatuTkpPool = skdPool.filter((q) => q.sourceCollection === 'sahatu-tkp');
 
     const pickFromPool = (pool: TryoutQuestion[], kat: Kategori, count: number): TryoutQuestion[] => {
       if (count <= 0 || pool.length === 0) return [];
@@ -817,7 +820,8 @@ export function selectQuestionsLocal(
 
     const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
       if (count <= 0) return [];
-      if (sourcePool === 'yudi' && yudiPool.length > 0) {
+      const selectedSource = sourceSelection?.[kat] ?? sourcePool;
+      if (selectedSource === 'yudi' && yudiPool.length > 0) {
         const picked = pickFromPool(yudiPool, kat, count);
         if (picked.length < count) {
           const pickedIds = new Set(picked.map((q) => q.id));
@@ -830,7 +834,7 @@ export function selectQuestionsLocal(
         }
         return picked;
       }
-      if (sourcePool === 'mixed' && yudiPool.length > 0 && legacyPool.length > 0) {
+      if (selectedSource === 'mixed' && yudiPool.length > 0 && legacyPool.length > 0) {
         const yudiTarget = Math.ceil(count / 2);
         const legacyTarget = count - yudiTarget;
         const pickedYudi = pickFromPool(yudiPool, kat, yudiTarget);
@@ -847,10 +851,9 @@ export function selectQuestionsLocal(
         }
         return combined;
       }
-      if (sourcePool === 'sahatu-tiu' || sourcePool === 'sahatu-twk') {
-        const sourcePilar = sourcePool === 'sahatu-tiu' ? 'TIU' : 'TWK';
-        const sourceQuestions = sourcePool === 'sahatu-tiu' ? sahatuTiuPool : sahatuTwkPool;
-        const pool = kat === sourcePilar ? sourceQuestions : legacyPool;
+      if (selectedSource === 'tegar' || selectedSource === 'sahatu-tiu' || selectedSource === 'sahatu-twk') {
+        const sourceQuestions = kat === 'TIU' ? sahatuTiuPool : kat === 'TWK' ? sahatuTwkPool : sahatuTkpPool;
+        const pool = sourceQuestions.length > 0 ? sourceQuestions : legacyPool;
         const picked = pickFromPool(pool, kat, count);
         if (picked.length < count) {
           const pickedIds = new Set(picked.map((q) => q.id));

@@ -451,7 +451,7 @@ export default function ArcadeView({
   }, [session]);
   const explanationSections = useMemo(
     () => currentPrompt?.explanation ? parseExplanationSections(currentPrompt.explanation) : [],
-    [currentPrompt?.explanation],
+    [currentPrompt],
   );
 
   if (bossRaidOpen) {

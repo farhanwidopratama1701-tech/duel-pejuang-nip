@@ -74,6 +74,7 @@ interface StudyRoomLobbyProps {
   initialJoinCode?: string;
   onInitialJoinCodeConsumed?: () => void;
   onOpenProfile?: () => void;
+  onStartTryoutRoom: () => void;
   onBack: () => void;
 }
 
@@ -128,6 +129,7 @@ export default function StudyRoomLobby({
   initialJoinCode = '',
   onInitialJoinCodeConsumed,
   onOpenProfile,
+  onStartTryoutRoom,
   onBack,
 }: StudyRoomLobbyProps) {
   const [lobbyTab, setLobbyTab] = useState<LobbyTab>('rooms');
@@ -152,7 +154,6 @@ export default function StudyRoomLobby({
   const [error, setError] = useState('');
   const [copied, setCopied] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
   const [answerState, setAnswerState] = useState<Record<string, string>>({});
   const [studyAnswers, setStudyAnswers] = useState<StudyAnswers>({});
@@ -342,11 +343,9 @@ export default function StudyRoomLobby({
   }, [topicPool, subtopicFilter, mixMode, mixSelections, mixQuestionIds, allRoomQuestions]);
 
   const currentQuestion = playableQuestions[currentIndex] ?? null;
+  const selectedOption = currentQuestion ? studyAnswers[currentQuestion.id] ?? null : null;
   const discussionScore = useMemo(() => scoreStudyDiscussion(playableQuestions, studyAnswers), [playableQuestions, studyAnswers]);
   useEffect(() => { finishedRef.current = discussionFinished; }, [discussionFinished]);
-  useEffect(() => {
-    setSelectedOption(currentQuestion ? studyAnswers[currentQuestion.id] ?? null : null);
-  }, [currentQuestion, studyAnswers]);
   const currentExplanationSections = useMemo(
     () => currentQuestion?.pembahasan ? parseExplanationSections(currentQuestion.pembahasan) : [],
     [currentQuestion],
@@ -1225,7 +1224,7 @@ export default function StudyRoomLobby({
         setMixQuestionIds(null);
         setSubtopicFilter(null);
         setCurrentIndex(0);
-        setSelectedOption(null);
+
         setRevealed(false);
         setAnswerState({});
       })
@@ -1236,7 +1235,7 @@ export default function StudyRoomLobby({
         if (subtopic !== null) setStudyAnswers({});
         setSubtopicFilter(subtopic);
         setCurrentIndex(0);
-        setSelectedOption(null);
+
         setRevealed(false);
         setAnswerState({});
         setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
@@ -1249,7 +1248,7 @@ export default function StudyRoomLobby({
         setMixSelections(selections);
         setMixMode(selections.length > 0);
         setCurrentIndex(0);
-        setSelectedOption(null);
+
         setRevealed(false);
         setAnswerState({});
       })
@@ -1378,7 +1377,7 @@ export default function StudyRoomLobby({
         const next = payload as { currentIndex: number; revealed: boolean };
         setCurrentIndex(next.currentIndex);
         setRevealed(next.revealed);
-        setSelectedOption(null);
+
         setAnswerState({});
         setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
       })
@@ -1392,7 +1391,7 @@ export default function StudyRoomLobby({
         setReviewIndex(null);
         setStudyAnswers({});
         setSubtopicFilter(null);
-        setSelectedOption(null);
+
         setRevealed(false);
         setAnswerState({});
         setMode('waiting');
@@ -1403,7 +1402,7 @@ export default function StudyRoomLobby({
         setStudyAnswers({});
         setSubtopicFilter(null);
         setCurrentIndex(0);
-        setSelectedOption(null);
+
         setRevealed(false);
         setAnswerState({});
         setMode('exam');
@@ -1768,7 +1767,7 @@ export default function StudyRoomLobby({
     setTopicFilter(nextTopic);
     setSubtopicFilter(null);
     setCurrentIndex(0);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     send('topic_change', { topic: nextTopic });
@@ -1823,7 +1822,7 @@ export default function StudyRoomLobby({
     setMixMode(true);
     setSubtopicFilter('ALL');
     setCurrentIndex(0);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     send('mix_change', { selections: mixSelections, questionIds });
@@ -1855,7 +1854,7 @@ export default function StudyRoomLobby({
     }
     setSubtopicFilter(nextSubtopic);
     setCurrentIndex(0);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
@@ -1880,7 +1879,7 @@ export default function StudyRoomLobby({
 
   const handleAnswer = (option: string) => {
     if (!currentQuestion || revealed) return;
-    setSelectedOption(option);
+
     setStudyAnswers((prev) => ({ ...prev, [currentQuestion.id]: option }));
     const uid = userIdRef.current;
     setAnswerState((prev) => ({ ...prev, [uid]: option }));
@@ -1916,7 +1915,7 @@ export default function StudyRoomLobby({
     setReviewIndex(null);
     setStudyAnswers({});
     setSubtopicFilter(null);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     setMode('waiting');
@@ -1927,7 +1926,7 @@ export default function StudyRoomLobby({
     if (!canControlRoom || currentIndex <= 0) return;
     const prevIndex = Math.max(0, currentIndex - 1);
     setCurrentIndex(prevIndex);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
@@ -1938,7 +1937,7 @@ export default function StudyRoomLobby({
     if (!canControlRoom) return;
     const nextIndex = Math.min(currentIndex + 1, playableQuestions.length - 1);
     setCurrentIndex(nextIndex);
-    setSelectedOption(null);
+
     setRevealed(false);
     setAnswerState({});
     setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
@@ -2059,6 +2058,16 @@ export default function StudyRoomLobby({
             {openRooms.length} room terbuka
           </span>
         </header>
+
+        <section className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl border border-primary/25 bg-primary-soft/60 p-4">
+          <div className="min-w-0">
+            <p className="font-display text-sm font-bold text-ink">Mau ujian bareng dengan timer?</p>
+            <p className="mt-0.5 text-xs text-ink-2">Buka Tryout Bareng untuk paket 110 soal, room berkode, dan hasil bersama.</p>
+          </div>
+          <button type="button" onClick={onStartTryoutRoom} className="inline-flex min-h-10 shrink-0 items-center justify-center gap-2 rounded-full bg-primary px-4 py-2 text-xs font-bold text-on-primary hover:opacity-90">
+            <Users className="h-4 w-4" /> Tryout Bareng
+          </button>
+        </section>
 
         {/* Segmented Control Tabs */}
         <div
@@ -2814,10 +2823,10 @@ export default function StudyRoomLobby({
             </div>
             <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
               {[
-                ['Benar / skor tertinggi', discussionScore.correct],
-                ['Salah / skor lebih rendah', discussionScore.incorrect],
+                ['Skor tertinggi', discussionScore.correct],
+                ['Di bawah skor tertinggi', discussionScore.incorrect],
                 ['Tidak dijawab', discussionScore.unanswered],
-                ['Akurasi', playableQuestions.length ? `${Math.round(discussionScore.correct / playableQuestions.length * 100)}%` : '0%'],
+                ['Terjawab', discussionScore.answered],
               ].map(([label, value]) => <div key={label} className="rounded-xl border border-line bg-background p-3">
                 <p className="text-xs text-ink-2">{label}</p><p className="text-lg font-bold text-ink">{value}</p>
               </div>)}
@@ -3132,7 +3141,7 @@ export default function StudyRoomLobby({
                               if (!allReady) return;
                               setSubtopicFilter(null);
                               setCurrentIndex(0);
-                              setSelectedOption(null);
+
                               setRevealed(false);
                               setAnswerState({});
                               setMode('exam');
@@ -3415,7 +3424,8 @@ export default function StudyRoomLobby({
                 const text = currentQuestion.pilihan[key];
                 if (!text) return null;
                 const chosen = selectedOption === key;
-                const correct = revealed && currentQuestion.jawaban === key;
+                const scoredQuestion = currentQuestion.kategori === 'TKP' && currentQuestion.tkpScores;
+                const correct = !scoredQuestion && revealed && currentQuestion.jawaban === key;
                 const pickers = revealed
                   ? Object.entries(answerState)
                       .filter(([, opt]) => opt === key)
@@ -3430,7 +3440,7 @@ export default function StudyRoomLobby({
                     className={`min-h-[48px] rounded-[16px] border px-4 py-2.5 text-left text-xs sm:text-sm transition-colors cursor-pointer disabled:cursor-default flex flex-col gap-1.5 ${
                       correct
                         ? 'border-success bg-success-soft text-on-success-soft font-semibold'
-                        : chosen && revealed && !correct
+                        : !scoredQuestion && chosen && revealed && !correct
                           ? 'border-danger bg-danger-soft text-on-danger-soft font-semibold'
                           : chosen
                             ? 'border-2 border-primary bg-primary-soft/60 text-on-primary-soft font-semibold'
@@ -3442,6 +3452,7 @@ export default function StudyRoomLobby({
                       <span className="flex-1 leading-relaxed">
                         {renderMathInline(text, `sr-opt-${currentQuestion.id}-${key}`)}
                       </span>
+                      {scoredQuestion && <span className="shrink-0 rounded-full bg-primary-soft px-2 py-0.5 text-[10px] font-bold text-on-primary-soft">{currentQuestion.tkpScores?.[key]} poin</span>}
                     </div>
                     {revealed && pickers.length > 0 && (
                       <div className="flex flex-wrap gap-1 pl-6">
@@ -3449,7 +3460,9 @@ export default function StudyRoomLobby({
                           <span
                             key={`${key}-${name}-${i}`}
                             className={`px-2 py-0.5 rounded-full text-[10px] font-semibold ${
-                              correct
+                              scoredQuestion
+                                ? 'bg-primary-soft text-on-primary-soft'
+                                : correct
                                 ? 'bg-success text-on-success'
                                 : 'bg-danger text-on-danger'
                             }`}
@@ -3467,7 +3480,25 @@ export default function StudyRoomLobby({
             {revealed && (
               <div className="rounded-[18px] border border-line bg-background p-4 flex flex-col gap-3">
                 <p className="text-xs font-bold text-ink">Rekap Jawaban Peserta</p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                {currentQuestion.kategori === 'TKP' && currentQuestion.tkpScores ? (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    {[5, 4, 3, 2, 1].map((score) => {
+                      const scoredParticipants = participants.filter((participant) => {
+                        const option = answerState[participant.userId];
+                        return option && currentQuestion.tkpScores?.[option as keyof NonNullable<typeof currentQuestion.tkpScores>] === score;
+                      });
+                      if (scoredParticipants.length === 0) return null;
+                      return <div key={score} className="rounded-xl border border-primary/20 bg-primary-soft/60 p-3">
+                        <p className="mb-1 text-[11px] font-bold text-on-primary-soft">Skor {score} ({scoredParticipants.length})</p>
+                        <p className="text-xs text-on-primary-soft">{scoredParticipants.map((participant) => `${participant.nickname} (${answerState[participant.userId]})`).join(', ')}</p>
+                      </div>;
+                    })}
+                    {participants.some((participant) => !answerState[participant.userId]) && <div className="rounded-xl border border-line bg-surface-2/60 p-3">
+                      <p className="mb-1 text-[11px] font-bold text-ink-2">Belum menjawab ({participants.filter((participant) => !answerState[participant.userId]).length})</p>
+                      <p className="text-xs text-ink-2">{participants.filter((participant) => !answerState[participant.userId]).map((participant) => participant.nickname).join(', ')}</p>
+                    </div>}
+                  </div>
+                ) : <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   <div className="rounded-xl bg-success-soft/70 border border-success/25 p-3">
                     <p className="text-[11px] font-bold text-on-success-soft mb-1">
                       Benar ({participants.filter((p) => answerState[p.userId] === currentQuestion.jawaban).length})
@@ -3490,7 +3521,7 @@ export default function StudyRoomLobby({
                         .join(', ') || 'Tidak ada'}
                     </p>
                   </div>
-                </div>
+                </div>}
               </div>
             )}
 

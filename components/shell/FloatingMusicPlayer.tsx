@@ -304,8 +304,6 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
   // Hydrate saved state on mount
   useEffect(() => {
     let cancelled = false;
-    setHydratedForNickname('');
-    setIsPlaying(false);
     try {
       playerRef.current?.pauseVideo();
       playerRef.current?.destroy();
@@ -313,12 +311,14 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
       // The old user's player may already have been closed by YouTube.
     }
     playerRef.current = null;
-    setPlayerReady(false);
-    setCurrentTrack(null);
-    setRecentTracks([]);
-    setMyPlayingTitle('');
     Promise.resolve().then(() => {
       if (cancelled) return;
+      setHydratedForNickname('');
+      setIsPlaying(false);
+      setPlayerReady(false);
+      setCurrentTrack(null);
+      setRecentTracks([]);
+      setMyPlayingTitle('');
       const saved = readStoredMusicState(getMusicStorageKey(nickname));
       setCurrentTrack(saved.currentTrack);
       setRecentTracks(saved.recentTracks);

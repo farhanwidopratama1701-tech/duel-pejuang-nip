@@ -64,6 +64,12 @@ const KEYS = [
   { label: '=', value: 'equals', kind: 'equals' },
 ] as const;
 
+const SCIENTIFIC_KEYS = [
+  { label: 'sin', value: 'sin(' }, { label: 'cos', value: 'cos(' }, { label: 'tan', value: 'tan(' }, { label: 'log', value: 'log(' },
+  { label: 'sin⁻¹', value: 'sin⁻¹(' }, { label: 'cos⁻¹', value: 'cos⁻¹(' }, { label: 'tan⁻¹', value: 'tan⁻¹(' }, { label: 'ln', value: 'ln(' },
+  { label: 'π', value: 'π' }, { label: 'e', value: 'e' }, { label: '!', value: '!' }, { label: '1/x', value: 'reciprocal' },
+] as const;
+
 interface FloatingCalculatorProps {
   onDisable: () => void;
   fullscreen?: boolean;
@@ -929,11 +935,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                 <button type="button" onClick={() => setMemory((value) => value + (Number(preview.replace(/\./g, '').replace(',', '.')) || 0))} className="min-h-9 rounded-lg border border-amber-200 bg-white/75 text-[11px] font-black">M+</button>
                 <button type="button" onClick={() => setMemory((value) => value - (Number(preview.replace(/\./g, '').replace(',', '.')) || 0))} className="min-h-9 rounded-lg border border-amber-200 bg-white/75 text-[11px] font-black">M−</button>
                 <span className="col-span-2 flex items-center justify-center text-[10px] font-bold text-slate-600">Sudut: {angleMode.toUpperCase()}</span>
-                {showScientific && [
-                  ['sin', 'sin('], ['cos', 'cos('], ['tan', 'tan('], ['log', 'log('],
-                  ['sin⁻¹', 'sin⁻¹('], ['cos⁻¹', 'cos⁻¹('], ['tan⁻¹', 'tan⁻¹('], ['ln', 'ln('],
-                  ['π', 'π'], ['e', 'e'], ['!', '!'], ['1/x', 'reciprocal'],
-                ].map(([label, value]) => <button key={label} type="button" onClick={() => pressKey(value)} className="min-h-9 rounded-lg border border-amber-200 bg-white/75 text-[11px] font-black">{label}</button>)}
+                {showScientific && SCIENTIFIC_KEYS.map(({ label, value }) => <button key={label} type="button" onClick={() => pressKey(value)} className="min-h-9 rounded-lg border border-amber-200 bg-white/75 text-[11px] font-black">{label}</button>)}
               </div>
               {KEYS.map(({ label, value, kind }) => (
                 <button

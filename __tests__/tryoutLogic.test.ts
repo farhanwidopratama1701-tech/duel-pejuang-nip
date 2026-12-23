@@ -17,7 +17,7 @@ import {
 
 const allPlayableQuestions = (questionsData as TryoutQuestion[]).filter(isPlayableQuestion);
 
-function makeQuestion(id: string, kategori: 'TWK' | 'TIU' | 'TKP'): TryoutQuestion {
+function makeQuestion(id: string, kategori: 'TWK' | 'TIU' | 'TKP', sourceCollection?: string): TryoutQuestion {
   return {
     id,
     kategori,
@@ -27,6 +27,7 @@ function makeQuestion(id: string, kategori: 'TWK' | 'TIU' | 'TKP'): TryoutQuesti
     jawaban: kategori === 'TKP' ? null : 'A',
     pembahasan: 'ok',
     tkpScores: kategori === 'TKP' ? { A: 5, B: 4, C: 3, D: 2, E: 1 } : null,
+    sourceCollection,
   };
 }
 
@@ -49,6 +50,24 @@ describe('tryoutLogic', () => {
     for (const q of selected) {
       expect(isPlayableQuestion(q)).toBe(true);
     }
+  });
+
+  it('selects per-pillar sources while preserving the 30/35/45 standard order', () => {
+    const mixedSources = [
+      ...Array.from({ length: 30 }, (_, i) => makeQuestion(`Tegar-TWK-${i}`, 'TWK', 'sahatu-twk')),
+      ...Array.from({ length: 35 }, (_, i) => makeQuestion(`Yudi-TIU-${i}`, 'TIU', 'cpns-by-yudi')),
+      ...Array.from({ length: 45 }, (_, i) => makeQuestion(`Tegar-TKP-${i}`, 'TKP', 'sahatu-tkp')),
+    ];
+    const selected = selectQuestionsLocal(mixedSources, 'test-source-mix', 'full', 'all', 'all', {
+      TWK: 'tegar',
+      TIU: 'yudi',
+      TKP: 'tegar',
+    });
+
+    expect(selected).toHaveLength(110);
+    expect(selected.slice(0, 30).every((q) => q.kategori === 'TWK' && q.sourceCollection === 'sahatu-twk')).toBe(true);
+    expect(selected.slice(30, 65).every((q) => q.kategori === 'TIU' && q.sourceCollection === 'cpns-by-yudi')).toBe(true);
+    expect(selected.slice(65).every((q) => q.kategori === 'TKP' && q.sourceCollection === 'sahatu-tkp')).toBe(true);
   });
 
   it('evaluates passing grade thresholds strictly across all 3 pillars', () => {
