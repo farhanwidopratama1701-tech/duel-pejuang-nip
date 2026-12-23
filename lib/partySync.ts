@@ -168,6 +168,37 @@ export function broadcastPartyNavigate(view: string) {
   });
 }
 
+let hostedRoomCloser: (() => Promise<void>) | null = null;
+
+export function registerHostedRoomCloser(close: () => Promise<void>): () => void {
+  hostedRoomCloser = close;
+  return () => {
+    if (hostedRoomCloser === close) hostedRoomCloser = null;
+  };
+}
+
+export async function closePartyForEveryone(): Promise<void> {
+  if (!state.isHost) return;
+  const activeChannel = channel;
+  try {
+    await activeChannel?.send({
+      type: 'broadcast',
+      event: 'party_closed',
+      payload: { code: state.code },
+    });
+  } catch {
+    // Local cleanup still completes if the connection has already dropped.
+  } finally {
+    leaveParty();
+  }
+}
+
+export async function requestCloseHostedParty(): Promise<void> {
+  if (!state.isHost || !window.confirm('Bubarkan room untuk semua peserta?')) return;
+  if (hostedRoomCloser) await hostedRoomCloser();
+  else await closePartyForEveryone();
+}
+
 export function leaveParty(closeIfHost = false) {
   if (closeIfHost && state.isHost && channel) {
     void channel.send({

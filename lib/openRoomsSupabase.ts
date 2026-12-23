@@ -30,6 +30,7 @@ let sharedChannelReconnecting = false;
 const syncListeners = new Set<() => void>();
 const subscribeListeners = new Set<() => void>();
 const broadcastRooms = new Map<string, InternalRoomEntry>();
+const closedRooms = new Map<string, number>();
 const roomAnnouncers = new Set<() => void>();
 
 function handleOpenRoomsChannelStatus(
@@ -82,6 +83,7 @@ function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
           return;
         }
         const key = `${item.kind}:${item.roomCode}`;
+        if ((closedRooms.get(key) ?? 0) > Date.now()) return;
         broadcastRooms.set(key, {
           kind: item.kind,
           roomCode: item.roomCode,
@@ -98,7 +100,9 @@ function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
       .on('broadcast', { event: 'open_rooms_closed' }, ({ payload }) => {
         const p = payload as { kind?: OpenRoomKind; roomCode?: string };
         if (p?.kind && p?.roomCode) {
-          broadcastRooms.delete(`${p.kind}:${p.roomCode}`);
+          const key = `${p.kind}:${p.roomCode}`;
+          closedRooms.set(key, Date.now() + STALE_ROOM_MS);
+          broadcastRooms.delete(key);
           notify();
         }
       })
@@ -141,6 +145,9 @@ function extractValidRooms(
   now: number
 ): OpenRoomListing[] {
   const byKey = new Map<string, OpenRoomListing>();
+  closedRooms.forEach((expires, key) => {
+    if (expires <= now) closedRooms.delete(key);
+  });
 
   for (const metas of Object.values(presenceState)) {
     if (!Array.isArray(metas)) continue;
@@ -162,6 +169,7 @@ function extractValidRooms(
 
       const updatedAt = typeof item.updatedAt === 'number' ? item.updatedAt : now;
       const dedupKey = `${item.kind}:${item.roomCode}`;
+      if (closedRooms.has(dedupKey)) continue;
       const existing = byKey.get(dedupKey);
       if (!existing || updatedAt > existing.updatedAt) {
         byKey.set(dedupKey, {
@@ -315,6 +323,7 @@ export function startOpenRoomPublisher(initialListing: Omit<OpenRoomListing, 'up
       roomAnnouncers.delete(trackCurrent);
       subscribeListeners.delete(onSubscribed);
       const key = `${current.kind}:${current.roomCode}`;
+      closedRooms.set(key, Date.now() + STALE_ROOM_MS);
       broadcastRooms.delete(key);
       ch.send({
         type: 'broadcast',

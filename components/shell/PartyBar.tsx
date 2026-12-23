@@ -18,6 +18,7 @@ import {
   broadcastPartyNavigate,
   getPartyState,
   leaveParty,
+  requestCloseHostedParty,
   setPartyAutoFollow,
   subscribePartyState,
 } from '@/lib/partySync';
@@ -150,7 +151,7 @@ export default function PartyBar({ currentView, onNavigate }: PartyBarProps) {
 
         <button
           type="button"
-          onClick={() => leaveParty(party.isHost)}
+          onClick={() => { if (party.isHost) void requestCloseHostedParty(); else leaveParty(); }}
           title={party.isHost ? 'Bubarkan party untuk semua peserta' : 'Keluar dari party'}
           className="inline-flex items-center gap-1 rounded-full bg-danger/85 hover:bg-danger px-2.5 py-1.5 text-[11px] font-semibold text-white transition-colors cursor-pointer"
         >

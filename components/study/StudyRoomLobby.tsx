@@ -33,6 +33,7 @@ import {
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import type { Kategori, Question } from '@/lib/types';
 import { buildStudyQuestionMix, getQuestionSourceId, type MixSelection } from '@/lib/studyQuestionMix';
+import { scoreStudyDiscussion, type StudyAnswers } from '@/lib/studyDiscussionScore';
 import { supabase } from '@/lib/supabase';
 import { getOrCreateUserId, isPlayableQuestion } from '@/lib/gameLogic';
 import { createCleanMicStream, type CleanMicResult } from '@/lib/voiceAudioFilter';
@@ -50,6 +51,9 @@ import {
 import {
   joinPartyAsMember,
   leaveParty,
+  closePartyForEveryone,
+  registerHostedRoomCloser,
+  requestCloseHostedParty,
   startPartyAsHost,
 } from '@/lib/partySync';
 import {
@@ -142,6 +146,7 @@ export default function StudyRoomLobby({
   const [mixSubtopicDraft, setMixSubtopicDraft] = useState<string[]>([]);
   const [mixDraftCounts, setMixDraftCounts] = useState<Record<string, number>>({});
   const [mixMode, setMixMode] = useState(false);
+  const [mixQuestionIds, setMixQuestionIds] = useState<string[] | null>(null);
   const [participants, setParticipants] = useState<Participant[]>([]);
   const [openRooms, setOpenRooms] = useState<OpenRoomListing[]>([]);
   const [error, setError] = useState('');
@@ -150,6 +155,10 @@ export default function StudyRoomLobby({
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
   const [answerState, setAnswerState] = useState<Record<string, string>>({});
+  const [studyAnswers, setStudyAnswers] = useState<StudyAnswers>({});
+  const [discussionFinished, setDiscussionFinished] = useState(false);
+  const [reviewIndex, setReviewIndex] = useState<number | null>(null);
+  const finishedRef = useRef(false);
   const [chat, setChat] = useState<ChatMessage[]>([]);
   const [chatDraft, setChatDraft] = useState('');
   const [floatingEmotes, setFloatingEmotes] = useState<
@@ -199,6 +208,7 @@ export default function StudyRoomLobby({
   const pendingVoiceIceRef = useRef<Map<string, RTCIceCandidateInit[]>>(new Map());
   const screenPeersRef = useRef<Map<string, RTCPeerConnection>>(new Map());
   const audioElementsRef = useRef<Map<string, HTMLAudioElement>>(new Map());
+  const closingRoomRef = useRef(false);
   const publisherRef = useRef<ReturnType<typeof startOpenRoomPublisher> | null>(null);
   const userIdRef = useRef('');
   const participantsRef = useRef<Participant[]>([]);
@@ -213,6 +223,7 @@ export default function StudyRoomLobby({
   const topicFilterRef = useRef<TopicFilter>('ALL');
   const subtopicFilterRef = useRef<string | null>(null);
   const mixSelectionsRef = useRef<MixSelection[]>([]);
+  const mixQuestionIdsRef = useRef<string[] | null>(null);
   const answerStateRef = useRef<Record<string, string>>({});
   const nicknameRef = useRef(nickname);
 
@@ -312,6 +323,13 @@ export default function StudyRoomLobby({
   }, [topicPool]);
 
   const playableQuestions = useMemo(() => {
+    if (mixMode && mixQuestionIds) {
+      const byId = new Map(allRoomQuestions.map((question) => [question.id, question]));
+      return mixQuestionIds.flatMap((id) => {
+        const question = byId.get(id);
+        return question ? [question] : [];
+      });
+    }
     if (mixMode && mixSelections.length > 0) {
       return buildStudyQuestionMix(allRoomQuestions, mixSelections).questions;
     }
@@ -321,9 +339,14 @@ export default function StudyRoomLobby({
       return `${q.kategori}::${label}` === subtopicFilter;
     });
     return filtered.length > 0 ? filtered : topicPool;
-  }, [topicPool, subtopicFilter, mixMode, mixSelections, allRoomQuestions]);
+  }, [topicPool, subtopicFilter, mixMode, mixSelections, mixQuestionIds, allRoomQuestions]);
 
   const currentQuestion = playableQuestions[currentIndex] ?? null;
+  const discussionScore = useMemo(() => scoreStudyDiscussion(playableQuestions, studyAnswers), [playableQuestions, studyAnswers]);
+  useEffect(() => { finishedRef.current = discussionFinished; }, [discussionFinished]);
+  useEffect(() => {
+    setSelectedOption(currentQuestion ? studyAnswers[currentQuestion.id] ?? null : null);
+  }, [currentQuestion, studyAnswers]);
   const currentExplanationSections = useMemo(
     () => currentQuestion?.pembahasan ? parseExplanationSections(currentQuestion.pembahasan) : [],
     [currentQuestion],
@@ -577,6 +600,8 @@ export default function StudyRoomLobby({
                 topicFilter: topicFilterRef.current,
                 subtopicFilter: subtopicFilterRef.current,
                 mixSelections: mixSelectionsRef.current,
+                mixQuestionIds: mixQuestionIdsRef.current,
+                discussionFinished: finishedRef.current,
                 answerState: answerStateRef.current,
               },
             });
@@ -1122,6 +1147,8 @@ export default function StudyRoomLobby({
           topicFilter?: TopicFilter;
           subtopicFilter?: string | null;
           mixSelections?: MixSelection[];
+          mixQuestionIds?: string[] | null;
+          discussionFinished?: boolean;
           answerState?: Record<string, string>;
           screenPresenter?: string | null;
         };
@@ -1132,8 +1159,13 @@ export default function StudyRoomLobby({
         participantsRef.current = state.participants;
         setParticipants(state.participants);
         setRoomRealtimeStatus('connected');
+        if (state.discussionFinished !== undefined) setDiscussionFinished(state.discussionFinished);
         if (state.topicFilter) setTopicFilter(state.topicFilter);
         if (state.subtopicFilter !== undefined) setSubtopicFilter(state.subtopicFilter);
+        if (state.mixQuestionIds !== undefined) {
+          mixQuestionIdsRef.current = state.mixQuestionIds;
+          setMixQuestionIds(state.mixQuestionIds);
+        }
         if (state.mixSelections) {
           mixSelectionsRef.current = state.mixSelections;
           setMixSelections(state.mixSelections);
@@ -1189,6 +1221,8 @@ export default function StudyRoomLobby({
         setMixMode(false);
         setMixSelections([]);
         mixSelectionsRef.current = [];
+        mixQuestionIdsRef.current = null;
+        setMixQuestionIds(null);
         setSubtopicFilter(null);
         setCurrentIndex(0);
         setSelectedOption(null);
@@ -1197,6 +1231,9 @@ export default function StudyRoomLobby({
       })
       .on('broadcast', { event: 'subtopic_change' }, ({ payload }) => {
         const { subtopic } = payload as { subtopic: string | null };
+        setDiscussionFinished(false);
+        setReviewIndex(null);
+        if (subtopic !== null) setStudyAnswers({});
         setSubtopicFilter(subtopic);
         setCurrentIndex(0);
         setSelectedOption(null);
@@ -1205,7 +1242,10 @@ export default function StudyRoomLobby({
         setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
       })
       .on('broadcast', { event: 'mix_change' }, ({ payload }) => {
-        const selections = (payload as { selections?: MixSelection[] }).selections ?? [];
+        const { selections = [], questionIds = null } = payload as { selections?: MixSelection[]; questionIds?: string[] | null };
+        mixSelectionsRef.current = selections;
+        mixQuestionIdsRef.current = questionIds;
+        setMixQuestionIds(questionIds);
         setMixSelections(selections);
         setMixMode(selections.length > 0);
         setCurrentIndex(0);
@@ -1237,6 +1277,8 @@ export default function StudyRoomLobby({
             topicFilter: topicFilterRef.current,
             subtopicFilter: subtopicFilterRef.current,
             mixSelections: mixSelectionsRef.current,
+                mixQuestionIds: mixQuestionIdsRef.current,
+            discussionFinished: finishedRef.current,
             answerState: answerStateRef.current,
             screenPresenter: isSharingRef.current ? nicknameRef.current : null,
           });
@@ -1278,6 +1320,8 @@ export default function StudyRoomLobby({
             topicFilter: topicFilterRef.current,
             subtopicFilter: subtopicFilterRef.current,
             mixSelections: mixSelectionsRef.current,
+                mixQuestionIds: mixQuestionIdsRef.current,
+            discussionFinished: finishedRef.current,
             answerState: answerStateRef.current,
             screenPresenter: isSharingRef.current ? nicknameRef.current : null,
           });
@@ -1339,7 +1383,14 @@ export default function StudyRoomLobby({
         setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
       })
       .on('broadcast', { event: 'study_reveal' }, () => setRevealed(true))
+      .on('broadcast', { event: 'study_finished' }, () => {
+        setDiscussionFinished(true);
+        setReviewIndex(null);
+      })
       .on('broadcast', { event: 'back_to_lobby' }, () => {
+        setDiscussionFinished(false);
+        setReviewIndex(null);
+        setStudyAnswers({});
         setSubtopicFilter(null);
         setSelectedOption(null);
         setRevealed(false);
@@ -1347,6 +1398,9 @@ export default function StudyRoomLobby({
         setMode('waiting');
       })
       .on('broadcast', { event: 'study_started' }, () => {
+        setDiscussionFinished(false);
+        setReviewIndex(null);
+        setStudyAnswers({});
         setSubtopicFilter(null);
         setCurrentIndex(0);
         setSelectedOption(null);
@@ -1504,8 +1558,13 @@ export default function StudyRoomLobby({
       .on('broadcast', { event: 'room_closed' }, () => {
         setError('Room ditutup oleh host.');
         cleanupMedia();
+        leaveParty();
+        if (channelRef.current === channel) channelRef.current = null;
+        setRoomCode('');
+        setIsHost(false);
+        setIsCoHost(false);
         setMode('choose');
-        channel.unsubscribe();
+        void channel.unsubscribe();
       });
   };
 
@@ -1704,6 +1763,8 @@ export default function StudyRoomLobby({
     setMixMode(false);
     setMixSelections([]);
     mixSelectionsRef.current = [];
+    mixQuestionIdsRef.current = null;
+    setMixQuestionIds(null);
     setTopicFilter(nextTopic);
     setSubtopicFilter(null);
     setCurrentIndex(0);
@@ -1737,6 +1798,8 @@ export default function StudyRoomLobby({
     }
     setMixSelections(next);
     mixSelectionsRef.current = next;
+    mixQuestionIdsRef.current = null;
+    setMixQuestionIds(null);
     setMixMode(true);
     setError('');
     setMixSubtopicDraft([]);
@@ -1750,14 +1813,20 @@ export default function StudyRoomLobby({
       setError(`Soal yang tersedia untuk salah satu pilihan tinggal ${result.shortage.available}. Hapus pilihan tersebut dan racik ulang.`);
       return;
     }
+    const questionIds = result.questions.map((question) => question.id);
+    mixQuestionIdsRef.current = questionIds;
+    setMixQuestionIds(questionIds);
     setError('');
+    setStudyAnswers({});
+    setDiscussionFinished(false);
+    setReviewIndex(null);
     setMixMode(true);
     setSubtopicFilter('ALL');
     setCurrentIndex(0);
     setSelectedOption(null);
     setRevealed(false);
     setAnswerState({});
-    send('mix_change', { selections: mixSelections });
+    send('mix_change', { selections: mixSelections, questionIds });
     send('subtopic_change', { subtopic: 'ALL' });
   };
 
@@ -1766,15 +1835,22 @@ export default function StudyRoomLobby({
     setMixSelections(next);
     mixSelectionsRef.current = next;
     setMixMode(next.length > 0);
+    mixQuestionIdsRef.current = null;
+    setMixQuestionIds(null);
     if (canControlRoom) send('mix_change', { selections: next });
   };
 
   const handleSelectSubtopic = (nextSubtopic: string | null) => {
     if (!canControlRoom) return;
     if (nextSubtopic !== null) {
+      setStudyAnswers({});
+      setDiscussionFinished(false);
+      setReviewIndex(null);
       setMixMode(false);
       setMixSelections([]);
       mixSelectionsRef.current = [];
+      mixQuestionIdsRef.current = null;
+      setMixQuestionIds(null);
       send('mix_change', { selections: [] });
     }
     setSubtopicFilter(nextSubtopic);
@@ -1805,6 +1881,7 @@ export default function StudyRoomLobby({
   const handleAnswer = (option: string) => {
     if (!currentQuestion || revealed) return;
     setSelectedOption(option);
+    setStudyAnswers((prev) => ({ ...prev, [currentQuestion.id]: option }));
     const uid = userIdRef.current;
     setAnswerState((prev) => ({ ...prev, [uid]: option }));
     setParticipants((prev) =>
@@ -1826,8 +1903,18 @@ export default function StudyRoomLobby({
     send('study_reveal', { currentIndex });
   };
 
+  const finishDiscussion = () => {
+    if (!canControlRoom) return;
+    setDiscussionFinished(true);
+    setReviewIndex(null);
+    send('study_finished', {});
+  };
+
   const handleBackToLobby = () => {
     if (!canControlRoom) return;
+    setDiscussionFinished(false);
+    setReviewIndex(null);
+    setStudyAnswers({});
     setSubtopicFilter(null);
     setSelectedOption(null);
     setRevealed(false);
@@ -1858,9 +1945,12 @@ export default function StudyRoomLobby({
     send('study_next', { currentIndex: nextIndex, revealed: false });
   };
 
-  const handleCloseRoom = async () => {
-    if (!isHost) return;
+  const handleCloseRoom = useCallback(async () => {
+    if (!isHost || closingRoomRef.current) return;
+    closingRoomRef.current = true;
     const activeChannel = channelRef.current;
+    publisherRef.current?.stop();
+    publisherRef.current = null;
     try {
       await activeChannel?.send({
         type: 'broadcast',
@@ -1868,15 +1958,27 @@ export default function StudyRoomLobby({
         payload: { hostId: userIdRef.current },
       });
     } catch {
-      // Presence leave below still tells connected clients that the host is gone.
+      // Complete local cleanup even if the room connection has dropped.
+    } finally {
+      cleanupMedia();
+      try {
+        await closePartyForEveryone();
+      } finally {
+        if (channelRef.current === activeChannel) channelRef.current = null;
+        await activeChannel?.unsubscribe();
+        setRoomCode('');
+        setIsHost(false);
+        setIsCoHost(false);
+        setMode('choose');
+        closingRoomRef.current = false;
+      }
     }
-    publisherRef.current?.stop();
-    cleanupMedia();
-    leaveParty(true);
-    if (channelRef.current === activeChannel) channelRef.current = null;
-    await activeChannel?.unsubscribe();
-    setMode('choose');
-  };
+  }, [isHost, cleanupMedia]);
+
+  useEffect(() => {
+    if (!isHost || !roomCode || mode === 'choose') return;
+    return registerHostedRoomCloser(handleCloseRoom);
+  }, [isHost, roomCode, mode, handleCloseRoom]);
 
   const handleLeave = async () => {
     const activeChannel = channelRef.current;
@@ -2626,10 +2728,10 @@ export default function StudyRoomLobby({
           {canControlRoom && isHost && (
             <button
               type="button"
-              onClick={handleCloseRoom}
+              onClick={() => void requestCloseHostedParty()}
               className="rounded-full bg-danger-soft hover:bg-danger hover:text-on-danger px-3 py-1.5 text-xs font-semibold text-on-danger-soft transition-colors cursor-pointer"
             >
-              Tutup
+              Bubarkan Room
             </button>
           )}
         </div>
@@ -2702,7 +2804,67 @@ export default function StudyRoomLobby({
       ) : null}
 
       <div className="grid flex-1 gap-4 lg:grid-cols-[minmax(0,1fr)_300px] items-start">
-        {mode === 'waiting' ? (
+        {discussionFinished ? (
+          <div className="flex flex-col gap-4 rounded-[24px] border border-line bg-surface p-5 sm:p-6">
+            <h2 className="font-display text-xl font-bold text-ink">Hasil Diskusi</h2>
+            <p className="text-sm text-ink-2">Nilai kamu dari {playableQuestions.length} soal.</p>
+            <div className="rounded-2xl bg-primary-soft p-4 text-on-primary-soft">
+              <p className="text-xs font-semibold">Skor akhir</p>
+              <p className="text-3xl font-bold tabular-nums">{discussionScore.score} / {discussionScore.max}</p>
+            </div>
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+              {[
+                ['Benar / skor tertinggi', discussionScore.correct],
+                ['Salah / skor lebih rendah', discussionScore.incorrect],
+                ['Tidak dijawab', discussionScore.unanswered],
+                ['Akurasi', playableQuestions.length ? `${Math.round(discussionScore.correct / playableQuestions.length * 100)}%` : '0%'],
+              ].map(([label, value]) => <div key={label} className="rounded-xl border border-line bg-background p-3">
+                <p className="text-xs text-ink-2">{label}</p><p className="text-lg font-bold text-ink">{value}</p>
+              </div>)}
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {(['TWK', 'TIU', 'TKP'] as const).filter((category) => discussionScore.groups[category].max > 0).map((category) =>
+                <span key={category} className="rounded-full bg-surface-2 px-3 py-1.5 text-xs font-semibold text-ink">
+                  {category} · {discussionScore.groups[category].score}/{discussionScore.groups[category].max}
+                </span>
+              )}
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <button type="button" onClick={() => setReviewIndex(reviewIndex === null ? 0 : null)} className="rounded-full bg-primary px-4 py-2 text-xs font-bold text-on-primary">
+                {reviewIndex === null ? 'Lihat Pembahasan' : 'Tutup Pembahasan'}
+              </button>
+              {canControlRoom && <>
+                <button type="button" onClick={() => { setDiscussionFinished(false); setReviewIndex(null); handleSelectSubtopic(null); }} className="rounded-full bg-surface-2 px-4 py-2 text-xs font-bold text-ink">Racik Ulang</button>
+                <button type="button" onClick={handleBackToLobby} className="rounded-full bg-surface-2 px-4 py-2 text-xs font-bold text-ink">Kembali ke Lobby</button>
+              </>}
+            </div>
+            {reviewIndex !== null && playableQuestions[reviewIndex] && (() => {
+              const question = playableQuestions[reviewIndex];
+              return <section className="flex flex-col gap-3 rounded-2xl border border-line bg-background p-4 text-sm text-ink">
+                <h3 className="font-bold">Pembahasan soal {reviewIndex + 1} dari {playableQuestions.length}</h3>
+                <RichMathText text={question.pertanyaan} />
+                {question.imageSrc && <Image src={question.imageSrc} alt={question.imageAlt || 'Gambar soal'} width={960} height={432} className="h-auto w-full object-contain" />}
+                <div className="flex flex-col gap-1">
+                  {(['A', 'B', 'C', 'D', 'E'] as const).filter((key) => question.pilihan[key]).map((key) =>
+                    <div key={key} className="rounded-lg border border-line px-3 py-2">
+                      <span className="font-semibold">{key}. </span>{renderMathInline(question.pilihan[key], `review-${question.id}-${key}`)}
+                      {question.kategori === 'TKP' && question.tkpScores && <span className="ml-2 text-xs text-ink-2">({question.tkpScores[key]} poin)</span>}
+                    </div>
+                  )}
+                </div>
+                <p className="text-xs text-ink-2">Jawaban kamu · {studyAnswers[question.id] ?? 'Tidak dijawab'}</p>
+                {question.jawaban && <p className="text-xs font-semibold">Kunci jawaban · {question.jawaban}</p>}
+                {question.pembahasan && <RichMathText text={question.pembahasan} />}
+                <QuestionSourceStatus question={question} />
+                <QuestionExplanationExtras sourceNote={question.sourceNote} langkahHitung={question.langkahHitung} legacyNote={question.legacyNote} />
+                <div className="flex justify-between gap-2">
+                  <button type="button" disabled={reviewIndex === 0} onClick={() => setReviewIndex(reviewIndex - 1)} className="rounded-full bg-surface-2 px-3 py-2 text-xs disabled:opacity-40">Sebelumnya</button>
+                  <button type="button" disabled={reviewIndex >= playableQuestions.length - 1} onClick={() => setReviewIndex(reviewIndex + 1)} className="rounded-full bg-surface-2 px-3 py-2 text-xs disabled:opacity-40">Berikutnya</button>
+                </div>
+              </section>;
+            })()}
+          </div>
+        ) : mode === 'waiting' ? (
           <div className="flex flex-col gap-4 rounded-[24px] border border-line bg-surface overflow-hidden">
             {/* Real Multiplayer Lobby Hero Banner */}
             <div className="bg-inverse text-on-inverse p-5 flex flex-col gap-4">
@@ -3370,11 +3532,10 @@ export default function StudyRoomLobby({
                 </button>
                 <button
                   type="button"
-                  onClick={nextQuestion}
-                  disabled={currentIndex >= playableQuestions.length - 1}
+                  onClick={currentIndex >= playableQuestions.length - 1 ? finishDiscussion : nextQuestion}
                   className="min-h-[44px] rounded-full bg-primary hover:bg-inverse text-xs font-semibold text-on-primary disabled:opacity-40 cursor-pointer"
                 >
-                  Berikutnya
+                  {currentIndex >= playableQuestions.length - 1 ? 'Selesai Diskusi' : 'Berikutnya'}
                 </button>
               </div>
             )}
