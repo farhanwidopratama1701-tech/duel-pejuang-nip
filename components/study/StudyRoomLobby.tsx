@@ -32,6 +32,7 @@ import {
 } from 'lucide-react';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import type { Kategori, Question } from '@/lib/types';
+import { buildStudyQuestionMix, getQuestionSourceId, type MixSelection } from '@/lib/studyQuestionMix';
 import { supabase } from '@/lib/supabase';
 import { getOrCreateUserId, isPlayableQuestion } from '@/lib/gameLogic';
 import { createCleanMicStream, type CleanMicResult } from '@/lib/voiceAudioFilter';
@@ -92,7 +93,6 @@ type ChatMessage = {
 
 type LobbyTab = 'rooms' | 'friends';
 type TopicFilter = 'ALL' | 'YUDI' | Kategori | `SOURCE:${string}`;
-type MixSelection = { id: string; sourceId: string; kategori: Kategori | 'ALL'; subtopic: string; count: number };
 
 const CORE_TOPIC_OPTIONS: { id: TopicFilter; label: string }[] = [
   { id: 'ALL', label: 'Semua SKD' },
@@ -103,16 +103,6 @@ const CORE_TOPIC_OPTIONS: { id: TopicFilter; label: string }[] = [
 
 function isYudiQuestion(q: Question): boolean {
   return q.id.toUpperCase().includes('YUDI') || q.source?.collectionId === 'cpns-by-yudi' || Boolean((q as { sourceCollection?: string }).sourceCollection === 'cpns-by-yudi');
-}
-
-function getQuestionSourceId(q: Question): string {
-  return q.source?.collectionId?.trim() || (q as { sourceCollection?: string }).sourceCollection?.trim() || (isYudiQuestion(q) ? 'cpns-by-yudi' : '');
-}
-
-function stableQuestionScore(questionId: string, seed: string): number {
-  let hash = 2166136261;
-  for (const char of `${seed}:${questionId}`) hash = Math.imul(hash ^ char.charCodeAt(0), 16777619);
-  return hash >>> 0;
 }
 
 function extractAccountIdFromEmail(email?: string | null): string | null {
@@ -147,10 +137,10 @@ export default function StudyRoomLobby({
   const [topicFilter, setTopicFilter] = useState<TopicFilter>('ALL');
   const [subtopicFilter, setSubtopicFilter] = useState<string | null>(null);
   const [mixSelections, setMixSelections] = useState<MixSelection[]>([]);
-  const [mixSourceDraft, setMixSourceDraft] = useState('*');
-  const [mixCategoryDraft, setMixCategoryDraft] = useState<Kategori | 'ALL'>('ALL');
-  const [mixSubtopicDraft, setMixSubtopicDraft] = useState('');
-  const [mixCountDraft, setMixCountDraft] = useState(5);
+  const [mixSourceDraft, setMixSourceDraft] = useState<string[]>([]);
+  const [mixCategoryDraft, setMixCategoryDraft] = useState<Kategori[]>([]);
+  const [mixSubtopicDraft, setMixSubtopicDraft] = useState<string[]>([]);
+  const [mixDraftCounts, setMixDraftCounts] = useState<Record<string, number>>({});
   const [mixMode, setMixMode] = useState(false);
   const [participants, setParticipants] = useState<Participant[]>([]);
   const [openRooms, setOpenRooms] = useState<OpenRoomListing[]>([]);
@@ -284,13 +274,14 @@ export default function StudyRoomLobby({
     })),
   ];
   const mixDraftPool = useMemo(() => allRoomQuestions.filter((q) =>
-    (mixSourceDraft === '*' || getQuestionSourceId(q) === mixSourceDraft) &&
-    (mixCategoryDraft === 'ALL' || q.kategori === mixCategoryDraft)
+    (mixSourceDraft.length === 0 || mixSourceDraft.includes(getQuestionSourceId(q))) &&
+    (mixCategoryDraft.length === 0 || mixCategoryDraft.includes(q.kategori))
   ), [allRoomQuestions, mixSourceDraft, mixCategoryDraft]);
   const mixMaterialOptions = useMemo(() => Array.from(new Map(mixDraftPool.map((q) => {
     const label = (q.subkategori || q.kategori).trim();
     return [`${q.kategori}::${label}`, { key: `${q.kategori}::${label}`, label, kategori: q.kategori }] as const;
-  })).values()).sort((a, b) => a.label.localeCompare(b.label, 'id')), [mixDraftPool]);
+  })).values()).sort((a, b) => a.kategori.localeCompare(b.kategori) || a.label.localeCompare(b.label, 'id')), [mixDraftPool]);
+
 
   const topicPool = useMemo(() => {
     if (topicFilter === 'ALL') return allRoomQuestions;
@@ -322,23 +313,7 @@ export default function StudyRoomLobby({
 
   const playableQuestions = useMemo(() => {
     if (mixMode && mixSelections.length > 0) {
-      const selected: Question[] = [];
-      const usedIds = new Set<string>();
-      for (const selection of mixSelections) {
-        const pool = allRoomQuestions.filter((q) => {
-          const sourceMatches = selection.sourceId === '*' || getQuestionSourceId(q) === selection.sourceId;
-          const topicMatches = selection.kategori === 'ALL' || q.kategori === selection.kategori;
-          const subtopicMatches = !selection.subtopic || `${q.kategori}::${(q.subkategori || q.kategori).trim()}` === selection.subtopic;
-          return sourceMatches && topicMatches && subtopicMatches && !usedIds.has(q.id);
-        });
-        // Stable per selection so every room member gets the same question sequence.
-        pool.sort((a, b) => stableQuestionScore(a.id, selection.id) - stableQuestionScore(b.id, selection.id));
-        for (const question of pool.slice(0, selection.count)) {
-          selected.push(question);
-          usedIds.add(question.id);
-        }
-      }
-      return selected;
+      return buildStudyQuestionMix(allRoomQuestions, mixSelections).questions;
     }
     if (!subtopicFilter || subtopicFilter === 'ALL') return topicPool;
     const filtered = topicPool.filter((q) => {
@@ -1740,28 +1715,50 @@ export default function StudyRoomLobby({
   };
 
   const addMixSelection = () => {
-    if (mixCountDraft < 5) {
-      setError('Minimal 5 soal untuk setiap pilihan materi.');
+    if (!canControlRoom) return;
+    const targets = mixSubtopicDraft.length
+      ? mixSubtopicDraft.map((key) => ({ key, kategori: key.split('::')[0] as Kategori, subtopic: key }))
+      : mixCategoryDraft.length
+        ? mixCategoryDraft.map((kategori) => ({ key: kategori, kategori, subtopic: '' }))
+        : [{ key: 'ALL', kategori: 'ALL' as const, subtopic: '' }];
+    const additions: MixSelection[] = targets.map((target) => ({
+      id: `${Date.now()}-${Math.random().toString(36).slice(2, 9)}`,
+      sourceId: mixSourceDraft.length === 1 ? mixSourceDraft[0] : '*',
+      sourceIds: [...mixSourceDraft],
+      kategori: target.kategori,
+      subtopic: target.subtopic,
+      count: mixDraftCounts[target.key] ?? 5,
+    }));
+    const next = [...mixSelections, ...additions];
+    const result = buildStudyQuestionMix(allRoomQuestions, next);
+    if (result.shortage) {
+      setError(`Pilihan ini hanya punya ${result.shortage.available} soal yang belum dipakai. Jumlah tiap pilihan harus minimal 5 dan tidak melebihi soal yang tersedia.`);
       return;
     }
-    const available = mixDraftPool.filter((q) => !mixSubtopicDraft || `${q.kategori}::${(q.subkategori || q.kategori).trim()}` === mixSubtopicDraft).length;
-    if (mixCountDraft > available) {
-      setError(`Pilihan ini hanya punya ${available} soal. Kurangi jumlahnya.`);
-      return;
-    }
-    const selection: MixSelection = {
-      id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
-      sourceId: mixSourceDraft,
-      kategori: mixCategoryDraft,
-      subtopic: mixSubtopicDraft,
-      count: mixCountDraft,
-    };
-    const next = [...mixSelections, selection];
     setMixSelections(next);
     mixSelectionsRef.current = next;
     setMixMode(true);
     setError('');
-    if (canControlRoom) send('mix_change', { selections: next });
+    setMixSubtopicDraft([]);
+    setMixDraftCounts({});
+  };
+
+  const startMixedDiscussion = () => {
+    if (!canControlRoom || !mixSelections.length) return;
+    const result = buildStudyQuestionMix(allRoomQuestions, mixSelections);
+    if (result.shortage) {
+      setError(`Soal yang tersedia untuk salah satu pilihan tinggal ${result.shortage.available}. Hapus pilihan tersebut dan racik ulang.`);
+      return;
+    }
+    setError('');
+    setMixMode(true);
+    setSubtopicFilter('ALL');
+    setCurrentIndex(0);
+    setSelectedOption(null);
+    setRevealed(false);
+    setAnswerState({});
+    send('mix_change', { selections: mixSelections });
+    send('subtopic_change', { subtopic: 'ALL' });
   };
 
   const removeMixSelection = (id: string) => {
@@ -1774,6 +1771,12 @@ export default function StudyRoomLobby({
 
   const handleSelectSubtopic = (nextSubtopic: string | null) => {
     if (!canControlRoom) return;
+    if (nextSubtopic !== null) {
+      setMixMode(false);
+      setMixSelections([]);
+      mixSelectionsRef.current = [];
+      send('mix_change', { selections: [] });
+    }
     setSubtopicFilter(nextSubtopic);
     setCurrentIndex(0);
     setSelectedOption(null);
@@ -2069,36 +2072,6 @@ export default function StudyRoomLobby({
                       </div>
                     </div>
                   )}
-                </div>
-
-                <div className="rounded-2xl border border-violet-200 bg-violet-50/60 p-3.5 flex flex-col gap-2.5">
-                  <div>
-                    <span className="block text-xs font-bold text-violet-950">Racik soal dari sumber &amp; materi</span>
-                    <span className="text-[11px] text-violet-800">Tentukan jumlah tiap materi. Minimal 5 soal per pilihan.</span>
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                    <select aria-label="Sumber soal" value={mixSourceDraft} onChange={(event) => { setMixSourceDraft(event.target.value); setMixSubtopicDraft(''); }} className="min-h-10 rounded-xl border border-violet-200 bg-white px-3 text-xs text-ink">
-                      {mixSourceOptions.map((option) => <option key={option.id} value={option.id}>{option.label}</option>)}
-                    </select>
-                    <select aria-label="Materi soal" value={mixCategoryDraft} onChange={(event) => { setMixCategoryDraft(event.target.value as Kategori | 'ALL'); setMixSubtopicDraft(''); }} className="min-h-10 rounded-xl border border-violet-200 bg-white px-3 text-xs text-ink">
-                      {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((category) => <option key={category} value={category}>{category === 'ALL' ? 'Semua materi' : category}</option>)}
-                    </select>
-                    <select aria-label="Topik soal" value={mixSubtopicDraft} onChange={(event) => setMixSubtopicDraft(event.target.value)} className="min-h-10 rounded-xl border border-violet-200 bg-white px-3 text-xs text-ink">
-                      <option value="">Semua topik</option>
-                      {mixMaterialOptions.map((option) => <option key={option.key} value={option.key}>{option.kategori} · {option.label}</option>)}
-                    </select>
-                    <div className="flex gap-2">
-                      <input aria-label="Jumlah soal" type="number" min={5} max={500} value={mixCountDraft} onChange={(event) => setMixCountDraft(Math.max(5, Number(event.target.value) || 5))} className="min-h-10 w-24 rounded-xl border border-violet-200 bg-white px-3 text-xs text-ink" />
-                      <button type="button" onClick={addMixSelection} className="min-h-10 flex-1 rounded-xl bg-violet-600 px-3 text-xs font-bold text-white">Tambah materi</button>
-                    </div>
-                  </div>
-                  {mixSelections.length > 0 && <div className="flex flex-col gap-1.5">
-                    {mixSelections.map((selection) => <div key={selection.id} className="flex items-center justify-between gap-2 rounded-xl bg-white px-3 py-2 text-[11px] text-violet-950">
-                      <span className="min-w-0 truncate">{mixSourceOptions.find((option) => option.id === selection.sourceId)?.label} · {selection.subtopic ? selection.subtopic.split('::')[1] : selection.kategori === 'ALL' ? 'Semua materi' : selection.kategori} · {selection.count} soal</span>
-                      <button type="button" aria-label="Hapus pilihan materi" onClick={() => removeMixSelection(selection.id)} className="rounded-full p-1 text-violet-700 hover:bg-violet-100"><X className="h-3.5 w-3.5" /></button>
-                    </div>)}
-                    <p className="text-[11px] font-semibold text-violet-900">Total: {mixSelections.reduce((sum, selection) => sum + selection.count, 0)} soal</p>
-                  </div>}
                 </div>
 
                 {/* Maks Peserta */}
@@ -3093,7 +3066,7 @@ export default function StudyRoomLobby({
                 </h2>
                 <p className="text-xs text-ink-2 mt-0.5">
                   {canControlRoom
-                    ? 'Pilih salah satu subtopik di bawah untuk menampilkan soal ke semua peserta.'
+                    ? 'Racik beberapa materi atau pilih satu subtopik untuk menampilkan soal ke semua peserta.'
                     : 'Menunggu Host memilih materi & subtopik diskusi…'}
                 </p>
               </div>
@@ -3110,6 +3083,80 @@ export default function StudyRoomLobby({
 
             {canControlRoom ? (
               <div className="flex flex-col gap-3">
+                <div className="rounded-2xl border border-violet-200 bg-violet-50/60 p-4 flex flex-col gap-3">
+                  <div>
+                    <h3 className="text-sm font-bold text-violet-950">Racik soal dari sumber &amp; materi</h3>
+                    <p className="text-xs text-violet-800">Pilih beberapa sumber, materi, atau subtopik. Atur jumlah soal tiap pilihan, minimal 5.</p>
+                  </div>
+                  <fieldset className="flex flex-col gap-2">
+                    <legend className="text-xs font-semibold text-ink">Sumber soal</legend>
+                    <div className="flex flex-wrap gap-2">
+                      {mixSourceOptions.map((option) => {
+                        const active = option.id === '*' ? mixSourceDraft.length === 0 : mixSourceDraft.includes(option.id);
+                        return <button key={option.id} type="button" aria-pressed={active}
+                          onClick={() => {
+                            setMixSourceDraft((prev) => option.id === '*' ? [] : prev.includes(option.id) ? prev.filter((id) => id !== option.id) : [...prev, option.id]);
+                            setMixSubtopicDraft([]);
+                            setMixDraftCounts({});
+                          }}
+                          className={`rounded-full border px-3 py-1.5 text-xs font-semibold ${active ? 'border-violet-600 bg-violet-600 text-white' : 'border-violet-200 bg-white text-violet-800'}`}>
+                          {option.label}
+                        </button>;
+                      })}
+                    </div>
+                  </fieldset>
+                  <fieldset className="flex flex-col gap-2">
+                    <legend className="text-xs font-semibold text-ink">Materi</legend>
+                    <div className="flex flex-wrap gap-2">
+                      {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((category) => {
+                        const active = category === 'ALL' ? mixCategoryDraft.length === 0 : mixCategoryDraft.includes(category);
+                        return <button key={category} type="button" aria-pressed={active}
+                          onClick={() => {
+                            setMixCategoryDraft((prev) => category === 'ALL' ? [] : prev.includes(category) ? prev.filter((id) => id !== category) : [...prev, category]);
+                            setMixSubtopicDraft([]);
+                            setMixDraftCounts({});
+                          }}
+                          className={`rounded-full border px-3 py-1.5 text-xs font-semibold ${active ? 'border-violet-600 bg-violet-600 text-white' : 'border-violet-200 bg-white text-violet-800'}`}>
+                          {category === 'ALL' ? 'Semua materi' : category}
+                        </button>;
+                      })}
+                    </div>
+                  </fieldset>
+                  <fieldset className="flex flex-col gap-2">
+                    <legend className="text-xs font-semibold text-ink">Subtopik (opsional)</legend>
+                    <div className="flex max-h-44 flex-wrap gap-2 overflow-y-auto">
+                      {mixMaterialOptions.map((option) => {
+                        const active = mixSubtopicDraft.includes(option.key);
+                        return <button key={option.key} type="button" aria-pressed={active}
+                          onClick={() => setMixSubtopicDraft((prev) => prev.includes(option.key) ? prev.filter((id) => id !== option.key) : [...prev, option.key])}
+                          className={`rounded-full border px-3 py-1.5 text-xs font-semibold ${active ? 'border-violet-600 bg-violet-600 text-white' : 'border-violet-200 bg-white text-violet-800'}`}>
+                          {option.kategori} · {option.label}
+                        </button>;
+                      })}
+                    </div>
+                  </fieldset>
+                  <div className="flex flex-col gap-2">
+                    <span className="text-xs font-semibold text-ink">Jumlah soal</span>
+                    {(mixSubtopicDraft.length ? mixSubtopicDraft : mixCategoryDraft.length ? mixCategoryDraft : ['ALL']).map((key) => (
+                      <label key={key} className="flex items-center justify-between gap-3 text-xs text-violet-950">
+                        <span>{key === 'ALL' ? 'Semua materi' : key.replace('::', ' · ')}</span>
+                        <input type="number" min={5} step={1} aria-label={`Jumlah soal ${key}`}
+                          value={mixDraftCounts[key] ?? 5}
+                          onChange={(event) => setMixDraftCounts((prev) => ({ ...prev, [key]: Number(event.target.value) }))}
+                          className="w-20 rounded-xl border border-violet-200 bg-white px-3 py-2 text-ink" />
+                      </label>
+                    ))}
+                  </div>
+                  <button type="button" onClick={addMixSelection} className="rounded-xl bg-violet-600 px-4 py-2 text-xs font-bold text-white">Tambah ke racikan</button>
+                  {mixSelections.length > 0 && <div className="flex flex-col gap-1.5">
+                    {mixSelections.map((selection) => <div key={selection.id} className="flex items-center justify-between gap-2 rounded-xl bg-white px-3 py-2 text-xs text-violet-950">
+                      <span>{(selection.sourceIds ?? (selection.sourceId === '*' ? [] : [selection.sourceId])).map((id) => mixSourceOptions.find((option) => option.id === id)?.label ?? id).join(', ') || 'Semua sumber'} · {selection.subtopic ? selection.subtopic.replace('::', ' · ') : selection.kategori === 'ALL' ? 'Semua materi' : selection.kategori} · {selection.count} soal</span>
+                      <button type="button" aria-label="Hapus pilihan materi" onClick={() => removeMixSelection(selection.id)} className="rounded-full p-1 text-violet-700 hover:bg-violet-100"><X className="h-4 w-4" /></button>
+                    </div>)}
+                    <p className="text-xs font-semibold text-violet-900">Total: {mixSelections.reduce((sum, selection) => sum + selection.count, 0)} soal</p>
+                    <button type="button" onClick={startMixedDiscussion} className="rounded-xl bg-primary px-4 py-2 text-sm font-bold text-on-primary">Mulai diskusi campuran</button>
+                  </div>}
+                </div>
                 {subtopicGroups.map((group) => (
                   <div
                     key={group.kategori}
@@ -3185,7 +3232,7 @@ export default function StudyRoomLobby({
               </span>
             </div>
 
-            <div className="text-sm sm:text-base font-medium leading-relaxed text-ink">
+            <div data-question-id={currentQuestion.id} className="text-sm sm:text-base font-medium leading-relaxed text-ink">
               <RichMathText text={currentQuestion.pertanyaan} />
             </div>
             {currentQuestion.imageSrc && (
