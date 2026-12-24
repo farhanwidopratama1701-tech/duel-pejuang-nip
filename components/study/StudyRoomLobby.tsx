@@ -2454,6 +2454,25 @@ export default function StudyRoomLobby({
         {/* TAB 2: DAFTAR TEMAN */}
         {lobbyTab === 'friends' && (
           <div className="flex flex-col gap-4">
+            <section className="flex flex-col gap-3 rounded-[24px] border border-primary/20 bg-gradient-to-r from-primary-soft/70 via-surface to-violet-50/70 p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
+              <div>
+                <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">Jaringan teman</p>
+                <h2 className="mt-1 font-display text-lg font-bold text-ink">Kelola teman dan ajak belajar</h2>
+                <p className="mt-0.5 text-xs text-ink-2">Bagikan ID, terima permintaan, lalu undang teman ke ruang belajar.</p>
+              </div>
+              <div className="flex shrink-0 gap-2">
+                <span className="rounded-xl border border-line bg-surface px-3 py-2 text-center">
+                  <span className="block font-display text-lg font-bold leading-none text-ink">{friendNetwork.friends.length}</span>
+                  <span className="mt-1 block text-[10px] font-semibold text-ink-2">Teman</span>
+                </span>
+                <span className="rounded-xl border border-line bg-surface px-3 py-2 text-center">
+                  <span className="block font-display text-lg font-bold leading-none text-primary">{friendNetwork.requests.length}</span>
+                  <span className="mt-1 block text-[10px] font-semibold text-ink-2">Permintaan</span>
+                </span>
+              </div>
+            </section>
+
+            <div className="grid items-start gap-4 xl:grid-cols-[0.9fr_1.1fr]">
             {/* OWN PROFILE / ID AKUN CARD (for sharing ID to add friends!) */}
             {isSignedIn && myAccountId ? (
               <section className="rounded-[24px] bg-inverse text-on-inverse p-5 flex flex-wrap items-center justify-between gap-4">
@@ -2602,13 +2621,18 @@ export default function StudyRoomLobby({
                 </div>
               )}
             </section>
+            </div>
 
             {/* Pending Friend Requests */}
             {friendNetwork.requests.length > 0 && (
               <section className="rounded-[24px] border border-line bg-surface p-5 flex flex-col gap-3">
-                <h2 className="font-display text-base font-bold text-ink">
-                  Permintaan Pertemanan ({friendNetwork.requests.length})
-                </h2>
+                <div className="flex items-center justify-between gap-3">
+                  <div>
+                    <h2 className="font-display text-base font-bold text-ink">Permintaan pertemanan</h2>
+                    <p className="mt-0.5 text-xs text-ink-2">Terima atau lewati permintaan yang masuk.</p>
+                  </div>
+                  <span className="rounded-full bg-primary-soft px-2.5 py-1 text-xs font-bold tabular-nums text-on-primary-soft">{friendNetwork.requests.length}</span>
+                </div>
                 <div className="flex flex-col gap-2">
                   {friendNetwork.requests.map((req) => (
                     <div
@@ -2648,9 +2672,13 @@ export default function StudyRoomLobby({
 
             {/* Friends List */}
             <section className="rounded-[24px] border border-line bg-surface p-5 flex flex-col gap-3">
-              <h2 className="font-display text-base font-bold text-ink">
-                Teman Saya ({friendNetwork.friends.length})
-              </h2>
+              <div className="flex items-center justify-between gap-3">
+                <div>
+                  <h2 className="font-display text-base font-bold text-ink">Teman Saya</h2>
+                  <p className="mt-0.5 text-xs text-ink-2">Teman yang bisa kamu ajak belajar bersama.</p>
+                </div>
+                <span className="rounded-full bg-surface-2 px-2.5 py-1 text-xs font-bold tabular-nums text-ink-2">{friendNetwork.friends.length}</span>
+              </div>
 
               {friendsLoading ? (
                 <div className="flex items-center justify-center gap-2 py-8 text-sm text-ink-2">
@@ -2747,9 +2775,12 @@ export default function StudyRoomLobby({
             <X className="h-4 w-4" />
           </button>
           <div className="min-w-0">
-            <p className="text-[11px] font-mono-tabular font-bold uppercase tracking-[0.14em] text-primary">
-              ROOM {roomCode}
-            </p>
+            <div className="flex flex-wrap items-center gap-2">
+              <p className="text-[11px] font-mono-tabular font-bold uppercase tracking-[0.14em] text-primary">ROOM {roomCode}</p>
+              <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${mixMode ? 'bg-violet-100 text-violet-800' : 'bg-primary-soft text-on-primary-soft'}`}>
+                {mixMode ? 'Racik soal' : 'Diskusi bebas'}
+              </span>
+            </div>
             <p className="text-xs font-semibold text-ink-2 tabular-nums truncate">
               {participants.length}/{maxParticipants} peserta · Soal {currentIndex + 1}/
               {playableQuestions.length}
@@ -2972,10 +3003,10 @@ export default function StudyRoomLobby({
                     Lobby Room Aktif
                   </span>
                   <h2 className="font-display text-lg sm:text-xl font-bold mt-1.5 leading-tight">
-                    Menunggu &amp; Persiapan Peserta
+                    {mixMode ? 'Siapkan racik soal bersama' : 'Siapkan ruang diskusi'}
                   </h2>
                   <p className="text-xs text-white/75 mt-0.5">
-                    Mic &amp; speaker terfilter khusus room ini. Bagikan kode ke temanmu.
+                    {mixMode ? 'Undang peserta, lalu pilih sumber dan susun soal bersama.' : 'Undang teman, atur audio, lalu mulai diskusi bersama.'}
                   </p>
                 </div>
                 <button
