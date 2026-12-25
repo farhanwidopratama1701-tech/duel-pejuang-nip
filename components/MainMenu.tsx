@@ -40,6 +40,7 @@ import {
   type StudyStreakState,
 } from '@/lib/dailyMissions';
 import HomeStudyActivity from './HomeStudyActivity';
+import SessionRecoveryPanel from './SessionRecoveryPanel';
 import HomeHeader from './HomeHeader';
 import HomeHero from './HomeHero';
 import PlayerAvatar from './PlayerAvatar';
@@ -57,6 +58,7 @@ const HeroShowcaseScene = dynamic(() => import('./HeroShowcaseScene'));
 interface MainMenuProps {
   profile: PlayerProfile;
   onPlay: () => void;
+  onResumeBotArena?: () => void;
   onOpenProfile: () => void;
   onStudy?: () => void;
   onGuide: () => void;
@@ -80,6 +82,7 @@ function getCompactHeroSnapshot() {
 }
 
 export default function MainMenu({
+  onResumeBotArena,
   profile,
   onPlay,
   onOpenProfile,
@@ -152,6 +155,7 @@ export default function MainMenu({
       <HomeHero nickname={mounted && hasNickname ? profile.nickname : ''} formasi={FORMASI_INFO[activeFormasi].label}
         streakDays={streakDays} onStudy={onStudy} onTryout={onTryout} onPlay={onPlay} />
 
+      <SessionRecoveryPanel onResumeBotArena={onResumeBotArena} />
       <section aria-label="Progres kamu" className="stitch-stats">
         {[
           { label: 'Target Hari Ini', value: `${todaySolved} / ${dailyGoal}`, detail: 'Soal latihan', percent: dailyGoalPct },

@@ -1,5 +1,7 @@
 'use client';
 
+import { readBotArenaRecovery, saveBotArenaRecovery, type BotArenaRecovery } from '@/lib/botArenaRecovery';
+
 import { useReducer, useCallback, useRef, useEffect, useState, useMemo } from 'react';
 import React from 'react';
 import { motion } from 'framer-motion';
@@ -138,6 +140,7 @@ export default function Home() {
   const roomCodeRef = useRef('');
   const isBotRef = useRef(true);
   const activeMatchSnapshotRef = useRef<ArenaMatchSnapshot | null>(null);
+  const botRecoveryRef = useRef<BotArenaRecovery | null>(null);
   const intentionalQuitRef = useRef(false);
   const resyncTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const reconnectTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -732,6 +735,39 @@ export default function Home() {
         })
         .subscribe((status) => {
           if (status === 'SUBSCRIBED') {
+            const saved = loadActiveMabarSession();
+            if (viewRef.current !== 'arena' && saved?.roomCode === code && saved.hostUserId === myUid) {
+              const member = findRejoiningMember(saved.members, myUid, profile.nickname);
+              if (member) {
+                joined = true;
+                if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+                joiningRoomRef.current = false;
+                setIsJoiningRoom(false);
+                setJoinRoomError('');
+                const enemy = saved.members.find(m => m.team !== member.team) ?? saved.members[0];
+                const opponent = createPlayerState(enemy?.userId ?? 'opp', {
+                  nickname: enemy?.nickname ?? 'Lawan', rankPoints: 0, winStreak: 0,
+                  selectedFormasi: enemy?.formasi ?? 'umum',
+                });
+                const refreshed = { ...saved, updatedAt: Date.now() };
+                activeMatchSnapshotRef.current = refreshed;
+                saveActiveMabarSession(refreshed);
+                setResumableMabar(refreshed);
+                setArenaSessionBank(null);
+                myTeamRef.current = member.team;
+                roomMembersRef.current = refreshed.members;
+                battleModeRef.current = refreshed.mode;
+                arenaFocusRef.current = refreshed.focus;
+                arenaQuestionSecondsRef.current = refreshed.questionSeconds;
+                dispatch({
+                  type: 'START_ROOM_ARENA', battleMode: refreshed.mode, arenaFocus: refreshed.focus,
+                  questionSeconds: refreshed.questionSeconds, members: refreshed.members, myTeam: member.team,
+                  myState, opponentState: opponent, questionOrder: refreshed.questionOrder, isHost: true,
+                  roomCode: code, myUserId: myUid, initialHydration: buildClientArenaHydration(refreshed, member.team),
+                });
+                return;
+              }
+            }
             if (viewRef.current === 'arena') {
               channel.send({
                 type: 'broadcast',
@@ -830,7 +866,7 @@ export default function Home() {
       if (updateResume) clearUpdateResumeSnapshot();
 
       if (roomParam) {
-        window.history.replaceState({}, '', window.location.pathname);
+        if (!params.get('pulihkan')) window.history.replaceState({}, '', window.location.pathname);
         if (!roomKindParam || roomKindParam === 'arena') {
           setInvitedRoomCode(roomParam);
           if (loaded.nickname?.trim() && isSupabaseConfigured) {
@@ -1043,6 +1079,15 @@ export default function Home() {
         });
         recordDuelRecentIds(order.map((idx) => bank[idx]?.id).filter((id): id is string => Boolean(id)));
         setArenaSessionBank(order.map((idx) => bank[idx]));
+        const botCheckpoint: BotArenaRecovery = {
+          mode, focus, difficulty, questionSeconds: sanitizeArenaQuestionSeconds(questionSeconds),
+          questionIds: order.map(idx => bank[idx].id), myState, opponentState: botState, members,
+          myUserId: myUid, myHp: members.filter(m => m.team === 'A').reduce((n, m) => n + m.maxHp, 0),
+          opponentHp: members.filter(m => m.team === 'B').reduce((n, m) => n + m.maxHp, 0),
+          currentQIndex: 0, timeLeft: sanitizeArenaQuestionSeconds(questionSeconds), updatedAt: Date.now(),
+        };
+        botRecoveryRef.current = botCheckpoint;
+        saveBotArenaRecovery(botCheckpoint);
         const safeSeconds = sanitizeArenaQuestionSeconds(questionSeconds);
         myTeamRef.current = 'A';
         myUserIdRef.current = myUid;
@@ -1477,9 +1522,21 @@ export default function Home() {
   );
 
   const handleArenaMatchStateChange = useCallback(
-    (progress: { myHp: number; opponentHp: number; currentQIndex: number; timeLeft: number }) => {
+    (progress: { myHp: number; opponentHp: number; currentQIndex: number; timeLeft: number; stats?: DuelStats }) => {
+      if (isBotRef.current) {
+        const bot = botRecoveryRef.current;
+        if (!bot) return;
+        const next = { ...bot, ...progress, updatedAt: Date.now() };
+        if (next.currentQIndex !== bot.currentQIndex || next.myHp !== bot.myHp ||
+          next.opponentHp !== bot.opponentHp || next.stats?.answerHistory?.length !== bot.stats?.answerHistory?.length ||
+          next.updatedAt - bot.updatedAt >= 3000) {
+          botRecoveryRef.current = next;
+          saveBotArenaRecovery(next);
+        }
+        return;
+      }
       const curr = activeMatchSnapshotRef.current;
-      if (!curr || isBotRef.current) return;
+      if (!curr) return;
       const myTeam = myTeamRef.current;
       const oppTeam: TeamId = myTeam === 'A' ? 'B' : 'A';
       const now = Date.now();
@@ -1510,6 +1567,40 @@ export default function Home() {
     },
     []
   );
+
+  const handleResumeBotArena = useCallback(async () => {
+    const saved = readBotArenaRecovery();
+    if (!saved) return;
+    try {
+      const items = await lookupQuestions(saved.questionIds);
+      const byId = new Map(items.map(q => [q.id, q]));
+      const ordered = saved.questionIds.flatMap(id => byId.has(id) ? [byId.get(id)!] : []);
+      if (ordered.length !== saved.questionIds.length) throw new Error('Soal tidak lengkap.');
+      botRecoveryRef.current = saved;
+      myTeamRef.current = 'A';
+      myUserIdRef.current = saved.myUserId;
+      battleModeRef.current = saved.mode;
+      arenaFocusRef.current = saved.focus;
+      arenaQuestionSecondsRef.current = saved.questionSeconds;
+      roomMembersRef.current = saved.members;
+      setArenaSessionBank(ordered);
+      setOpponentEvent(null);
+      const lastAnswer = saved.stats?.answerHistory?.at(-1);
+      const advance = lastAnswer?.questionNumber === saved.currentQIndex + 1 &&
+        saved.currentQIndex + 1 < ordered.length;
+      dispatch({
+        type: 'START_BOT', myState: saved.myState, opponentState: saved.opponentState,
+        questionOrder: ordered.map((_, i) => i), difficulty: saved.difficulty, battleMode: saved.mode,
+        arenaFocus: saved.focus, questionSeconds: saved.questionSeconds, members: saved.members,
+        myUserId: saved.myUserId,
+        initialHydration: { myHp: saved.myHp, opponentHp: saved.opponentHp,
+          currentQIndex: advance ? saved.currentQIndex + 1 : saved.currentQIndex,
+          timeLeft: advance ? saved.questionSeconds : saved.timeLeft, skipIntro: true },
+      });
+    } catch {
+      showProfileNotice('Soal sesi belum dapat dimuat. Periksa koneksi lalu coba lagi.', 'info');
+    }
+  }, [showProfileNotice]);
 
   const handleArenaRequestResync = useCallback(() => {
     if (!channelRef.current || isBotRef.current || viewRef.current !== 'arena') return;
@@ -1568,6 +1659,8 @@ export default function Home() {
     recordReviewEntriesToHistory(buildDuelReviewEntries(stats));
 
     intentionalQuitRef.current = true;
+    botRecoveryRef.current = null;
+    saveBotArenaRecovery(null);
     activeMatchSnapshotRef.current = null;
     saveActiveMabarSession(null);
     setResumableMabar(null);
@@ -1973,6 +2066,7 @@ export default function Home() {
       return (
         <PageTransition key="menu">
           <MainMenu
+              onResumeBotArena={() => void handleResumeBotArena()}
             profile={profile}
             onPlay={() => dispatch({ type: 'GOTO', view: 'lobby' })}
             onOpenProfile={() => setIsProfileModalOpen(true)}
@@ -2163,6 +2257,7 @@ export default function Home() {
       return (
         <PageTransition key="tryout-room-exam">
           <TryoutRoomExamView
+              roomCode={gameState.tryoutRoomCode}
             questions={tryoutQuestions}
             nickname={profile.nickname || 'Pejuang'}
             userId={tryoutRoomUserId}
@@ -2399,6 +2494,8 @@ export default function Home() {
             onGameEnd={handleGameEnd}
             onQuit={() => {
               intentionalQuitRef.current = true;
+              botRecoveryRef.current = null;
+              saveBotArenaRecovery(null);
               activeMatchSnapshotRef.current = null;
               saveActiveMabarSession(null);
               setResumableMabar(null);
@@ -2417,6 +2514,7 @@ export default function Home() {
             isSabotaged={isSabotaged}
             onSabotageCleared={() => dispatch({ type: 'SET_SABOTAGED', value: false })}
             initialMatchHydration={gameState.arenaHydration}
+            initialStats={isBot ? botRecoveryRef.current?.stats : undefined}
             onMatchStateChange={handleArenaMatchStateChange}
             onRequestResync={handleArenaRequestResync}
             isReconnecting={!isBot && isArenaReconnecting}

@@ -1022,6 +1022,13 @@ export interface TryoutAutosave {
   sourcePool?: TryoutSourcePool;
   formasi?: Formasi;
   durationSeconds?: number;
+  deadlineMs?: number;
+}
+
+export function getTryoutAutosaveDeadline(data: TryoutAutosave): number {
+  if (typeof data.deadlineMs === 'number' && Number.isFinite(data.deadlineMs)) return data.deadlineMs;
+  const savedAt = Date.parse(data.savedAt);
+  return Number.isFinite(savedAt) ? savedAt + Math.max(0, data.timeLeftSeconds) * 1000 : 0;
 }
 
 export function saveTryoutAutosave(data: TryoutAutosave): void {

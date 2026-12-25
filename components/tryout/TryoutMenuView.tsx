@@ -31,6 +31,7 @@ import { loadSesiFromDB } from '@/lib/tryoutSupabase';
 import {
   evaluateTryoutPassingGrade,
   loadTryoutAutosave,
+  getTryoutAutosaveDeadline,
   clearTryoutAutosave,
   type TryoutAutosave,
 } from '@/lib/tryoutLogic';
@@ -327,6 +328,7 @@ export default function TryoutMenuView({
   const [sourceSelection, setSourceSelection] = useState<TryoutSourceSelection>({ TWK: 'model-lama', TIU: 'model-lama', TKP: 'model-lama' });
   const [riwayat, setRiwayat] = useState<TryoutSesiRingkas[]>([]);
   const [autosave, setAutosave] = useState<TryoutAutosave | null>(null);
+  const [autosaveMinutes, setAutosaveMinutes] = useState(0);
   const [openingHistoryIdx, setOpeningHistoryIdx] = useState<number | null>(null);
   const [retryingHistoryKey, setRetryingHistoryKey] = useState<string | null>(null);
   const [akbarInfo, setAkbarInfo] = useState<TryoutAkbarScheduleInfo | null>(null);
@@ -336,7 +338,9 @@ export default function TryoutMenuView({
     let cancelled = false;
     Promise.resolve().then(() => {
       if (cancelled) return;
-      setAutosave(loadTryoutAutosave());
+      const saved = loadTryoutAutosave();
+      setAutosave(saved);
+      setAutosaveMinutes(saved ? Math.max(0, Math.ceil((getTryoutAutosaveDeadline(saved) - Date.now()) / 60000)) : 0);
       const schedule = getTryoutAkbarSchedule();
       setAkbarInfo(schedule);
       setAkbarRecord(loadAkbarRecordForEdition(schedule.editionKey));
@@ -422,7 +426,7 @@ export default function TryoutMenuView({
               <p className="font-display font-black text-amber-800 text-sm">Sesi Tryout Tersimpan</p>
               <p className="text-xs text-ink-2 mt-0.5">
                 {autosave.answers.filter((a) => a.answer !== null).length}/{autosave.questions.length} terjawab · sisa{' '}
-                {Math.max(1, Math.ceil(autosave.timeLeftSeconds / 60))} menit
+                {autosaveMinutes} menit
               </p>
             </div>
             <button

@@ -10,6 +10,8 @@ import {
 import type { TryoutResult } from '@/lib/tryoutTypes';
 import { hitungHasilSesi, generateSessionId } from '@/lib/tryoutLogic';
 
+import { clearRoomRecovery, readRoomRecovery, saveRoomRecovery } from '@/lib/roomRecovery';
+
 import TryoutTimerBar from './TryoutTimerBar';
 import TryoutQuestionCard from './TryoutQuestionCard';
 import TryoutNavPanel, { TryoutNavPanelGrid } from './TryoutNavPanel';
@@ -18,6 +20,7 @@ import TryoutRoomProgress from './TryoutRoomProgress';
 
 interface TryoutRoomExamViewProps {
   questions: TryoutQuestion[];
+  roomCode: string;
   nickname: string;
   userId: string;
   isHost: boolean;
@@ -76,6 +79,7 @@ function reducer(state: LocalState, action: Action): LocalState {
 
 export default function TryoutRoomExamView({
   questions,
+  roomCode,
   nickname,
   userId,
   isHost,
@@ -86,9 +90,16 @@ export default function TryoutRoomExamView({
   onFinish,
   onExit,
 }: TryoutRoomExamViewProps) {
+  const [restored] = useState(() => {
+    const saved = readRoomRecovery('tryout-room');
+    return saved?.kind === 'tryout-room' && saved.roomCode === roomCode &&
+      saved.startedAtMs === startedAtMs &&
+      saved.questions.every((q, i) => q.id === questions[i]?.id) &&
+      saved.questions.length === questions.length ? saved : null;
+  });
   const [state, dispatch] = useReducer(reducer, {
-    answers: initAnswers(questions),
-    currentIndex: 0,
+    answers: restored?.answers ?? initAnswers(questions),
+    currentIndex: Math.min(restored?.currentIndex ?? 0, Math.max(0, questions.length - 1)),
     isSubmitted: false,
   });
 
@@ -106,6 +117,8 @@ export default function TryoutRoomExamView({
     return base;
   });
 
+  const participantsRef = useRef(participants);
+  useEffect(() => { participantsRef.current = participants; }, [participants]);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const deadlineMsRef = useRef<number>(0);
   const timeLeftRef = useRef(durationSeconds);
@@ -116,7 +129,7 @@ export default function TryoutRoomExamView({
   const [slideDir, setSlideDir] = useState<'left' | 'right'>('right');
   const finishedRef = useRef(false);
   const revealedRef = useRef(false);
-  const sessionIdRef = useRef('');
+  const sessionIdRef = useRef(restored?.sessionId ?? '');
   const progressThrottle = useRef(0);
   const answersRef = useRef(state.answers);
   const onFinishRef = useRef(onFinish);
@@ -131,6 +144,11 @@ export default function TryoutRoomExamView({
   const handleSubmit = useCallback(() => {
     if (finishedRef.current) return;
     finishedRef.current = true;
+    if (startedAtMs) saveRoomRecovery({
+      kind: 'tryout-room', roomCode, isHost, questions, answers: answersRef.current,
+      currentIndex: state.currentIndex, startedAtMs, durationSeconds, participants,
+      sessionId: sessionIdRef.current || generateSessionId(), submitted: true, updatedAt: Date.now(),
+    });
     if (timerRef.current) clearInterval(timerRef.current);
     dispatch({ type: 'SUBMIT' });
 
@@ -155,11 +173,33 @@ export default function TryoutRoomExamView({
       return prev.map((p) => (p.userId === userId ? { ...p, isSubmitted: true, result: myResult } : p));
     });
     setShowSubmitModal(false);
-  }, [questions, nickname, userId, channel, durationSeconds]);
+  }, [questions, nickname, userId, channel, durationSeconds, roomCode, isHost, startedAtMs, state.currentIndex, participants]);
+
+  useEffect(() => {
+    if (restored?.submitted && !finishedRef.current) handleSubmit();
+  }, [restored, handleSubmit]);
+
+  // Persist each change before the browser can be closed.
+  useEffect(() => {
+    if (state.isSubmitted || finishedRef.current || !startedAtMs) return;
+    saveRoomRecovery({
+      kind: 'tryout-room', roomCode, isHost, questions, answers: state.answers,
+      currentIndex: state.currentIndex, startedAtMs, durationSeconds, participants,
+      sessionId: sessionIdRef.current || restored?.sessionId || generateSessionId(),
+      updatedAt: Date.now(),
+    });
+  }, [roomCode, isHost, questions, state.answers, state.currentIndex, state.isSubmitted, startedAtMs, durationSeconds, restored, participants]);
 
   // ── Dengarkan event dari peserta lain ──────────────────
   useEffect(() => {
     channel
+      .on('broadcast', { event: 'exam_resume_request' }, () => {
+        if (!isHost || revealedRef.current || !startedAtMs) return;
+        void channel.send({
+          type: 'broadcast', event: 'exam_start',
+          payload: { questionIds: questions.map((q) => q.id), participants: participantsRef.current, startedAtMs, durationSeconds },
+        });
+      })
       .on('broadcast', { event: 'participant_progress' }, ({ payload }) => {
         const { userId: uid, nickname: remoteNick, answeredCount } = payload as {
           userId: string;
@@ -210,6 +250,7 @@ export default function TryoutRoomExamView({
       .on('broadcast', { event: 'result_reveal' }, ({ payload }) => {
         if (revealedRef.current) return;
         revealedRef.current = true;
+        clearRoomRecovery('tryout-room', roomCode);
         finishedRef.current = true;
         if (timerRef.current) clearInterval(timerRef.current);
 
@@ -228,7 +269,7 @@ export default function TryoutRoomExamView({
     return () => {
       channel.unsubscribe();
     };
-  }, [channel, questions, nickname, userId, durationSeconds]);
+  }, [channel, questions, nickname, userId, durationSeconds, isHost, startedAtMs, roomCode]);
 
   // ── Wall-clock Timer + visibilitychange ─────────────────
   useEffect(() => {
@@ -291,6 +332,7 @@ export default function TryoutRoomExamView({
         event: 'result_reveal',
         payload: { participants: all },
       });
+      clearRoomRecovery('tryout-room', roomCode);
       onFinishRef.current(myResult, all);
     };
 

@@ -98,11 +98,13 @@ interface ArenaViewProps {
   isSabotaged: boolean;
   onSabotageCleared: () => void;
   initialMatchHydration?: ArenaMatchHydration | null;
+  initialStats?: DuelStats;
   onMatchStateChange?: (snap: {
     myHp: number;
     opponentHp: number;
     currentQIndex: number;
     timeLeft: number;
+    stats?: DuelStats;
   }) => void;
   onRequestResync?: () => void;
   isReconnecting?: boolean;
@@ -213,6 +215,7 @@ export default function ArenaView({
   isSabotaged,
   onSabotageCleared,
   initialMatchHydration = null,
+  initialStats,
   onMatchStateChange,
   onRequestResync,
   isReconnecting = false,
@@ -249,7 +252,10 @@ export default function ArenaView({
   const botComboMapRef = useRef<Record<string, number>>({});
   const lastHandledSeqRef = useRef(0);
 
-  const statsRef = useRef<DuelStats>({
+  const statsRef = useRef<DuelStats>(initialStats ? {
+    ...initialStats, wrongAnswers: [...initialStats.wrongAnswers],
+    answerHistory: [...(initialStats.answerHistory ?? [])],
+  } : {
     correctCount: 0,
     wrongCount: 0,
     timeoutCount: 0,
@@ -489,7 +495,7 @@ export default function ArenaView({
 
   // Publish latest local match progress so host/peers can resync returning/reconnecting players
   useEffect(() => {
-    if (isBot || state.gameOver) return;
+    if (state.gameOver) return;
     onMatchStateChange?.({
       myHp: state.myHp,
       opponentHp: state.opponentHp,

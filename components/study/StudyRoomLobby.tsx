@@ -40,6 +40,7 @@ import { getOrCreateUserId, isPlayableQuestion } from '@/lib/gameLogic';
 import { createCleanMicStream, type CleanMicResult } from '@/lib/voiceAudioFilter';
 import { getAudioIceServers } from '@/lib/audioRtc';
 import { claimAudioShareRoute, releaseAudioShareRoute } from '@/lib/audioShareRoute';
+import { clearRoomRecovery, readRoomRecovery, requestedRoomRecovery, saveRoomRecovery, type StudyRecovery } from '@/lib/roomRecovery';
 import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
 import { parseExplanationSections } from '@/lib/studyReview';
 import QuestionExplanationExtras from '../QuestionExplanationExtras';
@@ -138,6 +139,8 @@ export default function StudyRoomLobby({
   const [roomCreationStep, setRoomCreationStep] = useState<RoomCreationStep>('closed');
   const [mode, setMode] = useState<'choose' | 'waiting' | 'exam'>('choose');
   const [roomCode, setRoomCode] = useState('');
+  const roomCodeRef = useRef('');
+  useEffect(() => { roomCodeRef.current = roomCode; }, [roomCode]);
   const [joinInput, setJoinInput] = useState('');
   const [isHost, setIsHost] = useState(false);
   const [isCoHost, setIsCoHost] = useState(false);
@@ -248,11 +251,34 @@ export default function StudyRoomLobby({
   }, []);
 
   const [overview, setOverview] = useState<SkdOverview | null>(null);
-  const [roomSelection, setRoomSelection] = useState<{
+  const [localRoomSelection, setRoomSelection] = useState<{
     ids: string[]; groups: Record<Kategori, number>;
   } | null>(null);
+  const [runId, setRunId] = useState('');
+  const runIdRef = useRef('');
+  const [sharedSelection, setSharedSelection] = useState<StudyRecovery['selection'] | null>(null);
+  const roomSelection = mode === 'exam' && sharedSelection ? sharedSelection : localRoomSelection;
+  const selectionRef = useRef<StudyRecovery['selection'] | null>(null);
+  useEffect(() => { selectionRef.current = sharedSelection ?? roomSelection; }, [sharedSelection, roomSelection]);
   const [roomPage, setRoomPage] = useState<Map<string, Question>>(new Map());
-  const scoreQuestions = useRef(new Map<string, Pick<Question, 'id' | 'kategori' | 'jawaban' | 'tkpScores' | 'scoreScale'>>());
+  type ScoreQuestion = Pick<Question, 'id' | 'kategori' | 'jawaban' | 'tkpScores' | 'scoreScale'>;
+  const [scoreQuestions, setScoreQuestions] = useState<Map<string, ScoreQuestion>>(() => new Map());
+  useEffect(() => {
+    const missing = Object.keys(studyAnswers).filter(id => !scoreQuestions.has(id));
+    if (!missing.length) return;
+    let active = true;
+    void lookupQuestions(missing).then(items => {
+      if (!active || !items.length) return;
+      setScoreQuestions(prev => {
+        const next = new Map(prev);
+        for (const q of items) next.set(q.id, {
+          id: q.id, kategori: q.kategori, jawaban: q.jawaban, tkpScores: q.tkpScores, scoreScale: q.scoreScale,
+        });
+        return next;
+      });
+    }).catch(() => {});
+    return () => { active = false; };
+  }, [studyAnswers, scoreQuestions]);
 
   useEffect(() => {
     let active = true;
@@ -329,6 +355,7 @@ export default function StudyRoomLobby({
   }, [topicPool]);
 
   useEffect(() => {
+    if (mode === 'exam' && sharedSelection) return;
     let active = true;
     void selectRoomSkd(topicFilter, subtopicFilter, mixMode ? mixSelections : []).then((data) => {
       if (!active) return;
@@ -339,7 +366,17 @@ export default function StudyRoomLobby({
       setRoomSelection({ ids: mixMode && mixQuestionIds ? mixQuestionIds : data.ids, groups: data.groups });
     }).catch(() => { if (active) setError('Gagal memuat sesi belajar.'); });
     return () => { active = false; };
-  }, [topicFilter, subtopicFilter, mixMode, mixSelections, mixQuestionIds]);
+  }, [topicFilter, subtopicFilter, mixMode, mixSelections, mixQuestionIds, mode, sharedSelection]);
+
+  useEffect(() => {
+    if (mode !== 'exam' || !roomCode || !runId || !sharedSelection) return;
+    saveRoomRecovery({
+      kind: 'study', roomCode, runId, isHost, currentIndex, revealed,
+      finished: discussionFinished, topicFilter, subtopicFilter, mixSelections,
+      selection: sharedSelection, answers: studyAnswers, updatedAt: Date.now(),
+    });
+  }, [mode, roomCode, runId, isHost, currentIndex, revealed, discussionFinished, topicFilter,
+    subtopicFilter, mixSelections, sharedSelection, studyAnswers]);
 
   const currentPage = Math.floor(currentIndex / 15);
   const reviewPage = reviewIndex === null ? null : Math.floor(reviewIndex / 15);
@@ -362,11 +399,11 @@ export default function StudyRoomLobby({
   const currentQuestion = roomPage.get(roomSelection?.ids[currentIndex] ?? '') ?? null;
   const reviewQuestion = reviewIndex === null ? null : roomPage.get(roomSelection?.ids[reviewIndex] ?? '') ?? null;
   const discussionScore = useMemo(() => {
-    const score = scoreStudyDiscussion([...scoreQuestions.current.values()], studyAnswers);
+    const score = scoreStudyDiscussion([...scoreQuestions.values()], studyAnswers);
     const groups = roomSelection?.groups ?? { TWK: 0, TIU: 0, TKP: 0 };
     for (const kat of ['TWK', 'TIU', 'TKP'] as const) score.groups[kat].max = groups[kat];
     return { ...score, max: groups.TWK + groups.TIU + groups.TKP, unanswered: roomCount - score.answered };
-  }, [studyAnswers, roomSelection, roomCount]);
+  }, [studyAnswers, roomSelection, roomCount, scoreQuestions]);
   const selectedOption = currentQuestion ? studyAnswers[currentQuestion.id] ?? null : null;
   useEffect(() => { finishedRef.current = discussionFinished; }, [discussionFinished]);
   const currentExplanationSections = useMemo(
@@ -614,6 +651,8 @@ export default function StudyRoomLobby({
               type: 'broadcast',
               event: 'room_state',
               payload: {
+                runId: runIdRef.current,
+                selection: selectionRef.current,
                 hostId: hostIdRef.current,
                 participants: participantsRef.current,
                 mode: modeRef.current === 'exam' ? 'exam' : 'waiting',
@@ -1162,6 +1201,8 @@ export default function StudyRoomLobby({
       .on('broadcast', { event: 'room_state' }, ({ payload }) => {
         const state = payload as {
           hostId: string;
+          runId?: string;
+          selection?: StudyRecovery['selection'] | null;
           participants: Participant[];
           mode?: 'waiting' | 'exam';
           currentIndex: number;
@@ -1174,6 +1215,17 @@ export default function StudyRoomLobby({
           answerState?: Record<string, string>;
           screenPresenter?: string | null;
         };
+        if (state.mode === 'exam' && state.runId && state.selection) {
+          runIdRef.current = state.runId;
+          setRunId(state.runId);
+          setSharedSelection(state.selection);
+          const saved = readRoomRecovery('study');
+          if (saved?.kind === 'study' && saved.roomCode === roomCodeRef.current && saved.runId === state.runId) {
+            setStudyAnswers(saved.answers);
+            const answer = saved.answers[saved.selection.ids[state.currentIndex]];
+            if (answer) setAnswerState(prev => ({ ...prev, [uid]: answer }));
+          }
+        }
         hostIdRef.current = state.hostId;
         const amHost = state.hostId === uid;
         setIsHost(amHost);
@@ -1291,6 +1343,8 @@ export default function StudyRoomLobby({
         setParticipants(nextParticipants);
         if (participant.userId !== uid && uid === hostIdRef.current) {
           send('room_state', {
+            runId: runIdRef.current,
+            selection: selectionRef.current,
             hostId: hostIdRef.current,
             participants: nextParticipants,
             mode: modeRef.current === 'exam' ? 'exam' : 'waiting',
@@ -1334,6 +1388,8 @@ export default function StudyRoomLobby({
         const request = payload as { userId?: string; micEnabled?: boolean; roomAudioSharing?: boolean };
         if (uid === hostIdRef.current && request.userId) {
           send('room_state', {
+            runId: runIdRef.current,
+            selection: selectionRef.current,
             hostId: hostIdRef.current,
             participants: participantsRef.current,
             mode: modeRef.current === 'exam' ? 'exam' : 'waiting',
@@ -1410,6 +1466,10 @@ export default function StudyRoomLobby({
         setReviewIndex(null);
       })
       .on('broadcast', { event: 'back_to_lobby' }, () => {
+        clearRoomRecovery('study', roomCodeRef.current);
+        setSharedSelection(null);
+        setRunId('');
+        runIdRef.current = '';
         setDiscussionFinished(false);
         setReviewIndex(null);
         setStudyAnswers({});
@@ -1419,11 +1479,16 @@ export default function StudyRoomLobby({
         setAnswerState({});
         setMode('waiting');
       })
-      .on('broadcast', { event: 'study_started' }, () => {
+      .on('broadcast', { event: 'study_started' }, ({ payload }) => {
+        const started = payload as { runId?: string; selection?: StudyRecovery['selection'] };
+        if (started.runId) {
+          runIdRef.current = started.runId;
+          setRunId(started.runId);
+        }
+        if (started.selection) setSharedSelection(started.selection);
         setDiscussionFinished(false);
         setReviewIndex(null);
         setStudyAnswers({});
-        setSubtopicFilter(null);
         setCurrentIndex(0);
 
         setRevealed(false);
@@ -1578,6 +1643,7 @@ export default function StudyRoomLobby({
         }
       })
       .on('broadcast', { event: 'room_closed' }, () => {
+        clearRoomRecovery('study', roomCodeRef.current);
         setError('Room ditutup oleh host.');
         cleanupMedia();
         leaveParty();
@@ -1590,17 +1656,17 @@ export default function StudyRoomLobby({
       });
   };
 
-  const handleCreate = () => {
+  const handleCreate = (recovery?: StudyRecovery) => {
     if (!supabase) {
       setError('Study Room memerlukan koneksi Supabase.');
       return;
     }
-    if (roomCount === 0) {
+    if (!recovery && roomCount === 0) {
       setError('Belum ada soal yang bisa dimainkan pada paket ini.');
       return;
     }
     const uid = userIdRef.current || getOrCreateUserId();
-    const code = generateTryoutRoomCode();
+    const code = recovery?.roomCode ?? generateTryoutRoomCode();
     const me: Participant = {
       userId: uid,
       nickname,
@@ -1613,7 +1679,26 @@ export default function StudyRoomLobby({
     setIsHost(true);
     setIsCoHost(true);
     setParticipants([me]);
-    setMode('waiting');
+    if (recovery) {
+      runIdRef.current = recovery.runId;
+      setRunId(recovery.runId);
+      setSharedSelection(recovery.selection);
+      setRoomSelection(recovery.selection);
+      setStudyAnswers(recovery.answers);
+      const restoredAnswer = recovery.answers[recovery.selection.ids[recovery.currentIndex]];
+      if (restoredAnswer) setAnswerState({ [uid]: restoredAnswer });
+      setCurrentIndex(Math.min(recovery.currentIndex, Math.max(0, recovery.selection.ids.length - 1)));
+      setRevealed(recovery.revealed);
+      setDiscussionFinished(recovery.finished);
+      setTopicFilter(recovery.topicFilter as TopicFilter);
+      setSubtopicFilter(recovery.subtopicFilter);
+      setMixSelections(recovery.mixSelections);
+      mixSelectionsRef.current = recovery.mixSelections;
+      setMixMode(recovery.mixSelections.length > 0);
+      setMode('exam');
+    } else {
+      setMode('waiting');
+    }
     setError('');
     startPartyAsHost(code, nickname || 'Host', uid);
 
@@ -1641,9 +1726,15 @@ export default function StudyRoomLobby({
               payload: {
                 hostId: uid,
                 participants: [me],
-                currentIndex: 0,
-                revealed: false,
-                mixSelections,
+                mode: recovery ? 'exam' : 'waiting',
+                runId: recovery?.runId,
+                selection: recovery?.selection,
+                currentIndex: recovery?.currentIndex ?? 0,
+                revealed: recovery?.revealed ?? false,
+                topicFilter: recovery?.topicFilter ?? topicFilter,
+                subtopicFilter: recovery?.subtopicFilter ?? subtopicFilter,
+                mixSelections: recovery?.mixSelections ?? mixSelections,
+                discussionFinished: recovery?.finished ?? false,
               },
             });
           } catch {
@@ -1749,7 +1840,10 @@ export default function StudyRoomLobby({
     const timer = window.setTimeout(() => {
       autoJoinCodeRef.current = code;
       setJoinInput(code);
-      handleJoin(code);
+      const recovery = requestedRoomRecovery('study', code);
+      if (recovery?.kind === 'study' && recovery.isHost) handleCreate(recovery);
+      else handleJoin(code);
+      if (new URLSearchParams(window.location.search).has('pulihkan')) window.history.replaceState({}, '', window.location.pathname);
       onInitialJoinCodeConsumed?.();
     }, 0);
     return () => window.clearTimeout(timer);
@@ -1905,10 +1999,11 @@ export default function StudyRoomLobby({
   const handleAnswer = (option: string) => {
     if (!currentQuestion || revealed) return;
 
-    scoreQuestions.current.set(currentQuestion.id, {
+    const scoreQuestion: ScoreQuestion = {
       id: currentQuestion.id, kategori: currentQuestion.kategori, jawaban: currentQuestion.jawaban,
       tkpScores: currentQuestion.tkpScores, scoreScale: currentQuestion.scoreScale,
-    });
+    };
+    setScoreQuestions(prev => new Map(prev).set(scoreQuestion.id, scoreQuestion));
     setStudyAnswers((prev) => ({ ...prev, [currentQuestion.id]: option }));
     const uid = userIdRef.current;
     setAnswerState((prev) => ({ ...prev, [uid]: option }));
@@ -1948,6 +2043,10 @@ export default function StudyRoomLobby({
     setRevealed(false);
     setAnswerState({});
     setMode('waiting');
+    clearRoomRecovery('study', roomCodeRef.current);
+    setSharedSelection(null);
+    setRunId('');
+    runIdRef.current = '';
     send('back_to_lobby', {});
   };
 
@@ -1976,6 +2075,7 @@ export default function StudyRoomLobby({
   const handleCloseRoom = useCallback(async () => {
     if (!isHost || closingRoomRef.current) return;
     closingRoomRef.current = true;
+    clearRoomRecovery('study', roomCodeRef.current);
     const activeChannel = channelRef.current;
     publisherRef.current?.stop();
     publisherRef.current = null;
@@ -2009,6 +2109,7 @@ export default function StudyRoomLobby({
   }, [isHost, roomCode, mode, handleCloseRoom]);
 
   const handleLeave = async () => {
+    clearRoomRecovery('study', roomCode);
     const activeChannel = channelRef.current;
     if (activeChannel) {
       try {
@@ -2374,7 +2475,7 @@ export default function StudyRoomLobby({
 
                 <button
                   type="button"
-                  onClick={handleCreate}
+                  onClick={() => handleCreate()}
                   disabled={roomCount === 0}
                   className="min-h-[48px] rounded-full bg-primary hover:bg-inverse px-5 font-semibold text-sm text-on-primary transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                 >
@@ -3282,16 +3383,19 @@ export default function StudyRoomLobby({
                         <div className="flex flex-col gap-1.5">
                           <button
                             type="button"
-                            disabled={!allReady}
+                            disabled={!allReady || !roomSelection?.ids.length}
                             onClick={() => {
-                              if (!allReady) return;
-                              setSubtopicFilter(null);
+                              if (!allReady || !roomSelection?.ids.length) return;
                               setCurrentIndex(0);
 
                               setRevealed(false);
                               setAnswerState({});
                               setMode('exam');
-                              send('study_started', { currentIndex: 0 });
+                              const nextRunId = crypto.randomUUID();
+                              runIdRef.current = nextRunId;
+                              setRunId(nextRunId);
+                              setSharedSelection(roomSelection);
+                              send('study_started', { currentIndex: 0, runId: nextRunId, selection: roomSelection });
                             }}
                             className={`min-h-[46px] rounded-full font-semibold text-sm transition-colors ${
                               allReady

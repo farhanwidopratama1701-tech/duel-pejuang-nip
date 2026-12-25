@@ -16,6 +16,7 @@ import {
   inferTryoutModeFromCounts,
   generateSessionId,
   saveTryoutAutosave,
+  getTryoutAutosaveDeadline,
   clearTryoutAutosave,
   type TryoutAutosave,
 } from '@/lib/tryoutLogic';
@@ -122,9 +123,14 @@ export default function TryoutExamView({
   });
 
   // Wall-clock deadline timer — tahan throttling tab di HP / browser background
-  const initialTime = Math.max(0, initialAutosave?.timeLeftSeconds ?? effectiveDuration);
+  const restoredDeadline = initialAutosave
+    ? getTryoutAutosaveDeadline(initialAutosave)
+    : 0;
+  const [initialTime] = useState(() => initialAutosave && Number.isFinite(restoredDeadline)
+    ? Math.max(0, Math.ceil((restoredDeadline - Date.now()) / 1000))
+    : effectiveDuration);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
-  const deadlineMsRef = useRef<number>(0);
+  const deadlineMsRef = useRef<number>(Number.isFinite(restoredDeadline) ? restoredDeadline : 0);
   const timeLeftRef = useRef<number>(initialTime);
   const [timeLeftDisplay, setTimeLeftDisplay] = useState(initialTime);
   const [showNavPanel, setShowNavPanel] = useState(false);
@@ -226,6 +232,7 @@ export default function TryoutExamView({
       mode: inferredMode,
       formasi: effectiveFormasi,
       durationSeconds: effectiveDuration,
+      deadlineMs: deadlineMsRef.current || Date.now() + timeLeftRef.current * 1000,
     });
   }, [questions, state.answers, state.currentIndex, state.isSubmitted, inferredMode, effectiveFormasi, effectiveDuration]);
 
@@ -242,6 +249,7 @@ export default function TryoutExamView({
           mode: inferredMode,
           formasi: effectiveFormasi,
           durationSeconds: effectiveDuration,
+          deadlineMs: deadlineMsRef.current || Date.now() + timeLeftRef.current * 1000,
         });
       }
     }, 5000);

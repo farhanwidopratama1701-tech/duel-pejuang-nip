@@ -1,5 +1,7 @@
 ﻿'use client';
 
+import { requestedRoomRecovery, type TryoutRoomRecovery } from '@/lib/roomRecovery';
+
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X, AlertCircle, Globe, Lock } from 'lucide-react';
@@ -150,7 +152,7 @@ export default function TryoutRoomLobby({
   };
 
   // ── Buat Room ──────────────────────────────────────────
-  const handleCreateRoom = () => {
+  const handleCreateRoom = (recovery?: TryoutRoomRecovery) => {
     if (actionLockRef.current || isCreating || isJoining) return;
     if (!supabase) {
       setError('Fitur Tryout Bareng memerlukan koneksi ke server Supabase.');
@@ -163,7 +165,7 @@ export default function TryoutRoomLobby({
     channelRef.current = null;
 
     const uid = ensureClientUserId();
-    const code = generateTryoutRoomCode();
+    const code = recovery?.roomCode ?? generateTryoutRoomCode();
     handingOffChannelRef.current = false;
     setRoomCode(code);
     setIsHost(true);
@@ -249,6 +251,13 @@ export default function TryoutRoomLobby({
           clearPendingTimeout();
           actionLockRef.current = false;
           setIsCreating(false);
+          if (recovery) {
+            handingOffChannelRef.current = true;
+            const roster = [...(recovery.participants ?? []).filter(p => p.userId !== uid), me];
+            participantsRef.current = roster;
+            onStartExam(recovery.questions, code, channel, uid, true, roster, recovery.startedAtMs, recovery.durationSeconds);
+            return;
+          }
           setMode('waiting');
         } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
           subscribed = true;
@@ -280,6 +289,7 @@ export default function TryoutRoomLobby({
     channelRef.current?.unsubscribe();
     channelRef.current = null;
 
+    const recovering = Boolean(requestedRoomRecovery('tryout-room', code));
     const uid = ensureClientUserId();
     handingOffChannelRef.current = false;
     setRoomCode(code);
@@ -417,6 +427,9 @@ export default function TryoutRoomLobby({
             payload: me,
           });
           setParticipants([me]);
+          if (recovering) {
+            channel.send({ type: 'broadcast', event: 'exam_resume_request', payload: { userId: uid } });
+          }
         } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
           joined = true;
           clearPendingTimeout();
@@ -436,7 +449,10 @@ export default function TryoutRoomLobby({
     const timer = window.setTimeout(() => {
       autoJoinCodeRef.current = code;
       setJoinInput(code);
-      handleJoinRoom(code);
+      const recovery = requestedRoomRecovery('tryout-room', code);
+      if (recovery?.kind === 'tryout-room' && recovery.isHost) handleCreateRoom(recovery);
+      else handleJoinRoom(code);
+      if (new URLSearchParams(window.location.search).has('pulihkan')) window.history.replaceState({}, '', window.location.pathname);
       onInitialJoinCodeConsumed?.();
     }, 0);
     return () => window.clearTimeout(timer);
@@ -621,7 +637,7 @@ export default function TryoutRoomLobby({
           {/* Tombol buat / gabung */}
           <motion.button
             type="button"
-            onClick={handleCreateRoom}
+            onClick={() => handleCreateRoom()}
             disabled={isCreating || isJoining}
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}

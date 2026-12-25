@@ -74,6 +74,7 @@ export type GameAction =
   | { type: 'SET_PROFILE'; profile: PlayerProfile }
   | {
       type: 'START_BOT';
+      initialHydration?: ArenaMatchHydration | null;
       myState: PlayerState;
       opponentState: PlayerState;
       questionOrder: number[];
@@ -170,6 +171,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         isRoomHost: true,
         roomMembers: action.members,
         isSabotaged: false,
+          arenaHydration: action.initialHydration ?? null,
       };
     case 'CREATE_ROOM':
       return {
