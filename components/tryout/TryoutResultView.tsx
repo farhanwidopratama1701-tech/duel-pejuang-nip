@@ -213,30 +213,30 @@ export default function TryoutResultView({
   };
 
   return (
-    <div className="md:rounded-[24px] bg-background md:bg-surface md:border md:border-line overflow-hidden">
+    <div className="stitch-result mx-auto max-w-5xl overflow-hidden">
       {/* Header */}
-      <div className={`py-6 sm:py-8 px-4 text-center border-b border-line ${result.lulusSemua ? 'bg-gradient-to-b from-emerald-950/90 to-[#11192c]' : 'bg-gradient-to-b from-slate-900 to-[#11192c]'}`}>
+      <div className={`py-6 sm:py-8 px-4 text-center border-b border-line ${result.lulusSemua ? 'bg-[#d8f7e8]' : 'bg-primary-soft'}`}>
         <motion.div
           initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ type: 'spring', stiffness: 200, damping: 16 }}
           className={`w-16 h-16 mx-auto mb-3 rounded-2xl border flex items-center justify-center ${
             result.lulusSemua
-              ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
-              : 'bg-sky-500/15 border-sky-400/40 text-sky-300'
+              ? 'bg-emerald-500/20 border-emerald-400/50 text-on-success-soft'
+              : 'bg-sky-500/15 border-sky-400/40 text-primary'
           }`}
         >
           {result.lulusSemua ? <Award className="w-8 h-8" /> : <BarChart3 className="w-8 h-8" />}
         </motion.div>
         <div className="flex flex-wrap items-center justify-center gap-1.5 mb-2">
-          <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-sky-500/20 border border-sky-400/35 text-sky-200">
+          <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-sky-500/20 border border-sky-400/35 text-ink">
             {modeInfo.label}
           </span>
-          <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/35 text-amber-200">
+          <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/35 text-ink">
             {isSkdMode ? formasiInfo.label : (result.passingRuleLabel ?? modeInfo.shortLabel)}
           </span>
           {result.sourcePool && result.sourcePool !== 'all' && (
-            <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/35 text-emerald-200">
+            <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/35 text-on-success-soft">
               {TRYOUT_SOURCE_INFO[result.sourcePool].shortLabel}
             </span>
           )}
@@ -288,7 +288,7 @@ export default function TryoutResultView({
           className="grid grid-cols-3 gap-2"
         >
           {[
-            { label: 'Benar', val: result.totalBenar, color: 'text-emerald-300', bg: 'bg-emerald-500/15 border-emerald-500/35' },
+            { label: 'Benar', val: result.totalBenar, color: 'text-on-success-soft', bg: 'bg-emerald-500/15 border-emerald-500/35' },
             { label: 'Salah', val: result.totalSalah, color: 'text-rose-300', bg: 'bg-rose-500/15 border-rose-500/35' },
             { label: 'Kosong', val: result.totalKosong, color: 'text-ink-2', bg: 'bg-surface border-line' },
           ].map((s) => (
@@ -471,7 +471,7 @@ export default function TryoutResultView({
               transition={{ delay: 0.9 }}
               className={`flex items-center justify-center gap-2 w-full min-h-[44px] py-3 px-4 rounded-2xl border font-display font-extrabold text-sm transition-colors cursor-pointer disabled:opacity-50 ${
                 shareCopied
-                  ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
+                  ? 'bg-emerald-500/20 border-emerald-400/50 text-on-success-soft'
                   : 'bg-surface hover:bg-surface-2 border-sky-500/40 text-sky-700'
               }`}
               whileTap={{ y: 2 }}

@@ -474,7 +474,7 @@ export default function ArcadeView({
   if (completion) {
     const info = ARCADE_GAME_INFO[completion.gameId];
     return (
-      <section className="mx-auto max-w-3xl p-4 sm:p-6">
+      <section className="mx-auto max-w-3xl rounded-md border border-[#172033] bg-[#0b1120] p-4 text-white sm:p-6">
         <div className="rounded-3xl border border-slate-700/80 bg-gradient-to-br from-[#18233d] via-[#131c31] to-[#0b1120] p-5 text-center shadow-2xl sm:p-8">
           <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-400/15 text-amber-300">
             {completion.won ? <Trophy className="h-8 w-8" /> : <Sparkles className="h-8 w-8" />}
@@ -538,81 +538,32 @@ export default function ArcadeView({
 
   if (!session) {
     return (
-      <section className="mx-auto max-w-5xl p-4 sm:p-6">
-        <header className="relative mb-5 overflow-hidden rounded-3xl border border-slate-700/80 bg-gradient-to-br from-[#18233d] via-[#131c31] to-[#0b1120] p-5 shadow-xl sm:p-7">
-          <div className="pointer-events-none absolute -right-10 -top-14 h-48 w-48 rounded-full bg-emerald-400/10 blur-3xl" aria-hidden="true" />
-          <div className="relative flex items-start justify-between gap-4">
-            <div>
-              <p className="text-xs font-black uppercase tracking-[0.22em] text-emerald-300">Pejuang NIP · Arcade</p>
-              <h1 className="mt-2 font-display text-3xl font-black tracking-tight text-white sm:text-4xl">Game Center</h1>
-              <p className="mt-2 max-w-xl text-sm font-semibold leading-relaxed text-slate-300">
-                Pilih tantangan singkat, mini-game, atau Boss Raid RPG 3D.
-              </p>
-              <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-slate-600 bg-slate-950/45 px-3 py-1 text-[11px] font-bold text-slate-300">
-                <CalendarDays className="h-3.5 w-3.5 text-sky-300" />
-                Tantangan harian · {todayLabel()}
-              </p>
-            </div>
-            <button
-              type="button"
-              onClick={onBack}
-              aria-label="Kembali ke beranda"
-              className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl border border-slate-600 bg-slate-950/45 text-slate-200 transition hover:border-slate-400 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
-            >
-              <ArrowLeft className="h-5 w-5" />
-            </button>
-          </div>
-        </header>
-
-        {error && (
-          <p role="alert" className="mb-4 rounded-xl border border-rose-400/40 bg-rose-500/10 px-4 py-3 text-sm font-bold text-rose-200">
-            {error}
-          </p>
-        )}
-
-        <div className="mb-3 flex items-end justify-between gap-3">
+      <section className="stitch-screen stitch-app">
+        <header className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-[#8890a8] pb-5">
           <div>
-            <h2 className="font-display text-lg font-black text-white">Pilih mode</h2>
-            <p className="text-xs font-semibold text-slate-400">Latihan kuis · mini-game · raid hero 3D</p>
+            <h1 className="font-display text-3xl font-bold text-ink">Game Center Pejuang</h1>
+            <p className="mt-1 text-sm text-ink-2">Latihan kecepatan, ketahanan, logika, dan Boss Raid 3D.</p>
+            <p className="mt-2 font-mono-tabular text-xs font-bold text-ink-2">Tantangan harian · {todayLabel()}</p>
           </div>
-          <span className="hidden items-center gap-1 text-[11px] font-bold text-slate-400 sm:inline-flex">
-            <Clock3 className="h-3.5 w-3.5" /> Sesi singkat
-          </span>
-        </div>
-
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {GAME_CARDS.map(({ id, icon: Icon, gradient, accent }, idx) => {
+          <button type="button" onClick={onBack} className="stitch-action bg-surface"><ArrowLeft size={16} /> Beranda</button>
+        </header>
+        {error && <p role="alert" className="mb-4 rounded-md border border-danger bg-danger-soft p-3 text-sm text-on-danger-soft">{error}</p>}
+        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+          {GAME_CARDS.map(({ id, icon: Icon }, idx) => {
             const info = ARCADE_GAME_INFO[id];
-            const isFullWidthTail = idx === GAME_CARDS.length - 1;
-            return (
-              <motion.button
-                key={id}
-                type="button"
-                onClick={() => startGame(id)}
-                whileTap={{ scale: 0.985 }}
-                aria-label={`Mulai ${info.title}. ${info.description} ${info.detail}.`}
-                className={`group relative overflow-hidden rounded-2xl border border-slate-700/80 bg-gradient-to-br ${gradient} p-4 text-left shadow-lg transition hover:-translate-y-0.5 hover:border-slate-500 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 ${
-                  isFullWidthTail ? 'sm:col-span-2 lg:col-span-3 min-h-[132px]' : 'min-h-40'
-                }`}
-              >
-                <div className="pointer-events-none absolute -right-5 -top-8 h-28 w-28 rounded-full border border-white/5 bg-white/[0.03] transition-transform duration-300 group-hover:scale-125" aria-hidden="true" />
-                <div className="relative flex items-start justify-between gap-2">
-                  <span className={`flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-slate-950/45 ${accent}`}>
-                    <Icon className="h-5 w-5" />
-                  </span>
-                  <span className="rounded-full border border-white/10 bg-slate-950/40 px-2.5 py-1 text-[10px] font-black text-slate-300">
-                    {info.detail}
-                  </span>
-                </div>
-                <div className="relative mt-5">
-                  <h3 className="font-display text-lg font-black text-white">{info.title}</h3>
-                  <p className="mt-1 text-xs font-semibold leading-relaxed text-slate-300">{info.description}</p>
-                </div>
-                <span className={`relative mt-3 inline-flex items-center gap-1 text-[11px] font-black ${accent}`}>
-                  Mulai <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-                </span>
-              </motion.button>
-            );
+            const labels = ['Kecepatan', 'Ketahanan', 'Kooperatif', 'Harian', 'Memori', 'TIU Logika', 'Refleks'];
+            return <button key={id} type="button" onClick={() => startGame(id)}
+              className={'flex min-h-48 flex-col items-start gap-3 rounded-md border-2 border-[#172033] p-5 text-left transition hover:shadow-[4px_4px_0_#172033] ' + (id === 'boss' ? 'bg-secondary/30' : 'bg-surface')}>
+              <span className="flex w-full items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1 rounded-sm border border-[#172033] bg-primary-soft px-2 py-1 font-mono-tabular text-xs font-bold uppercase"><Icon size={14} /> {labels[idx]}</span>
+                <span className="text-xs font-bold text-ink-2">{info.detail.split(' · ').at(-1)}</span>
+              </span>
+              <span className="font-display text-xl font-bold text-ink">{info.title}</span>
+              <span className="flex-1 text-sm leading-relaxed text-ink-2">{info.description}</span>
+              <span className={'w-full rounded-md border-2 border-[#172033] px-3 py-2 text-center text-sm font-bold ' + (id === 'sprint' || id === 'boss' ? 'bg-primary text-white' : 'bg-background')}>
+                {id === 'boss' ? 'Buka Lobi Boss Raid' : 'Mulai ' + info.title}
+              </span>
+            </button>;
           })}
         </div>
       </section>
@@ -621,7 +572,7 @@ export default function ArcadeView({
 
   if (session.kind === 'memory') {
     return (
-      <section className="mx-auto max-w-4xl p-4 sm:p-6">
+      <section className="mx-auto max-w-4xl rounded-md border border-[#172033] bg-[#0b1120] p-4 text-white sm:p-6">
         <header className="mb-4 flex items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <button
@@ -697,7 +648,7 @@ export default function ArcadeView({
   const isOver = isQuestionRunOver(session);
 
   return (
-    <section className="mx-auto max-w-3xl p-4 sm:p-6">
+    <section className="mx-auto max-w-3xl rounded-md border border-[#172033] bg-[#0b1120] p-4 text-white sm:p-6">
       <header className="mb-4 flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
           <button

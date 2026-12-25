@@ -83,7 +83,9 @@ function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
           return;
         }
         const key = `${item.kind}:${item.roomCode}`;
-        if ((closedRooms.get(key) ?? 0) > Date.now()) return;
+        // A host may reopen the same room after a lobby remount or reconnect.
+        // A fresh announcement supersedes the earlier close notification.
+        closedRooms.delete(key);
         broadcastRooms.set(key, {
           kind: item.kind,
           roomCode: item.roomCode,
@@ -292,6 +294,7 @@ export function startOpenRoomPublisher(initialListing: Omit<OpenRoomListing, 'up
     if (stopped || !sharedChannelSubscribed) return;
     current = { ...current, updatedAt: Date.now() };
     const key = `${current.kind}:${current.roomCode}`;
+    closedRooms.delete(key);
     broadcastRooms.set(key, { ...current, receivedAt: Date.now() });
     ch.track(current).catch(() => {});
     ch.send({ type: 'broadcast', event: 'open_rooms_announce', payload: current }).catch(() => {});
@@ -353,47 +356,28 @@ async function findOpenRoomForQuickMatch(
   preferredMode?: BattleMode
 ): Promise<OpenRoomListing | null> {
   if (!supabase) return null;
-  const client = supabase;
 
   return new Promise((resolve) => {
+    let latest: OpenRoomListing[] = [];
     let settled = false;
-    const channel = client.channel(OPEN_ROOMS_CHANNEL, {
-      config: { presence: { key: `qm-${myUserId}-${Math.random().toString(36).slice(2, 6)}` } },
-    });
-
     const finish = (room: OpenRoomListing | null) => {
       if (settled) return;
       settled = true;
       clearTimeout(timer);
-      channel.unsubscribe();
+      unsubscribe();
       resolve(room);
     };
-
-    const pickRoom = () => {
-      const state = channel.presenceState() as Record<string, unknown[]>;
-      const rooms = extractValidRooms(state, kind, Date.now()).filter(
-        (r) => r.hostUserId !== myUserId
-      );
-      if (rooms.length === 0) return null;
-      if (preferredMode) {
-        return rooms.find((room) => room.battleMode === preferredMode) ?? rooms[0];
-      }
-      return rooms[0];
-    };
-
-    const timer = setTimeout(() => {
-      finish(pickRoom());
-    }, timeoutMs);
-
-    channel
-      .on('presence', { event: 'sync' }, () => {
-        const match = pickRoom();
-        if (match) finish(match);
-      })
-      .subscribe((status) => {
-        if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
-          finish(null);
-        }
-      });
+    const timer = setTimeout(() => finish(null), timeoutMs);
+    // Reuse the lobby channel. A second channel with the same topic can replace
+    // the existing subscription and interrupt the public room directory.
+    const unsubscribe = subscribeOpenRooms(kind, (rooms) => {
+      latest = rooms.filter((room) => room.hostUserId !== myUserId);
+      if (!latest.length) return;
+      const match = preferredMode
+        ? latest.find((room) => room.battleMode === preferredMode) ?? latest[0]
+        : latest[0];
+      // subscribeOpenRooms may emit synchronously during registration.
+      queueMicrotask(() => finish(match));
+    });
   });
 }

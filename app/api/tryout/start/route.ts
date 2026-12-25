@@ -10,7 +10,7 @@ import {
   loadServerPackQuestions,
   selectExamQuestionsFromServerAsync,
 } from '@/lib/server/questionBank';
-import { getPackSlugsForTryoutMode } from '@/lib/tryoutTypes';
+import { getPackSlugsForTryoutMode, isSkdTryoutMode, TRYOUT_MODE_INFO, type TryoutSourcePool, type TryoutSourceSelection } from '@/lib/tryoutTypes';
 import { isValidTryoutFocusCluster } from '@/lib/tryoutLogic';
 import { isValidAkbarEditionKey } from '@/lib/tryoutAkbar';
 
@@ -39,6 +39,14 @@ export async function POST(req: Request) {
   const focusCluster = isValidTryoutFocusCluster(body.focusCluster) ? body.focusCluster : 'all';
   const akbarEdition = isValidAkbarEditionKey(body.akbarEdition) ? body.akbarEdition : undefined;
   const effectiveMode = akbarEdition ? 'full' : mode;
+  const sourcePools: TryoutSourcePool[] = ['all', 'yudi', 'mixed', 'sahatu-tiu', 'sahatu-twk', 'irittech'];
+  const sourcePool = sourcePools.includes(body.sourcePool as TryoutSourcePool)
+    ? body.sourcePool as TryoutSourcePool : 'all';
+  const sourceValues = new Set(['model-lama', 'yudi', 'mixed', 'tegar']);
+  const rawSelection = body.sourceSelection as Record<string, unknown> | undefined;
+  const sourceSelection = rawSelection && ['TWK', 'TIU', 'TKP'].every(
+    (kat) => sourceValues.has(String(rawSelection[kat]))
+  ) ? rawSelection as TryoutSourceSelection : undefined;
   const packSlugs = getPackSlugsForTryoutMode(effectiveMode);
 
   const usedSet = new Set<string>();
@@ -72,7 +80,9 @@ export async function POST(req: Request) {
 
   await Promise.all([
     fetchHistoryTask(),
-    Promise.all(packSlugs.map((slug) => loadServerPackQuestions(slug, req))),
+    isSkdTryoutMode(effectiveMode)
+      ? Promise.resolve()
+      : Promise.all(packSlugs.map((slug) => loadServerPackQuestions(slug, req))),
   ]);
 
   const { selected, resetCategories } = await selectExamQuestionsFromServerAsync(
@@ -80,8 +90,14 @@ export async function POST(req: Request) {
     effectiveMode,
     focusCluster,
     akbarEdition,
-    req
+    req,
+    sourcePool,
+    sourceSelection
   );
+  const expected = isSkdTryoutMode(effectiveMode) ? TRYOUT_MODE_INFO[effectiveMode].composition.TOTAL : undefined;
+  if (expected && selected.length !== expected) {
+    return NextResponse.json({ ok: false, error: 'Soal sumber belum mencukupi paket ini.' }, { status: 503 });
+  }
   const selectedIds = selected.map((q) => q.id);
 
   if (ctx && selectedIds.length > 0) {

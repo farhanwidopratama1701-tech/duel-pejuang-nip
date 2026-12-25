@@ -5,6 +5,7 @@ import PwaRegister from '@/components/PwaRegister';
 import AuthSessionRefreshManager from '@/components/AuthSessionRefreshManager';
 import MotionProvider from '@/components/MotionProvider';
 import RoomInvitationInbox from '@/components/RoomInvitationInbox';
+import DisplayPreferences from '@/components/workspace/DisplayPreferences';
 
 const bricolage = Bricolage_Grotesque({
   subsets: ['latin'],
@@ -28,7 +29,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const viewport: Viewport = {
-  themeColor: '#f2f7ff',
+  themeColor: '#fff8e7',
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
@@ -93,6 +94,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
         />
         <PwaRegister />
+        <DisplayPreferences />
         <AuthSessionRefreshManager />
         <MotionProvider>
           {children}

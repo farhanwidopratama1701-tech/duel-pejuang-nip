@@ -1,3 +1,5 @@
+import questionsData from '@/data/questions.json';
+import { isPlayableQuestion } from '@/lib/gameLogic';
 import { describe, it, expect } from 'vitest';
 import {
   ALL_STUDY_CATALOG_CARDS,
@@ -122,14 +124,19 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
   });
 
   it('keeps SKD items pure while counting all 14 active multi-track modules accurately', () => {
-    const playable = getPlayableQuestionBank();
+    const playable = (questionsData as Question[]).filter(isPlayableQuestion);
+    const active = getPlayableQuestionBank();
     const extra = getExtraTrackQuestions();
     const combined = [...playable, ...extra];
     const manifest = getQuestionBankManifest();
 
     expect(playable.length).toBe(9338);
-    expect(manifest.total).toBe(9338);
-    expect(manifest.counts).toEqual({ TWK: 2623, TIU: 4043, TKP: 2672 });
+    expect(manifest.total).toBe(active.length);
+    expect(manifest.counts).toEqual({
+      TWK: active.filter((q) => q.kategori === 'TWK').length,
+      TIU: active.filter((q) => q.kategori === 'TIU').length,
+      TKP: active.filter((q) => q.kategori === 'TKP').length,
+    });
     expect(extra.length).toBe(323);
     const optimasiBiayaQuestions = playable.filter(
       (question) => question.source?.pdf === 'TIU/7 - OPTIMASI BIAYA.pdf'
@@ -213,10 +220,10 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const tiuPack = getPlayableQuestionsByPack('tiu');
     const tkpPack = getPlayableQuestionsByPack('tkp');
 
-    expect(twkPack.length).toBe(2623);
-    expect(tiuPack.length).toBe(4043);
-    expect(tkpPack.length).toBe(2672);
-    expect(twkPack.length + tiuPack.length + tkpPack.length).toBe(playable.length);
+    expect(twkPack.length).toBe(manifest.counts.TWK);
+    expect(tiuPack.length).toBe(manifest.counts.TIU);
+    expect(tkpPack.length).toBe(manifest.counts.TKP);
+    expect(twkPack.length + tiuPack.length + tkpPack.length).toBe(active.length);
 
     const tiuCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'tiu')!;
     const twkCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'twk')!;

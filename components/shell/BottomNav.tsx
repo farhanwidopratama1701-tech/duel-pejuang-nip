@@ -4,8 +4,9 @@
 // Navigasi bawah Mobile (<1024px) — Zest (5 menu inti agar lega dan rapi)
 
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { Swords, BookOpen, Trophy, Home, GraduationCap, MoreHorizontal, Gamepad2, Users, Camera, HelpCircle } from 'lucide-react';
+import { Swords, BookOpen, Trophy, Home, GraduationCap, MoreHorizontal, Gamepad2, Users, Camera, HelpCircle, Calendar } from 'lucide-react';
 import { playSound } from '@/lib/soundEffects';
 
 type View =
@@ -22,13 +23,14 @@ interface BottomNavProps {
 
 const NAV_ITEMS = [
   { view: 'menu' as View, icon: Home, label: 'Beranda' },
-  { view: 'lobby' as View, icon: Swords, label: 'Arena' },
-  { view: 'tryout-menu' as View, icon: BookOpen, label: 'Tryout' },
   { view: 'study' as View, icon: GraduationCap, label: 'Belajar' },
-  { view: 'leaderboard' as View, icon: Trophy, label: 'Peringkat' },
+  { view: 'tryout-menu' as View, icon: BookOpen, label: 'Tryout' },
+  { view: 'lobby' as View, icon: Swords, label: 'Arena' },
 ];
 
 const MORE_ITEMS = [
+  { view: 'leaderboard' as View, icon: Trophy, label: 'Peringkat' },
+  { view: 'jadwal' as View, icon: Calendar, label: 'Jadwal CPNS' },
   { view: 'study-room' as View, icon: Users, label: 'Teman & Ruang' },
   { view: 'arcade' as View, icon: Gamepad2, label: 'Game Center' },
   { view: 'photobooth-wall' as View, icon: Camera, label: 'Photobooth' },
@@ -69,6 +71,9 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
           aria-label="Menu lainnya"
           className="fixed bottom-[calc(4.5rem+env(safe-area-inset-bottom))] right-3 z-50 w-64 max-w-[calc(100vw-1.5rem)] rounded-2xl border border-line bg-surface p-2 shadow-xl lg:hidden"
         >
+          <Link href="/pusat-belajar" role="menuitem" className="flex min-h-11 items-center gap-3 rounded-xl px-3 text-sm font-semibold text-ink hover:bg-surface-2">
+            <BookOpen size={18} /> Pusat Belajar
+          </Link>
           {MORE_ITEMS.map(({ view, icon: Icon, label }) => {
             const active = currentView === view || (view === 'photobooth-wall' && currentView === 'photobooth');
             return (
@@ -81,7 +86,7 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
                   playSound('click');
                   onNavigate(view);
                 }}
-                className={`flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${active ? 'bg-primary-soft text-on-primary-soft' : 'text-ink hover:bg-surface-2'}`}
+                className={`flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${active ? 'bg-primary text-white' : 'text-ink hover:bg-surface-2'}`}
                 aria-current={active ? 'page' : undefined}
               >
                 <Icon size={18} aria-hidden="true" />
@@ -117,8 +122,8 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
               >
                 <motion.div
                   whileTap={{ scale: 0.92 }}
-                  className={`flex min-w-0 flex-col items-center gap-0.5 rounded-full px-3.5 py-1.5 transition-colors duration-150 ${
-                    isActive ? 'bg-primary-soft text-on-primary-soft' : 'text-ink-2 hover:text-ink'
+                  className={`flex min-w-0 flex-col items-center gap-0.5 rounded-md px-3.5 py-1.5 transition-colors duration-150 ${
+                    isActive ? 'bg-primary text-white' : 'text-ink-2 hover:text-ink'
                   }`}
                 >
                   <Icon size={20} strokeWidth={isActive ? 2.4 : 1.9} />
@@ -142,9 +147,9 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
           >
             <motion.div
               whileTap={{ scale: 0.92 }}
-              className={`flex min-w-0 flex-col items-center gap-0.5 rounded-full px-3.5 py-1.5 transition-colors duration-150 ${
+              className={`flex min-w-0 flex-col items-center gap-0.5 rounded-md px-3.5 py-1.5 transition-colors duration-150 ${
                 moreOpen || MORE_ITEMS.some(({ view }) => view === currentView || (view === 'photobooth-wall' && currentView === 'photobooth'))
-                  ? 'bg-primary-soft text-on-primary-soft'
+                  ? 'bg-primary text-white'
                   : 'text-ink-2 hover:text-ink'
               }`}
             >

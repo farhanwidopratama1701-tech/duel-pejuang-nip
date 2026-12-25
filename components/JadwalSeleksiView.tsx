@@ -82,7 +82,7 @@ export default function JadwalSeleksiView({ onBack }: JadwalSeleksiViewProps) {
   ];
 
   return (
-    <div className="flex flex-col gap-4 p-4 pb-6 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
+    <div className="stitch-screen flex flex-col gap-5">
       {/* Header */}
       <div className="flex flex-col gap-2">
         <div className="flex items-center gap-3">

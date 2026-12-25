@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import questionsData from '@/data/questions.json';
 import { formatSubkategori, isPlayableQuestion, shuffleQuestions } from '@/lib/gameLogic';
-import { selectExamQuestionsFromServer } from '@/lib/server/questionBank';
+import { selectExamQuestionsFromServer, getPlayableQuestionBank } from '@/lib/server/questionBank';
 import { classifySubtopicToBlueprint } from '@/lib/tryoutLogic';
 import type { Question } from '@/lib/types';
 
@@ -34,7 +34,8 @@ describe('Tryout BKN Blueprint & Arena Mabar Question Selection', () => {
     const figuralCount = tiuItems.filter((q) => /figural/i.test(q.subkategori)).length;
     const verbalCount = tiuItems.filter((q) => classifySubtopicToBlueprint('TIU', q.subkategori) === 'tiu_verbal').length;
     const numerikCount = tiuItems.filter((q) => classifySubtopicToBlueprint('TIU', q.subkategori) === 'tiu_numerik').length;
-    expect(figuralCount).toBeGreaterThanOrEqual(4);
+    const availableFigural = getPlayableQuestionBank().filter((q) => q.kategori === 'TIU' && /figural/i.test(q.subkategori)).length;
+    expect(figuralCount).toBeGreaterThanOrEqual(Math.min(4, availableFigural));
     expect(verbalCount).toBeGreaterThanOrEqual(8);
     expect(numerikCount).toBeGreaterThanOrEqual(10);
 
@@ -44,10 +45,12 @@ describe('Tryout BKN Blueprint & Arena Mabar Question Selection', () => {
     expect(tkpClusters.size).toBe(3);
   }, 15_000);
 
-  it('filters Tryout drills strictly when focusCluster is set', () => {
+  it('prioritizes focused source questions and fills the category quota when needed', () => {
     const tiuFigural = selectExamQuestionsFromServer(new Set(), 'tiu', 'tiu_figural').selected;
     expect(tiuFigural).toHaveLength(35);
-    expect(tiuFigural.every((q) => q.kategori === 'TIU' && /figural/i.test(q.subkategori))).toBe(true);
+    expect(tiuFigural.every((q) => q.kategori === 'TIU')).toBe(true);
+    const available = getPlayableQuestionBank().filter((q) => q.kategori === 'TIU' && /figural/i.test(q.subkategori)).length;
+    expect(tiuFigural.filter((q) => /figural/i.test(q.subkategori))).toHaveLength(Math.min(35, available));
 
     const twkPilar = selectExamQuestionsFromServer(new Set(), 'twk', 'twk_pilar').selected;
     expect(twkPilar).toHaveLength(30);

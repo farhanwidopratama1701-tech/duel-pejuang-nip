@@ -1,4 +1,4 @@
-import LandingPreview from '@/components/LandingPreview';
+import StitchLanding from '@/components/StitchLanding';
 
 export const metadata = {
   title: 'Pratinjau Landing Page | Duel Pejuang NIP',
@@ -6,5 +6,5 @@ export const metadata = {
 };
 
 export default function LandingPreviewPage() {
-  return <LandingPreview />;
+  return <StitchLanding />;
 }

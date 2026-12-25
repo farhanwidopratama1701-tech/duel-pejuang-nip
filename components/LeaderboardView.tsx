@@ -182,7 +182,7 @@ export default function LeaderboardView({
   });
 
   return (
-    <div className="flex flex-col gap-5 sm:gap-6">
+    <div className="stitch-screen flex flex-col gap-5 sm:gap-6">
       {/* Header */}
       <header className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-3 min-w-0">

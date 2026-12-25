@@ -1,3 +1,4 @@
+import { readWorkspace } from './studyWorkspace';
 import { scheduleAccountProgressSync } from './accountProgress';
 
 export type DailyMissionId = 'play_1' | 'correct_10' | 'win_2';
@@ -26,6 +27,11 @@ export const DAILY_MISSIONS: DailyMissionDef[] = [
 const STORAGE_PREFIX = 'dpn_daily_missions_';
 const STREAK_STORAGE_KEY = 'dpn_study_streak_v1';
 const DAILY_STUDY_GOAL = 10;
+
+function getDailyStudyGoal(): number {
+  const goal = readWorkspace().dailyGoal;
+  return Number.isFinite(goal) ? Math.max(5, Math.min(50, Math.round(goal))) : DAILY_STUDY_GOAL;
+}
 
 export interface StudyStreakState {
   streakDays: number;
@@ -59,7 +65,7 @@ function defaultStreakState(today: string): StudyStreakState {
     todayDate: today,
     todaySolved: 0,
     todayCorrect: 0,
-    dailyGoal: DAILY_STUDY_GOAL,
+    dailyGoal: getDailyStudyGoal(),
   };
 }
 
@@ -89,7 +95,7 @@ export function loadStudyStreak(todayKey = getTodayKey()): StudyStreakState {
       todayDate: todayKey,
       todaySolved: sameToday ? Math.max(0, Number(parsed.todaySolved ?? 0)) : 0,
       todayCorrect: sameToday ? Math.max(0, Number(parsed.todayCorrect ?? 0)) : 0,
-      dailyGoal: DAILY_STUDY_GOAL,
+      dailyGoal: getDailyStudyGoal(),
     };
   } catch {
     return defaultStreakState(todayKey);
@@ -139,7 +145,7 @@ export function recordDailyPractice(params: {
     todayDate: today,
     todaySolved: prev.todaySolved + count,
     todayCorrect: prev.todayCorrect + correctCount,
-    dailyGoal: DAILY_STUDY_GOAL,
+    dailyGoal: getDailyStudyGoal(),
   };
   saveStudyStreak(next);
 

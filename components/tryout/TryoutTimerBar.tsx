@@ -32,7 +32,7 @@ export default function TryoutTimerBar({
     ? 'bg-danger'
     : isWarning
     ? 'bg-warning'
-    : 'bg-primary';
+    : 'bg-secondary';
 
   return (
     <motion.div
@@ -43,12 +43,12 @@ export default function TryoutTimerBar({
       <div className="flex items-center justify-between mb-2">
         {/* Timer */}
         <motion.div
-          className={`flex items-center gap-2 font-mono-tabular font-bold text-lg sm:text-xl px-3 py-1 rounded-full ${
+          className={`flex items-center gap-2 font-mono-tabular font-bold text-lg sm:text-xl px-3 py-1 rounded-md border border-[#172033] ${
             isDanger
               ? 'bg-danger-soft text-on-danger-soft'
               : isWarning
               ? 'bg-warning-soft text-on-warning-soft'
-              : 'bg-surface-2 text-ink'
+              : 'bg-secondary text-ink'
           }`}
           animate={isDanger ? { scale: [1, 1.04, 1] } : { scale: 1 }}
           transition={{ repeat: isDanger ? Infinity : 0, duration: 0.6 }}

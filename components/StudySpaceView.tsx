@@ -17,7 +17,6 @@ import {
   Download,
   ExternalLink,
   Flame,
-  GraduationCap,
   Layers,
   Lightbulb,
   Loader2,
@@ -38,7 +37,7 @@ import {
   loadQuestionBank,
 } from '@/lib/questionBankClient';
 import type { ExamTrack, Formasi, Kategori, Question, StudyCatalogManifest } from '@/lib/types';
-import { loadSesiFromLocal } from '@/lib/tryoutLogic';
+import { loadSesiFromLocal, shuffleArray } from '@/lib/tryoutLogic';
 import { isSkdTryoutMode, type TryoutSesiRingkas } from '@/lib/tryoutTypes';
 import { loadStudyStreak, type StudyStreakState } from '@/lib/dailyMissions';
 import {
@@ -59,6 +58,7 @@ import {
 import {
   STUDY_MATERIALS,
   matchModuleQuestions,
+  countModuleQuestionsFromManifest,
   type StudyMaterialModule,
 } from '@/lib/studyMaterials';
 import {
@@ -77,6 +77,7 @@ import {
   toggleBookmarkedQuestionId,
 } from '@/lib/studyReview';
 import QuestionReviewExplorer from './QuestionReviewExplorer';
+import PagedSavedReview from './PagedSavedReview';
 import StudyBankBrowser from './StudyBankBrowser';
 import YudiSummaryGallery from './study/YudiSummaryGallery';
 import IritTechModules from './study/IritTechModules';
@@ -84,6 +85,7 @@ import RichMathText from './RichMathText';
 import QuestionExplanationExtras from './QuestionExplanationExtras';
 import QuestionSourceStatus from './QuestionSourceStatus';
 import { playSound } from '@/lib/soundEffects';
+import { loadSkdOverview, lookupQuestions, lookupQuestionSummaries, practiceSkd, saveOfflineSkd, type SkdOverview, type SkdFilters, type QuestionSummary } from '@/lib/skdClient';
 
 export interface StudyResumeLocation {
   kind: 'directory' | 'source-models' | 'workspace' | 'module';
@@ -126,12 +128,14 @@ type SubView =
   | { kind: 'source-models'; collectionId: string }
   | { kind: 'workspace'; scope: WorkspaceScope }
   | { kind: 'module'; mod: StudyMaterialModule; returnScope?: WorkspaceScope }
+  | { kind: 'saved-review'; title: string; ids: string[]; returnTo: 'directory' | 'workspace'; scope?: WorkspaceScope }
   | {
       kind: 'practice';
       title: string;
       pool: Question[];
       sourcePool?: Question[];
       timedSeconds?: number;
+      skdFilters?: SkdFilters;
       returnTo: 'directory' | 'workspace' | 'module';
       scope?: WorkspaceScope;
       mod?: StudyMaterialModule;
@@ -674,6 +678,15 @@ export default function StudySpaceView({
   const [catalogManifest, setCatalogManifest] = useState<StudyCatalogManifest | null>(null);
   const [manifestLoading, setManifestLoading] = useState(true);
   const [loadedModulePacks, setLoadedModulePacks] = useState<Record<string, Question[]>>({});
+  const [skdOverview, setSkdOverview] = useState<SkdOverview | null>(null);
+  const [savedQuestions, setSavedQuestions] = useState<Question[]>([]);
+  const [savedSummaries, setSavedSummaries] = useState<QuestionSummary[]>([]);
+  const [skdLoadError, setSkdLoadError] = useState('');
+  useEffect(() => {
+    let active = true;
+    loadSkdOverview().then((data) => { if (active) setSkdOverview(data); }).catch(() => {});
+    return () => { active = false; };
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -713,11 +726,10 @@ export default function StudySpaceView({
   const activeRequestedPackSlug = useMemo(() => {
     if (subView.kind === 'workspace') {
       if (subView.scope.moduleSlug) return subView.scope.moduleSlug;
-      if (subView.scope.pilar !== 'ALL') return subView.scope.pilar.toLowerCase();
       return null;
     }
     if (subView.kind === 'module') {
-      return subView.mod.moduleSlug ?? subView.mod.kategori.toLowerCase();
+      return subView.mod.moduleSlug ?? null;
     }
     return null;
   }, [subView]);
@@ -765,6 +777,7 @@ export default function StudySpaceView({
 
   useEffect(() => {
     if (!activeRequestedPackSlug) return;
+    if (['twk', 'tiu', 'tkp'].includes(activeRequestedPackSlug)) return;
     if (loadedModulePacks[activeRequestedPackSlug]?.length) return;
     if (activePackHasFailed) return;
     const packSlug = activeRequestedPackSlug;
@@ -826,12 +839,10 @@ export default function StudySpaceView({
       if (typeof caches === 'undefined') {
         throw new Error('Cache offline tidak didukung browser ini.');
       }
+      await saveOfflineSkd();
       const cacheUrls = [
         '/data/catalog-manifest.json',
         '/api/questions/meta',
-        '/api/questions/twk',
-        '/api/questions/tiu',
-        '/api/questions/tkp',
         ...(activeRequestedPackSlug
           ? [`/data/packs/${encodeURIComponent(activeRequestedPackSlug)}.json`]
           : []),
@@ -860,14 +871,19 @@ export default function StudySpaceView({
   const allCatalogQuestions = useMemo(() => {
     const byId = new Map<string, Question>();
     for (const q of playableQuestions) byId.set(q.id, q);
+    for (const q of savedQuestions) byId.set(q.id, q);
     for (const list of Object.values(loadedModulePacks)) {
       for (const q of list) byId.set(q.id, q);
     }
     return Array.from(byId.values());
-  }, [playableQuestions, loadedModulePacks]);
+  }, [playableQuestions, loadedModulePacks, savedQuestions]);
   const sourceCollections = useMemo(
-    () => getStudySourceCollections(allCatalogQuestions),
-    [allCatalogQuestions]
+    () => {
+      const collections = new Map(getStudySourceCollections(allCatalogQuestions).map((c) => [c.id, c]));
+      for (const c of skdOverview?.collections ?? []) collections.set(c.id, c);
+      return [...collections.values()];
+    },
+    [allCatalogQuestions, skdOverview]
   );
   const questionById = useMemo(() => {
     const map = new Map<string, Question>();
@@ -879,6 +895,20 @@ export default function StudySpaceView({
     () => reviewQueue.filter((item) => item.dueAt <= reviewSnapshotAt).map((item) => item.questionId),
     [reviewQueue, reviewSnapshotAt]
   );
+
+  useEffect(() => {
+    const ids = [...new Set([...wrongIds, ...bookmarkedIds, ...dueQueueIds])];
+    let active = true;
+    if (!ids.length) {
+      void Promise.resolve().then(() => {
+        if (active) { setSavedSummaries([]); setSavedQuestions([]); }
+      });
+      return () => { active = false; };
+    }
+    lookupQuestionSummaries(ids).then((items) => { if (active) setSavedSummaries(items); }).catch(() => {});
+    lookupQuestions(ids.slice(0, 100)).then((items) => { if (active) setSavedQuestions(items); }).catch(() => {});
+    return () => { active = false; };
+  }, [wrongIds, bookmarkedIds, dueQueueIds]);
 
   const scheduledSrsCount = useMemo(
     () => reviewQueue.filter((item) => item.dueAt > reviewSnapshotAt).length,
@@ -962,24 +992,36 @@ export default function StudySpaceView({
     setSubView({ kind: 'practice', title, pool: picked, sourcePool: pool, timedSeconds, returnTo, scope, mod });
   };
 
+  const startSkdPractice = (
+    title: string, filters: SkdFilters, returnTo: 'directory' | 'workspace' | 'module',
+    scope?: WorkspaceScope, mod?: StudyMaterialModule
+  ) => {
+    setSkdLoadError('');
+    void practiceSkd(filters).then((items) => {
+      if (!items.length) {
+        setSkdLoadError('Belum ada soal sumber yang cocok untuk latihan ini.');
+        return;
+      }
+      setPracticeNonce((n) => n + 1);
+      setSubView({ kind: 'practice', title, pool: items, sourcePool: items, returnTo, scope, mod, skdFilters: filters });
+    }).catch(() => setSkdLoadError('Gagal menyiapkan latihan SKD. Coba lagi.'));
+  };
+
   const openBankReview = (
     title: string,
     ids: string[],
     returnTo: 'directory' | 'workspace' = 'workspace',
     scope?: WorkspaceScope
   ) => {
-    const entries: ReviewEntry[] = ids
-      .map((id) => questionById.get(id))
-      .filter((q): q is Question => Boolean(q))
-      .map((q, i) => ({
-        uid: `${q.id}-bank-${i}`,
-        number: i + 1,
-        question: q,
-        chosen: null,
-      }));
-    if (entries.length === 0) return;
-    setSubView({ kind: 'review', title, entries, returnTo, scope });
+    if (ids.length) setSubView({ kind: 'saved-review', title, ids, returnTo, scope });
   };
+
+  if (subView.kind === 'saved-review') {
+    return <PagedSavedReview title={subView.title} ids={subView.ids}
+      onPracticeQuestions={onPracticeInDuel}
+      onBack={() => setSubView(subView.returnTo === 'workspace' && subView.scope
+        ? { kind: 'workspace', scope: subView.scope } : { kind: 'directory' })} />;
+  }
 
   // Sub-view: Review Explorer
   if (subView.kind === 'review') {
@@ -1024,6 +1066,10 @@ export default function StudySpaceView({
           })
         }
         onRestartSet={() => {
+          if (subView.skdFilters) {
+            startSkdPractice(subView.title, subView.skdFilters, subView.returnTo, subView.scope, subView.mod);
+            return;
+          }
           const fullPool = subView.sourcePool && subView.sourcePool.length > 0
             ? subView.sourcePool
             : subView.mod
@@ -1061,6 +1107,7 @@ export default function StudySpaceView({
     const mod = subView.mod;
     const modQuestions = matchModuleQuestions(mod, allCatalogQuestions);
     const modIds = modQuestions.map((q) => q.id);
+    const modCount = countModuleQuestionsFromManifest(mod, catalogManifest?.subStatsByModule, catalogManifest?.modules) ?? modQuestions.length;
 
     return (
       <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
@@ -1086,7 +1133,7 @@ export default function StudySpaceView({
                 {mod.trackLabel ?? mod.kategori}
               </span>
               <span className="inline-flex items-center gap-1 text-[10px] font-bold text-ink-2">
-                <Clock className="w-3 h-3" /> Baca {mod.readMinutes} mnt · {modQuestions.length} soal latihan
+                <Clock className="w-3 h-3" /> Baca {mod.readMinutes} mnt · {modCount} soal latihan
               </span>
             </div>
             <h1 className="font-display font-black text-base sm:text-lg text-ink mt-0.5 leading-snug">
@@ -1173,10 +1220,11 @@ export default function StudySpaceView({
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
           <button
             type="button"
-            disabled={modQuestions.length === 0}
+            disabled={modCount === 0}
             onClick={() => {
               playSound('click');
-              startPractice(mod.title, modQuestions, 'module', subView.returnScope, mod);
+              if (!mod.moduleSlug) startSkdPractice(mod.title, { kategori: mod.kategori, material: mod.id }, 'module', subView.returnScope, mod);
+              else startPractice(mod.title, modQuestions, 'module', subView.returnScope, mod);
             }}
             className="py-3 px-4 rounded-2xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 border-b-4 border-emerald-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-2 cursor-pointer"
           >
@@ -1231,9 +1279,6 @@ export default function StudySpaceView({
     );
   }
 
-  const wrongQuestions = wrongIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q));
-  const bookmarkedQuestions = bookmarkedIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q));
-
   // ============================================================
   // LEVEL 1: DIREKTORI RUANG BELAJAR 2.0 (SKD CPNS + Peta CASN)
   // ============================================================
@@ -1247,7 +1292,7 @@ export default function StudySpaceView({
     );
 
     return (
-      <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
+      <div className="stitch-study mx-auto flex w-full max-w-[960px] flex-col gap-6">
         {/* Header */}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
@@ -1263,9 +1308,8 @@ export default function StudySpaceView({
               <ArrowLeft className="w-4 h-4" />
             </button>
             <div className="min-w-0">
-              <h1 className="font-display font-black text-lg sm:text-xl text-ink leading-tight flex items-center gap-2">
-                <GraduationCap className="w-5 h-5 text-emerald-400 flex-shrink-0" />
-                Direktori Ruang Belajar CASN
+              <h1 className="font-display text-2xl font-bold text-ink leading-tight sm:text-[28px]">
+                Direktori Belajar &amp; Sumber Soal
               </h1>
               <p className="text-[11px] sm:text-xs font-bold text-ink-2 mt-0.5">
                 {catalogManifest
@@ -1288,7 +1332,7 @@ export default function StudySpaceView({
         </div>
 
         {/* Search + Shortcut Pills */}
-        <div className="flex flex-col gap-2.5">
+        <div className="stitch-panel flex flex-col gap-3">
           <div className="relative">
             <Search className="w-4 h-4 text-ink-2 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
@@ -1310,7 +1354,7 @@ export default function StudySpaceView({
               className="min-h-[36px] px-3 py-1.5 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-sky-700 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
             >
               <BookOpen className="w-3.5 h-3.5" />
-              Semua Bank ({playableQuestions.length.toLocaleString('id-ID')})
+              Semua Bank ({(skdOverview?.total ?? playableQuestions.length).toLocaleString('id-ID')})
             </button>
             <button
               type="button"
@@ -1336,7 +1380,7 @@ export default function StudySpaceView({
               className="min-h-[36px] px-3 py-1.5 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-amber-800 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
             >
               <Bookmark className="w-3.5 h-3.5" />
-              Tersimpan ★ ({bookmarkedQuestions.length})
+              Tersimpan ★ ({bookmarkedIds.length})
             </button>
             <button
               type="button"
@@ -1355,46 +1399,32 @@ export default function StudySpaceView({
         {filteredSourceCollections.length > 0 && (
           <section className="flex flex-col gap-2.5">
             <div>
-              <h2 className="font-display font-black text-base text-ink tracking-tight">
-                Paket Sumber
+              <h2 className="font-display text-xl font-bold text-ink tracking-tight">
+                Sumber Utama SKD CPNS
               </h2>
               <p className="text-[11px] text-ink-2 leading-snug">
                 Jelajahi soal berdasarkan paket dan subtopik asal.
               </p>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-3">
+            <div className="stitch-source-list">
               {filteredSourceCollections.map((collection) => (
-                <button
-                  key={collection.id}
-                  type="button"
-                  onClick={() => {
-                    playSound('click');
-                    setSubView({ kind: 'source-models', collectionId: collection.id });
-                  }}
-                  className="text-left rounded-2xl border border-violet-300 p-4 flex flex-col gap-3 transition-colors cursor-pointer bg-violet-50 hover:border-violet-400 hover:bg-violet-100/70"
-                >
-                  <div className="flex items-start gap-3">
-                    <div className="w-10 h-10 rounded-xl border border-violet-400/40 bg-violet-500/15 text-violet-800 flex items-center justify-center flex-shrink-0">
-                      <BookOpen className="w-5 h-5" />
-                    </div>
-                    <div className="min-w-0 flex-1">
-                      <span className="text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-md border bg-violet-500/15 border-violet-400/35 text-violet-800">
-                        PAKET SUMBER
-                      </span>
-                      <h3 className="font-display font-black text-sm text-ink mt-1.5 leading-snug">
-                        {collection.title}
-                      </h3>
-                      <p className="text-xs text-ink-2 mt-1 line-clamp-2 leading-relaxed">
-                        {collection.topics.join(' · ')}
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-between pt-2 border-t border-violet-400/15">
-                    <span className="text-xs font-display font-extrabold tabular-nums text-violet-800">
-                      {collection.questionCount.toLocaleString('id-ID')} soal tersedia
+                <button key={collection.id} type="button" onClick={() => {
+                  playSound('click');
+                  setSubView({ kind: 'source-models', collectionId: collection.id });
+                }} className="stitch-source-row">
+                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-sm border border-[#172033] bg-secondary text-ink">
+                    <BookOpen size={19} />
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block font-display text-base font-bold text-ink">{collection.title}</span>
+                    <span className="mt-1 line-clamp-2 text-sm leading-relaxed text-ink-2">{collection.topics.join(' · ')}</span>
+                  </span>
+                  <span className="stitch-source-link">
+                    <span className="font-mono-tabular text-xs font-bold">{collection.questionCount.toLocaleString('id-ID')} soal</span>
+                    <span className="inline-flex items-center gap-1 rounded-sm border-2 border-[#172033] bg-primary px-3 py-2 text-xs font-bold text-white">
+                      Buka Sumber <ChevronRight size={15} />
                     </span>
-                    <ChevronRight className="w-4 h-4 text-violet-700 flex-shrink-0" />
-                  </div>
+                  </span>
                 </button>
               ))}
             </div>
@@ -1859,7 +1889,7 @@ export default function StudySpaceView({
     }
   };
 
-  const isInActiveSourceScope = (question: Question) =>
+  const isInActiveSourceScope = (question: QuestionSummary) =>
     question.source?.collectionId === activeScope.sourceCollectionId &&
     (!activeScope.sourceModelId || question.source?.modelId === activeScope.sourceModelId);
 
@@ -1876,8 +1906,28 @@ export default function StudySpaceView({
   // Source packages can contain only one or two SKD categories. Derive their
   // material filters from the questions in the selected source/model so a TIU
   // package never inherits TWK/TKP guides from the global catalog.
+  const skdWorkspace = !activeScope.moduleSlug && (
+    !activeScope.sourceCollectionId ||
+    Boolean(skdOverview?.collections.some((c) => c.id === activeScope.sourceCollectionId))
+  );
+  const scopedCollection = skdOverview?.collections.find((c) => c.id === activeScope.sourceCollectionId);
+  const scopedModel = scopedCollection?.models.find((m) => m.id === activeScope.sourceModelId);
+  const skdScopeCount = activeScope.sourceCollectionId
+    ? (scopedModel?.questionCount ?? scopedCollection?.questionCount ?? scopedQuestions.length)
+    : activeScope.pilar === 'ALL'
+      ? (skdOverview?.total ?? scopedQuestions.length)
+      : (skdOverview?.counts[activeScope.pilar] ?? scopedQuestions.length);
+  const skdFilters: SkdFilters = {
+    kategori: activeScope.pilar,
+    source: activeScope.sourceCollectionId,
+    model: activeScope.sourceModelId,
+  };
   const sourceCategories = activeScope.sourceCollectionId
-    ? new Set(scopedQuestions.map((question) => question.kategori))
+    ? new Set<Kategori>(scopedModel || scopedCollection
+      ? (scopedModel?.topics ?? scopedCollection?.topics ?? [])
+          .map((topic) => topic.slice(0, 3))
+          .filter((kat): kat is Kategori => kat === 'TWK' || kat === 'TIU' || kat === 'TKP')
+      : scopedQuestions.map((question) => question.kategori))
     : null;
   const effectivePilarFilter = sourceCategories && pilarFilter !== 'ALL' && !sourceCategories.has(pilarFilter)
     ? 'ALL'
@@ -1886,25 +1936,18 @@ export default function StudySpaceView({
     sourceCategories ? sourceCategories.has(category) : true
   );
 
-  const scopedWrongQuestions = activeScope.sourceCollectionId
-    ? wrongIds
-        .map((id) => questionById.get(id))
-        .filter((q): q is Question => Boolean(q && isInActiveSourceScope(q)))
-    : activeScope.moduleSlug
-      ? wrongIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
-      : activeScope.pilar === 'ALL'
-        ? wrongQuestions
-        : wrongQuestions.filter((q) => q.kategori === activeScope.pilar);
-
-  const scopedBookmarkedQuestions = activeScope.sourceCollectionId
-    ? bookmarkedIds
-        .map((id) => questionById.get(id))
-        .filter((q): q is Question => Boolean(q && isInActiveSourceScope(q)))
-    : activeScope.moduleSlug
-      ? bookmarkedIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
-      : activeScope.pilar === 'ALL'
-        ? bookmarkedQuestions
-        : bookmarkedQuestions.filter((q) => q.kategori === activeScope.pilar);
+  const savedById = new Map([...playableQuestions, ...savedSummaries].map((q) => [q.id, q]));
+  const inScope = (q: QuestionSummary) => activeScope.sourceCollectionId
+    ? isInActiveSourceScope(q)
+    : activeScope.moduleSlug ? q.moduleSlug === activeScope.moduleSlug
+    : activeScope.pilar === 'ALL' || q.kategori === activeScope.pilar;
+  const scopedWrongIds = wrongIds.filter((id) => { const q = savedById.get(id); return q && inScope(q); });
+  const scopedBookmarkedIds = bookmarkedIds.filter((id) => { const q = savedById.get(id); return q && inScope(q); });
+  const startSavedPractice = (title: string, ids: string[], scope: WorkspaceScope) => {
+    void lookupQuestions(shuffleArray(ids).slice(0, 10)).then((items) => {
+      if (items.length) startPractice(title, items, 'workspace', scope);
+    }).catch(() => setSkdLoadError('Gagal memuat soal tersimpan.'));
+  };
 
   const filteredModules = activeScope.sourceCollectionId === 'irit-tech-id-skb-prakom'
     ? STUDY_MATERIALS.filter((m) => m.moduleSlug === 'skb-komputer')
@@ -2033,13 +2076,15 @@ export default function StudySpaceView({
       )}
 
       {/* Topic Quick Action Strip */}
+      {skdLoadError && <p role="alert" className="text-xs text-danger">{skdLoadError}</p>}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
         <button
           type="button"
-          disabled={scopedQuestions.length === 0}
+          disabled={skdWorkspace ? skdScopeCount === 0 : scopedQuestions.length === 0}
           onClick={() => {
             playSound('click');
-            startPractice(`Latihan Cepat ${activeScope.title}`, scopedQuestions, 'workspace', activeScope);
+            if (skdWorkspace) startSkdPractice(`Latihan Cepat ${activeScope.title}`, skdFilters, 'workspace', activeScope);
+            else startPractice(`Latihan Cepat ${activeScope.title}`, scopedQuestions, 'workspace', activeScope);
           }}
           className="min-h-[44px] py-2.5 px-5 rounded-full bg-primary hover:bg-inverse disabled:opacity-50 text-on-primary font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors cursor-pointer"
         >
@@ -2075,8 +2120,14 @@ export default function StudySpaceView({
             disabled={scopedQuestions.length === 0}
             onClick={() => {
               playSound('click');
-              const coreIds = scopedQuestions.filter((q) => coreSkdIdSet.has(q.id)).map((q) => q.id);
-              onPracticeInDuel(coreIds.length > 0 ? coreIds : scopedQuestions.map((q) => q.id));
+              if (skdWorkspace) {
+                void practiceSkd(skdFilters, 25)
+                  .then((items) => { if (items.length) onPracticeInDuel(items.map((q) => q.id)); })
+                  .catch(() => setSkdLoadError('Gagal menyiapkan soal duel.'));
+              } else {
+                const coreIds = scopedQuestions.filter((q) => coreSkdIdSet.has(q.id)).map((q) => q.id);
+                onPracticeInDuel(coreIds.length > 0 ? coreIds : scopedQuestions.map((q) => q.id));
+              }
             }}
             className="min-h-[44px] py-2.5 px-5 rounded-full bg-secondary/25 hover:bg-secondary/40 disabled:opacity-50 text-ink font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors cursor-pointer"
           >
@@ -2099,7 +2150,7 @@ export default function StudySpaceView({
                   : `Materi (${filteredModules.length})`,
             icon: BookOpen,
           },
-          { key: 'bank' as const, label: `Bank (${scopedQuestions.length.toLocaleString('id-ID')})`, icon: Bookmark },
+          { key: 'bank' as const, label: `Bank (${(skdWorkspace ? skdScopeCount : scopedQuestions.length).toLocaleString('id-ID')})`, icon: Bookmark },
           { key: 'rapor' as const, label: 'Rapor', icon: BarChart3 },
         ].map(({ key, label, icon: Icon }) => (
           <button
@@ -2226,17 +2277,17 @@ export default function StudySpaceView({
                   </p>
                 </div>
                 <span className="font-display font-bold text-xl text-danger tabular-nums shrink-0">
-                  {scopedWrongQuestions.length}
+                  {scopedWrongIds.length}
                 </span>
               </div>
 
-              {scopedWrongQuestions.length > 0 ? (
+              {scopedWrongIds.length > 0 ? (
                 <div className="flex flex-wrap gap-1.5">
                   <button
                     type="button"
                     onClick={() => {
                       playSound('click');
-                      startPractice('Latihan PR Soal Salah', scopedWrongQuestions, 'workspace', activeScope);
+                      startSavedPractice('Latihan PR Soal Salah', scopedWrongIds, activeScope);
                     }}
                     className="flex-1 py-2 px-3 rounded-full bg-success hover:opacity-90 text-on-success font-semibold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                   >
@@ -2248,7 +2299,7 @@ export default function StudySpaceView({
                       playSound('click');
                       openBankReview(
                         'Pembahasan PR Soal Salah',
-                        scopedWrongQuestions.map((q) => q.id),
+                        scopedWrongIds,
                         'workspace',
                         activeScope
                       );
@@ -2261,7 +2312,7 @@ export default function StudySpaceView({
                     type="button"
                     onClick={() => {
                       playSound('click');
-                      onPracticeInDuel(scopedWrongQuestions.map((q) => q.id));
+                      onPracticeInDuel(scopedWrongIds);
                     }}
                     className="py-2 px-3 rounded-full bg-warning-soft text-on-warning-soft font-semibold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                   >
@@ -2285,11 +2336,11 @@ export default function StudySpaceView({
                   </p>
                 </div>
                 <span className="font-display font-bold text-xl text-warning tabular-nums shrink-0">
-                  {scopedBookmarkedQuestions.length}
+                  {scopedBookmarkedIds.length}
                 </span>
               </div>
 
-              {scopedBookmarkedQuestions.length > 0 ? (
+              {scopedBookmarkedIds.length > 0 ? (
                 <div className="flex flex-wrap gap-1.5">
                   <button
                     type="button"
@@ -2297,7 +2348,7 @@ export default function StudySpaceView({
                       playSound('click');
                       openBankReview(
                         'Soal Tersimpan ★',
-                        scopedBookmarkedQuestions.map((q) => q.id),
+                        scopedBookmarkedIds,
                         'workspace',
                         activeScope
                       );
@@ -2310,7 +2361,7 @@ export default function StudySpaceView({
                     type="button"
                     onClick={() => {
                       playSound('click');
-                      startPractice('Latihan Soal Tersimpan ★', scopedBookmarkedQuestions, 'workspace', activeScope);
+                      startSavedPractice('Latihan Soal Tersimpan ★', scopedBookmarkedIds, activeScope);
                     }}
                     className="flex-1 py-2 px-3 rounded-full bg-success-soft text-on-success-soft font-semibold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                   >
@@ -2328,13 +2379,14 @@ export default function StudySpaceView({
           {/* Jelajahi Bank Soal & Pembahasan */}
           <StudyBankBrowser
             key={activeScope.slug}
+            skdScope={skdWorkspace ? { source: activeScope.sourceCollectionId, model: activeScope.sourceModelId } : undefined}
             questions={
               activeScope.sourceCollectionId || activeScope.moduleSlug || activeScope.pilar !== 'ALL'
                 ? scopedQuestions
                 : playableQuestions
             }
             initialPilar={
-              activeScope.sourceCollectionId || activeScope.moduleSlug || activeScope.pilar !== 'ALL'
+              skdWorkspace ? activeScope.pilar : activeScope.sourceCollectionId || activeScope.moduleSlug || activeScope.pilar !== 'ALL'
                 ? 'ALL'
                 : activeScope.pilar
             }
@@ -2503,10 +2555,11 @@ export default function StudySpaceView({
                       </div>
                       <button
                         type="button"
-                        disabled={topicPool.length === 0}
+                        disabled={skdWorkspace ? false : topicPool.length === 0}
                         onClick={() => {
                           playSound('click');
-                          startPractice(`Latih Topik: ${item.label}`, topicPool, 'workspace', activeScope);
+                          if (skdWorkspace) startSkdPractice(`Latih Topik: ${item.label}`, { ...skdFilters, kategori: item.kategori, topic: item.kategori + '::' + item.label }, 'workspace', activeScope);
+                          else startPractice(`Latih Topik: ${item.label}`, topicPool, 'workspace', activeScope);
                         }}
                         className="flex-shrink-0 px-3 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-white font-display font-black text-[11px] inline-flex items-center gap-1 cursor-pointer"
                       >

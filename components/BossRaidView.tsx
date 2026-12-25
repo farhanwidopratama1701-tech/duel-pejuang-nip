@@ -303,8 +303,8 @@ export default function BossRaidView({
       kind: 'boss-raid',
       roomCode,
       hostUserId: userIdRef.current,
-      hostName: nickname || DEFAULT_NICKNAME,
-      playerCount: members.length,
+      hostName: DEFAULT_NICKNAME,
+      playerCount: 1,
       maxPlayers: BOSS_RAID_MAX_PLAYERS,
     });
     publisherRef.current = publisher;
@@ -312,7 +312,11 @@ export default function BossRaidView({
       publisher.stop();
       if (publisherRef.current === publisher) publisherRef.current = null;
     };
-  }, [screen, isHost, isPublicRoom, roomCode, nickname, members.length]);
+  }, [screen, isHost, isPublicRoom, roomCode]);
+
+  useEffect(() => {
+    publisherRef.current?.update({ hostName: nickname || DEFAULT_NICKNAME, playerCount: members.length });
+  }, [nickname, members.length, screen, isHost, isPublicRoom, roomCode]);
 
   useEffect(() => {
     if (screen !== 'battle' || raidState?.phase !== 'question') return;

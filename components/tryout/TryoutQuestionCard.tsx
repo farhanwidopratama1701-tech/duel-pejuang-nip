@@ -19,9 +19,9 @@ interface TryoutQuestionCardProps {
 const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'] as const;
 
 const KATEGORI_STYLE: Record<string, string> = {
-  TWK: 'bg-primary-soft text-on-primary-soft',
-  TIU: 'bg-warning-soft text-on-warning-soft',
-  TKP: 'bg-success-soft text-on-success-soft',
+  TWK: 'bg-[#ff765f] text-[#172033]',
+  TIU: 'bg-primary text-white',
+  TKP: 'bg-secondary text-[#172033]',
 };
 
 export default function TryoutQuestionCard({
@@ -42,12 +42,12 @@ export default function TryoutQuestionCard({
         animate={{ opacity: 1, x: 0 }}
         exit={{ opacity: 0, x: direction === 'right' ? -40 : 40 }}
         transition={{ duration: 0.18, ease: [0.2, 0, 0, 1] }}
-        className="bg-surface rounded-[24px] border border-line p-4 sm:p-6 w-full"
+        className="stitch-exam-card bg-surface rounded-md border border-[#172033] p-4 sm:p-8 w-full"
       >
         {/* Header */}
         <div className="flex items-center justify-between mb-3 sm:mb-4 gap-2">
           <div className="flex items-center gap-2 flex-wrap">
-            <span className={`text-xs font-semibold px-2.5 py-0.5 rounded-full ${KATEGORI_STYLE[question.kategori] ?? 'bg-primary-soft text-on-primary-soft'}`}>
+            <span className={`text-xs font-semibold px-2.5 py-0.5 rounded-sm border border-[#172033] ${KATEGORI_STYLE[question.kategori] ?? 'bg-primary-soft text-on-primary-soft'}`}>
               {getQuestionBadgeLabel(question)}
             </span>
             {question.scoreScale === '1-4' && (
@@ -57,11 +57,27 @@ export default function TryoutQuestionCard({
             )}
             <span className="text-xs font-medium text-ink-2">{formatSubkategori(question.subkategori)}</span>
           </div>
-          <span className="text-xs font-semibold text-ink-2 tabular-nums flex-shrink-0">No. {questionNumber}</span>
+          <div className="flex items-center gap-2">
+            <span className="text-xs font-semibold text-ink-2 tabular-nums flex-shrink-0">No. {questionNumber}</span>
+        {/* Tombol Ragu-ragu */}
+        <motion.button
+          type="button"
+          onClick={onToggleFlag}
+          className={`flex items-center gap-2 px-4 min-h-[42px] py-2 rounded-md border font-semibold text-xs sm:text-sm transition-colors cursor-pointer ${
+            isFlagged
+              ? 'border-warning/50 bg-warning-soft text-on-warning-soft'
+              : 'border-[#172033] bg-background text-ink hover:bg-warning-soft/60 hover:text-on-warning-soft'
+          }`}
+          whileTap={{ scale: 0.97 }}
+        >
+          <Flag className={`w-4 h-4 ${isFlagged ? 'fill-warning text-warning' : ''}`} />
+          {isFlagged ? 'Ditandai Ragu-ragu' : 'Tandai Ragu-ragu'}
+        </motion.button>
+          </div>
         </div>
 
         {/* Pertanyaan & Diagram Figural SVG */}
-        <div className="font-medium text-ink text-sm sm:text-base leading-relaxed mb-4">
+        <div className="border-t border-[#8890a8] pt-5 font-medium text-ink text-base sm:text-lg leading-relaxed mb-5">
           <RichMathText text={question.pertanyaan} />
         </div>
         {question.imageSrc && (
@@ -79,29 +95,24 @@ export default function TryoutQuestionCard({
         </div>
 
         {/* Pilihan */}
-        <div className="flex flex-col gap-2.5 mb-5" role="radiogroup" aria-label="Pilihan Jawaban">
+        <div className="flex flex-col gap-2.5 mb-5" role="group" aria-label="Pilihan Jawaban">
           {OPTION_KEYS.filter((k) => question.pilihan[k]).map((key) => {
             const isSelected = slot.answer === key;
             return (
               <motion.button
                 key={key}
                 type="button"
+                aria-pressed={isSelected}
                 onClick={() => onAnswer(key)}
-                className={`flex items-start gap-3 w-full min-h-[52px] text-left px-4 py-3 rounded-[16px] border text-sm transition-colors duration-150 cursor-pointer ${
+                className={`flex items-start gap-3 w-full min-h-[52px] text-left px-4 py-3 rounded-md border text-base transition-colors duration-150 cursor-pointer ${
                   isSelected
-                    ? 'border-2 border-primary bg-primary-soft/50 text-on-primary-soft font-semibold'
-                    : 'border border-line bg-surface hover:bg-surface-2 text-ink font-medium'
+                    ? 'border-2 border-primary bg-primary-soft text-on-primary-soft font-semibold'
+                    : 'border border-[#172033] bg-background hover:bg-surface-2 text-ink font-medium'
                 }`}
                 whileTap={{ scale: 0.99 }}
               >
-                {/* Radio indicator */}
-                <div className={`flex-shrink-0 mt-0.5 w-5 h-5 rounded-full border-2 flex items-center justify-center transition-colors ${
-                  isSelected ? 'border-primary bg-primary' : 'border-line bg-surface'
-                }`}>
-                  {isSelected && <div className="w-2 h-2 rounded-full bg-on-primary" />}
-                </div>
-                <span className={`font-bold text-sm flex-shrink-0 ${isSelected ? 'text-primary' : 'text-ink-2'}`}>
-                  {key}.
+                <span className={`mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-sm border border-[#172033] font-mono-tabular text-sm font-bold ${isSelected ? 'bg-primary text-white' : 'bg-surface text-ink'}`}>
+                  {key}
                 </span>
                 <span className="flex-1 leading-relaxed">
                   {question.subkategori?.toLowerCase().includes('figural') ? (
@@ -115,20 +126,6 @@ export default function TryoutQuestionCard({
           })}
         </div>
 
-        {/* Tombol Ragu-ragu */}
-        <motion.button
-          type="button"
-          onClick={onToggleFlag}
-          className={`flex items-center gap-2 px-4 min-h-[42px] py-2 rounded-full border font-semibold text-xs sm:text-sm transition-colors cursor-pointer ${
-            isFlagged
-              ? 'border-warning/50 bg-warning-soft text-on-warning-soft'
-              : 'border-line bg-surface-2/60 text-ink-2 hover:bg-warning-soft/60 hover:text-on-warning-soft'
-          }`}
-          whileTap={{ scale: 0.97 }}
-        >
-          <Flag className={`w-4 h-4 ${isFlagged ? 'fill-warning text-warning' : ''}`} />
-          {isFlagged ? 'Ditandai Ragu-ragu' : 'Tandai Ragu-ragu'}
-        </motion.button>
       </motion.div>
     </AnimatePresence>
   );

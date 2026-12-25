@@ -1,6 +1,7 @@
 'use client';
 
 import { useSyncExternalStore } from 'react';
+import { readWorkspace, WORKSPACE_EVENT } from './studyWorkspace';
 
 const REDUCED_MOTION_QUERY = '(prefers-reduced-motion: reduce)';
 
@@ -31,9 +32,22 @@ function getReducedMotionSnapshot(): boolean {
  * Used for accessibility - disables or simplifies animations when enabled
  */
 export function useReducedMotion(): boolean {
-  return useSyncExternalStore(
+  const systemReduced = useSyncExternalStore(
     subscribeToReducedMotion,
     getReducedMotionSnapshot,
     () => false
   );
+  const localReduced = useSyncExternalStore(
+    (callback) => {
+      window.addEventListener(WORKSPACE_EVENT, callback);
+      window.addEventListener('storage', callback);
+      return () => {
+        window.removeEventListener(WORKSPACE_EVENT, callback);
+        window.removeEventListener('storage', callback);
+      };
+    },
+    () => readWorkspace().reducedMotion,
+    () => false
+  );
+  return systemReduced || localReduced;
 }

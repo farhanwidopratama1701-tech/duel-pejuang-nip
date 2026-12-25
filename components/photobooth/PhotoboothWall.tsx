@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 // components/photobooth/PhotoboothWall.tsx
 // Galeri foto komunitas — Duolingo × MLBB dark navy style
@@ -100,7 +100,7 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
   };
 
   return (
-    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
+    <div className="stitch-screen flex flex-col gap-5">
       {/* Header */}
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-3 min-w-0">
@@ -115,7 +115,7 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
             <ArrowLeft className="w-4 h-4" />
           </button>
           <div className="min-w-0">
-            <h1 className="font-display font-black text-lg text-ink leading-none truncate">
+            <h1 className="font-display text-2xl font-bold text-ink leading-tight sm:text-[28px] truncate">
               Wall Pejuang
             </h1>
             <p className="text-[11px] font-bold text-ink-2 mt-0.5 truncate">

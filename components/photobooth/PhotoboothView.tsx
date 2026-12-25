@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 // components/photobooth/PhotoboothView.tsx
 // Kamera selfie + stiker overlay + share ke Wall Pejuang NIP
@@ -165,7 +165,7 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
   }
 
   return (
-    <div className="md:rounded-[24px] bg-background md:bg-surface md:border md:border-line p-4 pb-5 md:p-6 space-y-4">
+    <div className="stitch-screen space-y-5">
       {/* Header */}
       <div className="flex items-center gap-3">
         <button
@@ -177,7 +177,7 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
           <X size={18} />
         </button>
         <div>
-          <h1 className="font-display font-black text-lg text-ink leading-none">📸 PHOTOBOOTH</h1>
+          <h1 className="font-display text-2xl font-bold text-ink leading-tight sm:text-[28px]">📸 PHOTOBOOTH</h1>
           <p className="text-xs text-ink-2 font-semibold mt-1">Ambil foto lalu share ke Wall Pejuang!</p>
         </div>
       </div>

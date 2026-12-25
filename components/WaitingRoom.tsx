@@ -154,16 +154,16 @@ export default function WaitingRoom({
   };
 
   const renderTeamColumn = (teamId: TeamId, list: RoomMember[], accent: 'sky' | 'rose') => (
-    <div className="bg-[#0b1120] border border-slate-800 rounded-2xl p-2.5 flex flex-col gap-2">
+    <div className="bg-background border border-line rounded-2xl p-2.5 flex flex-col gap-2">
       <div className="flex items-center justify-between px-1">
         <span
           className={`font-display font-black text-xs uppercase tracking-wider ${
-            accent === 'sky' ? 'text-sky-400' : 'text-rose-400'
+            accent === 'sky' ? 'text-primary' : 'text-danger'
           }`}
         >
           Tim {teamId}
         </span>
-        <span className="text-[10px] font-bold text-slate-400">
+        <span className="text-[10px] font-bold text-ink-2">
           {list.length}/{teamSize}
         </span>
       </div>
@@ -174,7 +174,7 @@ export default function WaitingRoom({
           return (
             <div
               key={`empty-${teamId}-${idx}`}
-              className="h-11 rounded-xl border border-dashed border-slate-700/80 flex items-center justify-center text-[11px] font-bold text-slate-500"
+              className="h-11 rounded-xl border border-dashed border-line/80 flex items-center justify-center text-[11px] font-bold text-ink-2"
             >
               Menunggu…
             </div>
@@ -188,7 +188,7 @@ export default function WaitingRoom({
             className={`h-11 rounded-xl px-2.5 flex items-center gap-2 border ${
               isMe
                 ? 'bg-sky-500/15 border-sky-400/60'
-                : 'bg-[#131c31] border-slate-800'
+                : 'bg-surface border-line'
             }`}
           >
             <PlayerAvatar
@@ -198,19 +198,19 @@ export default function WaitingRoom({
               size="xs"
             />
             <div className="min-w-0 flex-1">
-              <p className="font-display font-extrabold text-xs text-white truncate">
+              <p className="font-display font-extrabold text-xs text-ink truncate">
                 {m.nickname}
                 {isMe ? ' (kamu)' : ''}
               </p>
-              <p className="text-[10px] font-semibold text-slate-400 truncate">
+              <p className="text-[10px] font-semibold text-ink-2 truncate">
                 {FORMASI_INFO[m.formasi].label}
               </p>
             </div>
             <span
               className={`text-[9px] font-display font-black px-1.5 py-0.5 rounded border flex-shrink-0 ${
                 memberReady
-                  ? 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300'
-                  : 'bg-[#18233d] border-slate-700 text-slate-400'
+                  ? 'bg-emerald-500/20 border-emerald-400/40 text-on-success-soft'
+                  : 'bg-surface-2 border-line text-ink-2'
               }`}
             >
               {memberReady ? '✅ Siap' : '⏳'}
@@ -222,31 +222,31 @@ export default function WaitingRoom({
   );
 
   return (
-    <div className="min-h-[100dvh] flex flex-col items-center justify-center p-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] bg-[#0b1120]">
+    <div className="min-h-[100dvh] flex flex-col items-center justify-center p-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] bg-background">
       <motion.div
         initial={{ opacity: 0, scale: 0.96 }}
         animate={{ opacity: 1, scale: 1 }}
-        className="w-full max-w-sm bg-[#131c31] border border-slate-800 rounded-3xl p-5 flex flex-col gap-4"
+        className="w-full max-w-xl bg-surface border-2 border-[#172033] rounded-md shadow-[4px_4px_0_#172033] p-5 flex flex-col gap-4"
       >
         {/* Header + Room Code */}
         <div className="flex items-center justify-between gap-2">
           <div>
             <div className="flex items-center gap-1.5 flex-wrap">
-              <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-400 border border-sky-500/30">
+              <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-sky-500/15 text-primary border border-sky-500/30">
                 <Users className="w-3 h-3" />
                 Room {modeInfo.label}
               </span>
               {arenaFocus !== 'all' && (
-                <span className="inline-flex items-center text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                <span className="inline-flex items-center text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/15 text-on-success-soft border border-emerald-500/30">
                   {ARENA_FOCUS_OPTIONS.find((f) => f.id === arenaFocus)?.short ?? arenaFocus}
                 </span>
               )}
-              <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 tabular-nums">
+              <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-500/15 text-ink border border-amber-500/30 tabular-nums">
                 <Clock className="w-3 h-3" />
                 {questionSeconds}d/soal
               </span>
             </div>
-            <h2 className="font-display font-black text-xl text-white mt-1">
+            <h2 className="font-display font-black text-xl text-ink mt-1">
               Lobi Mabar ({totalHuman}/{totalSlots})
             </h2>
           </div>
@@ -257,8 +257,8 @@ export default function WaitingRoom({
               onClick={handleCopy}
               className={`px-3 py-2 rounded-xl border-b-4 active:border-b-0 flex items-center gap-1.5 font-display font-black text-xs cursor-pointer ${
                 copied
-                  ? 'bg-emerald-500 border-emerald-700 text-white'
-                  : 'bg-[#18233d] border-slate-900 text-amber-400 hover:bg-slate-800'
+                  ? 'bg-emerald-500 border-emerald-700 text-ink'
+                  : 'bg-surface-2 border-slate-900 text-amber-400 hover:bg-slate-800'
               }`}
             >
               {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
@@ -270,8 +270,8 @@ export default function WaitingRoom({
               onClick={handleCopyInviteLink}
               className={`px-2.5 py-1 rounded-lg border text-[10px] font-display font-extrabold flex items-center gap-1 cursor-pointer transition-colors ${
                 linkCopied
-                  ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
-                  : 'bg-[#0b1120] border-slate-700 text-sky-300 hover:border-sky-400/60'
+                  ? 'bg-emerald-500/20 border-emerald-400/50 text-on-success-soft'
+                  : 'bg-background border-line text-primary hover:border-sky-400/60'
               }`}
             >
               {linkCopied ? <Check className="w-3 h-3" /> : <Link2 className="w-3 h-3" />}
@@ -290,8 +290,8 @@ export default function WaitingRoom({
             }}
             className={`w-full min-h-[40px] px-3 py-2 rounded-xl border flex items-center justify-between text-xs font-display font-extrabold cursor-pointer transition-colors ${
               isPublicRoom
-                ? 'bg-emerald-500/10 border-emerald-500/35 text-emerald-300'
-                : 'bg-[#0b1120] border-slate-700 text-slate-300'
+                ? 'bg-emerald-500/10 border-emerald-500/35 text-on-success-soft'
+                : 'bg-background border-line text-ink'
             }`}
           >
             <span className="flex items-center gap-1.5">
@@ -314,13 +314,13 @@ export default function WaitingRoom({
 
         {/* Pengaturan Waktu Soal (Host bisa atur, Guest melihat info sync) */}
         {isHost && onChangeQuestionSeconds ? (
-          <div className="rounded-xl border border-slate-800 bg-[#0b1120] p-2.5">
+          <div className="rounded-xl border border-line bg-background p-2.5">
             <div className="flex items-center justify-between gap-2 mb-1.5">
-              <span className="inline-flex items-center gap-1 text-[10px] font-display font-extrabold uppercase tracking-wider text-slate-400">
-                <Clock className="w-3 h-3 text-sky-400" />
+              <span className="inline-flex items-center gap-1 text-[10px] font-display font-extrabold uppercase tracking-wider text-ink-2">
+                <Clock className="w-3 h-3 text-primary" />
                 Waktu Soal (Host)
               </span>
-              <span className="text-[10px] font-bold text-amber-300 tabular-nums">{questionSeconds} detik / soal</span>
+              <span className="text-[10px] font-bold text-ink tabular-nums">{questionSeconds} detik / soal</span>
             </div>
             <div className="grid grid-cols-5 gap-1.5">
               {ARENA_QUESTION_TIME_OPTIONS.map((sec) => {
@@ -338,7 +338,7 @@ export default function WaitingRoom({
                     className={`min-h-[32px] py-1 rounded-lg border font-display font-black text-xs tabular-nums transition-colors cursor-pointer disabled:opacity-50 ${
                       active
                         ? 'bg-sky-500/20 border-sky-400 text-sky-200'
-                        : 'bg-[#131c31] border-slate-800 text-slate-300 hover:border-slate-700'
+                        : 'bg-surface border-line text-ink hover:border-line'
                     }`}
                   >
                     {sec}d
@@ -348,12 +348,12 @@ export default function WaitingRoom({
             </div>
           </div>
         ) : (
-          <div className="rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 flex items-center justify-between text-xs">
-            <span className="inline-flex items-center gap-1.5 text-slate-400 font-bold">
-              <Clock className="w-3.5 h-3.5 text-sky-400" />
+          <div className="rounded-xl border border-line bg-background px-3 py-2 flex items-center justify-between text-xs">
+            <span className="inline-flex items-center gap-1.5 text-ink-2 font-bold">
+              <Clock className="w-3.5 h-3.5 text-primary" />
               Waktu per Soal (Diatur Host)
             </span>
-            <span className="font-display font-black text-amber-300 tabular-nums">{questionSeconds} detik</span>
+            <span className="font-display font-black text-ink tabular-nums">{questionSeconds} detik</span>
           </div>
         )}
 
@@ -373,9 +373,9 @@ export default function WaitingRoom({
                 playSound('click');
                 onSwitchTeam(otherTeam);
               }}
-              className="w-full py-2.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-xs font-display font-extrabold text-slate-200 flex items-center justify-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+              className="w-full py-2.5 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-xs font-display font-extrabold text-ink flex items-center justify-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
             >
-              <ArrowLeftRight className="w-3.5 h-3.5 text-sky-400" />
+              <ArrowLeftRight className="w-3.5 h-3.5 text-primary" />
               Pindah ke Tim {otherTeam}
             </button>
           )}
@@ -391,8 +391,8 @@ export default function WaitingRoom({
               }}
               className={`w-full min-h-[44px] py-3 rounded-2xl font-display font-black text-sm flex items-center justify-center gap-2 transition-all cursor-pointer disabled:opacity-60 ${
                 amIReady
-                  ? 'bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-600 text-slate-100'
-                  : 'bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 text-white'
+                  ? 'bg-surface-2 hover:bg-primary-soft border border-line text-ink'
+                  : 'bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 text-ink'
               }`}
             >
               <Shield className="w-4 h-4" />
@@ -406,7 +406,7 @@ export default function WaitingRoom({
           {isHost ? (
             <>
               {readyGateBlocked && (
-                <p className="text-center text-[11px] font-bold text-amber-300">
+                <p className="text-center text-[11px] font-bold text-ink">
                   ⏳ Menunggu semua peserta klik Saya Siap! ({readyHumanCount}/{totalHumans} siap)
                 </p>
               )}
@@ -415,7 +415,7 @@ export default function WaitingRoom({
                   disabled={startingMode !== 'none' || readyGateBlocked}
                   whileTap={startingMode === 'none' && !readyGateBlocked ? { y: 4 } : undefined}
                   onClick={() => triggerStart(false)}
-                  className="w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-sm text-white flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-sm text-ink flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {startingMode === 'normal' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Swords className="w-4 h-4" />}
                   {startingMode === 'normal' ? 'MEMULAI PERTANDINGAN…' : 'MULAI PERTANDINGAN'}
@@ -427,7 +427,7 @@ export default function WaitingRoom({
                       disabled={startingMode !== 'none' || readyGateBlocked}
                       whileTap={startingMode === 'none' && !readyGateBlocked ? { y: 4 } : undefined}
                       onClick={() => triggerStart(false)}
-                      className="w-full py-3 bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-white flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                      className="w-full py-3 bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-ink flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                     >
                       {startingMode === 'normal' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Swords className="w-4 h-4" />}
                       {startingMode === 'normal' ? 'MEMULAI DUEL…' : `MULAI SEKARANG (${teamA.length}v${teamB.length})`}
@@ -447,13 +447,13 @@ export default function WaitingRoom({
               )}
             </>
           ) : (
-            <div className="py-3 px-4 rounded-2xl bg-[#0b1120] border border-slate-800 text-center">
-              <p className="font-display font-extrabold text-xs text-sky-400">
+            <div className="py-3 px-4 rounded-2xl bg-background border border-line text-center">
+              <p className="font-display font-extrabold text-xs text-primary">
                 {amIReady
                   ? `Menunggu Host memulai mabar… (${readyHumanCount}/${totalHumans} siap)`
                   : 'Klik "Saya Siap!" dulu agar Host dapat memulai'}
               </p>
-              <p className="text-[11px] text-slate-400 mt-0.5">
+              <p className="text-[11px] text-ink-2 mt-0.5">
                 Kamu bisa pindah tim atau batalkan status siap kapan saja
               </p>
             </div>
@@ -464,7 +464,7 @@ export default function WaitingRoom({
               playSound('click');
               onCancel();
             }}
-            className="w-full py-2.5 rounded-xl text-xs font-bold text-slate-400 hover:text-white hover:bg-slate-800/70 transition-colors cursor-pointer"
+            className="w-full py-2.5 rounded-xl text-xs font-bold text-ink-2 hover:text-ink hover:bg-slate-800/70 transition-colors cursor-pointer"
           >
             Keluar Room
           </button>

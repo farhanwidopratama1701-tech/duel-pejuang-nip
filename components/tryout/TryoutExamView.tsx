@@ -329,7 +329,7 @@ export default function TryoutExamView({
       </div>
 
       {/* Body 2-kolom di Desktop (CAT BKN layout), 1-kolom di Mobile */}
-      <div className="flex-1 min-h-0 flex flex-col lg:grid lg:grid-cols-[1fr_320px]">
+      <div className="stitch-exam-layout flex-1 min-h-0 flex flex-col lg:grid lg:grid-cols-[1fr_320px]">
         <div className="flex-1 min-h-0 flex flex-col bg-background">
           {/* Konten soal */}
           <div ref={scrollContainerRef} className="flex-1 min-h-0 overflow-y-auto px-3 sm:px-6 py-4 sm:py-6">
@@ -365,7 +365,7 @@ export default function TryoutExamView({
         </div>
 
         {/* Desktop Permanent Right CAT Panel */}
-        <aside className="hidden lg:flex flex-col border-l border-line bg-surface min-h-0">
+        <aside className="stitch-exam-nav hidden lg:flex flex-col border-l border-line bg-surface min-h-0">
           <div className="px-4 py-3 border-b border-line flex items-center justify-between flex-shrink-0">
             <span className="font-display font-bold text-ink text-xs uppercase tracking-wider">
               Panel Nomor Soal

@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { motion } from 'framer-motion';
 import { ArrowLeft, Swords, Flame, Shield, Zap, Trophy } from 'lucide-react';
@@ -66,7 +66,7 @@ const SECTIONS = [
 
 export default function GuideView({ onBack }: GuideViewProps) {
   return (
-    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
+    <div className="stitch-screen flex flex-col gap-5">
       {/* Header */}
       <div className="flex items-center gap-3">
         <button
@@ -80,7 +80,7 @@ export default function GuideView({ onBack }: GuideViewProps) {
           <ArrowLeft className="w-4 h-4" />
         </button>
         <div>
-          <h1 className="font-display font-black text-lg text-ink leading-none">Panduan Main</h1>
+          <h1 className="font-display text-2xl font-bold text-ink leading-tight sm:text-[28px]">Panduan Main</h1>
           <p className="text-[11px] font-bold text-ink-2 mt-0.5">Mekanik, role, dan skill arena</p>
         </div>
       </div>

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useCallback, useReducer, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { LogOut, Music, Volume2, VolumeX } from 'lucide-react';
+import { LogOut, Music, Volume2, VolumeX, WifiOff } from 'lucide-react';
 import {
   Question,
   PlayerState,
@@ -105,6 +105,7 @@ interface ArenaViewProps {
     timeLeft: number;
   }) => void;
   onRequestResync?: () => void;
+  isReconnecting?: boolean;
 }
 
 interface ArenaLocalState {
@@ -214,6 +215,7 @@ export default function ArenaView({
   initialMatchHydration = null,
   onMatchStateChange,
   onRequestResync,
+  isReconnecting = false,
 }: ArenaViewProps) {
   const myTeamMaxHp =
     myTeamMembers && myTeamMembers.length > 0
@@ -1318,6 +1320,22 @@ export default function ArenaView({
         isTimerPanic || isSuddenDeath ? 'border-red-500' : 'border-slate-800'
       }`}
     >
+      <AnimatePresence>
+        {isReconnecting && (
+          <motion.div
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            className="fixed top-3 left-1/2 z-[90] flex w-[min(92vw,420px)] -translate-x-1/2 items-center gap-3 rounded-lg border-2 border-[#172033] bg-[#f4e6a7] px-4 py-3 text-[#172033] shadow-[3px_3px_0_#172033]"
+            role="status"
+            aria-live="polite"
+          >
+            <WifiOff size={22} className="shrink-0" />
+            <div><p className="text-sm font-bold">Memulihkan koneksi room</p>
+              <p className="text-xs">Koneksi terputus. Menghubungkan kembali…</p></div>
+          </motion.div>
+        )}
+      </AnimatePresence>
       {/* ── VS Intro Matchup Cutscene Overlay ── */}
       <AnimatePresence>
         {introPhase !== 'done' && (

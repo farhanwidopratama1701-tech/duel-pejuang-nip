@@ -52,20 +52,20 @@ interface QuestionReviewExplorerProps {
 }
 
 const KATEGORI_BADGE: Record<Kategori, string> = {
-  TWK: 'bg-sky-500/20 border-sky-400/40 text-sky-300',
-  TIU: 'bg-amber-500/20 border-amber-400/40 text-amber-300',
-  TKP: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300',
+  TWK: 'bg-sky-500/20 border-sky-400/40 text-primary',
+  TIU: 'bg-amber-500/20 border-amber-400/40 text-ink',
+  TKP: 'bg-emerald-500/20 border-emerald-400/40 text-on-success-soft',
 };
 
 const STATUS_BADGE: Record<ReviewStatus, { label: string; badgeClass: string; pillClass: string }> = {
   perfect: {
     label: 'Tepat',
-    badgeClass: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300',
+    badgeClass: 'bg-emerald-500/20 border-emerald-400/40 text-on-success-soft',
     pillClass: 'bg-emerald-500/20 border-emerald-500/50 text-emerald-200 hover:bg-emerald-500/30',
   },
   suboptimal: {
     label: 'Belum Maks',
-    badgeClass: 'bg-amber-500/20 border-amber-400/40 text-amber-300',
+    badgeClass: 'bg-amber-500/20 border-amber-400/40 text-ink',
     pillClass: 'bg-amber-500/20 border-amber-500/50 text-amber-200 hover:bg-amber-500/30',
   },
   wrong: {
@@ -75,8 +75,8 @@ const STATUS_BADGE: Record<ReviewStatus, { label: string; badgeClass: string; pi
   },
   unanswered: {
     label: 'Kosong',
-    badgeClass: 'bg-slate-700/60 border-slate-500/50 text-slate-300',
-    pillClass: 'bg-slate-800 border-slate-600 text-slate-300 hover:bg-slate-700',
+    badgeClass: 'bg-slate-700/60 border-slate-500/50 text-ink',
+    pillClass: 'bg-slate-800 border-line text-ink hover:bg-slate-700',
   },
 };
 
@@ -118,14 +118,14 @@ function QuestionStudyCard({
   return (
     <div
       id={`review-q-${number}`}
-      className={`scroll-mt-24 rounded-2xl border bg-[#131c31] overflow-hidden transition-colors ${
+      className={`scroll-mt-24 rounded-2xl border bg-surface overflow-hidden transition-colors ${
         ev.status === 'perfect'
           ? 'border-emerald-500/30'
           : ev.status === 'suboptimal'
           ? 'border-amber-500/35'
           : ev.status === 'wrong'
           ? 'border-rose-500/35'
-          : 'border-slate-700'
+          : 'border-line'
       }`}
     >
       {/* Card Header */}
@@ -141,47 +141,47 @@ function QuestionStudyCard({
             ) : ev.status === 'suboptimal' ? (
               <Target className="w-5 h-5 text-amber-400" />
             ) : ev.status === 'unanswered' ? (
-              <Clock className="w-5 h-5 text-slate-400" />
+              <Clock className="w-5 h-5 text-ink-2" />
             ) : (
-              <XCircle className="w-5 h-5 text-rose-400" />
+              <XCircle className="w-5 h-5 text-danger" />
             )}
           </div>
 
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-1.5 flex-wrap mb-1.5">
-              <span className="font-display font-black text-xs text-slate-200">No. {number}</span>
+              <span className="font-display font-black text-xs text-ink">No. {number}</span>
               <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[question.kategori]}`}>
                 {getQuestionBadgeLabel(question)}
               </span>
-              <span className="text-[11px] font-bold text-slate-400 truncate max-w-[180px]">
+              <span className="text-[11px] font-bold text-ink-2 truncate max-w-[180px]">
                 {subLabel}
               </span>
               <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${statusMeta.badgeClass}`}>
                 {statusText}
               </span>
               {isFlagged && (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-amber-500/15 text-amber-300 border border-amber-400/30">
+                <span className="inline-flex items-center gap-1 text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-amber-500/15 text-ink border border-amber-400/30">
                   <Flag className="w-3 h-3" /> Ragu
                 </span>
               )}
               {typeof timeSpentSec === 'number' && (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold text-slate-400">
+                <span className="inline-flex items-center gap-1 text-[10px] font-bold text-ink-2">
                   <Clock className="w-3 h-3" /> {timeSpentSec} dtk
                 </span>
               )}
               {typeof damage === 'number' && damage > 0 && (
-                <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-sky-300">
+                <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-primary">
                   <Zap className="w-3 h-3" /> {damage} DMG
                 </span>
               )}
             </div>
 
-            <div className={`text-sm font-semibold text-slate-100 leading-snug ${expanded ? '' : 'line-clamp-2'}`}>
+            <div className={`text-sm font-semibold text-ink leading-snug ${expanded ? '' : 'line-clamp-2'}`}>
               <RichMathText text={question.pertanyaan} compact={!expanded} />
             </div>
           </div>
 
-          <span className="flex-shrink-0 text-slate-400 mt-1">
+          <span className="flex-shrink-0 text-ink-2 mt-1">
             {expanded ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
           </span>
         </button>
@@ -193,8 +193,8 @@ function QuestionStudyCard({
           title={isBookmarked ? 'Tersimpan di Soal Sulit' : 'Simpan Soal Sulit'}
           className={`flex-shrink-0 p-2 rounded-xl border transition-colors cursor-pointer ${
             isBookmarked
-              ? 'bg-amber-500/20 border-amber-400/50 text-amber-300'
-              : 'bg-[#18233d] border-slate-700 text-slate-400 hover:text-amber-300 hover:border-slate-600'
+              ? 'bg-amber-500/20 border-amber-400/50 text-ink'
+              : 'bg-surface-2 border-line text-ink-2 hover:text-ink hover:border-line'
           }`}
         >
           <Bookmark className={`w-4 h-4 ${isBookmarked ? 'fill-amber-400' : ''}`} />
@@ -211,9 +211,9 @@ function QuestionStudyCard({
             transition={{ duration: 0.18 }}
             className="overflow-hidden"
           >
-            <div className="px-3.5 sm:px-4 pb-4 pt-2 border-t border-slate-800/90 bg-[#0d1527] flex flex-col gap-3">
+            <div className="px-3.5 sm:px-4 pb-4 pt-2 border-t border-line/90 bg-background flex flex-col gap-3">
               {question.imageSrc && (
-                <div className="overflow-hidden rounded-xl border border-slate-700 bg-white">
+                <div className="overflow-hidden rounded-xl border border-line bg-white">
                   <Image
                     src={question.imageSrc}
                     alt={question.imageAlt || `Gambar soal ${question.id}`}
@@ -224,7 +224,7 @@ function QuestionStudyCard({
                   />
                 </div>
               )}
-              <FiguralDiagram questionId={question.id} theme="dark" />
+              <FiguralDiagram questionId={question.id} theme="light" />
               {/* Pilihan Jawaban A-E */}
               <div className="flex flex-col gap-1.5">
                 {OPTION_KEYS.filter((k) => Boolean(question.pilihan[k])).map((k) => {
@@ -233,7 +233,7 @@ function QuestionStudyCard({
                   const isWeighted = hasWeightedOptionScores(question);
                   const tkpVal = isWeighted ? (question.tkpScores?.[k] ?? 0) : null;
 
-                  let rowClass = 'border-slate-800 bg-[#131c31] text-slate-300';
+                  let rowClass = 'border-line bg-surface text-ink';
                   if (isBest) {
                     rowClass = 'border-emerald-500/60 bg-emerald-500/12 text-emerald-100';
                   } else if (isUserPick && ev.status === 'suboptimal') {
@@ -249,7 +249,7 @@ function QuestionStudyCard({
                     >
                       <span className="font-display font-black flex-shrink-0 w-5">{k}.</span>
                       <span className="flex-1 leading-relaxed">
-                        <FiguralOptionText text={question.pilihan[k]} subkategori={question.subkategori} theme="dark" />
+                        <FiguralOptionText text={question.pilihan[k]} subkategori={question.subkategori} theme="light" />
                       </span>
                       <div className="flex items-center gap-1.5 flex-shrink-0 flex-wrap justify-end">
                         {tkpVal !== null && (
@@ -259,7 +259,7 @@ function QuestionStudyCard({
                                 ? 'bg-emerald-500/25 border-emerald-400/50 text-emerald-200'
                                 : tkpVal >= 4
                                 ? 'bg-sky-500/20 border-sky-400/40 text-sky-200'
-                                : 'bg-slate-800 border-slate-700 text-slate-300'
+                                : 'bg-slate-800 border-line text-ink'
                             }`}
                           >
                             {tkpVal} poin
@@ -299,7 +299,7 @@ function QuestionStudyCard({
                     <Lightbulb className="w-4 h-4 text-amber-400" />
                     Pembahasan Lengkap
                   </span>
-                  <span className="text-[11px] font-bold text-slate-300">
+                  <span className="text-[11px] font-bold text-ink">
                     {chosen ? `Kamu pilih ${chosen}` : 'Tidak dijawab'}
                     {ev.bestKey
                       ? question.kategori === 'TKP'
@@ -320,12 +320,12 @@ function QuestionStudyCard({
                     {sections.map((sec, idx) => (
                       <div
                         key={idx}
-                        className="min-w-0 rounded-xl bg-[#0b1120]/80 border border-slate-800 px-3.5 py-3 sm:px-4"
+                        className="min-w-0 rounded-xl bg-background/80 border border-line px-3.5 py-3 sm:px-4"
                       >
-                        <p className="text-xs font-bold text-sky-300 mb-1">
+                        <p className="text-xs font-bold text-primary mb-1">
                           {sec.title}
                         </p>
-                        <div className="min-w-0 max-w-full text-sm text-slate-200 leading-7 break-words [overflow-wrap:anywhere]">
+                        <div className="min-w-0 max-w-full text-sm text-ink leading-7 break-words [overflow-wrap:anywhere]">
                           <RichMathText text={sec.body} />
                         </div>
                       </div>
@@ -333,9 +333,9 @@ function QuestionStudyCard({
                     <QuestionExplanationExtras sourceNote={question.sourceNote} langkahHitung={question.langkahHitung} legacyNote={question.legacyNote} />
                   </div>
                 ) : (
-                  <p className="text-xs text-slate-300 bg-[#0b1120]/80 border border-slate-800 rounded-lg px-3 py-2 leading-relaxed">
+                  <p className="text-xs text-ink bg-background/80 border border-line rounded-lg px-3 py-2 leading-relaxed">
                     Penjelasan detail untuk soal ini sedang dilengkapi pada pembaruan bank soal berikutnya. Untuk sementara, bandingkan opsi pilihan dengan{' '}
-                    <span className="font-bold text-emerald-300">
+                    <span className="font-bold text-on-success-soft">
                       {question.kategori === 'TKP'
                         ? `opsi skor tertinggi (${ev.bestKey}: ${ev.bestTkpScore} poin)`
                         : `kunci jawaban ${ev.bestKey ?? '-'}`}
@@ -346,7 +346,7 @@ function QuestionStudyCard({
 
                 {ev.rankedTkpOptions.length > 0 && (
                   <div className="pt-1 border-t border-indigo-500/20">
-                    <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 mb-1.5">
+                    <p className="text-[10px] font-extrabold uppercase tracking-wider text-ink-2 mb-1.5">
                       Urutan Bobot Poin TKP (Tertinggi → Terendah)
                     </p>
                     <div className="flex items-center gap-1.5 flex-wrap">
@@ -358,7 +358,7 @@ function QuestionStudyCard({
                               ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-200'
                               : item.key === chosen
                               ? 'bg-amber-500/20 border-amber-400/50 text-amber-200'
-                              : 'bg-slate-900 border-slate-700 text-slate-400'
+                              : 'bg-slate-900 border-line text-ink-2'
                           }`}
                         >
                           {item.key}: {item.score}
@@ -392,6 +392,7 @@ export default function QuestionReviewExplorer({
   const [kategoriFilter, setKategoriFilter] = useState<'ALL' | Kategori>('ALL');
   const [topicFilter, setTopicFilter] = useState<string>('ALL');
   const [searchQuery, setSearchQuery] = useState('');
+  const [pageState, setPageState] = useState({ key: '', page: 1 });
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
   const [expandedMap, setExpandedMap] = useState<Record<string, boolean>>(() => {
     if (entries.length <= 10) return {};
@@ -466,6 +467,16 @@ export default function QuestionReviewExplorer({
     });
   }, [evaluatedList, statusFilter, kategoriFilter, topicFilter, searchQuery, bookmarkedIds]);
 
+  const filterKey = [statusFilter, kategoriFilter, topicFilter, searchQuery].join('|');
+  const pageSize = 20;
+  const totalPages = Math.max(1, Math.ceil(filteredItems.length / pageSize));
+  const page = Math.min(pageState.key === filterKey ? pageState.page : 1, totalPages);
+  const pageItems = filteredItems.slice((page - 1) * pageSize, page * pageSize);
+  const goPage = (next: number) => {
+    playSound('click');
+    setPageState({ key: filterKey, page: Math.max(1, Math.min(totalPages, next)) });
+  };
+
   const isExpanded = (uid: string) => {
     if (uid in expandedMap) return expandedMap[uid];
     return expandAll;
@@ -506,9 +517,9 @@ export default function QuestionReviewExplorer({
   const weakTopics = topicBreakdown.filter((t) => t.needsReviewCount > 0).slice(0, 4);
 
   return (
-    <div className="flex flex-col bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-x-clip">
+    <div className="stitch-app flex flex-col bg-background overflow-x-clip">
       {/* Sticky Header */}
-      <div className="sticky top-0 z-20 bg-[#0d1527]/95 backdrop-blur-md border-b border-slate-800 px-4 py-3">
+      <div className="sticky top-0 z-20 bg-surface/95 backdrop-blur-md border-b border-line px-4 py-3">
         <div className="flex items-center justify-between gap-2 max-w-3xl mx-auto">
           <div className="flex items-center gap-2.5 min-w-0">
             <button
@@ -518,16 +529,16 @@ export default function QuestionReviewExplorer({
                 onBack();
               }}
               aria-label={backLabel}
-              className="flex-shrink-0 w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer"
+              className="flex-shrink-0 w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-slate-800 cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" />
             </button>
             <div className="min-w-0">
-              <h1 className="font-display font-black text-base sm:text-lg text-white leading-tight truncate">
+              <h1 className="font-display font-black text-base sm:text-lg text-ink leading-tight truncate">
                 {title}
               </h1>
               {subtitle && (
-                <p className="text-[11px] font-bold text-slate-400 truncate">{subtitle}</p>
+                <p className="text-[11px] font-bold text-ink-2 truncate">{subtitle}</p>
               )}
             </div>
           </div>
@@ -535,7 +546,7 @@ export default function QuestionReviewExplorer({
           <button
             type="button"
             onClick={handleToggleAll}
-            className="flex-shrink-0 px-3 py-1.5 rounded-xl bg-[#18233d] border border-slate-700 hover:border-slate-600 text-[11px] font-display font-extrabold text-slate-200 cursor-pointer"
+            className="flex-shrink-0 px-3 py-1.5 rounded-xl bg-surface-2 border border-line hover:border-line text-[11px] font-display font-extrabold text-ink cursor-pointer"
           >
             {expandAll ? 'Ringkas Semua' : 'Buka Semua'}
           </button>
@@ -545,19 +556,19 @@ export default function QuestionReviewExplorer({
       {/* Body */}
       <div className="max-w-3xl w-full mx-auto px-4 py-4 pb-6 flex flex-col gap-3.5">
         {/* Ringkasan & Rapor Kelemahan Topik */}
-        <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-3.5 flex flex-col gap-3">
+        <div className="rounded-2xl border border-line bg-surface p-3.5 flex flex-col gap-3">
           <div className="grid grid-cols-4 gap-2 text-center">
             {[
-              { label: 'Total Soal', value: counts.all, cls: 'text-white' },
+              { label: 'Total Soal', value: counts.all, cls: 'text-ink' },
               { label: 'Tepat / Max', value: counts.perfect, cls: 'text-emerald-400' },
               { label: 'Evaluasi', value: counts.needs_review, cls: 'text-amber-400' },
-              { label: 'Tersimpan', value: counts.bookmarked, cls: 'text-sky-400' },
+              { label: 'Tersimpan', value: counts.bookmarked, cls: 'text-primary' },
             ].map((s) => (
-              <div key={s.label} className="rounded-xl bg-[#18233d] border border-slate-800 py-2 px-1">
+              <div key={s.label} className="rounded-xl bg-surface-2 border border-line py-2 px-1">
                 <p className={`font-display font-black text-base sm:text-lg tabular-nums leading-tight ${s.cls}`}>
                   {s.value}
                 </p>
-                <p className="text-[10px] font-bold text-slate-400">{s.label}</p>
+                <p className="text-[10px] font-bold text-ink-2">{s.label}</p>
               </div>
             ))}
           </div>
@@ -565,14 +576,14 @@ export default function QuestionReviewExplorer({
           {weakTopics.length > 0 && (
             <div>
               <div className="flex items-center justify-between gap-2 mb-1.5">
-                <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
+                <p className="text-[10px] font-extrabold uppercase tracking-wider text-ink-2">
                   Topik Perlu Dikuatkan (klik untuk filter)
                 </p>
                 {topicFilter !== 'ALL' && (
                   <button
                     type="button"
                     onClick={() => setTopicFilter('ALL')}
-                    className="text-[10px] font-bold text-sky-300 hover:underline cursor-pointer"
+                    className="text-[10px] font-bold text-primary hover:underline cursor-pointer"
                   >
                     Reset topik
                   </button>
@@ -592,10 +603,10 @@ export default function QuestionReviewExplorer({
                       className={`text-[11px] font-bold px-2.5 py-1 rounded-xl border transition-colors cursor-pointer ${
                         active
                           ? 'bg-sky-500/20 border-sky-400 text-sky-200'
-                          : 'bg-[#18233d] border-slate-700 text-slate-300 hover:border-slate-600'
+                          : 'bg-surface-2 border-line text-ink hover:border-line'
                       }`}
                     >
-                      <span className="font-extrabold text-amber-300 mr-1">{topic.kategori}</span>
+                      <span className="font-extrabold text-ink mr-1">{topic.kategori}</span>
                       {topic.label} · {topic.perfectCount}/{topic.total} ({topic.accuracyPct}%)
                     </button>
                   );
@@ -636,7 +647,7 @@ export default function QuestionReviewExplorer({
                   className={`flex-shrink-0 px-3 py-1.5 rounded-xl border text-xs font-display font-extrabold transition-colors cursor-pointer ${
                     active
                       ? 'bg-sky-500/20 border-sky-400 text-sky-200'
-                      : 'bg-[#131c31] border-slate-800 text-slate-400 hover:text-slate-200'
+                      : 'bg-surface border-line text-ink-2 hover:text-ink'
                   }`}
                 >
                   {tab.label} ({tab.count})
@@ -658,7 +669,7 @@ export default function QuestionReviewExplorer({
                   className={`px-2.5 py-1.5 rounded-xl border text-[11px] font-display font-black cursor-pointer transition-colors ${
                     kategoriFilter === kat
                       ? 'bg-emerald-500/20 border-emerald-400 text-emerald-200'
-                      : 'bg-[#131c31] border-slate-800 text-slate-400 hover:text-slate-200'
+                      : 'bg-surface border-line text-ink-2 hover:text-ink'
                   }`}
                 >
                   {kat === 'ALL' ? 'Semua Pilar' : kat}
@@ -667,13 +678,13 @@ export default function QuestionReviewExplorer({
             </div>
 
             <div className="relative flex-1">
-              <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <Search className="w-3.5 h-3.5 text-ink-2 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
               <input
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Cari soal, topik, atau pembahasan..."
-                className="w-full pl-8 pr-3 py-1.5 rounded-xl bg-[#131c31] border border-slate-800 focus:border-sky-400 focus:outline-none text-xs text-slate-200 placeholder:text-slate-500"
+                className="w-full pl-8 pr-3 py-1.5 rounded-xl bg-surface border border-line focus:border-sky-400 focus:outline-none text-xs text-ink placeholder:text-ink-2"
               />
             </div>
           </div>
@@ -681,12 +692,12 @@ export default function QuestionReviewExplorer({
 
         {/* Number Jump Strip */}
         {filteredItems.length > 1 && (
-          <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-2.5">
-            <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 mb-1.5 px-0.5">
-              Loncat Cepat ({filteredItems.length} soal ditampilkan)
+          <div className="rounded-2xl border border-line bg-surface p-2.5">
+            <p className="text-[10px] font-extrabold uppercase tracking-wider text-ink-2 mb-1.5 px-0.5">
+              Loncat Cepat ({filteredItems.length} soal, halaman {page})
             </p>
             <div className="flex flex-wrap gap-1.5 max-h-24 overflow-y-auto">
-              {filteredItems.map(({ entry, evalResult }) => (
+              {pageItems.map(({ entry, evalResult }) => (
                 <button
                   key={entry.uid}
                   type="button"
@@ -702,9 +713,9 @@ export default function QuestionReviewExplorer({
 
         {/* Question Study Cards */}
         {filteredItems.length === 0 ? (
-          <div className="rounded-2xl border border-slate-800 bg-[#131c31] py-12 px-4 text-center">
-            <BookOpen className="w-8 h-8 text-slate-500 mx-auto mb-2" />
-            <p className="font-display font-extrabold text-sm text-slate-200">
+          <div className="rounded-2xl border border-line bg-surface py-12 px-4 text-center">
+            <BookOpen className="w-8 h-8 text-ink-2 mx-auto mb-2" />
+            <p className="font-display font-extrabold text-sm text-ink">
               Tidak ada soal yang cocok dengan filter ini
             </p>
             <button
@@ -715,14 +726,21 @@ export default function QuestionReviewExplorer({
                 setTopicFilter('ALL');
                 setSearchQuery('');
               }}
-              className="mt-3 px-4 py-1.5 rounded-xl bg-[#18233d] border border-slate-700 text-xs font-bold text-sky-300 hover:border-sky-400 cursor-pointer"
+              className="mt-3 px-4 py-1.5 rounded-xl bg-surface-2 border border-line text-xs font-bold text-primary hover:border-sky-400 cursor-pointer"
             >
               Reset Semua Filter
             </button>
           </div>
         ) : (
           <div className="flex flex-col gap-3">
-            {filteredItems.map(({ entry }) => (
+            {totalPages > 1 && (
+              <div className="flex items-center justify-between gap-2 text-xs text-ink">
+                <button type="button" disabled={page === 1} onClick={() => goPage(page - 1)}>Sebelumnya</button>
+                <span>Halaman {page} / {totalPages}</span>
+                <button type="button" disabled={page === totalPages} onClick={() => goPage(page + 1)}>Berikutnya</button>
+              </div>
+            )}
+            {pageItems.map(({ entry }) => (
               <QuestionStudyCard
                 key={entry.uid}
                 entry={entry}
@@ -732,6 +750,13 @@ export default function QuestionReviewExplorer({
                 onToggleBookmark={() => handleToggleBookmark(entry.question.id)}
               />
             ))}
+            {totalPages > 1 && (
+              <div className="flex items-center justify-between gap-2 text-xs text-ink">
+                <button type="button" disabled={page === 1} onClick={() => goPage(page - 1)}>Sebelumnya</button>
+                <span>Halaman {page} / {totalPages}</span>
+                <button type="button" disabled={page === totalPages} onClick={() => goPage(page + 1)}>Berikutnya</button>
+              </div>
+            )}
           </div>
         )}
       </div>

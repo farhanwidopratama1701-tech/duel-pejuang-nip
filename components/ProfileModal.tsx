@@ -1,5 +1,6 @@
-﻿'use client';
+'use client';
 
+import Link from 'next/link';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { AlertCircle, CheckCircle2, Copy, Download, Heart, KeyRound, Loader2, LogOut, Shield, Upload, UserCheck, UserPlus, Users, X, Zap } from 'lucide-react';
@@ -40,6 +41,7 @@ import PlayerAvatar from './PlayerAvatar';
 import RankBadge from './RankBadge';
 
 interface ProfileModalProps {
+  embedded?: boolean;
   profile: PlayerProfile;
   onSave: (nextProfile: PlayerProfile, syncNotice?: string) => void;
   onRestoreProfile?: (nextProfile: PlayerProfile, syncNotice: string) => void;
@@ -67,7 +69,7 @@ const ROLE_UI: Record<Formasi, { tag: string; color: string; activeBg: string; i
   },
 };
 
-export default function ProfileModal({ profile, onSave, onRestoreProfile, onClose }: ProfileModalProps) {
+export default function ProfileModal({ profile, onSave, onRestoreProfile, onClose, embedded = false }: ProfileModalProps) {
   const [draftNickname, setDraftNickname] = useState(profile.nickname);
   const [draftFormasi, setDraftFormasi] = useState<Formasi>(profile.selectedFormasi);
   const [errorMsg, setErrorMsg] = useState('');
@@ -104,7 +106,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
   useEffect(() => {
     const timer = setTimeout(() => inputRef.current?.focus(), 60);
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && !savingLockRef.current) {
+      if (!embedded && e.key === 'Escape' && !savingLockRef.current) {
         onClose();
       }
     };
@@ -113,7 +115,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
       clearTimeout(timer);
       window.removeEventListener('keydown', onKeyDown);
     };
-  }, [onClose]);
+  }, [onClose, embedded]);
 
   useEffect(() => {
     if (!supabase) return;
@@ -438,10 +440,10 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
 
   return (
     <div
-      role="dialog"
-      aria-modal="true"
+      role={embedded ? undefined : 'dialog'}
+      aria-modal={embedded ? undefined : true}
       aria-labelledby="profile-modal-title"
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-inverse/50 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-sm"
+      className={embedded ? 'w-full' : 'fixed inset-0 z-[60] flex items-center justify-center bg-inverse/50 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-sm'}
       onClick={(e) => {
         if (e.target === e.currentTarget && !isSaving) {
           onClose();
@@ -451,7 +453,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
       <motion.div
         initial={{ opacity: 0, scale: 0.96, y: 12 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
-        className="w-full max-w-lg max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-[28px] border border-line bg-surface p-5 sm:p-6 shadow-2xl"
+        className={embedded ? 'w-full rounded-md border border-line bg-surface p-5 sm:p-6' : 'stitch-app w-full max-w-lg max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-md border-2 border-line bg-surface p-5 sm:p-6 shadow-[4px_4px_0_#172033]'}
       >
         {/* Header */}
         <div className="flex items-start justify-between gap-3 mb-4">
@@ -466,8 +468,9 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
             <p className="text-xs text-ink-2 mt-0.5">
               Perubahan berlaku konsisten di Beranda, Arena, Tryout, dan Leaderboard.
             </p>
+            {!embedded && <Link href="/profil" className="mt-2 inline-block text-xs font-bold text-primary underline">Buka halaman profil</Link>}
           </div>
-          <button
+          {!embedded && <button
             type="button"
             onClick={() => {
               if (!isSaving) {
@@ -480,7 +483,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
             className="w-9 h-9 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink-2 hover:text-ink cursor-pointer disabled:opacity-40 flex-shrink-0"
           >
             <X className="w-4 h-4" />
-          </button>
+          </button>}
         </div>
 
         {/* Identity Preview Card */}

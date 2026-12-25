@@ -8,6 +8,7 @@ import {
 } from '@/lib/tryoutLogic';
 import { computePassingGradeReadiness } from '@/lib/studyReview';
 import {
+  getPlayableQuestionBank,
   getReviewKeysForQuestionIdsAsync,
   loadServerPackQuestions,
   scoreTryoutAuthoritativelyAsync,
@@ -22,24 +23,26 @@ import {
 import type { Question } from '@/lib/types';
 
 describe('Multi-Track Tryout & 15k SKD Pool', () => {
-  it('draws 110 fresh SKD questions from the 15,000-question shard pool even when all core IDs are excluded', async () => {
-    const coreIds = new Set(
-      (questionsData as Question[]).filter(isPlayableQuestion).map((q) => q.id)
-    );
-    expect(coreIds.size).toBe(9338);
-
+  it('keeps the SKD quota and avoids used curated IDs when fresh items exist', async () => {
+    const coreIds = new Set(getPlayableQuestionBank().slice(0, 100).map((q) => q.id));
     const { selected, resetCategories } = await selectExamQuestionsFromServerAsync(coreIds, 'full');
     expect(selected).toHaveLength(110);
     expect(resetCategories).toHaveLength(0);
     expect(selected.filter((q) => q.kategori === 'TWK')).toHaveLength(30);
     expect(selected.filter((q) => q.kategori === 'TIU')).toHaveLength(35);
     expect(selected.filter((q) => q.kategori === 'TKP')).toHaveLength(45);
+    expect(new Set(selected.map((q) => q.id)).size).toBe(110);
     for (const q of selected) {
       expect(coreIds.has(q.id)).toBe(false);
       expect(q.jawaban).toBeNull();
       expect(q.pembahasan).toBe('');
       expect(q.tkpScores).toBeNull();
     }
+    const exhausted = await selectExamQuestionsFromServerAsync(
+      new Set(getPlayableQuestionBank().map((q) => q.id)), 'full'
+    );
+    expect(exhausted.selected).toHaveLength(110);
+    expect(exhausted.resetCategories).toEqual(['TWK', 'TIU', 'TKP']);
   }, 10_000);
 
   it('starts & authoritatively scores PPPK Pendidikan (145 Q, max 670, mixed 5-0 + 1-4 scale)', async () => {

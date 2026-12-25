@@ -10,6 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
+import { readCuratedSkd, SKD_SLUGS } from './curated-skd.mjs';
 import {
   ALL_ACTIVE_PACK_SLUGS,
   EXTRA_PATH,
@@ -92,6 +93,7 @@ function main() {
   ensureDirs();
 
   const skdBank = JSON.parse(fs.readFileSync(SKD_PATH, 'utf8'));
+  const curatedSkd = readCuratedSkd();
   const extraBank = JSON.parse(fs.readFileSync(EXTRA_PATH, 'utf8'));
 
   const seedsBySlug = new Map(ALL_ACTIVE_PACK_SLUGS.map((slug) => [slug, []]));
@@ -137,51 +139,57 @@ function main() {
   let totalWritten = 0;
 
   for (const slug of ALL_ACTIVE_PACK_SLUGS) {
-    const rawSeeds = seedsBySlug.get(slug) ?? [];
-    const collector = createPackCollector(slug, rawSeeds, cleanIds, cleanStems);
-    // Pastikan generator tidak menabrak seed slug BELAKANG yang belum diproses
-    const guardSeenIds = new Set([...cleanIds, ...globalSeenIds]);
-    const guardSeenStems = new Set([...cleanStems, ...globalSeenStems]);
-    const guardedCollector = {
-      ...collector,
-      tryAdd(q) {
-        if (!q || collector.count() >= TARGET_PER_MODULE) return false;
-        const st = normalizeQuestionIdentity(q);
-        if (guardSeenIds.has(q.id) || guardSeenStems.has(st)) return false;
-        const added = collector.tryAdd(q);
-        if (added) {
-          guardSeenIds.add(q.id);
-          guardSeenStems.add(st);
-        }
-        return added;
-      },
-    };
+    let items;
+    if (SKD_SLUGS.includes(slug)) {
+      items = curatedSkd[slug];
+    } else {
+      const rawSeeds = seedsBySlug.get(slug) ?? [];
+      const collector = createPackCollector(slug, rawSeeds, cleanIds, cleanStems);
+      // Pastikan generator tidak menabrak seed slug BELAKANG yang belum diproses
+      const guardSeenIds = new Set([...cleanIds, ...globalSeenIds]);
+      const guardSeenStems = new Set([...cleanStems, ...globalSeenStems]);
+      const guardedCollector = {
+        ...collector,
+        tryAdd(q) {
+          if (!q || collector.count() >= TARGET_PER_MODULE) return false;
+          const st = normalizeQuestionIdentity(q);
+          if (guardSeenIds.has(q.id) || guardSeenStems.has(st)) return false;
+          const added = collector.tryAdd(q);
+          if (added) {
+            guardSeenIds.add(q.id);
+            guardSeenStems.add(st);
+          }
+          return added;
+        },
+      };
 
-    const rng = createRng(`pejuang-nip-5k-${slug}-v1`);
-    const genFn = GENERATORS[slug];
-    if (!genFn) {
-      throw new Error(`Generator tidak ditemukan untuk modul '${slug}'`);
-    }
-    genFn(guardedCollector, rng);
+      const rng = createRng(`pejuang-nip-5k-${slug}-v1`);
+      const genFn = GENERATORS[slug];
+      if (!genFn) {
+        throw new Error(`Generator tidak ditemukan untuk modul '${slug}'`);
+      }
+      genFn(guardedCollector, rng);
 
-    const items = collector.items;
-    if (items.length !== TARGET_PER_MODULE) {
-      throw new Error(`Modul '${slug}' berhenti di ${items.length}/${TARGET_PER_MODULE} soal!`);
-    }
+      items = collector.items;
+      if (items.length !== TARGET_PER_MODULE) {
+        throw new Error(`Modul '${slug}' berhenti di ${items.length}/${TARGET_PER_MODULE} soal!`);
+      }
 
-    // Keep the standard 5,000-question generated pool intact, then append all
-    // licensed Sahatu source questions as additional playable questions.
-    const packIds = new Set(items.map((q) => q.id));
-    const packStems = new Set(items.map(normalizeQuestionIdentity));
-    for (const q of sourceAdditionsBySlug.get(slug) ?? []) {
-      const stem = normalizeQuestionIdentity(q);
-      if (!q?.id || !stem || packIds.has(q.id) || packStems.has(stem)) continue;
-      if (!q.jawaban && !(q.kategori === 'TKP' && q.tkpScores)) continue;
-      items.push(q);
-      packIds.add(q.id);
-      packStems.add(stem);
-      cleanIds.add(q.id);
-      cleanStems.add(stem);
+      // Keep the standard 5,000-question generated pool intact, then append all
+      // licensed Sahatu source questions as additional playable questions.
+      const packIds = new Set(items.map((q) => q.id));
+      const packStems = new Set(items.map(normalizeQuestionIdentity));
+      for (const q of sourceAdditionsBySlug.get(slug) ?? []) {
+        const stem = normalizeQuestionIdentity(q);
+        if (!q?.id || !stem || packIds.has(q.id) || packStems.has(stem)) continue;
+        if (!q.jawaban && !(q.kategori === 'TKP' && q.tkpScores)) continue;
+        items.push(q);
+        packIds.add(q.id);
+        packStems.add(stem);
+        cleanIds.add(q.id);
+        cleanStems.add(stem);
+      }
+
     }
 
     const outFile = path.join(PACKS_DIR, `${slug}.json`);

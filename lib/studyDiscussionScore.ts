@@ -3,7 +3,7 @@ import { hasWeightedOptionScores } from '@/lib/gameLogic';
 
 export type StudyAnswers = Record<string, string>;
 
-export function scoreStudyDiscussion(questions: Question[], answers: StudyAnswers) {
+export function scoreStudyDiscussion(questions: Pick<Question, 'id' | 'kategori' | 'jawaban' | 'tkpScores' | 'scoreScale'>[], answers: StudyAnswers) {
   const groups = {
     TWK: { score: 0, max: 0 },
     TIU: { score: 0, max: 0 },

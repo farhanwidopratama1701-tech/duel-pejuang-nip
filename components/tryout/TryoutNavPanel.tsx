@@ -86,8 +86,8 @@ export function TryoutNavPanelGrid({
 
     if (isCurrent) return 'bg-primary text-on-primary border-primary ring-2 ring-primary/25';
     if (!slot) return 'bg-surface text-ink-2 border-line hover:bg-surface-2 hover:text-ink';
-    if (slot.status === 'flagged') return 'bg-warning-soft text-on-warning-soft border-warning/50';
-    if (slot.answer !== null) return 'bg-success text-on-success border-success';
+    if (slot.status === 'flagged') return 'bg-secondary text-ink border-[#172033]';
+    if (slot.answer !== null) return 'bg-[#75ddb0] text-[#172033] border-[#172033]';
     return 'bg-surface text-ink-2 border-line hover:bg-surface-2 hover:text-ink';
   }
 
@@ -130,7 +130,7 @@ export function TryoutNavPanelGrid({
                     key={idx}
                     type="button"
                     onClick={() => onSelect(idx)}
-                    className={`w-full h-9 rounded-xl border font-mono-tabular font-semibold text-xs transition-all active:scale-95 cursor-pointer ${getButtonStyle(idx)}`}
+                    className={`w-full h-10 rounded-md border font-mono-tabular font-semibold text-xs transition-all active:scale-95 cursor-pointer ${getButtonStyle(idx)}`}
                   >
                     {idx + 1}
                   </button>

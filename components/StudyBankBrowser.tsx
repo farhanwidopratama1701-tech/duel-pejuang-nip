@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Image from 'next/image';
 import {
   Bookmark,
@@ -25,6 +25,7 @@ import {
   parseExplanationSections,
 } from '@/lib/studyReview';
 import { playSound } from '@/lib/soundEffects';
+import { browseSkd, practiceSkd, type SkdBrowseResult } from '@/lib/skdClient';
 
 interface StudyBankBrowserProps {
   questions: Question[];
@@ -33,6 +34,7 @@ interface StudyBankBrowserProps {
   onStartFilteredPractice: (title: string, pool: Question[]) => void;
   initialPilar?: 'ALL' | Kategori;
   hidePilarTabs?: boolean;
+  skdScope?: { source?: string; model?: string };
 }
 
 const PAGE_SIZE = 15;
@@ -56,6 +58,7 @@ export default function StudyBankBrowser({
   onStartFilteredPractice,
   initialPilar = 'ALL',
   hidePilarTabs = false,
+  skdScope,
 }: StudyBankBrowserProps) {
   const [pilar, setPilar] = useState<'ALL' | Kategori>(initialPilar);
   const [topic, setTopic] = useState<string>('ALL');
@@ -64,8 +67,41 @@ export default function StudyBankBrowser({
   const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>({});
   const [selectedAnswers, setSelectedAnswers] = useState<Record<string, string>>({});
   const sectionTopRef = useRef<HTMLDivElement>(null);
+  const [remote, setRemote] = useState<SkdBrowseResult | null>(null);
+  const [remoteError, setRemoteError] = useState('');
+  const [remoteLoading, setRemoteLoading] = useState(false);
+  const [retry, setRetry] = useState(0);
+  const [reviewOnly, setReviewOnly] = useState(false);
+  const remoteEnabled = Boolean(skdScope);
+  const source = skdScope?.source;
+  const model = skdScope?.model;
+  useEffect(() => {
+    if (!remoteEnabled) return;
+    const controller = new AbortController();
+    setRemoteLoading(true);
+    setRemoteError('');
+    const timer = window.setTimeout(() => {
+      browseSkd({ kategori: pilar, source, model, topic, search: query, page, review: reviewOnly }, controller.signal)
+        .then((data) => {
+          if (controller.signal.aborted) return;
+          setRemote(data);
+          if (data.page !== page) setPage(data.page);
+        })
+        .catch(() => {
+          if (!controller.signal.aborted) setRemoteError('Gagal memuat bank soal.');
+        })
+        .finally(() => {
+          if (!controller.signal.aborted) setRemoteLoading(false);
+        });
+    }, query ? 200 : 0);
+    return () => {
+      window.clearTimeout(timer);
+      controller.abort();
+    };
+  }, [remoteEnabled, source, model, pilar, topic, query, page, retry, reviewOnly]);
 
   const availableTopics = useMemo(() => {
+    if (remoteEnabled) return remote?.topics ?? [];
     const map = new Map<string, { key: string; kategori: Kategori; shortLabel: string; label: string; count: number }>();
     for (const q of questions) {
       if (pilar !== 'ALL' && q.kategori !== pilar) continue;
@@ -85,7 +121,7 @@ export default function StudyBankBrowser({
       }
     }
     return Array.from(map.values()).sort((a, b) => a.label.localeCompare(b.label, 'id'));
-  }, [questions, pilar]);
+  }, [questions, pilar, remoteEnabled, remote]);
 
   const groupedTopics = useMemo(() => {
     const groups: { kategori: Kategori; items: typeof availableTopics }[] = [];
@@ -99,6 +135,7 @@ export default function StudyBankBrowser({
   const effectiveTopic = availableTopics.some((t) => t.key === topic) ? topic : 'ALL';
 
   const filtered = useMemo(() => {
+    if (remoteEnabled) return remote?.questions ?? [];
     const qLower = query.trim().toLowerCase();
     return questions.filter((q) => {
       if (pilar !== 'ALL' && q.kategori !== pilar) return false;
@@ -113,14 +150,17 @@ export default function StudyBankBrowser({
       }
       return true;
     });
-  }, [questions, pilar, effectiveTopic, query]);
+  }, [questions, pilar, effectiveTopic, query, remoteEnabled, remote]);
 
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const totalPages = remoteEnabled ? remote?.totalPages ?? 1 : Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
   const pageItems = useMemo(() => {
+    if (remoteEnabled) return remote?.questions ?? [];
     const start = (safePage - 1) * PAGE_SIZE;
     return filtered.slice(start, start + PAGE_SIZE);
-  }, [filtered, safePage]);
+  }, [filtered, safePage, remoteEnabled, remote]);
+  const resultCount = remoteEnabled ? remote?.total ?? 0 : filtered.length;
+  const scopeCount = remoteEnabled ? availableTopics.reduce((sum, item) => sum + item.count, 0) : questions.length;
 
   const goPage = (nextPage: number) => {
     playSound('click');
@@ -153,13 +193,23 @@ export default function StudyBankBrowser({
             Jelajahi Bank Soal &amp; Pembahasan
           </p>
           <p className="text-xs text-ink-2 mt-0.5">
-            Pilih subtopik di bawah untuk belajar terarah dari total {questions.length.toLocaleString('id-ID')} soal aktif.
+            Pilih subtopik di bawah untuk belajar terarah dari total {scopeCount.toLocaleString('id-ID')} soal aktif.
           </p>
         </div>
         <span className="text-xs font-semibold px-3 py-1 rounded-full bg-primary-soft text-on-primary-soft tabular-nums">
-          {filtered.length.toLocaleString('id-ID')} soal cocok
+          {resultCount.toLocaleString('id-ID')} soal cocok
         </span>
       </div>
+
+      {remoteEnabled && (
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <button type="button" onClick={() => { setReviewOnly(false); setPage(1); setTopic('ALL'); }}
+            className={reviewOnly ? 'text-ink-2' : 'font-bold text-primary'}>Soal aktif</button>
+          <button type="button" onClick={() => { setReviewOnly(true); setPage(1); setTopic('ALL'); }}
+            className={reviewOnly ? 'font-bold text-primary' : 'text-ink-2'}>Perlu verifikasi</button>
+          {reviewOnly && <span className="text-ink-2">Pratinjau sumber, belum digunakan untuk latihan atau penilaian.</span>}
+        </div>
+      )}
 
       {/* Grouped Subtopic Chips Picker (TWK / TIU / TKP) */}
       {availableTopics.length > 1 && (
@@ -177,7 +227,7 @@ export default function StudyBankBrowser({
                   : 'bg-surface border-line text-ink-2 hover:bg-surface-2 hover:text-ink'
               }`}
             >
-              Semua Topik ({questions.length.toLocaleString('id-ID')})
+              Semua Topik ({scopeCount.toLocaleString('id-ID')})
             </button>
           </div>
 
@@ -273,25 +323,35 @@ export default function StudyBankBrowser({
           </div>
         </div>
 
-        {filtered.length > 0 && (
+        {resultCount > 0 && !(remoteEnabled && reviewOnly) && (
           <button
             type="button"
             onClick={() => {
               playSound('click');
-              onStartFilteredPractice(practiceTitle, filtered);
+              if (remoteEnabled) {
+                void practiceSkd({ kategori: pilar, source, model, topic: effectiveTopic, search: query })
+                  .then((items) => onStartFilteredPractice(practiceTitle, items))
+                  .catch(() => setRemoteError('Gagal menyiapkan latihan.'));
+              } else onStartFilteredPractice(practiceTitle, filtered);
             }}
             className="w-full py-2.5 px-4 rounded-full bg-primary hover:bg-inverse text-on-primary font-semibold text-xs flex items-center justify-center gap-2 transition-colors cursor-pointer"
           >
             <Play className="w-3.5 h-3.5" />
             {activeTopicInfo
-              ? `Latih Santai ${Math.min(10, filtered.length)} Soal · ${activeTopicInfo.shortLabel}`
-              : `Latih Santai ${Math.min(10, filtered.length)} Soal dari Filter Ini`}
+              ? `Latih Santai ${Math.min(10, resultCount)} Soal · ${activeTopicInfo.shortLabel}`
+              : `Latih Santai ${Math.min(10, resultCount)} Soal dari Filter Ini`}
           </button>
         )}
       </div>
 
       {/* Results List */}
-      {pageItems.length === 0 ? (
+      {remoteError ? (
+        <div className="text-xs text-ink-2">
+          {remoteError} <button type="button" onClick={() => setRetry((n) => n + 1)}>Coba lagi</button>
+        </div>
+      ) : remoteEnabled && remoteLoading ? (
+        <p className="text-xs text-ink-2">Memuat soal…</p>
+      ) : pageItems.length === 0 ? (
         <div className="rounded-[18px] bg-background border border-line py-8 px-4 text-center">
           <p className="text-xs font-semibold text-ink-2">Tidak ada soal yang cocok dengan pencarianmu.</p>
           <button
@@ -315,7 +375,7 @@ export default function StudyBankBrowser({
             const isBookmarked = bookmarkedIds.includes(q.id);
             const subLabel = formatSubkategori(q.subkategori) || q.kategori;
             const selectedAnswer = selectedAnswers[q.id] ?? null;
-            const ev = isOpen && selectedAnswer
+            const ev = isOpen && selectedAnswer && !reviewOnly
               ? evaluateReviewEntry({ uid: q.id, number: globalNo, question: q, chosen: selectedAnswer })
               : null;
             const sections = ev ? parseExplanationSections(q.pembahasan) : [];
@@ -347,6 +407,11 @@ export default function StudyBankBrowser({
                         </span>
                       </div>
                       <QuestionSourceStatus question={q} />
+                      {remoteEnabled && reviewOnly && (
+                        <p className="text-[11px] font-medium text-warning">
+                          Perlu verifikasi · {(remote?.reviewReasons?.[q.id] ?? []).join(', ')}
+                        </p>
+                      )}
                       {isOpen ? (
                         <div className="text-xs sm:text-sm font-medium text-ink leading-snug">
                           <RichMathText text={q.pertanyaan} />
@@ -362,7 +427,7 @@ export default function StudyBankBrowser({
                     </span>
                   </button>
 
-                  <button
+                  {!reviewOnly && <button
                     type="button"
                     onClick={() => onToggleBookmark(q.id)}
                     aria-label={isBookmarked ? 'Hapus bookmark soal' : 'Simpan soal sulit'}
@@ -373,7 +438,7 @@ export default function StudyBankBrowser({
                     }`}
                   >
                     <Bookmark className={`w-3.5 h-3.5 ${isBookmarked ? 'fill-warning' : ''}`} />
-                  </button>
+                  </button>}
                 </div>
 
                 {isOpen && (
@@ -401,6 +466,7 @@ export default function StudyBankBrowser({
                           <button
                             key={k}
                             type="button"
+                            disabled={remoteEnabled && reviewOnly}
                             onClick={() => {
                               const result = evaluateReviewEntry({ uid: q.id, number: globalNo, question: q, chosen: k });
                               setSelectedAnswers((prev) => ({ ...prev, [q.id]: k }));
@@ -440,7 +506,12 @@ export default function StudyBankBrowser({
                       })}
                     </div>
 
-                    {!selectedAnswer && (
+                    {remoteEnabled && reviewOnly ? (
+                      <div className="rounded-xl border border-line p-3 text-xs text-ink-2">
+                        <p className="font-semibold">Pembahasan sumber yang belum terverifikasi</p>
+                        <RichMathText text={q.pembahasan || 'Pembahasan tidak tersedia.'} />
+                      </div>
+                    ) : !selectedAnswer && (
                       <p className="rounded-xl border border-primary/15 bg-primary-soft/30 px-3 py-2 text-xs font-medium text-ink-2">
                         Pilih jawabanmu untuk melihat kunci dan pembahasan. Kamu masih bisa mengganti pilihan setelahnya.
                       </p>

@@ -1,6 +1,7 @@
 ﻿'use client';
 
 import { useEffect, useState } from 'react';
+import TryoutConfirmation from './TryoutConfirmation';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Play, Users, Clock, BookOpen, TrendingUp, RotateCcw, Trash2, Loader2, AlertCircle, FileSearch, Calendar, Trophy, Target, Layers } from 'lucide-react';
 import {
@@ -318,6 +319,7 @@ export default function TryoutMenuView({
   startError = '',
   onClearStartError,
 }: TryoutMenuViewProps) {
+  const [confirmOpen, setConfirmOpen] = useState(false);
   const [selectedTrack, setSelectedTrack] = useState<TryoutTrackCategory>('skd-cpns');
   const [selectedMode, setSelectedMode] = useState<TryoutMode>('full');
   const [selectedFocus, setSelectedFocus] = useState<TryoutFocusCluster>('all');
@@ -385,10 +387,9 @@ export default function TryoutMenuView({
         .join(' · ');
 
   const visibleModes = activeTrackGroup.modes;
-  const modeGridClass = visibleModes.length === 4 ? 'grid-cols-2' : 'grid-cols-2 sm:grid-cols-3';
 
   return (
-    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
+    <div className="stitch-tryout flex flex-col gap-5">
       {/* Header */}
       <div className="flex items-center gap-3">
         <button
@@ -402,8 +403,8 @@ export default function TryoutMenuView({
           <ArrowLeft className="w-4 h-4" />
         </button>
         <div>
-          <h1 className="font-display font-black text-lg text-ink leading-none">Tryout CAT BKN</h1>
-          <p className="text-[11px] font-bold text-amber-400 mt-0.5">
+          <h1 className="font-display text-2xl font-bold text-ink leading-tight sm:text-[28px]">Simulasi Ujian CAT</h1>
+          <p className="text-sm text-ink-2 mt-1">
             {activeModeCfg.label} · {activeModeCfg.composition.TOTAL} soal · {durationMinutes} menit
           </p>
         </div>
@@ -452,16 +453,11 @@ export default function TryoutMenuView({
         </motion.div>
       )}
 
-      {/* Layout utama 2-kolom di desktop agar pemilih paket + tombol Mulai tampil bersamaan di atas lipatan */}
-      <div className="flex flex-col gap-4 lg:grid lg:grid-cols-[1.14fr_0.86fr] lg:gap-4 lg:items-start">
-        {/* Kolom kiri: Pemilih Track/Paket & Event Tryout Akbar */}
-        <div className="flex flex-col gap-4 min-w-0">
-          {/* Pemilih Track & Mode Tryout */}
-          <div className="rounded-2xl border border-line bg-surface p-3.5 sm:p-4">
+      <div className="border-b border-[#8890a8] pb-4">
             <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2 mb-2">
               Pilih Jalur Seleksi CASN &amp; Kedinasan
             </p>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 mb-3.5">
+            <div className="flex flex-wrap gap-2">
               {TRYOUT_TRACK_GROUPS.map((group) => {
                 const isTrackActive = selectedTrack === group.track;
                 return (
@@ -477,10 +473,10 @@ export default function TryoutMenuView({
                       setSelectedFocus('all');
                       setSelectedSource('all');
                     }}
-                    className={`min-h-[44px] rounded-xl border px-2.5 py-2 text-left transition-all cursor-pointer min-w-0 ${
+                    className={`min-h-[44px] rounded-md border-2 px-4 py-2 text-left transition-all cursor-pointer ${
                       isTrackActive
-                        ? 'border-amber-500 bg-amber-500/15 text-amber-900 shadow-sm'
-                        : 'border-line/70 bg-surface-2 text-ink-2 hover:bg-surface-2'
+                        ? 'border-[#172033] bg-secondary text-ink shadow-[3px_3px_0_#172033]'
+                        : 'border-[#172033] bg-surface text-ink hover:bg-surface-2'
                     }`}
                   >
                     <p className="font-display font-black text-xs leading-tight truncate">{group.label}</p>
@@ -490,45 +486,43 @@ export default function TryoutMenuView({
               })}
             </div>
 
-            <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2 mb-2">
-              Pilih Paket Tryout · {activeTrackGroup.poolLabel}
-            </p>
-            <div className={`grid ${modeGridClass} gap-2`}>
-              {visibleModes.map((modeKey, idx) => {
+      </div>
+
+      {/* Layout utama 2-kolom di desktop agar pemilih paket + tombol Mulai tampil bersamaan di atas lipatan */}
+      <div className="flex flex-col gap-4 lg:grid lg:grid-cols-[1.14fr_0.86fr] lg:gap-4 lg:items-start">
+        {/* Kolom kiri: Pemilih Track/Paket & Event Tryout Akbar */}
+        <div className="flex flex-col gap-4 min-w-0">
+          {/* Pemilih Track & Mode Tryout */}
+          <div className="rounded-md bg-surface">
+            <h2 className="mb-3 font-display text-xl font-bold text-ink">
+              1. Pilih Paket Tryout · {activeTrackGroup.poolLabel}
+            </h2>
+            <div className="stitch-package-list">
+              {visibleModes.map((modeKey) => {
                 const cfg = TRYOUT_MODE_INFO[modeKey];
-                const isActive = selectedMode === modeKey;
-                const spanClass =
-                  idx === 0 && visibleModes.length === 5
-                    ? 'col-span-2 sm:col-span-2'
-                    : idx === 0 && visibleModes.length === 7
-                      ? 'col-span-2 sm:col-span-3'
-                      : '';
+                const active = selectedMode === modeKey;
                 return (
-                  <button
-                    key={modeKey}
-                    type="button"
-                    onClick={() => {
-                      playSound('click');
-                      onClearStartError?.();
-                      setSelectedMode(modeKey);
-                      setSelectedFocus('all');
-                      setSelectedSource('all');
-                    }}
-                    className={`min-h-[46px] rounded-xl border px-3 py-2 text-left transition-all cursor-pointer min-w-0 ${spanClass} ${
-                      isActive
-                        ? 'border-sky-500 bg-sky-500/15 text-sky-900 shadow-sm'
-                        : 'border-line bg-surface-2 text-ink-2 hover:bg-primary-soft'
-                    }`}
-                  >
-                    <p className="font-display font-black text-xs leading-tight truncate">{cfg.shortLabel}</p>
-                    <p className="text-[10px] text-ink-2 mt-0.5 truncate">
-                      {cfg.composition.TOTAL} soal · {Math.round(cfg.durationSeconds / 60)} menit
-                    </p>
+                  <button key={modeKey} type="button" aria-pressed={active} onClick={() => {
+                    playSound('click');
+                    onClearStartError?.();
+                    setSelectedMode(modeKey);
+                    setSelectedFocus('all');
+                    setSelectedSource('all');
+                  }} className={`stitch-package-row ${active ? 'is-selected' : ''}`}>
+                    <span className="min-w-0">
+                      <span className="flex flex-wrap items-center gap-2 font-display text-base font-bold text-ink">
+                        {cfg.label}
+                        {active && <span className="rounded-sm border border-[#172033] bg-primary px-2 py-0.5 text-xs text-white">Terpilih</span>}
+                      </span>
+                      <span className="mt-1 block text-sm text-ink-2">{cfg.description}</span>
+                    </span>
+                    <span className="shrink-0 rounded-sm border border-[#172033] bg-background px-2 py-1 font-mono-tabular text-xs font-bold">
+                      {Math.round(cfg.durationSeconds / 60)} Menit
+                    </span>
                   </button>
                 );
               })}
             </div>
-            <p className="text-[11px] text-ink-2 mt-2.5 leading-relaxed">{activeModeCfg.description}</p>
 
             {/* Sumber Soal SKB Prakom: Bank SKB vs Irit Tech ID */}
             {selectedMode === 'skb-komputer' && (
@@ -606,7 +600,7 @@ export default function TryoutMenuView({
                         }}
                         className="w-full rounded-lg border border-line bg-background px-2 py-2 text-[11px] font-semibold text-ink"
                       >
-                        <option value="model-lama">Model Lama</option>
+                        <option value="model-lama">Semua sumber SKD</option>
                         <option value="yudi">CPNS by Yudi</option>
                         <option value="mixed">Campuran</option>
                         <option value="tegar">Tegar / Sahatu</option>
@@ -648,6 +642,7 @@ export default function TryoutMenuView({
                     );
                   })}
                 </div>
+                <p className="text-[10px] text-ink-2 mt-1.5">Jika soal fokus kurang, sisa kuota diisi dari kategori yang sama.</p>
               </div>
             ) : (
               <div className="mt-2.5 rounded-xl bg-surface-2/60 border border-line/90 px-3 py-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-semibold text-ink-2">
@@ -716,9 +711,9 @@ export default function TryoutMenuView({
         </div>
 
         {/* Kolom kanan: Tombol Aksi Utama & Spesifikasi Ujian */}
-        <div className="flex flex-col gap-4 min-w-0">
+        <div className="stitch-tryout-summary flex flex-col gap-4 min-w-0">
           {/* Primary Action Buttons */}
-          <div className="flex flex-col gap-2.5">
+          <div className="stitch-tryout-actions flex flex-col gap-2.5">
             {startError && (
               <div
                 role="alert"
@@ -752,15 +747,10 @@ export default function TryoutMenuView({
               onClick={() => {
                 if (isStartingSolo) return;
                 playSound('click');
-                onStartSolo(
-                  selectedMode,
-                  activeFocusOption?.id ?? 'all',
-                  isSkdSelected || selectedMode === 'skb-komputer' ? selectedSource : 'all',
-                  isSkdSelected ? sourceSelection : undefined
-                );
+                setConfirmOpen(true);
               }}
               whileTap={!isStartingSolo ? { y: 4 } : undefined}
-              className="flex w-full cursor-pointer items-center gap-3.5 rounded-2xl bg-sky-500 hover:bg-sky-400 border-b-[5px] border-sky-700 active:border-b-0 px-4 sm:px-5 py-3.5 sm:py-4 text-left text-white disabled:opacity-65 disabled:cursor-not-allowed"
+              className="flex w-full cursor-pointer items-center gap-3.5 rounded-md bg-primary hover:bg-primary border-2 border-[#172033] shadow-[3px_3px_0_#172033] px-4 sm:px-5 py-3.5 sm:py-4 text-left text-white disabled:opacity-65 disabled:cursor-not-allowed"
             >
               <div className="w-11 h-11 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0">
                 {isStartingSolo ? (
@@ -773,7 +763,7 @@ export default function TryoutMenuView({
                 <p className="font-display font-black text-sm sm:text-base leading-tight">
                   {isStartingSolo ? 'MENYIAPKAN TRYOUT…' : `MULAI ${activeModeCfg.label.toUpperCase()}`}
                 </p>
-                <p className="text-[11px] sm:text-xs font-bold text-sky-50/85 mt-0.5">
+                <p className="text-[11px] sm:text-xs font-bold text-white/90 mt-0.5">
                   {isStartingSolo
                     ? `Mengambil ${activeModeCfg.composition.TOTAL} soal & menyusun paket ujian`
                     : `${activeModeCfg.composition.TOTAL} soal · ${durationMinutes} menit · soal acak tidak terulang`}
@@ -803,9 +793,8 @@ export default function TryoutMenuView({
 
           {/* Info Simulasi */}
           <div className="rounded-2xl border border-line bg-surface p-4">
-            <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2 mb-3">
-              Spesifikasi Ujian
-            </p>
+            <h2 className="mb-3 font-display text-lg font-bold text-ink">Ringkasan Paket Terpilih</h2>
+            <p className="mb-3 border-y border-[#8890a8] py-3 text-sm font-bold text-ink">{activeModeCfg.label}</p>
             <div className="grid grid-cols-2 gap-2">
               {[
                 {
@@ -872,6 +861,15 @@ export default function TryoutMenuView({
           </div>
         </div>
       </div>
+
+      {confirmOpen && <TryoutConfirmation config={activeModeCfg}
+        sources={isSkdSelected ? sourceSelection : undefined} busy={isStartingSolo}
+        onCancel={() => setConfirmOpen(false)} onConfirm={() => {
+          setConfirmOpen(false);
+          onStartSolo(selectedMode, activeFocusOption?.id ?? 'all',
+            isSkdSelected || selectedMode === 'skb-komputer' ? selectedSource : 'all',
+            isSkdSelected ? sourceSelection : undefined);
+        }} />}
 
       {/* Statistik + Tren + Bedah Soal */}
       {riwayat.length > 0 && (

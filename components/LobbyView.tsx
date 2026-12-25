@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useEffect, useState, useRef } from 'react';
 import dynamic from 'next/dynamic';
@@ -245,7 +245,7 @@ export default function LobbyView({
   const selectedInitialHp = getInitialHp(profile.selectedFormasi);
 
   return (
-    <div className="flex flex-col gap-3.5 p-4 pb-5 md:p-6 bg-background backdrop-blur-[2px] md:bg-surface md:rounded-[24px] md:border md:border-line">
+    <div className="stitch-screen flex flex-col gap-5">
       {/* ── Header ── */}
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
@@ -261,7 +261,7 @@ export default function LobbyView({
             <ArrowLeft className="w-4 h-4" />
           </button>
           <div>
-            <h1 className="font-display font-black text-lg text-ink leading-none">Arena Mabar</h1>
+            <h1 className="font-display text-2xl font-bold text-ink leading-tight sm:text-[28px]">Arena Mabar</h1>
             <p className="text-[11px] font-bold text-ink-2 mt-0.5">Pilih mode tim &amp; mulai pertandingan</p>
           </div>
         </div>
@@ -647,7 +647,7 @@ export default function LobbyView({
 
                 {/* Direktori Room Terbuka */}
                 {isSupabaseConfigured && (
-                  <div className="rounded-xl border border-line bg-background p-3">
+                  <div data-testid="arena-open-rooms" className="rounded-xl border border-line bg-background p-3">
                     <div className="flex items-center justify-between gap-2 mb-2">
                       <span className="flex items-center gap-1.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-emerald-700">
                         <Globe className="w-3.5 h-3.5" />
@@ -664,6 +664,7 @@ export default function LobbyView({
                         {openRooms.slice(0, 6).map((room) => (
                           <div
                             key={room.roomCode}
+                            data-testid="arena-open-room"
                             className="flex items-center justify-between gap-2 rounded-lg bg-surface border border-line px-2.5 py-2"
                           >
                             <div className="min-w-0">

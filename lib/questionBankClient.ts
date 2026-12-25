@@ -1,11 +1,12 @@
 import { isPlayableQuestion } from './gameLogic';
+import { loadSkdOverview, lookupQuestions } from './skdClient';
 import type {
   Question,
   QuestionBankManifest,
   QuestionPackSlug,
   StudyCatalogManifest,
 } from './types';
-import { getPackSlugsForTryoutMode, type TryoutMode, type TryoutQuestion } from './tryoutTypes';
+import { getPackSlugsForTryoutMode, isSkdTryoutMode, type TryoutMode, type TryoutQuestion } from './tryoutTypes';
 import { inferPackSlugsFromQuestionIds } from './tryoutLogic';
 
 const IDB_DB_NAME = 'duel-pejuang-nip-bank';
@@ -213,84 +214,27 @@ export async function loadQuestionPack(
   };
 }
 
-/**
- * Muat 5.000+ bank soal SKD lewat cache IndexedDB berversi atau shard paralel per pilar (/api/questions/[pack]),
- * dengan fallback aman ke /api/questions agar ringan di seluler maupun saat offline.
- */
+/** Load the small shared SKD preview. Full sessions are selected on the server. */
 export async function loadQuestionBank(): Promise<Question[]> {
-  if (cachedBank && cachedBank.length > 0) {
-    return cachedBank;
-  }
-  if (pendingBankPromise) {
-    return pendingBankPromise;
-  }
-
+  if (cachedBank?.length) return cachedBank;
+  if (pendingBankPromise) return pendingBankPromise;
   pendingBankPromise = (async () => {
-    const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 16_000);
     try {
-      const [idbRecord, manifest] = await Promise.all([
-        readIdbBank(),
-        fetchManifestWithTimeout(3_000),
-      ]);
-
-      // Jika IndexedDB masih segar sesuai versi manifest (atau sedang offline total), pakai instan!
-      if (idbRecord && idbRecord.questions.length > 0) {
-        const versionMatches = !manifest || idbRecord.version === manifest.version;
-        if (versionMatches) {
-          const playableCached = idbRecord.questions.filter(isPlayableQuestion);
-          if (playableCached.length > 0) {
-            cachedBank = playableCached;
-            cachedVersion = idbRecord.version;
-            return playableCached;
-          }
-        }
-      }
-
-      // Ambil 3 shard per pilar paralel agar payload dipecah ringan
-      let playable: Question[] = [];
-      let nextVersion = manifest?.version ?? `v-${Date.now()}`;
-
-      try {
-        const shardResults = await Promise.all(
-          PACK_LIST.map((pack) => loadQuestionPack(pack, controller.signal, manifest?.version))
-        );
-        playable = shardResults.flatMap((r) => r.questions);
-        const firstVer = shardResults.find((r) => r.version)?.version;
-        if (firstVer) nextVersion = firstVer;
-      } catch {
-        // Fallback aman ke endpoint agregat /api/questions
-        const res = await fetch('/api/questions', {
-          method: 'GET',
-          cache: 'no-store',
-          signal: controller.signal,
-        });
-        if (!res.ok) {
-          if (idbRecord?.questions?.length) {
-            const offlinePlayable = idbRecord.questions.filter(isPlayableQuestion);
-            cachedBank = offlinePlayable;
-            cachedVersion = idbRecord.version;
-            return offlinePlayable;
-          }
-          throw new Error(`HTTP ${res.status}`);
-        }
-        const json = (await res.json()) as { ok?: boolean; questions?: Question[] };
-        if (!json?.ok || !Array.isArray(json.questions)) {
-          throw new Error('Respons bank soal tidak valid');
-        }
-        playable = json.questions.filter(isPlayableQuestion);
-      }
-
-      cachedBank = playable;
-      cachedVersion = nextVersion;
-      scheduleIdbBankWrite({ version: nextVersion, savedAt: Date.now(), questions: playable });
-      return playable;
+      const overview = await loadSkdOverview();
+      cachedBank = overview.preview.filter(isPlayableQuestion);
+      cachedVersion = overview.version;
+      scheduleIdbBankWrite({ version: cachedVersion, savedAt: Date.now(), questions: cachedBank }, 'skd-preview-v1');
+      return cachedBank;
+    } catch (error) {
+      const offline = await readIdbBank('skd-preview-v1');
+      if (!offline?.questions.length) throw error;
+      cachedBank = offline.questions.filter(isPlayableQuestion);
+      cachedVersion = offline.version;
+      return cachedBank;
     } finally {
-      clearTimeout(timeoutId);
       pendingBankPromise = null;
     }
   })();
-
   return pendingBankPromise;
 }
 
@@ -462,6 +406,9 @@ export async function loadCatalogManifest(): Promise<StudyCatalogManifest | null
  * membuka workspace modul terkait, lengkap dengan cache IndexedDB per modul.
  */
 export async function loadModulePackQuestions(slug: string): Promise<Question[]> {
+  if (PACK_LIST.includes(slug as QuestionPackSlug)) {
+    return (await loadQuestionBank()).filter((q) => q.kategori.toLowerCase() === slug);
+  }
   const cached = cachedModulePacks.get(slug);
   if (cached && cached.length > 0) return cached;
 
@@ -562,6 +509,9 @@ function dedupeQuestionsById(lists: readonly (readonly Question[])[]): Question[
  * (mis. 15.000 SKD dari {twk,tiu,tkp}.json atau paket PPPK / Kedinasan / SKB).
  */
 export async function loadQuestionsForTryoutMode(mode: TryoutMode = 'full'): Promise<Question[]> {
+  if (isSkdTryoutMode(mode)) {
+    throw new Error('Paket SKD aktif harus dimuat melalui sesi tryout.');
+  }
   const slugs = getPackSlugsForTryoutMode(mode);
   const shardLists = await Promise.all(slugs.map((slug) => loadModulePackQuestions(slug)));
   const merged = dedupeQuestionsById(shardLists);
@@ -579,13 +529,27 @@ export async function loadQuestionsForIds(
   modeHint?: TryoutMode
 ): Promise<Question[]> {
   if (questionIds.length === 0) return [];
-  const slugs = inferPackSlugsFromQuestionIds(questionIds, modeHint);
-  const shardLists = await Promise.all(slugs.map((slug) => loadModulePackQuestions(slug)));
-  const needExtra = questionIds.some((id) => id.startsWith('ORIG-EXTRA-'));
-  const extraList = needExtra ? await loadExtraTrackQuestions() : [];
-  const merged = dedupeQuestionsById([...shardLists, extraList]);
-  if (merged.length > 0) return merged;
-
-  const fallbackLists = await Promise.all([loadQuestionBank(), loadExtraTrackQuestions()]);
-  return dedupeQuestionsById(fallbackLists);
+  try {
+    const found = await lookupQuestions(questionIds);
+    const byId = new Map(found.map((q) => [q.id, q]));
+    const missing = questionIds.filter((id) => !byId.has(id));
+    if (missing.length && modeHint && !isSkdTryoutMode(modeHint)) {
+      const slugs = inferPackSlugsFromQuestionIds(missing, modeHint);
+      const lists = await Promise.all(slugs.map((slug) => loadModulePackQuestions(slug)));
+      for (const q of lists.flat()) if (missing.includes(q.id)) byId.set(q.id, q);
+    }
+    return questionIds.flatMap((id) => {
+      const q = byId.get(id);
+      return q ? [q] : [];
+    });
+  } catch {
+    // Reuse already loaded data when a saved session is opened offline.
+    const byId = new Map([
+      ...(cachedBank ?? []), ...(cachedExtraTracks ?? []), ...Array.from(cachedModulePacks.values()).flat(),
+    ].map((q) => [q.id, q]));
+    return questionIds.flatMap((id) => {
+      const q = byId.get(id);
+      return q ? [q] : [];
+    });
+  }
 }

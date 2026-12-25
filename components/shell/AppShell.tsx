@@ -22,10 +22,10 @@ type View =
   | 'photobooth' | 'photobooth-wall' | 'arcade' | 'jadwal';
 
 // View full-screen (tanpa sidebar & bottom nav)
-const FULLSCREEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting', 'arcade'];
+const FULLSCREEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting'];
 
 // View game yang tetap mempertahankan atmosfer dark navy battle
-const DARK_ARENA_VIEWS: View[] = ['arena', 'waiting', 'arcade'];
+const DARK_ARENA_VIEWS: View[] = ['arena'];
 
 interface AppShellProps {
   currentView: View;
@@ -58,7 +58,7 @@ export default function AppShell({ currentView, profile, onNavigate, onOpenProfi
 
   return (
     <div
-      className={`relative min-h-[100dvh] flex flex-col lg:flex-row transition-colors duration-200 ${
+      className={`relative min-h-[100dvh] flex flex-col lg:flex-row transition-colors duration-200 ${isDarkArena ? '' : 'stitch-app'} ${
         isDarkArena ? 'bg-[#0b1120] text-slate-100' : 'bg-background text-ink'
       }`}
     >

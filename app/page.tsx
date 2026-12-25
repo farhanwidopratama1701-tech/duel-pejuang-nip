@@ -60,6 +60,7 @@ import {
 } from '@/lib/tryoutLogic';
 import { recordAkbarParticipation, selectAkbarExamQuestions } from '@/lib/tryoutAkbar';
 import { startTryoutExamFromServer, saveSesiToDB } from '@/lib/tryoutSupabase';
+import { lookupQuestions } from '@/lib/skdClient';
 import { calibrateBotDifficultyByRp, findOpenArenaRoomForQuickMatch } from '@/lib/openRoomsSupabase';
 import {
   getCachedQuestionBank,
@@ -172,10 +173,11 @@ export default function Home() {
   const [activeTryoutAutosave, setActiveTryoutAutosave] = useState<TryoutAutosave | null>(null);
   const questionBankRef = useRef<Question[]>([]);
   const [questionBank, setQuestionBank] = useState<Question[]>([]);
+  const [arenaSessionBank, setArenaSessionBank] = useState<Question[] | null>(null);
   const [isLoadingQuestions, setIsLoadingQuestions] = useState(false);
   const [questionsLoadError, setQuestionsLoadError] = useState('');
+  const [isArenaReconnecting, setIsArenaReconnecting] = useState(false);
 
-  const allTryoutQuestions = useMemo(() => toTryoutQuestions(questionBank), [questionBank]);
 
   const ensureQuestionBank = useCallback(async (): Promise<Question[]> => {
     if (questionBankRef.current.length > 0) {
@@ -459,6 +461,7 @@ export default function Home() {
   const subscribeArenaReconnectChannel = useCallback(
     (code: string) => {
       if (!supabase || !code || intentionalQuitRef.current || isBotRef.current) return;
+      setIsArenaReconnecting(true);
       if (reconnectTimerRef.current) clearTimeout(reconnectTimerRef.current);
       reconnectTimerRef.current = setTimeout(() => {
         if (!supabase || intentionalQuitRef.current || isBotRef.current || viewRef.current !== 'arena') {
@@ -474,6 +477,7 @@ export default function Home() {
         attachCombatListeners(nextChannel);
         nextChannel.subscribe((status) => {
           if (status === 'SUBSCRIBED') {
+            setIsArenaReconnecting(false);
             nextChannel.send({
               type: 'broadcast',
               event: 'match_resync_request',
@@ -481,6 +485,7 @@ export default function Home() {
             });
           } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
             if (!intentionalQuitRef.current && viewRef.current === 'arena') {
+              setIsArenaReconnecting(true);
               reconnectArenaChannelRef.current?.(code);
             }
           }
@@ -603,6 +608,7 @@ export default function Home() {
           joined = true;
           if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
           await ensureQuestionBank();
+          setArenaSessionBank(null);
           joiningRoomRef.current = false;
           setIsJoiningRoom(false);
           setJoinRoomError('');
@@ -656,6 +662,7 @@ export default function Home() {
           joined = true;
           if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
           await ensureQuestionBank();
+          setArenaSessionBank(null);
           joiningRoomRef.current = false;
           setIsJoiningRoom(false);
           setJoinRoomError('');
@@ -968,7 +975,15 @@ export default function Home() {
       setIsStartingBot(true);
 
       try {
-        const bank = await ensureQuestionBank();
+        let bank = await ensureQuestionBank();
+        const requestedIds = priorityQuestionIds?.length
+          ? priorityQuestionIds
+          : focus === 'review' ? getDueReviewQueueIds({ includeBookmarked: true }) : [];
+        if (requestedIds.length) {
+          const requested = await lookupQuestions(requestedIds.slice(0, 25));
+          const byId = new Map([...bank, ...requested].map((q) => [q.id, q]));
+          bank = [...byId.values()];
+        }
         if (bank.length === 0) {
           showProfileNotice('Gagal memuat bank soal untuk duel. Periksa koneksi lalu coba lagi.', 'info');
           startingBotRef.current = false;
@@ -1027,6 +1042,7 @@ export default function Home() {
           recentIds: loadDuelRecentIds(),
         });
         recordDuelRecentIds(order.map((idx) => bank[idx]?.id).filter((id): id is string => Boolean(id)));
+        setArenaSessionBank(order.map((idx) => bank[idx]));
         const safeSeconds = sanitizeArenaQuestionSeconds(questionSeconds);
         myTeamRef.current = 'A';
         myUserIdRef.current = myUid;
@@ -1039,7 +1055,7 @@ export default function Home() {
           type: 'START_BOT',
           myState,
           opponentState: botState,
-          questionOrder: order,
+          questionOrder: order.map((_, index) => index),
           difficulty,
           battleMode: mode,
           arenaFocus: focus,
@@ -1373,6 +1389,7 @@ export default function Home() {
 
   const handleStartRoomMatch = useCallback(
     async (fillWithBots: boolean) => {
+      setArenaSessionBank(null);
       const bank = await ensureQuestionBank();
       if (bank.length === 0) {
         showProfileNotice('Gagal memuat bank soal untuk memulai duel.', 'info');
@@ -1722,10 +1739,16 @@ export default function Home() {
       try {
         const userId = getOrCreateUserId();
 
-        // Ambil dari server API hanya untuk mode SKD umum / Akbar; mode Yudi & Campuran langsung pakai bank lokal
+        // SKD disiapkan di server agar hanya paket aktif yang dikirim ke perangkat.
         let selected: TryoutQuestion[] | null = null;
-        if (effectiveSourcePool === 'all' && !sourceSelection) {
-          selected = await startTryoutExamFromServer(userId, targetMode, focusCluster, akbarEdition);
+        if (isSkdTryoutMode(targetMode) || (effectiveSourcePool === 'all' && !sourceSelection)) {
+          selected = await startTryoutExamFromServer(
+            userId, targetMode, focusCluster, akbarEdition, effectiveSourcePool, sourceSelection
+          );
+        }
+        if (isSkdTryoutMode(targetMode) && !selected?.length) {
+          setStartTryoutError('Paket SKD belum dapat dimuat. Periksa koneksi lalu coba lagi.');
+          return;
         }
         if (!selected || selected.length === 0) {
           const packBank = await loadQuestionsForTryoutMode(akbarEdition ? 'full' : targetMode);
@@ -2109,7 +2132,7 @@ export default function Home() {
 
     // ── Tryout Room Lobby ──
     if (view === 'tryout-room') {
-      if (allTryoutQuestions.length === 0) {
+      if (questionBank.length === 0) {
         return (
           <PageTransition key="tryout-room-loading">
             <QuestionBankGate
@@ -2128,7 +2151,6 @@ export default function Home() {
             nickname={profile.nickname || 'Pejuang'}
             initialJoinCode={invitedTryoutRoomCode}
             onInitialJoinCodeConsumed={() => setInvitedTryoutRoomCode('')}
-            allQuestions={allTryoutQuestions}
             onStartExam={handleStartRoomExam}
             onBack={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
           />
@@ -2359,7 +2381,7 @@ export default function Home() {
       return (
         <PageTransition key="arena">
           <ArenaView
-            questions={questionBank}
+            questions={arenaSessionBank ?? questionBank}
             questionOrder={questionOrder}
             myState={myState}
             opponentState={opponentState}
@@ -2397,6 +2419,7 @@ export default function Home() {
             initialMatchHydration={gameState.arenaHydration}
             onMatchStateChange={handleArenaMatchStateChange}
             onRequestResync={handleArenaRequestResync}
+            isReconnecting={!isBot && isArenaReconnecting}
           />
         </PageTransition>
       );

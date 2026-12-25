@@ -1,11 +1,15 @@
 import { connection, NextResponse } from 'next/server';
-import { getPlayableQuestionBank } from '@/lib/server/questionBank';
+import { browseSkdQuestions } from '@/lib/server/skdBrowse';
 
-export async function GET() {
+export async function GET(request: Request) {
   await connection();
-  const questions = getPlayableQuestionBank();
+  const params = new URL(request.url).searchParams;
+  const page = browseSkdQuestions({
+    kategori: params.get('kategori') || undefined,
+    page: Number(params.get('page')) || 1,
+  });
   return NextResponse.json(
-    { ok: true, questions },
+    { ok: true, ...page },
     {
       headers: {
         'Cache-Control': 'no-store, max-age=0, must-revalidate',

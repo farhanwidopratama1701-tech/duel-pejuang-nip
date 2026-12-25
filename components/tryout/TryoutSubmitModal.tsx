@@ -69,6 +69,23 @@ export default function TryoutSubmitModal({
           </div>
         </div>
 
+        <div className="px-5 pb-4">
+          <p className="mb-2 text-xs font-bold text-ink-2">Nomor yang perlu diperiksa</p>
+          {unanswered === 0 && flagged === 0 ? (
+            <p className="text-sm text-success">Semua soal sudah dijawab tanpa tanda ragu.</p>
+          ) : (
+            <div className="grid max-h-32 grid-cols-8 gap-1.5 overflow-y-auto">
+              {answers.map((slot, index) => slot.answer === null || slot.status === 'flagged' ? (
+                <span key={index} title={slot.status === 'flagged' ? 'Ragu-ragu' : 'Belum dijawab'}
+                  className={'grid min-h-8 place-items-center rounded border text-xs font-bold ' +
+                    (slot.status === 'flagged' ? 'border-warning/40 bg-warning-soft text-on-warning-soft' : 'border-danger/30 bg-danger-soft text-on-danger-soft')}>
+                  {index + 1}
+                </span>
+              ) : null)}
+            </div>
+          )}
+        </div>
+
         {unanswered > 0 && (
           <div className="px-5 pb-1">
             <div className="bg-warning-soft border border-warning/30 rounded-[14px] p-3 text-xs text-on-warning-soft font-medium">

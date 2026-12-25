@@ -553,6 +553,17 @@ export function selectStratifiedPilarQuestions<
     : pilarItems;
   const activePool = focusedPool.length > 0 ? focusedPool : pilarItems;
 
+  // Prefer every available focused question before filling the remaining quota.
+  if (validForMode && focusedPool.length > 0 && focusedPool.length < count) {
+    const focused = pickRoundRobinBySubtopic(focusedPool, focusedPool.length, rng);
+    const focusedIds = new Set(focused.map((q) => q.id));
+    const rest = selectStratifiedPilarQuestions(
+      pilarItems.filter((q) => !focusedIds.has(q.id)), kategori, count - focused.length,
+      { usedIds, rng }
+    );
+    return { picked: shuffleArray([...focused, ...rest.picked], rng), usedReset: rest.usedReset };
+  }
+
   const freshItems = activePool.filter((q) => !usedIds.has(q.id));
   const usedReset = freshItems.length < count;
   const candidatePool = usedReset ? activePool : freshItems;
@@ -752,6 +763,58 @@ export function getWrongOrUnansweredQuestions(result: TryoutResult): TryoutQuest
   });
 }
 
+/** Select from the supplied curated SKD pool, respecting per-pillar source choices. */
+export function selectSkdQuestionsBySource<
+  T extends Pick<TryoutQuestion, 'id' | 'kategori' | 'subkategori' | 'sourceCollection'>,
+>(
+  pool: readonly T[],
+  mode: TryoutMode,
+  focusCluster: TryoutFocusCluster,
+  sourcePool: TryoutSourcePool,
+  sourceSelection: TryoutSourceSelection | undefined,
+  usedIds: ReadonlySet<string>,
+  rng: () => number = Math.random
+): { picked: T[]; resetCategories: Kategori[] } {
+  const composition = TRYOUT_MODE_INFO[mode].composition;
+  const picked: T[] = [];
+  const resetCategories: Kategori[] = [];
+  for (const kategori of ['TWK', 'TIU', 'TKP'] as const) {
+    const count = composition[kategori];
+    if (!count) continue;
+    const pillar = pool.filter((q) => q.kategori === kategori);
+    const yudi = pillar.filter((q) => q.sourceCollection === 'cpns-by-yudi');
+    const other = pillar.filter((q) => q.sourceCollection !== 'cpns-by-yudi');
+    const selection = sourceSelection?.[kategori] ?? sourcePool;
+    const chosen: T[] = [];
+    const chosenIds = new Set<string>();
+    const take = (items: readonly T[], amount: number) => {
+      if (amount <= 0) return;
+      const result = selectStratifiedPilarQuestions(
+        items.filter((q) => !chosenIds.has(q.id)), kategori, amount,
+        { usedIds, focusCluster, rng }
+      );
+      if (result.usedReset && !resetCategories.includes(kategori)) resetCategories.push(kategori);
+      for (const q of result.picked) {
+        if (chosenIds.has(q.id)) continue;
+        chosenIds.add(q.id);
+        chosen.push(q);
+      }
+    };
+    if (selection === 'yudi') take(yudi, count);
+    else if (selection === 'mixed') {
+      take(yudi, Math.ceil(count / 2));
+      take(other, count - chosen.length);
+    } else if (selection === 'tegar' || selection === 'sahatu-tiu' || selection === 'sahatu-twk') {
+      take(pillar.filter((q) => q.sourceCollection === 'sahatu-' + kategori.toLowerCase()), count);
+    } else take(pillar, count);
+    // A source may have fewer questions for a pillar than the configured quota.
+    // Fill only from the same curated SKD pool, without duplicate IDs.
+    take(pillar, count - chosen.length);
+    picked.push(...(selection === 'mixed' ? shuffleArray(chosen, rng) : chosen));
+  }
+  return { picked, resetCategories };
+}
+
 // ── Seleksi soal sesuai mode dari pool ──────────────────
 // Fase 1: Gunakan soal lokal, tracking via localStorage
 export function selectQuestionsLocal(
@@ -793,86 +856,9 @@ export function selectQuestionsLocal(
       historySet = new Set([...historySet].filter((id) => !resetIds.has(id)));
     }
   } else {
-    const composition = (TRYOUT_MODE_INFO[mode] ?? TRYOUT_MODE_INFO.full).composition;
-    const skdPool = playable.filter(
-      (q) => !q.moduleSlug || q.moduleSlug === 'twk' || q.moduleSlug === 'tiu' || q.moduleSlug === 'tkp'
-    );
-    const yudiPool = skdPool.filter(isYudiTryoutQuestion);
-    const legacyPool = skdPool.filter(
-      (q) => !isYudiTryoutQuestion(q) && q.sourceCollection !== 'sahatu-tiu' && q.sourceCollection !== 'sahatu-twk'
-    );
-    const sahatuTiuPool = skdPool.filter((q) => q.sourceCollection === 'sahatu-tiu');
-    const sahatuTwkPool = skdPool.filter((q) => q.sourceCollection === 'sahatu-twk');
-    const sahatuTkpPool = skdPool.filter((q) => q.sourceCollection === 'sahatu-tkp');
-
-    const pickFromPool = (pool: TryoutQuestion[], kat: Kategori, count: number): TryoutQuestion[] => {
-      if (count <= 0 || pool.length === 0) return [];
-      const res = selectStratifiedPilarQuestions(pool, kat, count, {
-        usedIds: historySet,
-        focusCluster,
-      });
-      if (res.usedReset) {
-        const pilarIds = new Set(pool.filter((q) => q.kategori === kat).map((q) => q.id));
-        historySet = new Set([...historySet].filter((id) => !pilarIds.has(id)));
-      }
-      return res.picked;
-    };
-
-    const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
-      if (count <= 0) return [];
-      const selectedSource = sourceSelection?.[kat] ?? sourcePool;
-      if (selectedSource === 'yudi' && yudiPool.length > 0) {
-        const picked = pickFromPool(yudiPool, kat, count);
-        if (picked.length < count) {
-          const pickedIds = new Set(picked.map((q) => q.id));
-          const extra = pickFromPool(
-            legacyPool.filter((q) => !pickedIds.has(q.id)),
-            kat,
-            count - picked.length
-          );
-          return [...picked, ...extra];
-        }
-        return picked;
-      }
-      if (selectedSource === 'mixed' && yudiPool.length > 0 && legacyPool.length > 0) {
-        const yudiTarget = Math.ceil(count / 2);
-        const legacyTarget = count - yudiTarget;
-        const pickedYudi = pickFromPool(yudiPool, kat, yudiTarget);
-        const pickedLegacy = pickFromPool(legacyPool, kat, legacyTarget);
-        const combined = shuffleArray([...pickedYudi, ...pickedLegacy]);
-        if (combined.length < count) {
-          const pickedIds = new Set(combined.map((q) => q.id));
-          const extra = pickFromPool(
-            legacyPool.filter((q) => !pickedIds.has(q.id)),
-            kat,
-            count - combined.length
-          );
-          return [...combined, ...extra];
-        }
-        return combined;
-      }
-      if (selectedSource === 'tegar' || selectedSource === 'sahatu-tiu' || selectedSource === 'sahatu-twk') {
-        const sourceQuestions = kat === 'TIU' ? sahatuTiuPool : kat === 'TWK' ? sahatuTwkPool : sahatuTkpPool;
-        const pool = sourceQuestions.length > 0 ? sourceQuestions : legacyPool;
-        const picked = pickFromPool(pool, kat, count);
-        if (picked.length < count) {
-          const pickedIds = new Set(picked.map((q) => q.id));
-          return [...picked, ...pickFromPool(
-            legacyPool.filter((q) => !pickedIds.has(q.id)),
-            kat,
-            count - picked.length
-          )];
-        }
-        return picked;
-      }
-      return pickFromPool(legacyPool, kat, count);
-    };
-
-    const selectedTWK = pickPilar('TWK', composition.TWK);
-    const selectedTIU = pickPilar('TIU', composition.TIU);
-    const selectedTKP = pickPilar('TKP', composition.TKP);
-    // Urutan simulasi BKN: TWK dulu, TIU, lalu TKP
-    selected = [...selectedTWK, ...selectedTIU, ...selectedTKP];
+    selected = selectSkdQuestionsBySource(
+      playable, mode, focusCluster, sourcePool, sourceSelection, historySet
+    ).picked;
   }
 
   const newHistory = [...new Set([...historySet, ...selected.map((q) => q.id)])];

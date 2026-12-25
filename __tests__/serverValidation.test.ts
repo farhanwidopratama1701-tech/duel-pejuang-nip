@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import questionsData from '@/data/questions.json';
+import curatedIds from '@/data/skd-curated-ids.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
 import {
   getPlayableQuestionBank,
@@ -91,7 +92,7 @@ describe('server validation & authoritative scoring', () => {
   });
 
   it('selects 110 tryout questions without exposing answer keys and hydrates them after submit', () => {
-    expect(getPlayableQuestionBank().length).toBe(playable.length);
+    expect(getPlayableQuestionBank().map((q) => q.id).sort()).toEqual([...curatedIds].sort());
 
     const { selected } = selectExamQuestionsFromServer(new Set([twkSample.id]));
     expect(selected.length).toBe(SOAL_COMPOSITION.TOTAL);

@@ -24,11 +24,6 @@ self.addEventListener('message', (event) => {
             '/',
             '/data/catalog-manifest.json',
             '/api/questions/meta',
-            '/api/questions/twk',
-            '/api/questions/tiu',
-            '/api/questions/tkp',
-            '/api/questions/tracks',
-            '/api/questions',
             '/manifest.webmanifest',
           ])
           .catch(() => {})
@@ -43,6 +38,8 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  // SKD pages are stored in IndexedDB only when the user saves an offline pack.
+  if (['overview', 'browse', 'practice'].some((name) => url.pathname === '/api/questions/' + name)) return;
 
   // Question shards use a content version in the URL, so a hit remains valid after deploys.
   if (url.pathname.startsWith('/data/packs/') && url.searchParams.has('v')) {

@@ -5,8 +5,11 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X, AlertCircle, Globe, Lock } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
 import { subscribeOpenRooms, startOpenRoomPublisher, type OpenRoomListing } from '@/lib/openRoomsSupabase';
-import { generateTryoutRoomCode, selectQuestionsLocal } from '@/lib/tryoutLogic';
-import { isPlayableQuestion, getOrCreateUserId } from '@/lib/gameLogic';
+import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
+import { getOrCreateUserId } from '@/lib/gameLogic';
+import { lookupQuestions } from '@/lib/skdClient';
+import { toTryoutQuestions } from '@/lib/questionBankClient';
+import { startTryoutExamFromServer } from '@/lib/tryoutSupabase';
 import { detectDevice } from '@/lib/presenceSupabase';
 import { EXAM_DURATION_SECONDS, type TryoutParticipant, type TryoutQuestion, type TryoutSourceSelection } from '@/lib/tryoutTypes';
 import type { RealtimeChannel } from '@supabase/supabase-js';
@@ -28,7 +31,6 @@ interface TryoutRoomLobbyProps {
     durationSeconds?: number
   ) => void;
   onBack: () => void;
-  allQuestions: TryoutQuestion[];
 }
 
 type LobbyMode = 'choose' | 'waiting' | 'joining';
@@ -39,7 +41,6 @@ export default function TryoutRoomLobby({
   onInitialJoinCodeConsumed,
   onStartExam,
   onBack,
-  allQuestions,
 }: TryoutRoomLobbyProps) {
   const [mode, setMode] = useState<LobbyMode>('choose');
   const [roomCode, setRoomCode] = useState('');
@@ -62,14 +63,9 @@ export default function TryoutRoomLobby({
   const connectTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const participantsRef = useRef<TryoutParticipant[]>([]);
   const maxPRef = useRef(maxP);
-  const allQuestionsRef = useRef(allQuestions);
   const handingOffChannelRef = useRef(false);
   const actionLockRef = useRef(false);
   const autoJoinCodeRef = useRef('');
-
-  useEffect(() => {
-    allQuestionsRef.current = allQuestions;
-  }, [allQuestions]);
 
   const clearPendingTimeout = () => {
     if (connectTimeoutRef.current) {
@@ -129,8 +125,8 @@ export default function TryoutRoomLobby({
       kind: 'tryout',
       roomCode,
       hostUserId: myUserId,
-      hostName: nickname || 'Host',
-      playerCount: participants.length,
+      hostName: 'Host',
+      playerCount: 1,
       maxPlayers: maxP,
     });
     publisherRef.current = pub;
@@ -140,7 +136,11 @@ export default function TryoutRoomLobby({
         publisherRef.current = null;
       }
     };
-  }, [mode, isHost, isPublicRoom, roomCode, myUserId, nickname, participants.length, maxP, isStartingExam]);
+  }, [mode, isHost, isPublicRoom, roomCode, myUserId, maxP, isStartingExam]);
+
+  useEffect(() => {
+    publisherRef.current?.update({ hostName: nickname || 'Host', playerCount: participants.length });
+  }, [nickname, participants.length, mode, isHost, isPublicRoom, roomCode, myUserId, maxP, isStartingExam]);
 
   const ensureClientUserId = () => {
     if (myUserId) return myUserId;
@@ -400,22 +400,14 @@ export default function TryoutRoomLobby({
           startedAtMs?: number;
           durationSeconds?: number;
         };
-        const playablePool = allQuestionsRef.current.filter(isPlayableQuestion);
-        const byId = new Map(playablePool.map((q) => [q.id, q]));
-        const selected = questionIds
-          .map((id) => byId.get(id))
-          .filter((q): q is TryoutQuestion => !!q);
-        handingOffChannelRef.current = true;
-        onStartExam(
-          selected,
-          code,
-          channel,
-          uid,
-          false,
-          roster && roster.length > 0 ? roster : participantsRef.current,
-          startedAtMs,
-          remoteDuration
-        );
+        void lookupQuestions(questionIds).then((questions) => {
+          const byId = new Map(toTryoutQuestions(questions).map((q) => [q.id, q]));
+          const selected = questionIds.flatMap((id) => byId.has(id) ? [byId.get(id)!] : []);
+          if (selected.length !== questionIds.length) throw new Error('Soal sesi tidak lengkap.');
+          handingOffChannelRef.current = true;
+          onStartExam(selected, code, channel, uid, false,
+            roster && roster.length > 0 ? roster : participantsRef.current, startedAtMs, remoteDuration);
+        }).catch(() => setError('Gagal memuat soal sesi. Coba gabung kembali.'));
       })
       .subscribe((status) => {
         if (status === 'SUBSCRIBED') {
@@ -469,12 +461,23 @@ export default function TryoutRoomLobby({
   };
 
   // ── Host Mulai ──────────────────────────────────────────
-  const handleHostStart = () => {
+  const handleHostStart = async () => {
     if (actionLockRef.current || isStartingExam || !channelRef.current) return;
-    const playable = allQuestionsRef.current.filter(isPlayableQuestion);
-    const selected = selectQuestionsLocal(playable, ensureClientUserId(), 'full', 'all', 'all', sourceSelection);
-    if (selected.length === 0) {
-      setError('Bank soal tidak tersedia untuk memulai ujian. Silakan muat ulang halaman.');
+    actionLockRef.current = true;
+    setIsStartingExam(true);
+    const uid = ensureClientUserId();
+    let selected: TryoutQuestion[];
+    try {
+      const exam = await startTryoutExamFromServer(uid, 'full', 'all', undefined, 'all', sourceSelection);
+      if (!exam || exam.length !== 110) throw new Error('Paket tidak lengkap.');
+      const questions = await lookupQuestions(exam.map((q) => q.id));
+      const byId = new Map(toTryoutQuestions(questions).map((q) => [q.id, q]));
+      selected = exam.flatMap((q) => byId.has(q.id) ? [byId.get(q.id)!] : []);
+      if (selected.length !== exam.length || !channelRef.current) throw new Error('Soal tidak lengkap.');
+    } catch {
+      actionLockRef.current = false;
+      setIsStartingExam(false);
+      setError('Gagal menyiapkan paket soal. Periksa koneksi lalu coba lagi.');
       return;
     }
 
@@ -484,7 +487,6 @@ export default function TryoutRoomLobby({
     publisherRef.current?.stop();
     publisherRef.current = null;
 
-    const uid = ensureClientUserId();
     const questionIds = selected.map((q) => q.id);
     const startedAtMs = Date.now();
     const roster = participantsRef.current.length > 0 ? participantsRef.current : participants;

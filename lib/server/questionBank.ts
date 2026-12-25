@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import questionsData from '@/data/questions.json';
+import curatedSkdIds from '@/data/skd-curated-ids.json';
 import extraTracksData from '@/data/extraTracks.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
 import { createQuestionBankVersion } from '@/lib/questionBankVersion';
@@ -9,6 +10,7 @@ import {
   inferPackSlugsFromQuestionIds,
   selectMultiTrackQuestions,
   selectStratifiedPilarQuestions,
+  selectSkdQuestionsBySource,
 } from '@/lib/tryoutLogic';
 import { isValidAkbarEditionKey, selectAkbarExamQuestions } from '@/lib/tryoutAkbar';
 import {
@@ -20,6 +22,8 @@ import {
   type TryoutMode,
   type TryoutQuestion,
   type TryoutSectionScore,
+  type TryoutSourcePool,
+  type TryoutSourceSelection,
 } from '@/lib/tryoutTypes';
 import type {
   Question,
@@ -37,6 +41,7 @@ const VALID_FORMASI = new Set<Formasi>(['cumlaude', 'umum', 'daerah']);
 const VALID_BOT_DIFF = new Set<BotDifficulty>(['magang', 'pns', 'eselon']);
 
 const QUESTION_MAP = new Map<string, Question>();
+const CURATED_SKD_IDS = new Set<string>(curatedSkdIds);
 const PLAYABLE_QUESTIONS: Question[] = [];
 const PLAYABLE_BY_PACK: Record<QuestionPackSlug, Question[]> = {
   twk: [],
@@ -46,7 +51,7 @@ const PLAYABLE_BY_PACK: Record<QuestionPackSlug, Question[]> = {
 
 for (const q of questionsData as Question[]) {
   QUESTION_MAP.set(q.id, q);
-  if (isPlayableQuestion(q)) {
+  if (CURATED_SKD_IDS.has(q.id) && isPlayableQuestion(q)) {
     PLAYABLE_QUESTIONS.push(q);
     if (q.kategori === 'TWK') PLAYABLE_BY_PACK.twk.push(q);
     else if (q.kategori === 'TIU') PLAYABLE_BY_PACK.tiu.push(q);
@@ -283,14 +288,16 @@ function selectExamFromLoadedPool(
   usedIds: Set<string>,
   mode: TryoutMode,
   focusCluster: TryoutFocusCluster,
-  akbarEdition?: string
+  akbarEdition?: string,
+  sourcePool: TryoutSourcePool = 'all',
+  sourceSelection?: TryoutSourceSelection
 ): {
   selected: TryoutQuestion[];
   resetCategories: Kategori[];
 } {
   if (akbarEdition && isValidAkbarEditionKey(akbarEdition)) {
     const skdPool = pool.filter(
-    (q) => !q.moduleSlug || q.moduleSlug === 'twk' || q.moduleSlug === 'tiu' || q.moduleSlug === 'tkp'
+    (q) => CURATED_SKD_IDS.has(q.id)
   );
     return {
       selected: selectAkbarExamQuestions(skdPool, akbarEdition).map((raw) =>
@@ -311,25 +318,15 @@ function selectExamFromLoadedPool(
   const skdPool = pool.filter(
     (q) => !q.moduleSlug || q.moduleSlug === 'twk' || q.moduleSlug === 'tiu' || q.moduleSlug === 'tkp'
   );
-  const resetCategories: Kategori[] = [];
-  const composition = (TRYOUT_MODE_INFO[mode] ?? TRYOUT_MODE_INFO.full).composition;
-
-  const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
-    if (count <= 0) return [];
-    const { picked, usedReset } = selectStratifiedPilarQuestions(skdPool, kat, count, {
-      usedIds,
-      focusCluster,
-    });
-    if (usedReset) resetCategories.push(kat);
-    return picked.map((raw) => sanitizeQuestionForExam(raw as Question));
-  };
-
-  const twk = pickPilar('TWK', composition.TWK);
-  const tiu = pickPilar('TIU', composition.TIU);
-  const tkp = pickPilar('TKP', composition.TKP);
-
+  const { picked, resetCategories } = selectSkdQuestionsBySource(
+    skdPool.filter((q) => CURATED_SKD_IDS.has(q.id)).map((q) => ({
+      ...q,
+      sourceCollection: q.source?.collectionId,
+    })),
+    mode, focusCluster, sourcePool, sourceSelection, usedIds
+  );
   return {
-    selected: [...twk, ...tiu, ...tkp],
+    selected: picked.map(sanitizeQuestionForExam),
     resetCategories,
   };
 }
@@ -355,12 +352,19 @@ export async function selectExamQuestionsFromServerAsync(
   mode: TryoutMode = 'full',
   focusCluster: TryoutFocusCluster = 'all',
   akbarEdition?: string,
-  req?: Request
+  req?: Request,
+  sourcePool: TryoutSourcePool = 'all',
+  sourceSelection?: TryoutSourceSelection
 ): Promise<{
   selected: TryoutQuestion[];
   resetCategories: Kategori[];
 }> {
   const effectiveMode: TryoutMode = akbarEdition ? 'full' : mode;
+  if (isSkdTryoutMode(effectiveMode)) {
+    return selectExamFromLoadedPool(
+      PLAYABLE_QUESTIONS, usedIds, effectiveMode, focusCluster, akbarEdition, sourcePool, sourceSelection
+    );
+  }
   const slugs = getPackSlugsForTryoutMode(effectiveMode);
   const packLists = await Promise.all(slugs.map((slug) => loadServerPackQuestions(slug, req)));
   return selectExamFromLoadedPool(
@@ -368,7 +372,9 @@ export async function selectExamQuestionsFromServerAsync(
     usedIds,
     effectiveMode,
     focusCluster,
-    akbarEdition
+    akbarEdition,
+    sourcePool,
+    sourceSelection
   );
 }
 
