@@ -78,9 +78,9 @@ export default function StudyBankBrowser({
   useEffect(() => {
     if (!remoteEnabled) return;
     const controller = new AbortController();
-    setRemoteLoading(true);
-    setRemoteError('');
     const timer = window.setTimeout(() => {
+      setRemoteLoading(true);
+      setRemoteError('');
       browseSkd({ kategori: pilar, source, model, topic, search: query, page, review: reviewOnly }, controller.signal)
         .then((data) => {
           if (controller.signal.aborted) return;
