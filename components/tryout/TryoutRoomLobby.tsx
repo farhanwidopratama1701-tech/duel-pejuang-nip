@@ -1,6 +1,12 @@
 ﻿'use client';
 
 import { requestedRoomRecovery, type TryoutRoomRecovery } from '@/lib/roomRecovery';
+import {
+  fetchTryoutRoomSync,
+  getStableTryoutUserId,
+  makeTryoutSessionEpoch,
+  saveTryoutRoomSessionToServer,
+} from '@/lib/tryoutRoomSync';
 
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -84,13 +90,12 @@ export default function TryoutRoomLobby({
     maxPRef.current = maxP;
   }, [maxP]);
 
-  // Generate unique per-tab userId outside render to keep render pure
+  // Generate tab-stable userId outside render so reconnects/refreshes keep the same identity.
   useEffect(() => {
     let active = true;
     Promise.resolve().then(() => {
       if (!active) return;
-      const suffix = Math.random().toString(36).slice(2, 6);
-      setMyUserId(`${getOrCreateUserId()}-${suffix}`);
+      setMyUserId(getStableTryoutUserId(getOrCreateUserId()));
     });
     return () => {
       active = false;
@@ -146,7 +151,7 @@ export default function TryoutRoomLobby({
 
   const ensureClientUserId = () => {
     if (myUserId) return myUserId;
-    const generated = `${getOrCreateUserId()}-${Math.random().toString(36).slice(2, 6)}`;
+    const generated = getStableTryoutUserId(getOrCreateUserId());
     setMyUserId(generated);
     return generated;
   };
@@ -289,7 +294,7 @@ export default function TryoutRoomLobby({
     channelRef.current?.unsubscribe();
     channelRef.current = null;
 
-    const recovering = Boolean(requestedRoomRecovery('tryout-room', code));
+    const recovering = requestedRoomRecovery('tryout-room', code);
     const uid = ensureClientUserId();
     handingOffChannelRef.current = false;
     setRoomCode(code);
@@ -307,19 +312,74 @@ export default function TryoutRoomLobby({
     };
     participantsRef.current = [me];
 
-    const channel = supabase.channel(`tryout-room-${code}`);
+    const channel = supabase.channel(`tryout-room-${code}`, {
+      config: { presence: { key: uid } },
+    });
     channelRef.current = channel;
 
     let joined = false;
+    const resumeFromServerFallback = async () => {
+      if (joined) return false;
+      try {
+        const sync = await fetchTryoutRoomSync(code);
+        const sess = sync.session;
+        if (sess && sess.questionIds.length > 0 && sess.startedAtMs > 0) {
+          const qs = await lookupQuestions(sess.questionIds);
+          const byId = new Map(toTryoutQuestions(qs).map((q) => [q.id, q]));
+          const selected = sess.questionIds.flatMap((id) => (byId.has(id) ? [byId.get(id)!] : []));
+          if (selected.length === sess.questionIds.length) {
+            joined = true;
+            clearPendingTimeout();
+            actionLockRef.current = false;
+            setIsJoining(false);
+            handingOffChannelRef.current = true;
+            onStartExam(
+              selected,
+              code,
+              channel,
+              uid,
+              sess.hostUserId === uid,
+              sess.participants.length ? sess.participants : participantsRef.current,
+              sess.startedAtMs,
+              sess.durationSeconds
+            );
+            return true;
+          }
+        }
+      } catch {
+        // Fallback to local recovery below.
+      }
+      if (recovering?.kind === 'tryout-room' && recovering.questions.length > 0) {
+        joined = true;
+        clearPendingTimeout();
+        actionLockRef.current = false;
+        setIsJoining(false);
+        handingOffChannelRef.current = true;
+        onStartExam(
+          recovering.questions,
+          code,
+          channel,
+          uid,
+          recovering.isHost,
+          recovering.participants?.length ? recovering.participants : [me],
+          recovering.startedAtMs,
+          recovering.durationSeconds
+        );
+        return true;
+      }
+      return false;
+    };
+
     connectTimeoutRef.current = setTimeout(() => {
-      if (!joined) {
+      void resumeFromServerFallback().then((resumed) => {
+        if (resumed || joined) return;
         channel.unsubscribe();
         channelRef.current = null;
         actionLockRef.current = false;
         setIsJoining(false);
         setMode('choose');
         setError(`Room "${code}" tidak ditemukan atau host belum siap. Periksa kembali kode room.`);
-      }
+      });
     }, 6000);
 
     channel
@@ -429,16 +489,20 @@ export default function TryoutRoomLobby({
           setParticipants([me]);
           if (recovering) {
             channel.send({ type: 'broadcast', event: 'exam_resume_request', payload: { userId: uid } });
+            void resumeFromServerFallback();
           }
         } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
-          joined = true;
-          clearPendingTimeout();
-          channel.unsubscribe();
-          channelRef.current = null;
-          actionLockRef.current = false;
-          setIsJoining(false);
-          setMode('choose');
-          setError('Gagal terhubung ke room tryout. Periksa jaringan lalu coba lagi.');
+          void resumeFromServerFallback().then((resumed) => {
+            if (resumed || joined) return;
+            joined = true;
+            clearPendingTimeout();
+            channel.unsubscribe();
+            channelRef.current = null;
+            actionLockRef.current = false;
+            setIsJoining(false);
+            setMode('choose');
+            setError('Gagal terhubung ke room tryout. Periksa jaringan lalu coba lagi.');
+          });
         }
       });
   };
@@ -506,6 +570,17 @@ export default function TryoutRoomLobby({
     const questionIds = selected.map((q) => q.id);
     const startedAtMs = Date.now();
     const roster = participantsRef.current.length > 0 ? participantsRef.current : participants;
+
+    void saveTryoutRoomSessionToServer({
+      roomCode,
+      sessionEpoch: makeTryoutSessionEpoch(startedAtMs),
+      hostUserId: uid,
+      questionIds,
+      startedAtMs,
+      durationSeconds,
+      participants: roster,
+      status: 'active',
+    });
 
     channelRef.current.send({
       type: 'broadcast',

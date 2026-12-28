@@ -1,6 +1,7 @@
 'use client';
 
 import { readBotArenaRecovery, saveBotArenaRecovery, type BotArenaRecovery } from '@/lib/botArenaRecovery';
+import { clearRoomRecovery } from '@/lib/roomRecovery';
 
 import { useReducer, useCallback, useRef, useEffect, useState, useMemo } from 'react';
 import React from 'react';
@@ -2267,7 +2268,10 @@ export default function Home() {
             startedAtMs={tryoutRoomStartedAtMs}
             durationSeconds={tryoutRoomDurationSeconds}
             onFinish={handleRoomFinish}
-            onExit={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+            onExit={() => {
+              clearRoomRecovery('tryout-room', gameState.tryoutRoomCode);
+              dispatch({ type: 'GOTO', view: 'tryout-menu' });
+            }}
           />
         </PageTransition>
       );
@@ -2280,9 +2284,15 @@ export default function Home() {
           <TryoutRoomResult
             participants={tryoutRoomParticipants}
             myUserId={tryoutRoomUserId}
-            onBackToMenu={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+            onBackToMenu={() => {
+              clearRoomRecovery('tryout-room', gameState.tryoutRoomCode);
+              dispatch({ type: 'GOTO', view: 'tryout-menu' });
+            }}
             onViewMyReview={() => dispatch({ type: 'GOTO', view: 'tryout-review' })}
-            onPlayAgain={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}
+            onPlayAgain={() => {
+              clearRoomRecovery('tryout-room', gameState.tryoutRoomCode);
+              dispatch({ type: 'GOTO', view: 'tryout-room' });
+            }}
           />
         </PageTransition>
       );

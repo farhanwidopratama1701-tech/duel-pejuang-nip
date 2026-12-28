@@ -25,7 +25,7 @@ function snapshot() {
     bot: (() => { const bot = readBotArenaRecovery(); return bot ? { index: bot.currentQIndex + 1, total: bot.questionIds.length } : null; })(),
     solo: solo ? { count: solo.answers.filter(a => a.answer !== null).length, total: solo.questions.length } : null,
     study: study?.kind === 'study' ? { code: study.roomCode, count: Object.keys(study.answers).length, total: study.selection.ids.length } : null,
-    room: room?.kind === 'tryout-room' ? { code: room.roomCode, count: room.answers.filter(a => a.answer !== null).length, total: room.questions.length } : null,
+    room: room?.kind === 'tryout-room' ? { code: room.roomCode, submitted: Boolean(room.submitted), count: room.answers.filter(a => a.answer !== null).length, total: room.questions.length } : null,
     arena: arena ? { code: arena.roomCode, count: arena.currentQIndex + 1, total: arena.questionOrder.length } : null,
   });
 }
@@ -37,12 +37,12 @@ export default function SessionRecoveryPanel({ onResumeBotArena }: { onResumeBot
     bot?: { index: number; total: number } | null;
     solo?: { count: number; total: number } | null;
     study?: { code: string; count: number; total: number } | null;
-    room?: { code: string; count: number; total: number } | null;
+    room?: { code: string; submitted?: boolean; count: number; total: number } | null;
     arena?: { code: string; count: number; total: number } | null;
   };
   const entries = [
     data.solo && { label: 'Tryout solo', detail: data.solo.count + '/' + data.solo.total + ' dijawab', href: '/?view=tryout' },
-    data.room && { label: 'Tryout bareng', detail: data.room.code + ' · ' + data.room.count + '/' + data.room.total + ' dijawab',
+    data.room && { label: 'Tryout bareng', detail: data.room.code + ' · ' + (data.room.submitted ? 'Menunggu / lihat hasil' : data.room.count + '/' + data.room.total + ' dijawab'),
       href: '/?room=' + encodeURIComponent(data.room.code) + '&room_kind=tryout&pulihkan=tryout-room' },
     data.study && { label: 'Ruang belajar', detail: data.study.code + ' · ' + data.study.count + '/' + data.study.total + ' dijawab',
       href: '/?room=' + encodeURIComponent(data.study.code) + '&room_kind=study&pulihkan=study' },

@@ -22,6 +22,7 @@ export type StudyRecovery = {
 export type TryoutRoomRecovery = {
   kind: 'tryout-room';
   roomCode: string;
+  userId?: string;
   isHost: boolean;
   questions: TryoutQuestion[];
   answers: AnswerSlot[];
@@ -53,8 +54,15 @@ export function readRoomRecovery(kind: RoomRecovery['kind'], now = Date.now()): 
     } else {
       if (!Array.isArray(value.questions) || !value.questions.length ||
         !Array.isArray(value.answers) || value.answers.length !== value.questions.length ||
-        !Number.isFinite(value.startedAtMs) || !Number.isFinite(value.durationSeconds) ||
-        now >= value.startedAtMs + value.durationSeconds * 1000) return null;
+        !Number.isFinite(value.startedAtMs) || !Number.isFinite(value.durationSeconds)) return null;
+      const deadline = value.startedAtMs + value.durationSeconds * 1000;
+      // Keep finished-but-not-yet-viewed tryout rooms recoverable for 24h so a
+      // participant who finished early and returned later can still see results.
+      if (value.submitted) {
+        if (now - value.updatedAt > STUDY_MAX_AGE && now >= deadline + STUDY_MAX_AGE) return null;
+      } else if (now >= deadline) {
+        return null;
+      }
     }
     return value;
   } catch { return null; }
