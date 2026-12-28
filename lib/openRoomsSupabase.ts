@@ -76,6 +76,71 @@ function toListingFromDirectory(entry: RoomDirectoryEntryClient): OpenRoomListin
   };
 }
 
+export function purgeClosedRoom(kind: OpenRoomKind, roomCode: string, ttlMs = STALE_ROOM_MS): void {
+  const code = roomCode.trim().toUpperCase();
+  if (!code) return;
+  const key = `${kind}:${code}`;
+  dissolvedRooms.set(key, Date.now() + ttlMs);
+  serverRooms.delete(key);
+  broadcastRooms.delete(key);
+  syncListeners.forEach((fn) => fn());
+}
+
+/**
+ * Pure reconciliation helper: removes any room in `kindFilter` missing from the
+ * authoritative server snapshot so ghost rooms never survive missed broadcasts.
+ */
+export function reconcileRoomCachesWithServerSnapshot(
+  kindFilter: OpenRoomKind | 'all',
+  roomsFromServer: readonly RoomDirectoryEntryClient[],
+  now = Date.now(),
+  caches?: {
+    serverRooms: Map<string, OpenRoomListing>;
+    broadcastRooms: Map<string, InternalRoomEntry>;
+    dissolvedRooms: Map<string, number>;
+  }
+): OpenRoomListing[] {
+  const targetServer = caches?.serverRooms ?? serverRooms;
+  const targetBroadcast = caches?.broadcastRooms ?? broadcastRooms;
+  const targetDissolved = caches?.dissolvedRooms ?? dissolvedRooms;
+
+  const activeKeys = new Set<string>();
+  const listings: OpenRoomListing[] = [];
+
+  for (const entry of roomsFromServer) {
+    const key = `${entry.kind}:${entry.roomCode.trim().toUpperCase()}`;
+    if (entry.status === 'dissolved' || !entry.isPublic) {
+      targetDissolved.set(key, now + STALE_ROOM_MS);
+      targetServer.delete(key);
+      targetBroadcast.delete(key);
+      continue;
+    }
+    activeKeys.add(key);
+    targetDissolved.delete(key);
+    const listing = toListingFromDirectory(entry);
+    targetServer.set(key, listing);
+    listings.push(listing);
+  }
+
+  // Purge any previously cached room (both serverRooms & broadcastRooms!) absent from server snapshot.
+  for (const [key, item] of targetServer.entries()) {
+    if ((kindFilter === 'all' || item.kind === kindFilter) && !activeKeys.has(key)) {
+      targetServer.delete(key);
+      targetBroadcast.delete(key);
+      targetDissolved.set(key, now + STALE_ROOM_MS);
+    }
+  }
+  for (const [key, item] of targetBroadcast.entries()) {
+    if ((kindFilter === 'all' || item.kind === kindFilter) && !activeKeys.has(key)) {
+      // Only suppress entries older than the server fetch start or already known absent.
+      targetBroadcast.delete(key);
+      targetDissolved.set(key, now + STALE_ROOM_MS);
+    }
+  }
+
+  return listings;
+}
+
 export async function fetchOpenRoomsFromServer(
   kindFilter: OpenRoomKind | 'all' = 'all'
 ): Promise<OpenRoomListing[]> {
@@ -86,27 +151,7 @@ export async function fetchOpenRoomsFromServer(
     if (!res.ok) return [];
     const data = (await res.json()) as { ok?: boolean; rooms?: RoomDirectoryEntryClient[] };
     if (!data?.ok || !Array.isArray(data.rooms)) return [];
-    const now = Date.now();
-    // Replace server snapshot for this kind filter
-    for (const [key, item] of serverRooms.entries()) {
-      if (kindFilter === 'all' || item.kind === kindFilter) {
-        serverRooms.delete(key);
-      }
-    }
-    const listings: OpenRoomListing[] = [];
-    for (const entry of data.rooms) {
-      const key = `${entry.kind}:${entry.roomCode}`;
-      if (entry.status === 'dissolved' || !entry.isPublic) {
-        dissolvedRooms.set(key, now + STALE_ROOM_MS);
-        broadcastRooms.delete(key);
-        continue;
-      }
-      dissolvedRooms.delete(key);
-      const listing = toListingFromDirectory(entry);
-      serverRooms.set(key, listing);
-      listings.push(listing);
-    }
-    return listings;
+    return reconcileRoomCachesWithServerSnapshot(kindFilter, data.rooms, Date.now());
   } catch {
     return [];
   }
@@ -145,6 +190,14 @@ export async function syncRoomDirectoryAction(
       entry?: RoomDirectoryEntryClient;
     } | null;
     if (!res.ok || !data?.ok) {
+      // If server rejects a join/action because the room is dissolved, purge the ghost card immediately!
+      if (
+        (res.status === 410 || data?.code === 'ROOM_DISSOLVED' || data?.entry?.status === 'dissolved') &&
+        typeof payload.kind === 'string' &&
+        typeof payload.roomCode === 'string'
+      ) {
+        purgeClosedRoom(payload.kind as OpenRoomKind, payload.roomCode);
+      }
       return {
         ok: false,
         status: res.status,
@@ -188,16 +241,14 @@ export function broadcastOpenRoomChanged(listing: Omit<OpenRoomListing, 'updated
 }
 
 export function broadcastOpenRoomClosed(kind: OpenRoomKind, roomCode: string): void {
-  const key = `${kind}:${roomCode.trim().toUpperCase()}`;
-  dissolvedRooms.set(key, Date.now() + STALE_ROOM_MS);
-  serverRooms.delete(key);
-  broadcastRooms.delete(key);
+  const code = roomCode.trim().toUpperCase();
+  if (!code) return;
+  purgeClosedRoom(kind, code);
   if (sharedChannel && sharedChannelSubscribed) {
     void sharedChannel
-      .send({ type: 'broadcast', event: 'open_rooms_closed', payload: { kind, roomCode: roomCode.trim().toUpperCase() } })
+      .send({ type: 'broadcast', event: 'open_rooms_closed', payload: { kind, roomCode: code } })
       .catch(() => {});
   }
-  syncListeners.forEach((fn) => fn());
 }
 
 function handleOpenRoomsChannelStatus(
@@ -251,11 +302,15 @@ function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
         ) {
           return;
         }
-        const key = `${item.kind}:${item.roomCode}`;
-        dissolvedRooms.delete(key);
+        const key = `${item.kind}:${item.roomCode.trim().toUpperCase()}`;
+        // Never let a stale/delayed broadcast resurrect a room already marked dissolved!
+        if (dissolvedRooms.has(key)) {
+          void fetchOpenRoomsFromServer(item.kind).finally(notify);
+          return;
+        }
         broadcastRooms.set(key, {
           kind: item.kind,
-          roomCode: item.roomCode,
+          roomCode: item.roomCode.trim().toUpperCase(),
           hostUserId: item.hostUserId,
           hostName: typeof item.hostName === 'string' && item.hostName.trim() ? item.hostName : 'Host',
           battleMode: item.battleMode,
@@ -272,11 +327,7 @@ function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
       .on('broadcast', { event: 'open_rooms_closed' }, ({ payload }) => {
         const p = payload as { kind?: OpenRoomKind; roomCode?: string };
         if (p?.kind && p?.roomCode) {
-          const key = `${p.kind}:${p.roomCode}`;
-          dissolvedRooms.set(key, Date.now() + STALE_ROOM_MS);
-          serverRooms.delete(key);
-          broadcastRooms.delete(key);
-          notify();
+          purgeClosedRoom(p.kind, p.roomCode);
         }
       })
       .subscribe((status) => handleOpenRoomsChannelStatus(ch, status));

@@ -19,6 +19,7 @@ import {
   fetchRoomDirectoryEntry,
   syncRoomDirectoryAction,
   broadcastOpenRoomClosed,
+  purgeClosedRoom,
   type OpenRoomListing,
   type RoomDirectoryEntryClient,
 } from '@/lib/openRoomsSupabase';
@@ -139,6 +140,7 @@ export default function TryoutRoomLobby({
   const applyServerDirectoryEntry = (entry: RoomDirectoryEntryClient, uid?: string) => {
     const activeUid = uid || myUserIdRef.current;
     if (entry.status === 'dissolved') {
+      purgeClosedRoom('tryout', entry.roomCode);
       clearPendingTimeout();
       publisherRef.current?.stop();
       publisherRef.current = null;
@@ -479,6 +481,7 @@ export default function TryoutRoomLobby({
         });
       })
       .on('broadcast', { event: 'room_closed' }, () => {
+        purgeClosedRoom('tryout', code);
         clearPendingTimeout();
         publisherRef.current?.stop();
         publisherRef.current = null;
@@ -573,6 +576,7 @@ export default function TryoutRoomLobby({
         const dir = await fetchRoomDirectoryEntry('tryout', code);
         if (joined) return false;
         if (dir?.status === 'dissolved') {
+          purgeClosedRoom('tryout', code);
           joined = true;
           clearPendingTimeout();
           channel.unsubscribe();
@@ -595,6 +599,7 @@ export default function TryoutRoomLobby({
           });
           if (joined) return false;
           if (!joinRes.ok && joinRes.code === 'ROOM_DISSOLVED') {
+            purgeClosedRoom('tryout', code);
             joined = true;
             clearPendingTimeout();
             channel.unsubscribe();

@@ -83,6 +83,7 @@ import {
   fetchRoomDirectoryEntry,
   syncRoomDirectoryAction,
   broadcastOpenRoomClosed,
+  purgeClosedRoom,
   type OpenRoomListing,
   type RoomDirectoryEntryClient,
 } from '@/lib/openRoomsSupabase';
@@ -2336,12 +2337,17 @@ export default function StudyRoomLobby({
         }
       })
       .on('broadcast', { event: 'room_closed' }, () => {
-        clearRoomRecovery('study', roomCodeRef.current);
+        const closedCode = roomCodeRef.current;
+        if (closedCode) {
+          purgeClosedRoom('study', closedCode);
+          clearRoomRecovery('study', closedCode);
+        }
         resetStudyMixState();
         setError('Room ditutup oleh host.');
         cleanupMedia();
         leaveParty();
         if (channelRef.current === channel) channelRef.current = null;
+        roomCodeRef.current = '';
         setRoomCode('');
         setIsHost(false);
         setIsCoHost(false);
@@ -2518,6 +2524,7 @@ export default function StudyRoomLobby({
   const applyStudyDirectoryEntry = useCallback((entry: RoomDirectoryEntryClient) => {
     const uid = userIdRef.current;
     if (entry.status === 'dissolved') {
+      purgeClosedRoom('study', entry.roomCode);
       if (intentionalExitRef.current) return;
       clearRoomRecovery('study', entry.roomCode);
       resetStudyMixState();
@@ -2602,12 +2609,16 @@ export default function StudyRoomLobby({
       // Check persistent directory immediately so dissolved rooms are rejected cleanly.
       void fetchRoomDirectoryEntry('study', code).then((entry) => {
         if (entry?.status === 'dissolved') {
+          purgeClosedRoom('study', code);
           intentionalExitRef.current = true;
           clearRoomRecovery('study', code);
+          const ch = channelRef.current;
+          channelRef.current = null;
+          if (ch) void ch.unsubscribe();
           setMode('choose');
           setRoomCode('');
           roomCodeRef.current = '';
-          setError('Room ini sudah dibubarkan oleh host.');
+          setError('Room ini sudah ditutup oleh host.');
           return;
         }
         void syncRoomDirectoryAction({
@@ -2617,6 +2628,19 @@ export default function StudyRoomLobby({
           userId: uid,
           nickname: nickname || 'Pejuang',
         }).then((res) => {
+          if (!res.ok && res.code === 'ROOM_DISSOLVED') {
+            purgeClosedRoom('study', code);
+            intentionalExitRef.current = true;
+            clearRoomRecovery('study', code);
+            const ch = channelRef.current;
+            channelRef.current = null;
+            if (ch) void ch.unsubscribe();
+            setMode('choose');
+            setRoomCode('');
+            roomCodeRef.current = '';
+            setError('Room ini sudah ditutup oleh host.');
+            return;
+          }
           if (res.entry) applyStudyDirectoryEntry(res.entry);
         });
       });

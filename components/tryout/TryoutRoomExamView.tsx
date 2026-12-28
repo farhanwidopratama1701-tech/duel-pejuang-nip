@@ -10,6 +10,7 @@ import {
 import type { TryoutResult } from '@/lib/tryoutTypes';
 import { hitungHasilSesi, generateSessionId } from '@/lib/tryoutLogic';
 import { supabase } from '@/lib/supabase';
+import { purgeClosedRoom } from '@/lib/openRoomsSupabase';
 import { readRoomRecovery, saveRoomRecovery } from '@/lib/roomRecovery';
 import {
   getConnectionStatusLabel,
@@ -342,6 +343,7 @@ export default function TryoutRoomExamView({
       const sess = data.session;
       if (sess) {
         if ((sess as { dissolved?: boolean }).dissolved && !revealedRef.current && !isSubmittedRef.current) {
+          purgeClosedRoom('tryout', roomCode);
           intentionalExitRef.current = true;
           onExit();
           return false;
@@ -559,6 +561,7 @@ export default function TryoutRoomExamView({
         void syncFromServer();
       })
       .on('broadcast', { event: 'room_closed' }, () => {
+        purgeClosedRoom('tryout', roomCode);
         if (revealedRef.current || isSubmittedRef.current) return;
         intentionalExitRef.current = true;
         onExit();

@@ -4,6 +4,7 @@ import { GET as tryoutSyncGet, POST as tryoutSyncPost } from '@/app/api/tryout-r
 import { __resetRoomDirectoryMemoryStoreForTests } from '@/lib/server/roomDirectoryStore';
 import { __resetTryoutRoomMemoryStoreForTests } from '@/lib/server/tryoutRoomStore';
 import { __resetStudyRoomMemoryStoreForTests } from '@/lib/server/studyRoomStore';
+import { reconcileRoomCachesWithServerSnapshot } from '@/lib/openRoomsSupabase';
 
 async function postDir(body: Record<string, unknown>) {
   const res = await dirPost(
@@ -277,6 +278,49 @@ describe('Room Directory, Ready State, Rejoin & Lifecycle (Study + Tryout)', () 
       });
       expect(lateJoin.status).toBe(410);
       expect(lateJoin.json.code).toBe('ROOM_DISSOLVED');
+    }
+  });
+
+  it('Ghost room reconciliation: missed dissolve broadcast is healed by server refetch (purges server + broadcast caches)', () => {
+    const serverRooms = new Map([
+      ['study:STD-GHOST', { kind: 'study' as const, roomCode: 'STD-GHOST', hostUserId: 'h1', hostName: 'Host', playerCount: 2, maxPlayers: 10, updatedAt: 1000 }],
+      ['tryout:TRY-ALIVE', { kind: 'tryout' as const, roomCode: 'TRY-ALIVE', hostUserId: 'h2', hostName: 'Host 2', playerCount: 1, maxPlayers: 10, updatedAt: 1000 }],
+    ]);
+    const broadcastRooms = new Map([
+      ['study:STD-GHOST', { kind: 'study' as const, roomCode: 'STD-GHOST', hostUserId: 'h1', hostName: 'Host', playerCount: 2, maxPlayers: 10, updatedAt: 1000, receivedAt: 1000 }],
+    ]);
+    const dissolvedRooms = new Map<string, number>();
+
+    // Server returns empty list for 'study' (HP missed room_closed while locked).
+    const studyResult = reconcileRoomCachesWithServerSnapshot('study', [], 5000, {
+      serverRooms,
+      broadcastRooms,
+      dissolvedRooms,
+    });
+    expect(studyResult).toEqual([]);
+    expect(serverRooms.has('study:STD-GHOST')).toBe(false);
+    expect(broadcastRooms.has('study:STD-GHOST')).toBe(false);
+    expect(dissolvedRooms.has('study:STD-GHOST')).toBe(true);
+    // Unrelated kind ('tryout') stays untouched.
+    expect(serverRooms.has('tryout:TRY-ALIVE')).toBe(true);
+  });
+
+  it('3 consecutive create-dissolve cycles alternating host leave zero ghost rooms or duplicate cards', async () => {
+    for (const kind of ['study', 'tryout'] as const) {
+      for (let cycle = 1; cycle <= 3; cycle++) {
+        const host = cycle % 2 === 1 ? 'laptop-user' : 'hp-user';
+        const guest = cycle % 2 === 1 ? 'hp-user' : 'laptop-user';
+        const code = `${kind === 'study' ? 'STD' : 'TRY'}-C${cycle}X`;
+
+        await postDir({ action: 'register_or_update', kind, roomCode: code, hostUserId: host, hostNickname: host, isPublic: true, status: 'waiting', maxPlayers: 10 });
+        await postDir({ action: 'join_participant', kind, roomCode: code, userId: guest, nickname: guest });
+        expect((await listDir(kind)).rooms.map((r) => r.roomCode)).toEqual([code]);
+
+        // Duplicate dissolve calls must be idempotent & never resurrect the room
+        expect((await postDir({ action: 'dissolve_room', kind, roomCode: code, requesterUserId: host, confirm: true })).status).toBe(200);
+        expect((await postDir({ action: 'dissolve_room', kind, roomCode: code, requesterUserId: host, confirm: true })).status).toBe(200);
+        expect((await listDir(kind)).rooms).toHaveLength(0);
+      }
     }
   });
 });
