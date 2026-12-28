@@ -1,7 +1,7 @@
 import type { StudySourceCollection } from './studyCatalog';
 import type { Question } from './types';
 import type { Kategori } from './types';
-import type { MixSelection } from './studyQuestionMix';
+import type { ClampedMixSelection, MixSelection } from './studyQuestionMix';
 import { formatSubkategori } from './gameLogic';
 import { STUDY_MATERIALS, matchModuleQuestions } from './studyMaterials';
 
@@ -274,6 +274,8 @@ export async function selectRoomSkd(topic: string, subtopic: string | null, sele
     ids: string[];
     groups: Record<Kategori, number>;
     shortage?: { selection: MixSelection; available: number };
+    actualCounts?: Record<string, number>;
+    clamped?: ClampedMixSelection[];
   };
   if (!data.ok || !Array.isArray(data.ids)) throw new Error('Respons sesi tidak valid.');
   return data;

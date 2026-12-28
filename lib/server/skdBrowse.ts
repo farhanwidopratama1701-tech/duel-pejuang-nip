@@ -133,7 +133,7 @@ export function findOptionalRoomQuestion(id: string) {
 export function selectRoomQuestions(topic: string, subtopic: string | null, selections: MixSelection[]) {
   const bank = [...getPlayableQuestionBank(), ...getOptionalRoomSource()];
   const result = selections.length
-    ? buildStudyQuestionMix(bank, selections)
+    ? buildStudyQuestionMix(bank, selections, { clampToAvailable: true })
     : {
         questions: bank.filter((q) => {
           if (topic === 'YUDI' && getQuestionSourceId(q) !== 'cpns-by-yudi') return false;
@@ -143,8 +143,16 @@ export function selectRoomQuestions(topic: string, subtopic: string | null, sele
             q.kategori + '::' + (q.subkategori || q.kategori).trim() === subtopic;
         }),
         shortage: undefined,
+        actualCounts: {},
+        clamped: [],
       };
   const groups = { TWK: 0, TIU: 0, TKP: 0 };
   for (const q of result.questions) groups[q.kategori] += q.scoreScale === '1-4' ? 4 : 5;
-  return { ids: result.questions.map((q) => q.id), groups, shortage: result.shortage };
+  return {
+    ids: result.questions.map((q) => q.id),
+    groups,
+    shortage: result.shortage,
+    actualCounts: result.actualCounts,
+    clamped: result.clamped,
+  };
 }

@@ -46,4 +46,81 @@ describe('study question mix', () => {
     expect(result.shortage?.available).toBe(2);
     expect(result.questions).toHaveLength(0);
   });
+
+  it('returns exact requested count for a single subtopic', () => {
+    const analogi = makeQuestions('TIU', 'sahatu', 20).map((q) => ({ ...q, subkategori: 'Analogi' }));
+    const figural = makeQuestions('TIU', 'sahatu', 20).map((q) => ({ ...q, id: `FIG-${q.id}`, subkategori: 'Figural' }));
+    const result = buildStudyQuestionMix(
+      [...analogi, ...figural],
+      [{ id: 'mix-1', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Analogi', count: 5 }],
+      { clampToAvailable: true }
+    );
+    expect(result.shortage).toBeUndefined();
+    expect(result.questions).toHaveLength(5);
+    expect(result.actualCounts['mix-1']).toBe(5);
+    expect(result.questions.every((q) => q.subkategori === 'Analogi')).toBe(true);
+  });
+
+  it('clamps to available questions in the subtopic without spilling over', () => {
+    const analogi = makeQuestions('TIU', 'sahatu', 8).map((q) => ({ ...q, subkategori: 'Analogi' }));
+    const figural = makeQuestions('TIU', 'sahatu', 20).map((q) => ({ ...q, id: `FIG-${q.id}`, subkategori: 'Figural' }));
+    const result = buildStudyQuestionMix(
+      [...analogi, ...figural],
+      [{ id: 'mix-1', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Analogi', count: 25 }],
+      { clampToAvailable: true }
+    );
+    expect(result.shortage).toBeUndefined();
+    expect(result.questions).toHaveLength(8);
+    expect(result.actualCounts['mix-1']).toBe(8);
+    expect(result.clamped).toHaveLength(1);
+    expect(result.clamped[0]).toMatchObject({ requested: 25, actual: 8 });
+    expect(result.questions.every((q) => q.subkategori === 'Analogi')).toBe(true);
+  });
+
+  it('sums two distinct subtopics and clamps overlapping selections without duplicates', () => {
+    const analogi = makeQuestions('TIU', 'one', 10).map((q) => ({ ...q, id: `AN-${q.id}`, subkategori: 'Analogi' }));
+    const figural = makeQuestions('TIU', 'one', 10).map((q) => ({ ...q, id: `FG-${q.id}`, subkategori: 'Figural' }));
+    const twoSubtopics = buildStudyQuestionMix(
+      [...analogi, ...figural],
+      [
+        { id: 's1', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Analogi', count: 5 },
+        { id: 's2', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Figural', count: 5 },
+      ],
+      { clampToAvailable: true }
+    );
+    expect(twoSubtopics.questions).toHaveLength(10);
+    expect(twoSubtopics.actualCounts).toEqual({ s1: 5, s2: 5 });
+
+    const overlap = buildStudyQuestionMix(
+      makeQuestions('TIU', 'one', 7),
+      [selection('a', 'TIU', 5), selection('b', 'ALL', 5)],
+      { clampToAvailable: true }
+    );
+    expect(overlap.shortage).toBeUndefined();
+    expect(overlap.questions).toHaveLength(7);
+    expect(new Set(overlap.questions.map((q) => q.id)).size).toBe(7);
+    expect(overlap.actualCounts).toEqual({ a: 5, b: 2 });
+  });
+
+  it('respects limit when category is ALL without subtopic', () => {
+    const questions = [...makeQuestions('TWK', 'one', 30), ...makeQuestions('TIU', 'one', 30), ...makeQuestions('TKP', 'one', 30)];
+    const result = buildStudyQuestionMix(
+      questions,
+      [selection('all-5', 'ALL', 5)],
+      { clampToAvailable: true }
+    );
+    expect(result.shortage).toBeUndefined();
+    expect(result.questions).toHaveLength(5);
+    expect(result.actualCounts['all-5']).toBe(5);
+  });
+
+  it('reports shortage when a selection has zero available questions', () => {
+    const result = buildStudyQuestionMix(
+      makeQuestions('TWK', 'one', 10),
+      [{ id: 'empty', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Analogi', count: 5 }],
+      { clampToAvailable: true }
+    );
+    expect(result.shortage?.available).toBe(0);
+    expect(result.questions).toHaveLength(0);
+  });
 });

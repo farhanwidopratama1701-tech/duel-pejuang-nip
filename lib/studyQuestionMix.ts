@@ -27,24 +27,53 @@ function matchesSelection(q: Question, selection: MixSelection): boolean {
     (!selection.subtopic || `${q.kategori}::${(q.subkategori || q.kategori).trim()}` === selection.subtopic);
 }
 
-export function buildStudyQuestionMix(questions: Question[], selections: MixSelection[]): {
+export type ClampedMixSelection = {
+  selection: MixSelection;
+  requested: number;
+  actual: number;
+};
+
+export type StudyQuestionMixResult = {
   questions: Question[];
   shortage?: { selection: MixSelection; available: number };
-} {
+  actualCounts: Record<string, number>;
+  clamped: ClampedMixSelection[];
+};
+
+export function buildStudyQuestionMix(
+  questions: Question[],
+  selections: MixSelection[],
+  options: { clampToAvailable?: boolean } = {}
+): StudyQuestionMixResult {
+  const { clampToAvailable = false } = options;
   const selected: Question[] = [];
   const usedIds = new Set<string>();
+  const actualCounts: Record<string, number> = {};
+  const clamped: ClampedMixSelection[] = [];
   for (const selection of selections) {
     const pool = questions.filter((q) => matchesSelection(q, selection) && !usedIds.has(q.id));
-    if (!Number.isInteger(selection.count) || selection.count < 5 || selection.count > pool.length) {
-      return { questions: [], shortage: { selection, available: pool.length } };
+    if (!Number.isInteger(selection.count) || selection.count < 5) {
+      return { questions: [], shortage: { selection, available: pool.length }, actualCounts: {}, clamped: [] };
+    }
+    if (!clampToAvailable && selection.count > pool.length) {
+      return { questions: [], shortage: { selection, available: pool.length }, actualCounts: {}, clamped: [] };
+    }
+    if (clampToAvailable && pool.length === 0) {
+      return { questions: [], shortage: { selection, available: 0 }, actualCounts: {}, clamped: [] };
     }
     pool.sort((a, b) => stableQuestionScore(a.id, selection.id) - stableQuestionScore(b.id, selection.id) || a.id.localeCompare(b.id));
-    for (const q of pool.slice(0, selection.count)) {
+    const take = clampToAvailable ? Math.min(selection.count, pool.length) : selection.count;
+    const picked = pool.slice(0, take);
+    actualCounts[selection.id] = picked.length;
+    if (picked.length < selection.count) {
+      clamped.push({ selection, requested: selection.count, actual: picked.length });
+    }
+    for (const q of picked) {
       selected.push(q);
       usedIds.add(q.id);
     }
   }
   const seed = selections.map((selection) => selection.id).join(':');
   selected.sort((a, b) => stableQuestionScore(a.id, seed) - stableQuestionScore(b.id, seed) || a.id.localeCompare(b.id));
-  return { questions: selected };
+  return { questions: selected, actualCounts, clamped };
 }
