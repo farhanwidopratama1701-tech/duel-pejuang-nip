@@ -273,6 +273,8 @@ export default function StudyRoomLobby({
   const peerConnectionsRef = useRef<Map<string, RTCPeerConnection>>(new Map());
   const pendingVoiceIceRef = useRef<Map<string, RTCIceCandidateInit[]>>(new Map());
   const pendingScreenIceRef = useRef<Map<string, RTCIceCandidateInit[]>>(new Map());
+  const remoteScreenStreamRef = useRef<MediaStream | null>(null);
+  const screenRequestTimerRef = useRef<number | null>(null);
   const micTrackIdsRef = useRef<Set<string>>(new Set());
   const makingVoiceOfferRef = useRef<Set<string>>(new Set());
   const screenPeersRef = useRef<Map<string, RTCPeerConnection>>(new Map());
@@ -588,13 +590,48 @@ export default function StudyRoomLobby({
     isPublicRef.current = isPublic;
   }, [isPublic]);
 
-  // Keep screen share <video> srcObject synced
+  // Keep screen share <video> srcObject synced and expose read-only media diagnostics
   useEffect(() => {
     const videoEl = screenVideoRef.current;
+    remoteScreenStreamRef.current = remoteScreenStream;
     if (!videoEl) return;
     const stream = localScreenStream ?? remoteScreenStream ?? null;
     void attachAndPlayRemoteVideo(videoEl, stream);
   }, [localScreenStream, remoteScreenStream, remoteScreenPresenter]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    (window as unknown as Record<string, unknown>).__dpnStudyMediaDiag = () => ({
+      roomCode: roomCodeRef.current,
+      userId: userIdRef.current,
+      isHost: isHostRef.current,
+      realtimeStatus: roomRealtimeStatusRef.current,
+      micEnabled: micEnabledRef.current,
+      speakerMuted: speakerMutedRef.current,
+      isSharingScreen: isSharingRef.current,
+      roomAudioSharing: Boolean(roomAudioStreamRef.current),
+      remoteScreenActive: Boolean(remoteScreenStreamRef.current),
+      localMicTracks: localStreamRef.current?.getAudioTracks().map((t) => ({ id: t.id, readyState: t.readyState, enabled: t.enabled, settings: t.getSettings?.() })) ?? [],
+      localMusicTracks: roomAudioStreamRef.current?.getAudioTracks().map((t) => ({ id: t.id, readyState: t.readyState, enabled: t.enabled })) ?? [],
+      localScreenTracks: localScreenRef.current?.getVideoTracks().map((t) => ({ id: t.id, readyState: t.readyState, enabled: t.enabled })) ?? [],
+      voicePeers: Array.from(peerConnectionsRef.current.entries()).map(([id, pc]) => ({
+        id,
+        connectionState: pc.connectionState,
+        iceConnectionState: pc.iceConnectionState,
+        signalingState: pc.signalingState,
+        senders: pc.getSenders().filter((s) => s.track).map((s) => `${s.track!.kind}:${s.track!.readyState}`),
+        receivers: pc.getReceivers().filter((r) => r.track).map((r) => `${r.track!.kind}:${r.track!.readyState}`),
+      })),
+      screenPeers: Array.from(screenPeersRef.current.entries()).map(([id, pc]) => ({
+        id,
+        connectionState: pc.connectionState,
+        iceConnectionState: pc.iceConnectionState,
+        signalingState: pc.signalingState,
+        senders: pc.getSenders().filter((s) => s.track).map((s) => `${s.track!.kind}:${s.track!.readyState}`),
+        receivers: pc.getReceivers().filter((r) => r.track).map((r) => `${r.track!.kind}:${r.track!.readyState}`),
+      })),
+    });
+  }, []);
 
   useEffect(() => {
     if (mode !== 'choose' || !supabase) return;
@@ -699,9 +736,21 @@ export default function StudyRoomLobby({
     peerConnectionsRef.current.forEach((pc) => pc.close());
     peerConnectionsRef.current.clear();
     pendingVoiceIceRef.current.clear();
+    makingVoiceOfferRef.current.clear();
+    micTrackIdsRef.current.clear();
+    if (screenRequestTimerRef.current !== null) {
+      window.clearTimeout(screenRequestTimerRef.current);
+      screenRequestTimerRef.current = null;
+    }
+    remoteScreenStreamRef.current = null;
     screenPeersRef.current.forEach((pc) => pc.close());
     screenPeersRef.current.clear();
-    audioElementsRef.current.forEach((audio) => audio.remove());
+    pendingScreenIceRef.current.clear();
+    audioElementsRef.current.forEach((audio) => {
+      audio.pause();
+      audio.srcObject = null;
+      audio.remove();
+    });
     audioElementsRef.current.clear();
     setMicEnabled(false);
     setIsSharingScreen(false);
@@ -1224,6 +1273,7 @@ export default function StudyRoomLobby({
     peerConnectionsRef.current.get(peerUserId)?.close();
     peerConnectionsRef.current.delete(peerUserId);
     pendingVoiceIceRef.current.delete(peerUserId);
+    makingVoiceOfferRef.current.delete(peerUserId);
     audioElementsRef.current.get(peerUserId)?.remove();
     audioElementsRef.current.delete(peerUserId);
   };
@@ -1472,6 +1522,28 @@ export default function StudyRoomLobby({
       cleanMicRef.current = filtered;
       localStreamRef.current = filtered.stream;
       micTrackIdsRef.current = new Set(filtered.stream.getTracks().map((t) => t.id));
+      acquired.track.addEventListener(
+        'ended',
+        () => {
+          if (!micEnabledRef.current) return;
+          const removedMicIds = new Set(micTrackIdsRef.current);
+          micTrackIdsRef.current.clear();
+          void Promise.allSettled(
+            Array.from(peerConnectionsRef.current.values()).map((pc) =>
+              removeSpecificTracksFromPeer(pc, removedMicIds)
+            )
+          );
+          cleanMicRef.current?.cleanup();
+          cleanMicRef.current = null;
+          localStreamRef.current?.getTracks().forEach((t) => t.stop());
+          localStreamRef.current = null;
+          setMicEnabled(false);
+          setActiveSpeakers((prev) => prev.filter((id) => id !== userIdRef.current));
+          send('voice_mute', { userId: userIdRef.current });
+          setError('Akses mikrofon terputus atau dicabut browser.');
+        },
+        { once: true }
+      );
       if (acquired.headsetWarning) {
         setError(acquired.headsetWarning);
       }
@@ -1514,9 +1586,15 @@ export default function StudyRoomLobby({
     }
 
     pc.ontrack = (event) => {
+      if (screenRequestTimerRef.current !== null) {
+        window.clearTimeout(screenRequestTimerRef.current);
+        screenRequestTimerRef.current = null;
+      }
       const stream = event.streams[0] ?? new MediaStream([event.track]);
+      remoteScreenStreamRef.current = stream;
       setRemoteScreenStream(stream);
       event.track.onended = () => {
+        remoteScreenStreamRef.current = null;
         setRemoteScreenStream(null);
         setRemoteScreenPresenter(null);
       };
@@ -2029,11 +2107,10 @@ export default function StudyRoomLobby({
         }
         // If I am currently speaking or sharing screen, push my stream to the newly joined listener!
         if (participant.userId !== uid) {
-        if ((micEnabledRef.current && localStreamRef.current) || roomAudioStreamRef.current) {
+          if ((micEnabledRef.current && localStreamRef.current) || roomAudioStreamRef.current) {
             ensureVoicePeer(participant.userId, true);
           }
           if (isSharingRef.current && localScreenRef.current) {
-            send('screen_start', { userId: uid, presenterName: nicknameRef.current });
             ensureScreenPeer(participant.userId, true);
           }
         }
@@ -2051,7 +2128,6 @@ export default function StudyRoomLobby({
             ensureVoicePeer(request.userId, true);
           }
           if (isSharingRef.current && localScreenRef.current) {
-            send('screen_start', { userId: uid, presenterName: nicknameRef.current });
             ensureScreenPeer(request.userId, true);
           }
         }
@@ -2066,6 +2142,12 @@ export default function StudyRoomLobby({
         });
         setActiveSpeakers((prev) => prev.filter((id) => id !== userId));
         closeVoicePeer(userId);
+        pendingScreenIceRef.current.delete(userId);
+        const leavingScreenPc = screenPeersRef.current.get(userId);
+        if (leavingScreenPc) {
+          leavingScreenPc.close();
+          screenPeersRef.current.delete(userId);
+        }
         if (peerName) {
           setChat((prev) =>
             [
@@ -2273,12 +2355,48 @@ export default function StudyRoomLobby({
         setActiveSpeakers((prev) => prev.filter((id) => id !== peer.userId));
         closeVoicePeer(peer.userId);
       })
+      .on('broadcast', { event: 'room_audio_join' }, ({ payload }) => {
+        const p = payload as { userId?: string; nickname?: string };
+        if (!p?.userId || p.userId === uid) return;
+        setActiveSpeakers((prev) => (prev.includes(p.userId!) ? prev : [...prev, p.userId!]));
+        if (!speakerMutedRef.current) {
+          send('media_request', { userId: uid });
+        }
+        setChat((prev) =>
+          [
+            ...prev,
+            {
+              id: `sys-audio-${++chatIdRef.current}`,
+              userId: 'system',
+              nickname: 'Sistem',
+              text: `🎵 ${p.nickname || 'Pejuang'} mulai membagikan audio/musik ke room.`,
+              at: Date.now(),
+            },
+          ].slice(-100)
+        );
+      })
+      .on('broadcast', { event: 'room_audio_leave' }, ({ payload }) => {
+        const p = payload as { userId?: string };
+        if (!p?.userId) return;
+        setActiveSpeakers((prev) => prev.filter((id) => id !== p.userId));
+      })
       // --- Screen Share WebRTC Signaling (TURN + ICE queue + late joiner!) ---
       .on('broadcast', { event: 'screen_start' }, ({ payload }) => {
         const p = payload as { userId: string; presenterName: string };
         if (p.userId !== uid) {
           setRemoteScreenPresenter(p.presenterName);
-          send('screen_request', { targetUserId: p.userId, fromUserId: uid });
+          // Avoid tearing down the presenter's in-flight PC: only request a fresh offer
+          // after a short grace window if no track/connection has arrived yet.
+          if (screenRequestTimerRef.current !== null) {
+            window.clearTimeout(screenRequestTimerRef.current);
+          }
+          screenRequestTimerRef.current = window.setTimeout(() => {
+            screenRequestTimerRef.current = null;
+            const pc = screenPeersRef.current.get(p.userId);
+            if (!remoteScreenStreamRef.current && pc?.connectionState !== 'connected') {
+              send('screen_request', { targetUserId: p.userId, fromUserId: uid });
+            }
+          }, 1200);
         }
       })
       .on('broadcast', { event: 'screen_request' }, ({ payload }) => {
@@ -2338,6 +2456,11 @@ export default function StudyRoomLobby({
       .on('broadcast', { event: 'screen_stop' }, ({ payload }) => {
         const p = payload as { userId: string };
         if (p.userId !== uid) {
+          if (screenRequestTimerRef.current !== null) {
+            window.clearTimeout(screenRequestTimerRef.current);
+            screenRequestTimerRef.current = null;
+          }
+          remoteScreenStreamRef.current = null;
           setRemoteScreenStream(null);
           setRemoteScreenPresenter(null);
           pendingScreenIceRef.current.delete(p.userId);

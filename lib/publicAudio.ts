@@ -126,6 +126,30 @@ function collectListeningPeerIds(): Set<string> {
   return ids;
 }
 
+function exposePublicAudioDiag() {
+  if (typeof window === 'undefined') return;
+  (window as unknown as Record<string, unknown>).__dpnPublicAudioDiag = () => ({
+    peerId: getPeerId(),
+    subscribed,
+    micOn: state.micOn,
+    speakerOn: state.speakerOn,
+    musicSharingOn: state.musicSharingOn,
+    activeSpeakers: state.activeSpeakers,
+    localMicTracks: cleanMic?.stream.getAudioTracks().map((t) => ({ id: t.id, readyState: t.readyState, enabled: t.enabled, settings: t.getSettings?.() })) ?? [],
+    localMusicTracks: sharedAudioStream?.getAudioTracks().map((t) => ({ id: t.id, readyState: t.readyState, enabled: t.enabled })) ?? [],
+    peers: Array.from(peerConnections.entries()).map(([id, pc]) => ({
+      id,
+      connectionState: pc.connectionState,
+      iceConnectionState: pc.iceConnectionState,
+      signalingState: pc.signalingState,
+      senders: pc.getSenders().filter((s) => s.track).map((s) => `${s.track!.kind}:${s.track!.readyState}`),
+      receivers: pc.getReceivers().filter((r) => r.track).map((r) => `${r.track!.kind}:${r.track!.readyState}`),
+    })),
+    onlineUsers: state.onlineUsers,
+    error: state.error,
+  });
+}
+
 function trackMyPresence() {
   if (!channel || !subscribed) return;
   channel
@@ -216,6 +240,7 @@ function cleanupPeer(peerId: string) {
   pendingIceCandidates.delete(peerId);
   pendingOffers.delete(peerId);
   offersInFlight.delete(peerId);
+  makingOffer.delete(peerId);
   notifyState();
 }
 
@@ -508,11 +533,13 @@ function ensureChannel() {
     .subscribe((status) => {
       if (status === 'SUBSCRIBED') {
         subscribed = true;
+        exposePublicAudioDiag();
         trackMyPresence();
         flushQueuedSignals();
         requestPublicRoster();
         if (state.micOn || sharedAudioStream) {
           sendSignal('pub_speaker_join', { userId: uid, nickname: myNickname });
+          collectListeningPeerIds().forEach((remoteId) => void sendOfferTo(remoteId));
         } else if (state.speakerOn) {
           sendSignal('pub_listener_join', { userId: uid, nickname: myNickname });
         }
@@ -549,6 +576,7 @@ export function getPublicAudioState(): PublicAudioState {
 }
 
 export function subscribePublicAudioState(fn: StateListener): () => void {
+  exposePublicAudioDiag();
   stateListeners.add(fn);
   fn({ ...state, onlineUsers: [...state.onlineUsers] });
   return () => stateListeners.delete(fn);
@@ -622,6 +650,28 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
     cleanMic = await createCleanMicStream(acquired.stream);
     micTrackIds.clear();
     cleanMic.stream.getTracks().forEach((t) => micTrackIds.add(t.id));
+    acquired.track.addEventListener(
+      'ended',
+      () => {
+        if (!state.micOn) return;
+        state.micOn = false;
+        const removedMicIds = new Set(micTrackIds);
+        micTrackIds.clear();
+        cleanMic?.cleanup();
+        cleanMic = null;
+        peerConnections.forEach((pc, remoteId) => {
+          void removeSpecificTracksFromPeer(pc, removedMicIds).then((changed) => {
+            if (changed && sharedAudioStream) void sendOfferTo(remoteId);
+          });
+        });
+        if (!sharedAudioStream) sendSignal('pub_speaker_leave', { userId: getPeerId() });
+        if (!state.speakerOn && !sharedAudioStream) cleanupAllPeers();
+        state.error = 'Akses mikrofon terputus atau dicabut browser.';
+        trackMyPresence();
+        notifyState();
+      },
+      { once: true }
+    );
     if (acquired.headsetWarning) {
       state.error = acquired.headsetWarning;
     }
