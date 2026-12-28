@@ -32,6 +32,7 @@ function readStudyLocation(): StudyResumeLocation | undefined {
 
 export default function AppUpdateManager({ view }: AppUpdateManagerProps) {
   const runningVersionRef = useRef(process.env.NEXT_PUBLIC_APP_VERSION ?? '');
+  const [runningVersion, setRunningVersion] = useState(process.env.NEXT_PUBLIC_APP_VERSION ?? '');
   const [mismatchVersion, setMismatchVersion] = useState('');
 
   useEffect(() => {
@@ -47,7 +48,10 @@ export default function AppUpdateManager({ view }: AppUpdateManagerProps) {
         if (!response.ok) return;
         const payload = (await response.json()) as { version?: unknown };
         if (typeof payload.version !== 'string' || !payload.version) return;
-        if (!runningVersionRef.current) runningVersionRef.current = payload.version;
+        if (!runningVersionRef.current) {
+          runningVersionRef.current = payload.version;
+          setRunningVersion(payload.version);
+        }
         if (payload.version === runningVersionRef.current) {
           setMismatchVersion('');
           return;
@@ -101,7 +105,17 @@ export default function AppUpdateManager({ view }: AppUpdateManagerProps) {
     };
   }, [view]);
 
-  if (!mismatchVersion) return null;
+  if (!mismatchVersion) {
+    if (!runningVersion) return null;
+    return (
+      <div
+        aria-label="Versi build aplikasi"
+        className="pointer-events-none fixed bottom-1.5 right-2 z-[40] rounded bg-surface/80 px-1.5 py-0.5 font-mono text-[9px] font-bold text-ink-2/70 backdrop-blur-sm"
+      >
+        build {runningVersion.slice(0, 7)}
+      </div>
+    );
+  }
 
   return (
     <div

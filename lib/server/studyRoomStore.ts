@@ -210,9 +210,11 @@ export async function getStudyRoomSyncServer(
       const { data: roomRows, error: roomErr } = await ctx.client.rpc('get_persistent_study_room', {
         p_room_code: code,
       });
-      if (!roomErr && Array.isArray(roomRows) && roomRows[0]?.room_state) {
-        snapshot = roomRows[0].room_state as StudyRoomSnapshot;
+      if (!roomErr && Array.isArray(roomRows)) {
         usedSupabase = true;
+        if (roomRows[0]?.room_state) {
+          snapshot = roomRows[0].room_state as StudyRoomSnapshot;
+        }
       }
       const targetRun = runId || snapshot?.runId || '';
       if (targetRun) {

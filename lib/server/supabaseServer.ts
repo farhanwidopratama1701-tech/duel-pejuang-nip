@@ -1,41 +1,80 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? '';
-const supabasePublicKey =
-  process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ??
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ??
-  '';
-const supabaseServiceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY ?? '';
-
 export interface ServerSupabaseContext {
   client: SupabaseClient;
   isAdmin: boolean;
+  keySource: 'service_role' | 'publishable' | 'anon';
+}
+
+function readServerSupabaseEnv() {
+  const url = (process.env.NEXT_PUBLIC_SUPABASE_URL || '').trim();
+  const publishable = (process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || '').trim();
+  const anon = (process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '').trim();
+  const serviceRole = (process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
+  return { url, publishable, anon, serviceRole };
+}
+
+export function getServerSupabaseDiagnostics(): {
+  configured: boolean;
+  keySource: 'service_role' | 'publishable' | 'anon' | 'none';
+  urlHost: string | null;
+} {
+  const { url, publishable, anon, serviceRole } = readServerSupabaseEnv();
+  let urlHost: string | null = null;
+  if (url) {
+    try {
+      urlHost = new URL(url).host;
+    } catch {
+      urlHost = 'invalid-url';
+    }
+  }
+  const keySource = serviceRole
+    ? 'service_role'
+    : publishable
+      ? 'publishable'
+      : anon
+        ? 'anon'
+        : 'none';
+  return {
+    configured: Boolean(url && keySource !== 'none'),
+    keySource,
+    urlHost,
+  };
+}
+
+export function getServerSupabasePublicFallback(): ServerSupabaseContext | null {
+  const { url, publishable, anon } = readServerSupabaseEnv();
+  if (!url) return null;
+  const key = publishable || anon;
+  if (!key) return null;
+  return {
+    client: createClient(url, key, {
+      auth: { persistSession: false, autoRefreshToken: false },
+    }),
+    isAdmin: false,
+    keySource: publishable ? 'publishable' : 'anon',
+  };
 }
 
 /**
  * Ambil Supabase client di sisi server.
- * Menggunakan SUPABASE_SERVICE_ROLE_KEY jika tersedia; jika belum dikonfigurasi,
- * jatuh ke publishable key (atau anon key lama) dan berkomunikasi lewat RPC SECURITY DEFINER.
+ * Menggunakan SUPABASE_SERVICE_ROLE_KEY jika tersedia; jika belum dikonfigurasi
+ * (atau string kosong), jatuh ke publishable key atau anon key dan berkomunikasi
+ * lewat RPC SECURITY DEFINER.
  */
 export function getServerSupabase(): ServerSupabaseContext | null {
-  if (!supabaseUrl) return null;
-  if (supabaseServiceRoleKey) {
+  const { url, serviceRole } = readServerSupabaseEnv();
+  if (!url) return null;
+  if (serviceRole) {
     return {
-      client: createClient(supabaseUrl, supabaseServiceRoleKey, {
+      client: createClient(url, serviceRole, {
         auth: { persistSession: false, autoRefreshToken: false },
       }),
       isAdmin: true,
+      keySource: 'service_role',
     };
   }
-  if (supabasePublicKey) {
-    return {
-      client: createClient(supabaseUrl, supabasePublicKey, {
-        auth: { persistSession: false, autoRefreshToken: false },
-      }),
-      isAdmin: false,
-    };
-  }
-  return null;
+  return getServerSupabasePublicFallback();
 }
 
 export function isValidUserId(userId: unknown): userId is string {

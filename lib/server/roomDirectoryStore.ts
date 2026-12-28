@@ -1,5 +1,41 @@
 import type { OpenRoomKind } from '@/lib/openRoomsSupabase';
-import { getServerSupabase } from './supabaseServer';
+import {
+  getServerSupabase,
+  getServerSupabaseDiagnostics,
+  getServerSupabasePublicFallback,
+} from './supabaseServer';
+
+async function callDirectoryRpc<T>(
+  fn: string,
+  args: Record<string, unknown>
+): Promise<{ data: T | null; error: string | null; usedSupabase: boolean }> {
+  const primary = getServerSupabase();
+  if (!primary) return { data: null, error: 'supabase_unconfigured', usedSupabase: false };
+  try {
+    const res = await primary.client.rpc(fn, args);
+    if (!res.error) return { data: res.data as T, error: null, usedSupabase: true };
+    const firstErr = `${res.error.code ?? 'ERR'}:${(res.error.message ?? '').slice(0, 80)}`;
+    if (primary.isAdmin) {
+      const fallback = getServerSupabasePublicFallback();
+      if (fallback) {
+        const res2 = await fallback.client.rpc(fn, args);
+        if (!res2.error) return { data: res2.data as T, error: null, usedSupabase: true };
+        return {
+          data: null,
+          error: `${firstErr}|fallback:${res2.error.code ?? 'ERR'}:${(res2.error.message ?? '').slice(0, 60)}`,
+          usedSupabase: false,
+        };
+      }
+    }
+    return { data: null, error: firstErr, usedSupabase: false };
+  } catch (err) {
+    return {
+      data: null,
+      error: err instanceof Error ? err.message.slice(0, 80) : 'rpc_exception',
+      usedSupabase: false,
+    };
+  }
+}
 
 export type RoomDirectoryStatus = 'waiting' | 'active' | 'dissolved';
 
@@ -146,88 +182,66 @@ function mergeParticipantsPreservingReady(
 }
 
 async function persistEntryToSupabase(entry: RoomDirectoryEntry): Promise<boolean> {
-  const ctx = getServerSupabase();
-  if (!ctx) return false;
-  try {
-    const { error } = await ctx.client.rpc('upsert_open_room_directory', {
-      p_kind: entry.kind,
-      p_room_code: entry.roomCode,
-      p_host_user_id: entry.hostUserId,
-      p_host_nickname: entry.hostNickname,
-      p_is_public: entry.isPublic,
-      p_status: entry.status,
-      p_max_players: entry.maxPlayers,
-      p_battle_mode: entry.battleMode ?? null,
-      p_mode_label: entry.modeLabel ?? null,
-      p_participants: entry.participants,
-    });
-    return !error;
-  } catch {
-    return false;
-  }
+  const res = await callDirectoryRpc('upsert_open_room_directory', {
+    p_kind: entry.kind,
+    p_room_code: entry.roomCode,
+    p_host_user_id: entry.hostUserId,
+    p_host_nickname: entry.hostNickname,
+    p_is_public: entry.isPublic,
+    p_status: entry.status,
+    p_max_players: entry.maxPlayers,
+    p_battle_mode: entry.battleMode ?? null,
+    p_mode_label: entry.modeLabel ?? null,
+    p_participants: entry.participants,
+  });
+  return res.usedSupabase;
 }
 
 export async function getRoomDirectoryEntryServer(
   kind: OpenRoomKind,
   rawRoomCode: string
-): Promise<{ entry: RoomDirectoryEntry | null; persistence: 'supabase' | 'memory' }> {
+): Promise<{ entry: RoomDirectoryEntry | null; persistence: 'supabase' | 'memory'; rpcError?: string | null }> {
   const code = normalizeDirectoryRoomCode(rawRoomCode);
-  let remote: RoomDirectoryEntry | null = null;
-  let usedSupabase = false;
-  const ctx = getServerSupabase();
-  if (ctx) {
-    try {
-      const { data, error } = await ctx.client.rpc('get_open_room_directory', {
-        p_kind: kind,
-        p_room_code: code,
-      });
-      if (!error) {
-        usedSupabase = true;
-        remote = fromSupabaseRow(data);
-      }
-    } catch {
-      usedSupabase = false;
-    }
-  }
+  const rpc = await callDirectoryRpc<unknown>('get_open_room_directory', {
+    p_kind: kind,
+    p_room_code: code,
+  });
+  const usedSupabase = rpc.usedSupabase;
+  const remote = usedSupabase ? fromSupabaseRow(rpc.data) : null;
   const local = getStore().get(entryKey(kind, code)) ?? null;
   if (remote && local) {
     if (local.status === 'dissolved' || remote.status === 'dissolved') {
       const dissolved = local.status === 'dissolved' ? local : remote;
       getStore().set(entryKey(kind, code), dissolved);
-      return { entry: dissolved, persistence: usedSupabase ? 'supabase' : 'memory' };
+      return { entry: dissolved, persistence: usedSupabase ? 'supabase' : 'memory', rpcError: rpc.error };
     }
     const chosen = remote.updatedAt >= local.updatedAt ? remote : local;
     getStore().set(entryKey(kind, code), chosen);
-    return { entry: chosen, persistence: usedSupabase ? 'supabase' : 'memory' };
+    return { entry: chosen, persistence: usedSupabase ? 'supabase' : 'memory', rpcError: rpc.error };
   }
   const resolved = remote ?? local;
   if (resolved) getStore().set(entryKey(kind, code), resolved);
-  return { entry: resolved, persistence: usedSupabase ? 'supabase' : 'memory' };
+  return { entry: resolved, persistence: usedSupabase ? 'supabase' : 'memory', rpcError: rpc.error };
 }
 
 export async function listOpenRoomDirectoryServer(
   kindFilter: OpenRoomKind | 'all' = 'all'
-): Promise<{ rooms: RoomDirectoryEntry[]; persistence: 'supabase' | 'memory' }> {
+): Promise<{
+  rooms: RoomDirectoryEntry[];
+  persistence: 'supabase' | 'memory';
+  diag: ReturnType<typeof getServerSupabaseDiagnostics> & { rpcError: string | null };
+}> {
   const byKey = new Map<string, RoomDirectoryEntry>();
-  let usedSupabase = false;
-
-  const ctx = getServerSupabase();
-  if (ctx) {
-    try {
-      const { data, error } = await ctx.client.rpc('list_open_room_directory', {
-        p_kind: kindFilter,
-      });
-      if (!error && Array.isArray(data)) {
-        usedSupabase = true;
-        for (const raw of data) {
-          const parsed = fromSupabaseRow(raw);
-          if (parsed && parsed.isPublic && parsed.status !== 'dissolved') {
-            byKey.set(entryKey(parsed.kind, parsed.roomCode), parsed);
-          }
-        }
+  const rpc = await callDirectoryRpc<unknown[]>('list_open_room_directory', {
+    p_kind: kindFilter,
+  });
+  const usedSupabase = rpc.usedSupabase;
+  if (usedSupabase && Array.isArray(rpc.data)) {
+    for (const raw of rpc.data) {
+      const parsed = fromSupabaseRow(raw);
+      if (parsed && parsed.isPublic && parsed.status !== 'dissolved') {
+        byKey.set(entryKey(parsed.kind, parsed.roomCode), parsed);
       }
-    } catch {
-      usedSupabase = false;
     }
   }
 
@@ -246,7 +260,11 @@ export async function listOpenRoomDirectoryServer(
   }
 
   const rooms = Array.from(byKey.values()).sort((a, b) => b.updatedAt - a.updatedAt);
-  return { rooms, persistence: usedSupabase ? 'supabase' : 'memory' };
+  return {
+    rooms,
+    persistence: usedSupabase ? 'supabase' : 'memory',
+    diag: { ...getServerSupabaseDiagnostics(), rpcError: rpc.error },
+  };
 }
 
 export async function upsertRoomDirectoryServer(input: {
@@ -522,21 +540,12 @@ export async function dissolveRoomDirectoryServer(input: {
   };
   getStore().set(entryKey(input.kind, code), dissolved);
 
-  let usedSupabase = false;
-  const ctx = getServerSupabase();
-  if (ctx) {
-    try {
-      const { error } = await ctx.client.rpc('dissolve_open_room_directory', {
-        p_kind: input.kind,
-        p_room_code: code,
-        p_requester_user_id: input.requesterUserId,
-      });
-      if (!error) usedSupabase = true;
-    } catch {
-      usedSupabase = false;
-    }
-  }
-  return { ok: true, entry: dissolved, persistence: usedSupabase ? 'supabase' : 'memory' };
+  const rpc = await callDirectoryRpc('dissolve_open_room_directory', {
+    p_kind: input.kind,
+    p_room_code: code,
+    p_requester_user_id: input.requesterUserId,
+  });
+  return { ok: true, entry: dissolved, persistence: rpc.usedSupabase ? 'supabase' : 'memory' };
 }
 
 export function __resetRoomDirectoryMemoryStoreForTests(): void {
