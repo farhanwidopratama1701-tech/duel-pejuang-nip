@@ -53,7 +53,9 @@ import {
   pushStudyAnswersToServer,
   pushStudyRoomSnapshot,
   readStudyDrafts,
+  reduceStudyConnectionStatus,
   saveStudyDrafts,
+  type ConnectionTransitionEvent,
   type StudyConnectionStatus,
   type StudyRoomSnapshot,
 } from '@/lib/studyRoomSync';
@@ -228,9 +230,12 @@ export default function StudyRoomLobby({
   const [sendingRequest, setSendingRequest] = useState(false);
   const [busyRequestId, setBusyRequestId] = useState('');
   const [roomRealtimeStatus, setRoomRealtimeStatus] = useState<StudyConnectionStatus>('connecting');
+  const [reconnectAttempt, setReconnectAttempt] = useState(0);
   const [pendingAnswerCount, setPendingAnswerCount] = useState(0);
   const [hostOffline, setHostOffline] = useState(false);
   const [myStudyUserId, setMyStudyUserId] = useState('');
+  const roomRealtimeStatusRef = useRef<StudyConnectionStatus>('connecting');
+  const heartbeatFailuresRef = useRef(0);
 
   const channelRef = useRef<RealtimeChannel | null>(null);
   const chatIdRef = useRef(0);
@@ -810,12 +815,20 @@ export default function StudyRoomLobby({
     }
   }, []);
 
-  const syncFromServer = useCallback(async (codeOverride?: string) => {
+  const dispatchConnectionEvent = useCallback((event: ConnectionTransitionEvent) => {
+    const next = reduceStudyConnectionStatus(roomRealtimeStatusRef.current, event);
+    if (next !== roomRealtimeStatusRef.current) {
+      roomRealtimeStatusRef.current = next;
+      setRoomRealtimeStatus(next);
+    }
+  }, []);
+
+  const syncFromServer = useCallback(async (codeOverride?: string): Promise<boolean> => {
     const code = (codeOverride ?? roomCodeRef.current).trim().toUpperCase();
-    if (!code) return;
+    if (!code) return false;
     try {
       const data = await fetchStudyRoomSync(code, runIdRef.current || undefined);
-      if (roomCodeRef.current !== code) return;
+      if (roomCodeRef.current !== code) return false;
       const snap = data.snapshot;
       if (snap && snap.hostId && snap.hostId !== userIdRef.current) {
         // Authoritative server state when a participant reconnects after a long gap.
@@ -823,7 +836,7 @@ export default function StudyRoomLobby({
           clearRoomRecovery('study', code);
           resetStudyMixState();
           setMode('waiting');
-          return;
+          return true;
         }
         if (snap.runId && snap.runId !== runIdRef.current && snap.selection) {
           runIdRef.current = snap.runId;
@@ -867,8 +880,11 @@ export default function StudyRoomLobby({
           );
         }
       }
+      return true;
     } catch {
-      // Best-effort server sync; local outbox remains intact.
+      // Best-effort server sync; local outbox remains intact. Signal failure so
+      // callers never falsely report `connected` when Wi-Fi is up without internet.
+      return false;
     }
   }, [resetStudyMixState]);
 
@@ -941,10 +957,15 @@ export default function StudyRoomLobby({
         reconnectTimerRef.current = null;
       }
       reconnectAttemptRef.current = 0;
+      setReconnectAttempt(0);
+    }
+    if (reconnectTimerRef.current !== null) {
+      window.clearTimeout(reconnectTimerRef.current);
+      reconnectTimerRef.current = null;
     }
     const seq = ++reconnectSeqRef.current;
     reconnectingRef.current = true;
-    setRoomRealtimeStatus('reconnecting');
+    dispatchConnectionEvent({ type: 'RECONNECT_START' });
 
     const oldChannel = channelRef.current;
     channelRef.current = null;
@@ -979,20 +1000,20 @@ export default function StudyRoomLobby({
     nextChannel.subscribe((status) => {
       if (seq !== reconnectSeqRef.current || channelRef.current !== nextChannel) return;
       if (status === 'SUBSCRIBED') {
-        setRoomRealtimeStatus('syncing');
+        dispatchConnectionEvent({ type: 'CHANNEL_SUBSCRIBED' });
         void (async () => {
           try {
             const trackStatus = await nextChannel.track(me);
             if (seq !== reconnectSeqRef.current || channelRef.current !== nextChannel) return;
             if (trackStatus !== 'ok') {
-              setRoomRealtimeStatus('disconnected');
+              dispatchConnectionEvent({ type: 'HANDSHAKE_FAILED' });
               reconnectingRef.current = false;
               scheduleAutoReconnectRef.current?.();
               return;
             }
             if (amHost) {
               setHostOffline(false);
-              setError((prev) => (prev.includes('Host sedang offline') || prev.includes('terputus') ? '' : prev));
+              setError((prev) => (prev.includes('Host sedang offline') || prev.includes('Host sedang terkendala') || prev.includes('terputus') ? '' : prev));
               const snap = buildRoomSnapshot();
               await nextChannel.send({
                 type: 'broadcast',
@@ -1024,67 +1045,110 @@ export default function StudyRoomLobby({
               });
             }
             await flushPendingAnswers({ broadcast: true });
-            await syncFromServer(code);
+            const syncOk = await syncFromServer(code);
             if (seq !== reconnectSeqRef.current || channelRef.current !== nextChannel) return;
+            if (!syncOk) {
+              // Wi-Fi may be connected without real internet access: NEVER report connected.
+              reconnectingRef.current = false;
+              dispatchConnectionEvent({ type: 'HANDSHAKE_FAILED' });
+              scheduleAutoReconnectRef.current?.();
+              return;
+            }
+            heartbeatFailuresRef.current = 0;
             reconnectAttemptRef.current = 0;
+            setReconnectAttempt(0);
             reconnectingRef.current = false;
-            setRoomRealtimeStatus('connected');
+            dispatchConnectionEvent({ type: 'HANDSHAKE_OK' });
           } catch {
             if (seq !== reconnectSeqRef.current || channelRef.current !== nextChannel) return;
             reconnectingRef.current = false;
-            setRoomRealtimeStatus('disconnected');
+            dispatchConnectionEvent({ type: 'HANDSHAKE_FAILED' });
             scheduleAutoReconnectRef.current?.();
           }
         })();
       } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
         if (intentionalExitRef.current) return;
         reconnectingRef.current = false;
-        setRoomRealtimeStatus('disconnected');
+        dispatchConnectionEvent({ type: 'CHANNEL_LOST' });
         scheduleAutoReconnectRef.current?.();
       }
     });
-  }, [buildRoomSnapshot, flushPendingAnswers, persistRoomSnapshot, syncFromServer]);
+  }, [buildRoomSnapshot, dispatchConnectionEvent, flushPendingAnswers, persistRoomSnapshot, syncFromServer]);
 
   const scheduleAutoReconnect = useCallback(() => {
     if (intentionalExitRef.current || modeRef.current === 'choose' || !roomCodeRef.current) return;
     if (reconnectTimerRef.current !== null) return;
     const delay = getReconnectDelayMs(reconnectAttemptRef.current);
-    reconnectAttemptRef.current += 1;
-    setRoomRealtimeStatus('reconnecting');
+    const nextAttempt = reconnectAttemptRef.current + 1;
+    reconnectAttemptRef.current = nextAttempt;
+    setReconnectAttempt(nextAttempt);
     reconnectTimerRef.current = window.setTimeout(() => {
       reconnectTimerRef.current = null;
       if (typeof navigator !== 'undefined' && !navigator.onLine) {
-        setRoomRealtimeStatus('disconnected');
+        dispatchConnectionEvent({ type: 'BROWSER_OFFLINE' });
+        // Keep checking slowly in case mobile OS misreports navigator.onLine.
+        scheduleAutoReconnectRef.current?.();
         return;
       }
       void reconnectRoomChannel();
     }, delay);
-  }, [reconnectRoomChannel]);
+  }, [dispatchConnectionEvent, reconnectRoomChannel]);
 
   useEffect(() => {
     scheduleAutoReconnectRef.current = scheduleAutoReconnect;
   }, [scheduleAutoReconnect]);
 
-  // Mobile & laptop resume recovery: rebuild the dead socket/channel instead of calling track() on a closed channel.
+  // Mobile & laptop resume recovery + 10s end-to-end liveness heartbeat (catches Wi-Fi-ON-without-internet).
   useEffect(() => {
     if (mode === 'choose' || !roomCode) return;
+    const checkOrReconnect = async () => {
+      if (intentionalExitRef.current || document.visibilityState !== 'visible') return;
+      if (!navigator.onLine) {
+        heartbeatFailuresRef.current += 1;
+        dispatchConnectionEvent({ type: 'BROWSER_OFFLINE' });
+        return;
+      }
+      const ch = channelRef.current;
+      const channelState = ch ? (ch as { state?: string }).state : 'closed';
+      if (!ch || channelState !== 'joined' || roomRealtimeStatusRef.current !== 'connected') {
+        if (!reconnectingRef.current) void reconnectRoomChannel();
+        return;
+      }
+      const ok = await syncFromServer(roomCode);
+      if (ok) {
+        heartbeatFailuresRef.current = 0;
+        await flushPendingAnswers({ broadcast: false });
+      } else {
+        heartbeatFailuresRef.current += 1;
+        dispatchConnectionEvent({ type: 'HEARTBEAT_FAIL', consecutiveFailures: heartbeatFailuresRef.current });
+        if (heartbeatFailuresRef.current >= 2) {
+          scheduleAutoReconnectRef.current?.();
+        }
+      }
+    };
     const handleResume = () => {
       if (document.visibilityState !== 'visible') return;
       if (!navigator.onLine) {
-        setRoomRealtimeStatus('disconnected');
+        dispatchConnectionEvent({ type: 'BROWSER_OFFLINE' });
         return;
       }
-      void reconnectRoomChannel();
+      void checkOrReconnect();
     };
     const handleOffline = () => {
-      setRoomRealtimeStatus('disconnected');
+      heartbeatFailuresRef.current = 2;
+      dispatchConnectionEvent({ type: 'BROWSER_OFFLINE' });
+      scheduleAutoReconnectRef.current?.();
     };
+    const heartbeatTimer = window.setInterval(() => {
+      void checkOrReconnect();
+    }, 10_000);
     document.addEventListener('visibilitychange', handleResume);
     window.addEventListener('pageshow', handleResume);
     window.addEventListener('focus', handleResume);
     window.addEventListener('online', handleResume);
     window.addEventListener('offline', handleOffline);
     return () => {
+      window.clearInterval(heartbeatTimer);
       document.removeEventListener('visibilitychange', handleResume);
       window.removeEventListener('pageshow', handleResume);
       window.removeEventListener('focus', handleResume);
@@ -1095,7 +1159,7 @@ export default function StudyRoomLobby({
         reconnectTimerRef.current = null;
       }
     };
-  }, [mode, roomCode, reconnectRoomChannel]);
+  }, [mode, roomCode, dispatchConnectionEvent, flushPendingAnswers, reconnectRoomChannel, syncFromServer]);
 
   const closeVoicePeer = (peerUserId: string) => {
     peerConnectionsRef.current.get(peerUserId)?.close();
@@ -1742,7 +1806,6 @@ export default function StudyRoomLobby({
         setError((prev) => (prev.includes('Host sedang offline') || prev.includes('Host sedang terkendala') ? '' : prev));
         participantsRef.current = state.participants;
         setParticipants(state.participants);
-        setRoomRealtimeStatus('connected');
         if (state.discussionFinished !== undefined) setDiscussionFinished(state.discussionFinished);
         if (state.topicFilter) setTopicFilter(state.topicFilter);
         if (state.subtopicFilter !== undefined) setSubtopicFilter(state.subtopicFilter);
@@ -2241,6 +2304,7 @@ export default function StudyRoomLobby({
     roomCodeRef.current = code;
     setRoomCode(code);
     setHostOffline(false);
+    roomRealtimeStatusRef.current = 'connecting';
     setRoomRealtimeStatus('connecting');
     setIsHost(true);
     setIsCoHost(true);
@@ -2290,13 +2354,13 @@ export default function StudyRoomLobby({
     channel.subscribe((status) => {
       if (channelRef.current !== channel) return;
       if (status === 'SUBSCRIBED') {
-        setRoomRealtimeStatus('syncing');
+        dispatchConnectionEvent({ type: 'CHANNEL_SUBSCRIBED' });
         void (async () => {
           try {
             const trackStatus = await channel.track(me);
             if (channelRef.current !== channel) return;
             if (trackStatus !== 'ok') {
-              setRoomRealtimeStatus('disconnected');
+              dispatchConnectionEvent({ type: 'HANDSHAKE_FAILED' });
               scheduleAutoReconnectRef.current?.();
               return;
             }
@@ -2321,23 +2385,30 @@ export default function StudyRoomLobby({
             });
             persistRoomSnapshot();
             await flushPendingAnswers({ broadcast: true });
-            await syncFromServer(code);
+            const syncOk = await syncFromServer(code);
             if (channelRef.current !== channel) return;
+            if (!syncOk) {
+              dispatchConnectionEvent({ type: 'HANDSHAKE_FAILED' });
+              scheduleAutoReconnectRef.current?.();
+              return;
+            }
+            heartbeatFailuresRef.current = 0;
             reconnectAttemptRef.current = 0;
-            setRoomRealtimeStatus('connected');
+            setReconnectAttempt(0);
+            dispatchConnectionEvent({ type: 'HANDSHAKE_OK' });
           } catch {
             if (channelRef.current !== channel) return;
-            setRoomRealtimeStatus('disconnected');
+            dispatchConnectionEvent({ type: 'HANDSHAKE_FAILED' });
             scheduleAutoReconnectRef.current?.();
           }
         })();
       } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
         if (intentionalExitRef.current) return;
-        setRoomRealtimeStatus('disconnected');
+        dispatchConnectionEvent({ type: 'CHANNEL_LOST' });
         setError(`Koneksi realtime room terputus (${status}). Menyambungkan ulang atau tekan Refresh Jaringan.`);
         scheduleAutoReconnectRef.current?.();
       } else {
-        setRoomRealtimeStatus('connecting');
+        dispatchConnectionEvent({ type: 'RECONNECT_START' });
       }
     });
 
@@ -2377,6 +2448,7 @@ export default function StudyRoomLobby({
       roomCodeRef.current = code;
       setRoomCode(code);
       setHostOffline(false);
+      roomRealtimeStatusRef.current = 'connecting';
       setRoomRealtimeStatus('connecting');
       setIsHost(false);
       setIsCoHost(false);
@@ -2398,13 +2470,13 @@ export default function StudyRoomLobby({
       channel.subscribe((status) => {
         if (channelRef.current !== channel) return;
         if (status === 'SUBSCRIBED') {
-          setRoomRealtimeStatus('syncing');
+          dispatchConnectionEvent({ type: 'CHANNEL_SUBSCRIBED' });
           void (async () => {
             try {
               const trackStatus = await channel.track(me);
               if (channelRef.current !== channel) return;
               if (trackStatus !== 'ok') {
-                setRoomRealtimeStatus('disconnected');
+                dispatchConnectionEvent({ type: 'HANDSHAKE_FAILED' });
                 scheduleAutoReconnectRef.current?.();
                 return;
               }
@@ -2419,23 +2491,30 @@ export default function StudyRoomLobby({
                 },
               });
               await flushPendingAnswers({ broadcast: true });
-              await syncFromServer(code);
+              const syncOk = await syncFromServer(code);
               if (channelRef.current !== channel) return;
+              if (!syncOk) {
+                dispatchConnectionEvent({ type: 'HANDSHAKE_FAILED' });
+                scheduleAutoReconnectRef.current?.();
+                return;
+              }
+              heartbeatFailuresRef.current = 0;
               reconnectAttemptRef.current = 0;
-              setRoomRealtimeStatus('connected');
+              setReconnectAttempt(0);
+              dispatchConnectionEvent({ type: 'HANDSHAKE_OK' });
             } catch {
               if (channelRef.current !== channel) return;
-              setRoomRealtimeStatus('disconnected');
+              dispatchConnectionEvent({ type: 'HANDSHAKE_FAILED' });
               scheduleAutoReconnectRef.current?.();
             }
           })();
         } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
           if (intentionalExitRef.current) return;
-          setRoomRealtimeStatus('disconnected');
+          dispatchConnectionEvent({ type: 'CHANNEL_LOST' });
           setError(`Gagal tersambung ke room (${status}). Menyambungkan ulang atau tekan Refresh Jaringan.`);
           scheduleAutoReconnectRef.current?.();
         } else {
-          setRoomRealtimeStatus('connecting');
+          dispatchConnectionEvent({ type: 'RECONNECT_START' });
         }
       });
     },
@@ -3646,22 +3725,22 @@ export default function StudyRoomLobby({
             </p>
             <div className="flex flex-wrap items-center gap-2">
               <p role="status" className={`inline-flex items-center gap-1.5 text-[10px] font-semibold ${
-                roomRealtimeStatus === 'connected' && pendingAnswerCount === 0
+                roomRealtimeStatus === 'connected' && pendingAnswerCount === 0 && !(hostOffline && !isHost)
                   ? 'text-emerald-700'
-                  : roomRealtimeStatus === 'disconnected' || roomRealtimeStatus === 'error'
+                  : roomRealtimeStatus === 'disconnected' || roomRealtimeStatus === 'error' || (hostOffline && !isHost)
                     ? 'text-danger'
                     : 'text-amber-700'
               }`}>
                 <span className={`inline-block h-1.5 w-1.5 rounded-full ${
-                  roomRealtimeStatus === 'connected' && pendingAnswerCount === 0
+                  roomRealtimeStatus === 'connected' && pendingAnswerCount === 0 && !(hostOffline && !isHost)
                     ? 'bg-emerald-500'
-                    : roomRealtimeStatus === 'disconnected' || roomRealtimeStatus === 'error'
+                    : roomRealtimeStatus === 'disconnected' || roomRealtimeStatus === 'error' || (hostOffline && !isHost)
                       ? 'bg-danger'
                       : 'bg-amber-500 animate-pulse'
                 }`} />
-                {getConnectionStatusLabel(roomRealtimeStatus, pendingAnswerCount)}
+                {getConnectionStatusLabel(roomRealtimeStatus, pendingAnswerCount, { attempt: reconnectAttempt, hostOffline, isHost })}
               </p>
-              {(roomRealtimeStatus !== 'connected' || pendingAnswerCount > 0 || hostOffline) && (
+              {(roomRealtimeStatus !== 'connected' || pendingAnswerCount > 0 || (hostOffline && !isHost)) && (
                 <button
                   type="button"
                   onClick={() => void reconnectRoomChannel({ manual: true })}

@@ -277,8 +277,13 @@ export function clearStudyDrafts(roomCode: string, runId?: string): void {
 
 export function getConnectionStatusLabel(
   status: StudyConnectionStatus,
-  pendingCount: number
+  pendingCount: number,
+  options?: { attempt?: number; hostOffline?: boolean; isHost?: boolean }
 ): string {
+  if (options?.hostOffline && !options.isHost) {
+    if (status === 'reconnecting') return options.attempt && options.attempt > 1 ? `Menyambungkan Ulang… (#${options.attempt})` : 'Menyambungkan Ulang…';
+    return 'Host Terputus';
+  }
   if (pendingCount > 0 && status === 'connected') {
     return `Menyinkronkan ${pendingCount} jawaban…`;
   }
@@ -286,15 +291,54 @@ export function getConnectionStatusLabel(
     case 'connected':
       return 'Terhubung';
     case 'reconnecting':
-      return 'Menyambungkan ulang…';
+      return options?.attempt && options.attempt > 1
+        ? `Menyambungkan Ulang… (#${options.attempt})`
+        : 'Menyambungkan Ulang…';
     case 'syncing':
-      return pendingCount > 0 ? `Menyinkronkan ${pendingCount} jawaban…` : 'Menyinkronkan sesi…';
+      return pendingCount > 0
+        ? `Menyinkronkan ${pendingCount} jawaban…`
+        : 'Menyambungkan Ulang…';
     case 'disconnected':
       return 'Terputus';
     case 'error':
-      return 'Koneksi bermasalah';
+      return 'Terputus';
     default:
-      return 'Menghubungkan…';
+      return 'Menyambungkan Ulang…';
+  }
+}
+
+export type ConnectionTransitionEvent =
+  | { type: 'CHANNEL_SUBSCRIBED' }
+  | { type: 'HANDSHAKE_OK' }
+  | { type: 'HANDSHAKE_FAILED' }
+  | { type: 'CHANNEL_LOST' }
+  | { type: 'BROWSER_OFFLINE' }
+  | { type: 'RECONNECT_START' }
+  | { type: 'HEARTBEAT_FAIL'; consecutiveFailures: number };
+
+/**
+ * Pure single-source-of-truth reducer for Study Room connection status.
+ * Ensures `connected` is reachable ONLY after full server handshake (never from browser `online` alone).
+ */
+export function reduceStudyConnectionStatus(
+  current: StudyConnectionStatus,
+  event: ConnectionTransitionEvent
+): StudyConnectionStatus {
+  switch (event.type) {
+    case 'BROWSER_OFFLINE':
+    case 'CHANNEL_LOST':
+    case 'HANDSHAKE_FAILED':
+      return 'disconnected';
+    case 'HEARTBEAT_FAIL':
+      return event.consecutiveFailures >= 2 ? 'disconnected' : current;
+    case 'RECONNECT_START':
+      return 'reconnecting';
+    case 'CHANNEL_SUBSCRIBED':
+      return 'syncing';
+    case 'HANDSHAKE_OK':
+      return 'connected';
+    default:
+      return current;
   }
 }
 
@@ -344,7 +388,8 @@ export async function clearStudyRoomServerRun(
 
 export async function fetchStudyRoomSync(
   roomCode: string,
-  runId?: string
+  runId?: string,
+  timeoutMs = 5000
 ): Promise<{
   ok: boolean;
   persistence: 'supabase' | 'memory';
@@ -353,20 +398,27 @@ export async function fetchStudyRoomSync(
 }> {
   const params = new URLSearchParams({ roomCode: roomCode.trim().toUpperCase() });
   if (runId) params.set('runId', runId);
-  const res = await fetch(`/api/study-rooms/sync?${params.toString()}`, {
-    cache: 'no-store',
-  });
-  if (!res.ok) throw new Error('Gagal menyinkronkan room.');
-  const data = (await res.json()) as {
-    ok: boolean;
-    persistence?: 'supabase' | 'memory';
-    snapshot?: StudyRoomSnapshot | null;
-    answersByQ?: Record<string, Record<string, string>>;
-  };
-  return {
-    ok: Boolean(data.ok),
-    persistence: data.persistence === 'supabase' ? 'supabase' : 'memory',
-    snapshot: data.snapshot ?? null,
-    answersByQ: data.answersByQ ?? {},
-  };
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetch(`/api/study-rooms/sync?${params.toString()}`, {
+      cache: 'no-store',
+      signal: controller.signal,
+    });
+    if (!res.ok) throw new Error('Gagal menyinkronkan room.');
+    const data = (await res.json()) as {
+      ok: boolean;
+      persistence?: 'supabase' | 'memory';
+      snapshot?: StudyRoomSnapshot | null;
+      answersByQ?: Record<string, Record<string, string>>;
+    };
+    return {
+      ok: Boolean(data.ok),
+      persistence: data.persistence === 'supabase' ? 'supabase' : 'memory',
+      snapshot: data.snapshot ?? null,
+      answersByQ: data.answersByQ ?? {},
+    };
+  } finally {
+    clearTimeout(timer);
+  }
 }

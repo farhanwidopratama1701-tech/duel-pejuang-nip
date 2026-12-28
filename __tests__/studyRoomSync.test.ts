@@ -15,7 +15,9 @@ import {
   mergeLockedAnswersByQuestion,
   mergeStudyAnswers,
   readStudyDrafts,
+  reduceStudyConnectionStatus,
   saveStudyDrafts,
+  type StudyConnectionStatus,
   type StudyRoomSnapshot,
 } from '@/lib/studyRoomSync';
 
@@ -240,9 +242,53 @@ describe('studyRoomSync — Bug 2 (host disconnect/reconnect snapshot & backoff)
     expect(getReconnectDelayMs(10, 0)).toBe(15000);
 
     expect(getConnectionStatusLabel('connected', 0)).toBe('Terhubung');
-    expect(getConnectionStatusLabel('reconnecting', 0)).toBe('Menyambungkan ulang…');
+    expect(getConnectionStatusLabel('reconnecting', 0)).toBe('Menyambungkan Ulang…');
+    expect(getConnectionStatusLabel('reconnecting', 0, { attempt: 3 })).toBe('Menyambungkan Ulang… (#3)');
     expect(getConnectionStatusLabel('syncing', 2)).toBe('Menyinkronkan 2 jawaban…');
     expect(getConnectionStatusLabel('disconnected', 0)).toBe('Terputus');
+    expect(getConnectionStatusLabel('connected', 0, { hostOffline: true, isHost: false })).toBe('Host Terputus');
+    expect(getConnectionStatusLabel('connected', 0, { hostOffline: true, isHost: true })).toBe('Terhubung');
+  });
+
+  it('transitions automatically across 3 disconnect/reconnect cycles and blocks false connected on fake Wi-Fi', () => {
+    let status: StudyConnectionStatus = 'connected';
+    const log: string[] = [getConnectionStatusLabel(status, 0)];
+    const step = (event: Parameters<typeof reduceStudyConnectionStatus>[1]) => {
+      status = reduceStudyConnectionStatus(status, event);
+      log.push(getConnectionStatusLabel(status, 0));
+    };
+
+    // 3 consecutive disconnect -> reconnect -> sync -> connected cycles
+    for (let cycle = 1; cycle <= 3; cycle++) {
+      step({ type: 'CHANNEL_LOST' });
+      expect(status).toBe('disconnected');
+      step({ type: 'RECONNECT_START' });
+      expect(status).toBe('reconnecting');
+      step({ type: 'CHANNEL_SUBSCRIBED' });
+      expect(status).toBe('syncing');
+      step({ type: 'HANDSHAKE_OK' });
+      expect(status).toBe('connected');
+    }
+    expect(log).toEqual([
+      'Terhubung',
+      'Terputus', 'Menyambungkan Ulang…', 'Menyambungkan Ulang…', 'Terhubung',
+      'Terputus', 'Menyambungkan Ulang…', 'Menyambungkan Ulang…', 'Terhubung',
+      'Terputus', 'Menyambungkan Ulang…', 'Menyambungkan Ulang…', 'Terhubung',
+    ]);
+
+    // Trap: Wi-Fi ON (navigator.onLine === true) but server unreachable (heartbeat fails x2 + handshake fails)
+    step({ type: 'HEARTBEAT_FAIL', consecutiveFailures: 1 });
+    expect(status).toBe('connected'); // 1 transient blip ignored
+    step({ type: 'HEARTBEAT_FAIL', consecutiveFailures: 2 });
+    expect(status).toBe('disconnected'); // 2 failures -> Terputus
+    step({ type: 'RECONNECT_START' });
+    step({ type: 'CHANNEL_SUBSCRIBED' });
+    step({ type: 'HANDSHAKE_FAILED' });
+    expect(status).toBe('disconnected'); // NEVER flips to connected without server ack!
+    step({ type: 'RECONNECT_START' });
+    step({ type: 'CHANNEL_SUBSCRIBED' });
+    step({ type: 'HANDSHAKE_OK' });
+    expect(status).toBe('connected'); // Recovers only after real server handshake
   });
 
   it('resets server run cleanly on clear_run when returning to Lobby', async () => {
