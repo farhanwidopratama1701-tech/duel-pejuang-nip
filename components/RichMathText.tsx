@@ -8,7 +8,7 @@ import React from 'react';
 function StackedFraction({ num, den }: { num: string; den: string }) {
   return (
     <span
-      className="inline-flex flex-col items-center align-middle mx-0.5 leading-none text-[0.88em] font-semibold"
+      className="inline-flex flex-col items-center align-middle mx-0.5 leading-none text-[0.86em] font-semibold"
       aria-label={`${num} per ${den}`}
     >
       <span className="px-0.5 pb-[1px] border-b border-current text-center leading-tight">
@@ -22,33 +22,70 @@ function StackedFraction({ num, den }: { num: string; den: string }) {
 }
 
 /**
- * Matches simple fractions like:
- *  - (105 + 16)/7
- *  - 1/2, 4/7, 360/12
- * Avoids dates like 17/08/1945 (negative lookbehind/lookahead for `/`),
- * avoids years like 20/2023 when preceded by "No."/"UU"/"Tahun",
- * and avoids URLs.
+ * Renders a radical (square root or indexed root) with a proper small superscript index
+ * and crisp overline vinculum over the radicand.
  */
-const FRACTION_REGEX =
-  /(?<![A-Za-z0-9/])(\([^()]{1,24}\)|\d{1,5})\s*\/\s*(\d{1,5})(?![A-Za-z0-9/])/g;
-
-
-const SUPERSCRIPT_DIGITS: Record<string, string> = {
-  '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5',
-  '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '⁺': '+', '⁻': '-', '⁼': '=',
-};
-
-function normalizeCalculationSuperscripts(text: string): string {
-  // Parenthesized superscript groups are often PDF-rendered arithmetic such as
-  // (18 - 4)/(3 - 1), not powers. Restore those groups to normal-sized math.
-  return text.replace(/⁽([⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼\s−]+)⁾/g, (_match, body: string) => {
-    const plain = Array.from(body as string, (char) => SUPERSCRIPT_DIGITS[char] ?? (char === '−' ? '-' : char)).join('');
-    return `(${plain})`;
-  });
+function RadicalExpr({ index, radicand }: { index: string; radicand: string }) {
+  return (
+    <span className="inline-flex items-baseline align-middle mx-0.5 font-semibold" aria-label={`akar pangkat ${index} dari ${radicand}`}>
+      <sup className="text-[0.6em] leading-none -mr-0.5 relative -top-[0.45em] font-bold">
+        {index}
+      </sup>
+      <span className="leading-none text-[1.05em]">√</span>
+      <span className="border-t border-current px-0.5 leading-tight pt-[1px]">
+        {radicand}
+      </span>
+    </span>
+  );
 }
 
+const SUPERSCRIPT_DIGITS: Record<string, string> = {
+  '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4',
+  '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9',
+  '⁺': '+', '⁻': '-', '⁼': '=',
+};
+
+const UNICODE_FRAC_TO_SLASH: Record<string, string> = {
+  '¼': '1/4', '½': '1/2', '¾': '3/4',
+  '⅓': '1/3', '⅔': '2/3',
+  '⅕': '1/5', '⅖': '2/5', '⅗': '3/5', '⅘': '4/5',
+  '⅙': '1/6', '⅚': '5/6',
+  '⅛': '1/8', '⅜': '3/8', '⅝': '5/8', '⅞': '7/8',
+};
+
+function normalizeCalculationText(text: string): string {
+  // Restore parenthesized superscript arithmetic groups such as (18 - 4)/(3 - 1)
+  let out = text.replace(/⁽([⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼\s−]+)⁾/g, (_match, body: string) => {
+    const plain = Array.from(body, (char) => SUPERSCRIPT_DIGITS[char] ?? (char === '−' ? '-' : char)).join('');
+    return `(${plain})`;
+  });
+  // Normalize mathematical italic/bold Unicode alphanumerics (e.g. 𝑥 -> x)
+  out = out.replace(/[\u{1D400}-\u{1D7FF}]/gu, (ch) => ch.normalize('NFKC'));
+  // Normalize Unicode single-glyph fractions (e.g. ¼ -> 1/4)
+  out = out.replace(/[¼½¾⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞]/gu, (ch) => UNICODE_FRAC_TO_SLASH[ch] ?? ch);
+  // Render-time safeguard for flattened PDF superscript fractions (e.g. "5 ¹ 4" -> "5 1/4")
+  out = out.replace(/([⁰¹²³⁴⁵⁶⁷⁸⁹]+)\s+(\d+)(?=\s|$|[÷×+\-−:=,.)])/gu, (_m, sup: string, den: string) => {
+    const num = Array.from(sup, (ch) => SUPERSCRIPT_DIGITS[ch] ?? ch).join('');
+    return `${num}/${den}`;
+  });
+  // Convert plain "2akar2" or "akar 225" -> "2√2", "√225"
+  out = out.replace(/(^|[^\p{L}])(\d*)\s*akar\s*(\d+)/giu, (_m, lead: string, coeff: string, rad: string) => {
+    return `${lead}${coeff}√${rad}`;
+  });
+  return out;
+}
+
+/**
+ * Combined inline math token regex:
+ *  1) Indexed or square roots: ³√8, ²√2, √(x+1), √225
+ *  2) Fractions: (105 + 16)/7, 1/4, 5/3
+ *  3) Powers with caret: 2^5, x^2, (3²)^2, 10^-3
+ *  4) Subscripts with underscore: U_n, x_1
+ */
+const MATH_TOKEN_REGEX =
+  /([²³⁴⁵⁶⁷⁸⁹⁰\d]?)√(\([^()]+\)|[\d.,]+|[A-Za-z]+)|(?<![A-Za-z0-9/])(\([^()]{1,24}\)|\d{1,5})\s*\/\s*(\d{1,5})(?![A-Za-z0-9/])|([A-Za-z0-9)²³⁴⁵⁶⁷⁸⁹⁰]+)\^(\([^()]+\)|-?\d+|[A-Za-z]+)|([A-Za-z])_([A-Za-z0-9]+)/g;
+
 function shouldSkipFractionContext(fullText: string, matchStart: number, num: string, den: string): boolean {
-  // Skip large 4-digit denominator that looks like a regulation/year (e.g. 20/2023, 1945/2024)
   if (/^\d{4}$/.test(den) && Number(den) >= 1900 && Number(den) <= 2100 && !num.startsWith('(')) {
     return true;
   }
@@ -63,38 +100,89 @@ function shouldSkipFractionContext(fullText: string, matchStart: number, num: st
 }
 
 /**
- * Inline renderer that turns numeric fractions into stacked vertical fractions.
+ * Unified inline math renderer supporting:
+ * - Stacked vertical fractions & mixed fractions (e.g. 5 1/4 -> 5 with stacked 1/4)
+ * - Square roots & indexed roots (e.g. √2 -> ²√2, 2akar2 -> 2 ²√2, ³√8 -> ³√8)
+ * - Superscript powers (e.g. 2^5 -> 2⁵, x^2 -> x²)
+ * - Subscripts (e.g. U_n -> Uₙ)
  */
 export function renderMathInline(text: string, keyPrefix = 'm'): React.ReactNode {
   if (!text) return text;
-  text = normalizeCalculationSuperscripts(text);
-  if (!text.includes('/')) return text;
+  const normalized = normalizeCalculationText(text);
+  if (!/[\/√^_]/.test(normalized)) return normalized;
 
   const nodes: React.ReactNode[] = [];
   let lastIndex = 0;
   let match: RegExpExecArray | null;
-  FRACTION_REGEX.lastIndex = 0;
+  MATH_TOKEN_REGEX.lastIndex = 0;
 
-  while ((match = FRACTION_REGEX.exec(text)) !== null) {
-    const [full, rawNum, rawDen] = match;
+  while ((match = MATH_TOKEN_REGEX.exec(normalized)) !== null) {
+    const [full, rootPrefix, radicand, rawNum, rawDen, powBase, powExp, subBase, subVal] = match;
     const start = match.index;
 
-    if (shouldSkipFractionContext(text, start, rawNum, rawDen)) {
+    // Case 1: Radical / root expression
+    if (radicand !== undefined) {
+      if (start > lastIndex) nodes.push(normalized.slice(lastIndex, start));
+      let coeff = '';
+      let index = '2';
+      if (rootPrefix) {
+        if (SUPERSCRIPT_DIGITS[rootPrefix]) {
+          index = SUPERSCRIPT_DIGITS[rootPrefix];
+        } else {
+          // e.g. "2√2" means 2 * ²√2
+          coeff = rootPrefix;
+          index = '2';
+        }
+      }
+      const cleanRad = radicand.startsWith('(') && radicand.endsWith(')') ? radicand.slice(1, -1) : radicand;
+      if (coeff) nodes.push(coeff);
+      nodes.push(<RadicalExpr key={`${keyPrefix}-r-${start}`} index={index} radicand={cleanRad} />);
+      lastIndex = start + full.length;
       continue;
     }
 
-    if (start > lastIndex) {
-      nodes.push(text.slice(lastIndex, start));
+    // Case 2: Fraction
+    if (rawNum !== undefined && rawDen !== undefined) {
+      if (shouldSkipFractionContext(normalized, start, rawNum, rawDen)) {
+        continue;
+      }
+      if (start > lastIndex) nodes.push(normalized.slice(lastIndex, start));
+      const cleanNum = rawNum.startsWith('(') && rawNum.endsWith(')') ? rawNum.slice(1, -1) : rawNum;
+      nodes.push(<StackedFraction key={`${keyPrefix}-f-${start}`} num={cleanNum} den={rawDen} />);
+      lastIndex = start + full.length;
+      continue;
     }
 
-    const cleanNum = rawNum.startsWith('(') && rawNum.endsWith(')') ? rawNum.slice(1, -1) : rawNum;
-    nodes.push(<StackedFraction key={`${keyPrefix}-${start}`} num={cleanNum} den={rawDen} />);
-    lastIndex = start + full.length;
+    // Case 3: Superscript power (e.g. 2^5, x^2)
+    if (powBase !== undefined && powExp !== undefined) {
+      if (start > lastIndex) nodes.push(normalized.slice(lastIndex, start));
+      const cleanExp = powExp.startsWith('(') && powExp.endsWith(')') ? powExp.slice(1, -1) : powExp;
+      nodes.push(
+        <span key={`${keyPrefix}-p-${start}`} className="inline-flex items-baseline">
+          {powBase}
+          <sup className="text-[0.72em] leading-none font-semibold relative -top-[0.42em]">{cleanExp}</sup>
+        </span>
+      );
+      lastIndex = start + full.length;
+      continue;
+    }
+
+    // Case 4: Subscript (e.g. U_n, x_1)
+    if (subBase !== undefined && subVal !== undefined) {
+      if (start > lastIndex) nodes.push(normalized.slice(lastIndex, start));
+      nodes.push(
+        <span key={`${keyPrefix}-s-${start}`} className="inline-flex items-baseline">
+          {subBase}
+          <sub className="text-[0.72em] leading-none font-semibold relative top-[0.2em]">{subVal}</sub>
+        </span>
+      );
+      lastIndex = start + full.length;
+    }
   }
 
-  if (nodes.length === 0) return text;
-  if (lastIndex < text.length) {
-    nodes.push(text.slice(lastIndex));
+  if (nodes.length === 0) return normalized;
+  if (lastIndex < normalized.length) {
+    nodes.push(normalized.slice(lastIndex));
   }
   return nodes;
 }
@@ -163,9 +251,8 @@ interface RichMathTextProps {
 }
 
 /**
- * Renders question stems, options, and explanations with:
- * - Real HTML <table> for pipe-delimited table rows (e.g. TIU Pola Bilangan)
- * - Stacked vertical fractions for numeric math fractions (e.g. 1/2 -> 1 over 2)
+ * Unified math & structured text renderer for question stems, options, and ALL
+ * explanation sections (Konteks Soal, Penjelasan, Langkah hitung sederhana, etc.).
  */
 export default function RichMathText({ text, className = '', compact = false }: RichMathTextProps) {
   if (!text) return null;
@@ -180,7 +267,7 @@ export default function RichMathText({ text, className = '', compact = false }: 
 
   if (!hasTable) {
     return (
-      <div className={`flex flex-col gap-2 whitespace-pre-line ${className}`}>
+      <div className={`flex flex-col gap-2 whitespace-pre-line break-words [overflow-wrap:anywhere] ${className}`}>
         {splitExplanationParagraphs(text).map((paragraph, index) => (
           <p key={`paragraph-${index}`} className="leading-relaxed">
             {renderMathInline(paragraph, `t-${index}`)}
@@ -191,13 +278,13 @@ export default function RichMathText({ text, className = '', compact = false }: 
   }
 
   return (
-    <div className={`flex flex-col gap-2.5 ${className}`}>
+    <div className={`flex flex-col gap-2.5 min-w-0 ${className}`}>
       {blocks.map((block, bIdx) => {
         if (block.kind === 'text') {
           const joined = block.lines.join('\n').trim();
           if (!joined) return null;
           return (
-            <p key={`txt-${bIdx}`} className="whitespace-pre-line leading-relaxed">
+            <p key={`txt-${bIdx}`} className="whitespace-pre-line break-words [overflow-wrap:anywhere] leading-relaxed">
               {renderMathInline(joined, `p-${bIdx}`)}
             </p>
           );

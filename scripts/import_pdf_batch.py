@@ -65,8 +65,62 @@ def clean_line(line):
     # PDF text extracted from Google Docs often contains zero-width markers
     # between a question number and its punctuation. Normalize them before
     # matching question and option lines.
+    import unicodedata
     line = re.sub(r"[\u200b\u200c\u200d\ufeff\u2060]", "", line)
+    # Normalize Mathematical Alphanumeric Symbols (e.g. 𝑥, 𝑦, 𝑛 -> x, y, n)
+    line = re.sub(
+        r"[\U0001D400-\U0001D7FF]",
+        lambda m: unicodedata.normalize("NFKC", m.group(0)),
+        line,
+    )
     return re.sub(r"\s+", " ", line).strip()
+
+
+SUP_TO_ASCII = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
+UNICODE_FRAC_MAP = {
+    "¼": "1/4", "½": "1/2", "¾": "3/4",
+    "⅓": "1/3", "⅔": "2/3",
+    "⅕": "1/5", "⅖": "2/5", "⅗": "3/5", "⅘": "4/5",
+    "⅙": "1/6", "⅚": "5/6",
+    "⅛": "1/8", "⅜": "3/8", "⅝": "5/8", "⅞": "7/8",
+}
+
+
+def normalize_math_and_layout(text):
+    """Restore PDF-flattened fractions, unicode fractions, plain roots, and step breaks."""
+    if not text:
+        return text
+    out = re.sub(
+        r"[¼½¾⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞]",
+        lambda m: UNICODE_FRAC_MAP.get(m.group(0), m.group(0)),
+        text,
+    )
+    # Restore flattened superscript fractions: "5 ¹ 4" -> "5 1/4", "−²⁰ 4" -> "−20/4"
+    out = re.sub(
+        r"([−-])\s*([⁰¹²³⁴⁵⁶⁷⁸⁹]+)\s+(\d+)(?=\s|$|[÷×+\-−:=,.)])",
+        lambda m: f"{m.group(1)}{m.group(2).translate(SUP_TO_ASCII)}/{m.group(3)}",
+        out,
+    )
+    out = re.sub(
+        r"([⁰¹²³⁴⁵⁶⁷⁸⁹]+)\s+(\d+)(?=\s|$|[÷×+\-−:=,.)])",
+        lambda m: f"{m.group(1).translate(SUP_TO_ASCII)}/{m.group(2)}",
+        out,
+    )
+    # Fix spaced Indonesian decimals inside calculation expressions ("÷ 3, 5" -> "÷ 3,5")
+    out = re.sub(r"((?:÷|×|\+|=|−|-)\s*)(\d+),\s+(\d+)(?!\s*,)", r"\1\2,\3", out)
+    # Canonicalize "2akar2" / "akar 225" -> "2√2" / "√225"
+    out = re.sub(r"(^|[^\w])(\d*)\s*akar\s*(\d+)", r"\1\2√\3", out, flags=re.I)
+    # Keep verification checks and answer labels on their own lines, drop orphan "✓ ✗" before headings
+    out = re.sub(r"✓\s*✗\s*(?=(?:Kenapa|Pengecoh|Tips|Penyelesaian|Jawaban))", "✓\n\n", out, flags=re.I)
+    out = re.sub(r"([^\n\s])[ \t]+(Cek dengan Cara\s+\d+\s*:)", r"\1\n\2", out, flags=re.I)
+    out = re.sub(r"([^\n\s])[ \t]+(Kenapa pilihan lain salah\??)", r"\1\n\n\2", out, flags=re.I)
+    out = re.sub(r"([^\n\s])[ \t]+(✓\s*Jawaban\s*:)", r"\1\n\n\2", out)
+    out = re.sub(
+        r"\s+(?:Operasi Pecahan|Pola Bilangan\s*\([^)]+\)|Taksiran|Hitung Cepat)\s*#\d+\s*$",
+        "",
+        out,
+    )
+    return re.sub(r"\n{3,}", "\n\n", out).strip()
 
 
 def extract_page_text(page):
@@ -228,7 +282,7 @@ def normalized_layout_text(lines):
                 parts.append(" ")
             parts.append(line)
     result = re.sub(r" *\n *", "\n", "".join(parts))
-    return re.sub(r"\n{2,}", "\n", result).strip()
+    return normalize_math_and_layout(re.sub(r"\n{2,}", "\n", result).strip())
 
 
 def format_tkp_explanation(lines):

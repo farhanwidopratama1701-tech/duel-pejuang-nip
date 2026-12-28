@@ -1,0 +1,792 @@
+{
+  "scannedAt": "2026-12-28T20:36:55.968Z",
+  "totalQuestions": 9338,
+  "totals": {
+    "flatSupFraction": 2,
+    "mathItalicChars": 0,
+    "caretPower": 65,
+    "plainAkar": 0,
+    "plainSqrt": 82,
+    "unicodeFrac": 0,
+    "dotDecimalInLangkah": 0,
+    "crampedSteps": 1,
+    "orphanCheckCross": 0,
+    "spacedDecimalInCalc": 0,
+    "footerTag": 0,
+    "refsImageNoSrc": 93,
+    "refsTableNoPipe": 33,
+    "rawHtml": 0
+  },
+  "samples": {
+    "flatSupFraction": [
+      "LOLOS-tiu_add_072",
+      "LOLOS-tiu_add_077"
+    ],
+    "mathItalicChars": [],
+    "caretPower": [
+      "JAL-P1-TIU-22",
+      "JAL-P1-TIU-31",
+      "JAL-P10-TIU-24",
+      "JAL-P10-TIU-32",
+      "JAL-P2-TIU-16"
+    ],
+    "plainAkar": [],
+    "plainSqrt": [
+      "JAL-P2-TIU-22",
+      "PNIP-TIU-BRH-066",
+      "PNIP-TIU-BRH-067",
+      "PNIP-TIU-BRH-068",
+      "PNIP-TIU-BRH-069"
+    ],
+    "unicodeFrac": [],
+    "dotDecimalInLangkah": [],
+    "crampedSteps": [
+      "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-006"
+    ],
+    "orphanCheckCross": [],
+    "spacedDecimalInCalc": [],
+    "footerTag": [],
+    "refsImageNoSrc": [
+      "JAL-P1-TIU-33",
+      "JAL-P1-TIU-34",
+      "JAL-P1-TIU-35",
+      "JAL-P10-TIU-34",
+      "JAL-P10-TIU-35"
+    ],
+    "refsTableNoPipe": [
+      "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-007",
+      "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-008",
+      "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-009",
+      "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-024",
+      "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-027"
+    ],
+    "rawHtml": []
+  },
+  "bySource": {
+    "legacy-non-pdf": {
+      "count": 5019,
+      "flatSupFraction": 2,
+      "mathItalicChars": 0,
+      "caretPower": 64,
+      "plainAkar": 0,
+      "plainSqrt": 57,
+      "unicodeFrac": 0,
+      "dotDecimalInLangkah": 0,
+      "crampedSteps": 0,
+      "orphanCheckCross": 0,
+      "spacedDecimalInCalc": 0,
+      "footerTag": 0,
+      "refsImageNoSrc": 85,
+      "refsTableNoPipe": 10,
+      "rawHtml": 0
+    },
+    "cpns-by-yudi": {
+      "count": 1137,
+      "flatSupFraction": 0,
+      "mathItalicChars": 0,
+      "caretPower": 1,
+      "plainAkar": 0,
+      "plainSqrt": 1,
+      "unicodeFrac": 0,
+      "dotDecimalInLangkah": 0,
+      "crampedSteps": 0,
+      "orphanCheckCross": 0,
+      "spacedDecimalInCalc": 0,
+      "footerTag": 0,
+      "refsImageNoSrc": 1,
+      "refsTableNoPipe": 16,
+      "rawHtml": 0
+    },
+    "sahatu-tiu": {
+      "count": 1802,
+      "flatSupFraction": 0,
+      "mathItalicChars": 0,
+      "caretPower": 0,
+      "plainAkar": 0,
+      "plainSqrt": 24,
+      "unicodeFrac": 0,
+      "dotDecimalInLangkah": 0,
+      "crampedSteps": 1,
+      "orphanCheckCross": 0,
+      "spacedDecimalInCalc": 0,
+      "footerTag": 0,
+      "refsImageNoSrc": 4,
+      "refsTableNoPipe": 7,
+      "rawHtml": 0
+    },
+    "sahatu-tkp": {
+      "count": 380,
+      "flatSupFraction": 0,
+      "mathItalicChars": 0,
+      "caretPower": 0,
+      "plainAkar": 0,
+      "plainSqrt": 0,
+      "unicodeFrac": 0,
+      "dotDecimalInLangkah": 0,
+      "crampedSteps": 0,
+      "orphanCheckCross": 0,
+      "spacedDecimalInCalc": 0,
+      "footerTag": 0,
+      "refsImageNoSrc": 0,
+      "refsTableNoPipe": 0,
+      "rawHtml": 0
+    },
+    "sahatu-twk": {
+      "count": 1000,
+      "flatSupFraction": 0,
+      "mathItalicChars": 0,
+      "caretPower": 0,
+      "plainAkar": 0,
+      "plainSqrt": 0,
+      "unicodeFrac": 0,
+      "dotDecimalInLangkah": 0,
+      "crampedSteps": 0,
+      "orphanCheckCross": 0,
+      "spacedDecimalInCalc": 0,
+      "footerTag": 0,
+      "refsImageNoSrc": 3,
+      "refsTableNoPipe": 0,
+      "rawHtml": 0
+    }
+  },
+  "quarantineCounts": {
+    "missingImage": 93,
+    "missingTable": 33
+  },
+  "quarantine": {
+    "missingImage": [
+      {
+        "id": "JAL-P1-TIU-33",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P1-TIU-34",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P1-TIU-35",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "JAL-P10-TIU-34",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P10-TIU-35",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P2-TIU-32",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P2-TIU-33",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P2-TIU-34",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P2-TIU-35",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "JAL-P3-TIU-35",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P4-TIU-34",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "JAL-P4-TIU-35",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P5-TIU-01",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P5-TIU-02",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P5-TIU-03",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P5-TIU-04",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P5-TIU-05",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P5-TIU-06",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P5-TIU-07",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P5-TIU-08",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P5-TIU-09",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P5-TIU-10",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "JAL-P5-TIU-11",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "JAL-P5-TIU-12",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "JAL-P5-TIU-13",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "JAL-P6-TIU-32",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P6-TIU-33",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P6-TIU-34",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "JAL-P6-TIU-35",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P7-TIU-32",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P7-TIU-33",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P7-TIU-34",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "JAL-P7-TIU-35",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P8-TIU-34",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P8-TIU-35",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Ketidaksamaan"
+      },
+      {
+        "id": "JAL-P9-TIU-34",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "JAL-P9-TIU-35",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "LOLOS-tiu_016",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural"
+      },
+      {
+        "id": "PNIP-TIU-FIG-01",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-02",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-03",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-04",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-05",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-06",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-07",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-08",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-09",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-10",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-11",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-12",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-13",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-14",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-15",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-16",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-17",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-18",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Serial"
+      },
+      {
+        "id": "PNIP-TIU-FIG-19",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-20",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-21",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-22",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-23",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-24",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-25",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-26",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-27",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-28",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-29",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-30",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-31",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-32",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-33",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-34",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-35",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "PNIP-TIU-FIG-36",
+        "source": "legacy-non-pdf",
+        "subkategori": "Figural Analogi"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-035",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Induktif"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-036",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Induktif"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-037",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Induktif"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-038",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Induktif"
+      },
+      {
+        "id": "PNIP-TKP-ETIK-0541",
+        "source": "legacy-non-pdf",
+        "subkategori": "Teknologi Informasi"
+      },
+      {
+        "id": "PNIP-TKP-ETIK-0542",
+        "source": "legacy-non-pdf",
+        "subkategori": "Teknologi Informasi"
+      },
+      {
+        "id": "PNIP-TKP-ETIK-0543",
+        "source": "legacy-non-pdf",
+        "subkategori": "Teknologi Informasi"
+      },
+      {
+        "id": "PNIP-TKP-ETIK-0544",
+        "source": "legacy-non-pdf",
+        "subkategori": "Teknologi Informasi"
+      },
+      {
+        "id": "PNIP-TKP-ETIK-0545",
+        "source": "legacy-non-pdf",
+        "subkategori": "Teknologi Informasi"
+      },
+      {
+        "id": "PNIP-TKP-ETIK-0546",
+        "source": "legacy-non-pdf",
+        "subkategori": "Teknologi Informasi"
+      },
+      {
+        "id": "PNIP-TKP-ETIK-0547",
+        "source": "legacy-non-pdf",
+        "subkategori": "Teknologi Informasi"
+      },
+      {
+        "id": "PNIP-TKP-ETIK-0548",
+        "source": "legacy-non-pdf",
+        "subkategori": "Teknologi Informasi"
+      },
+      {
+        "id": "PNIP-TKP-ETIK-0549",
+        "source": "legacy-non-pdf",
+        "subkategori": "Teknologi Informasi"
+      },
+      {
+        "id": "PNIP-TKP-ETIK-0550",
+        "source": "legacy-non-pdf",
+        "subkategori": "Teknologi Informasi"
+      },
+      {
+        "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-035",
+        "source": "cpns-by-yudi",
+        "subkategori": "Anti Radikalisme"
+      },
+      {
+        "id": "PNIP-TWK-DBHS-0169",
+        "source": "legacy-non-pdf",
+        "subkategori": "Bahasa Indonesia"
+      },
+      {
+        "id": "SAHATU-TWK-MIX-08-004",
+        "source": "sahatu-twk",
+        "subkategori": "TWK Campuran"
+      },
+      {
+        "id": "SAHATU-TWK-MIX-24-007",
+        "source": "sahatu-twk",
+        "subkategori": "TWK Campuran"
+      },
+      {
+        "id": "SAHATU-TWK-MIX-26-015",
+        "source": "sahatu-twk",
+        "subkategori": "TWK Campuran"
+      }
+    ],
+    "missingTable": [
+      {
+        "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-007",
+        "source": "cpns-by-yudi",
+        "subkategori": "Perbandingan Kuantitatif"
+      },
+      {
+        "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-008",
+        "source": "cpns-by-yudi",
+        "subkategori": "Perbandingan Kuantitatif"
+      },
+      {
+        "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-009",
+        "source": "cpns-by-yudi",
+        "subkategori": "Perbandingan Kuantitatif"
+      },
+      {
+        "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-024",
+        "source": "cpns-by-yudi",
+        "subkategori": "Perbandingan Kuantitatif"
+      },
+      {
+        "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-027",
+        "source": "cpns-by-yudi",
+        "subkategori": "Perbandingan Kuantitatif"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-002",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Analitis"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-003",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Analitis"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-004",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Analitis"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-007",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Analitis"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-008",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Analitis"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-010",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Analitis"
+      },
+      {
+        "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-017",
+        "source": "sahatu-tiu",
+        "subkategori": "Penalaran Analitis"
+      },
+      {
+        "id": "yudi-tiu-analitis-soal-cerita-022",
+        "source": "cpns-by-yudi",
+        "subkategori": "Analitis dan Soal Cerita"
+      },
+      {
+        "id": "yudi-tiu-analitis-soal-cerita-023",
+        "source": "cpns-by-yudi",
+        "subkategori": "Analitis dan Soal Cerita"
+      },
+      {
+        "id": "yudi-tiu-analitis-soal-cerita-024",
+        "source": "cpns-by-yudi",
+        "subkategori": "Analitis dan Soal Cerita"
+      },
+      {
+        "id": "yudi-tiu-analitis-soal-cerita-026",
+        "source": "cpns-by-yudi",
+        "subkategori": "Analitis dan Soal Cerita"
+      },
+      {
+        "id": "yudi-tiu-analitis-soal-cerita-037",
+        "source": "cpns-by-yudi",
+        "subkategori": "Analitis dan Soal Cerita"
+      },
+      {
+        "id": "yudi-tiu-analitis-soal-cerita-038",
+        "source": "cpns-by-yudi",
+        "subkategori": "Analitis dan Soal Cerita"
+      },
+      {
+        "id": "yudi-tiu-optimasi-biaya-002",
+        "source": "cpns-by-yudi",
+        "subkategori": "Optimasi Biaya"
+      },
+      {
+        "id": "yudi-tiu-optimasi-biaya-017",
+        "source": "cpns-by-yudi",
+        "subkategori": "Optimasi Biaya"
+      },
+      {
+        "id": "yudi-tiu-optimasi-biaya-019",
+        "source": "cpns-by-yudi",
+        "subkategori": "Optimasi Biaya"
+      },
+      {
+        "id": "yudi-tiu-optimasi-biaya-020",
+        "source": "cpns-by-yudi",
+        "subkategori": "Optimasi Biaya"
+      },
+      {
+        "id": "yudi-tiu-optimasi-biaya-036",
+        "source": "cpns-by-yudi",
+        "subkategori": "Optimasi Biaya"
+      },
+      {
+        "id": "PNIP-TKP-EPRF-0571",
+        "source": "legacy-non-pdf",
+        "subkategori": "Profesionalisme"
+      },
+      {
+        "id": "PNIP-TKP-EPRF-0572",
+        "source": "legacy-non-pdf",
+        "subkategori": "Profesionalisme"
+      },
+      {
+        "id": "PNIP-TKP-EPRF-0573",
+        "source": "legacy-non-pdf",
+        "subkategori": "Profesionalisme"
+      },
+      {
+        "id": "PNIP-TKP-EPRF-0574",
+        "source": "legacy-non-pdf",
+        "subkategori": "Profesionalisme"
+      },
+      {
+        "id": "PNIP-TKP-EPRF-0575",
+        "source": "legacy-non-pdf",
+        "subkategori": "Profesionalisme"
+      },
+      {
+        "id": "PNIP-TKP-EPRF-0576",
+        "source": "legacy-non-pdf",
+        "subkategori": "Profesionalisme"
+      },
+      {
+        "id": "PNIP-TKP-EPRF-0577",
+        "source": "legacy-non-pdf",
+        "subkategori": "Profesionalisme"
+      },
+      {
+        "id": "PNIP-TKP-EPRF-0578",
+        "source": "legacy-non-pdf",
+        "subkategori": "Profesionalisme"
+      },
+      {
+        "id": "PNIP-TKP-EPRF-0579",
+        "source": "legacy-non-pdf",
+        "subkategori": "Profesionalisme"
+      },
+      {
+        "id": "PNIP-TKP-EPRF-0580",
+        "source": "legacy-non-pdf",
+        "subkategori": "Profesionalisme"
+      }
+    ]
+  }
+}
