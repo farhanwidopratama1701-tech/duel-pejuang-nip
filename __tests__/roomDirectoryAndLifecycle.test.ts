@@ -305,6 +305,43 @@ describe('Room Directory, Ready State, Rejoin & Lifecycle (Study + Tryout)', () 
     expect(serverRooms.has('tryout:TRY-ALIVE')).toBe(true);
   });
 
+  it('Stale in-flight snapshot started BEFORE dissolve cannot resurrect a purged ghost room', () => {
+    const serverRooms = new Map();
+    const broadcastRooms = new Map();
+    const dissolvedRooms = new Map([['study:TRY-CSD', 65000]]);
+    const dissolvedAtMap = new Map([['study:TRY-CSD', 5000]]);
+
+    const staleRes = reconcileRoomCachesWithServerSnapshot(
+      'study',
+      [
+        {
+          kind: 'study',
+          roomCode: 'TRY-CSD',
+          hostUserId: 'host-a',
+          hostNickname: 'Farhan',
+          isPublic: true,
+          status: 'waiting',
+          maxPlayers: 20,
+          participants: [],
+          updatedAt: 4000,
+          dissolvedAt: null,
+        },
+      ],
+      6000,
+      {
+        serverRooms,
+        broadcastRooms,
+        dissolvedRooms,
+        dissolvedAtMap,
+        requestStartedAt: 4500, // started BEFORE purge at 5000!
+      }
+    );
+
+    expect(staleRes).toEqual([]);
+    expect(serverRooms.has('study:TRY-CSD')).toBe(false);
+    expect(dissolvedRooms.has('study:TRY-CSD')).toBe(true);
+  });
+
   it('3 consecutive create-dissolve cycles alternating host leave zero ghost rooms or duplicate cards', async () => {
     for (const kind of ['study', 'tryout'] as const) {
       for (let cycle = 1; cycle <= 3; cycle++) {

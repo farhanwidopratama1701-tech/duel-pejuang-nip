@@ -916,20 +916,56 @@ export default function StudyRoomLobby({
       if (roomCodeRef.current !== code) return false;
       const snap = data.snapshot;
       if (snap && snap.hostId && snap.hostId !== userIdRef.current) {
-        // Authoritative server state when a participant reconnects after a long gap.
+        // Authoritative server state when a participant is waiting, reconnecting, or catching up.
         if (snap.mode === 'waiting' && modeRef.current === 'exam') {
           clearRoomRecovery('study', code);
           resetStudyMixState();
+          modeRef.current = 'waiting';
           setMode('waiting');
           return true;
         }
-        if (snap.runId && snap.runId !== runIdRef.current && snap.selection) {
+        const isNewRun = Boolean(snap.runId && snap.runId !== runIdRef.current);
+        if (isNewRun && snap.selection?.ids?.length) {
           runIdRef.current = snap.runId;
           setRunId(snap.runId);
           selectionRef.current = snap.selection;
           setSharedSelection(snap.selection);
           setRoomSelection(snap.selection);
           setRoomPage(new Map());
+          const restoredDrafts = readStudyDrafts(code, snap.runId);
+          draftAnswersRef.current = restoredDrafts;
+          setDraftAnswers(restoredDrafts);
+          setDiscussionFinished(Boolean(snap.discussionFinished));
+          finishedRef.current = Boolean(snap.discussionFinished);
+          setReviewIndex(null);
+        } else if (!selectionRef.current?.ids?.length && snap.selection?.ids?.length) {
+          selectionRef.current = snap.selection;
+          setSharedSelection(snap.selection);
+          setRoomSelection(snap.selection);
+        }
+        if (snap.mode === 'exam' && snap.selection?.ids?.length) {
+          const maxIdx = Math.max(0, snap.selection.ids.length - 1);
+          const serverIdx = Math.min(Math.max(0, Number(snap.currentIndex ?? 0)), maxIdx);
+          if (modeRef.current !== 'exam') {
+            modeRef.current = 'exam';
+            setMode('exam');
+          }
+          if (serverIdx !== currentIndexRef.current || isNewRun) {
+            currentIndexRef.current = serverIdx;
+            setCurrentIndex(serverIdx);
+            const targetId = snap.selection.ids[serverIdx];
+            const targetAnswers = targetId ? lockedAnswersByQRef.current[targetId] ?? {} : {};
+            setAnswerState(targetAnswers);
+            setParticipants((prev) =>
+              prev.map((p) => ({ ...p, answerState: targetAnswers[p.userId] ? 'answered' : 'waiting' }))
+            );
+          }
+          const targetId = snap.selection.ids[serverIdx];
+          const serverRevealed = Boolean(snap.revealed || (targetId && snap.lockedQuestions?.[targetId]));
+          if (serverRevealed !== revealedRef.current || isNewRun) {
+            revealedRef.current = serverRevealed;
+            setRevealed(serverRevealed);
+          }
         }
         if (snap.discussionFinished) {
           setDiscussionFinished(true);
@@ -1250,6 +1286,14 @@ export default function StudyRoomLobby({
     const heartbeatTimer = window.setInterval(() => {
       void checkOrReconnect();
     }, 10_000);
+    // Fast catch-up for non-host participants in case a mobile WebSocket silently drops
+    // study_started / study_next broadcasts while the tab stays visible.
+    const followHostCatchupTimer = window.setInterval(() => {
+      if (document.visibilityState !== 'visible') return;
+      if (userIdRef.current && hostIdRef.current && userIdRef.current !== hostIdRef.current && roomCodeRef.current) {
+        void syncFromServer(roomCodeRef.current);
+      }
+    }, 4_000);
     document.addEventListener('visibilitychange', handleResume);
     window.addEventListener('pageshow', handleResume);
     window.addEventListener('focus', handleResume);
@@ -1257,6 +1301,7 @@ export default function StudyRoomLobby({
     window.addEventListener('offline', handleOffline);
     return () => {
       window.clearInterval(heartbeatTimer);
+      window.clearInterval(followHostCatchupTimer);
       document.removeEventListener('visibilitychange', handleResume);
       window.removeEventListener('pageshow', handleResume);
       window.removeEventListener('focus', handleResume);
@@ -1960,6 +2005,7 @@ export default function StudyRoomLobby({
         const { userId, isReady } = payload as { userId: string; isReady: boolean };
         const peerName =
           participantsRef.current.find((p) => p.userId === userId)?.nickname || 'Peserta';
+        const prevReady = participantsRef.current.find((p) => p.userId === userId)?.isReady;
         setParticipants((prev) => {
           const next = prev.map((p) => (p.userId === userId ? { ...p, isReady: Boolean(isReady) } : p));
           participantsRef.current = next;
@@ -1972,18 +2018,20 @@ export default function StudyRoomLobby({
             if (entry) applyStudyDirectoryEntryRef.current?.(entry);
           });
         }
-        setChat((prev) =>
-          [
-            ...prev,
-            {
-              id: `sys-ready-${++chatIdRef.current}`,
-              userId: 'system',
-              nickname: 'Sistem',
-              text: isReady ? `✅ ${peerName} siap mulai diskusi!` : `⏳ ${peerName} belum siap.`,
-              at: Date.now(),
-            },
-          ].slice(-100)
-        );
+        if (prevReady !== Boolean(isReady)) {
+          setChat((prev) =>
+            [
+              ...prev,
+              {
+                id: `sys-ready-${++chatIdRef.current}`,
+                userId: 'system',
+                nickname: 'Sistem',
+                text: isReady ? `✅ ${peerName} siap mulai diskusi!` : `⏳ ${peerName} belum siap.`,
+                at: Date.now(),
+              },
+            ].slice(-100)
+          );
+        }
       })
       .on('broadcast', { event: 'transfer_host' }, ({ payload }) => {
         const { newHostId } = payload as { newHostId: string };
@@ -2187,12 +2235,23 @@ export default function StudyRoomLobby({
         }
       })
       .on('broadcast', { event: 'study_next' }, ({ payload }) => {
-        const next = payload as { currentIndex: number; revealed: boolean };
+        const next = payload as { currentIndex: number; revealed: boolean; runId?: string };
+        const needsCatchup =
+          modeRef.current !== 'exam' ||
+          !selectionRef.current?.ids?.length ||
+          (next.runId && next.runId !== runIdRef.current);
+        if (needsCatchup) {
+          void syncFromServer();
+        }
         const targetId = selectionRef.current?.ids[next.currentIndex];
         const targetLocked = Boolean(targetId && lockedQuestionsRef.current[targetId]);
         const targetAnswers = targetId ? lockedAnswersByQRef.current[targetId] ?? {} : {};
         currentIndexRef.current = next.currentIndex;
         setCurrentIndex(next.currentIndex);
+        if (selectionRef.current?.ids?.length && modeRef.current !== 'exam') {
+          modeRef.current = 'exam';
+          setMode('exam');
+        }
         revealedRef.current = next.revealed || targetLocked;
         setRevealed(next.revealed || targetLocked);
         setAnswerState(targetAnswers);
@@ -2232,19 +2291,23 @@ export default function StudyRoomLobby({
         setMode('waiting');
       })
       .on('broadcast', { event: 'study_started' }, ({ payload }) => {
-        const started = payload as { runId?: string; selection?: StudyRecovery['selection'] };
+        const started = payload as { currentIndex?: number; runId?: string; selection?: StudyRecovery['selection'] };
         const isNewRun = Boolean(started.runId && started.runId !== runIdRef.current);
         if (started.runId) {
           runIdRef.current = started.runId;
           setRunId(started.runId);
         }
-        if (started.selection) {
+        if (started.selection?.ids?.length) {
           selectionRef.current = started.selection;
           setSharedSelection(started.selection);
           setRoomSelection(started.selection);
           if (isNewRun) setRoomPage(new Map());
+        } else {
+          // Large selections are fetched directly from server so broadcast frames never drop on mobile.
+          void syncFromServer();
         }
         setDiscussionFinished(false);
+        finishedRef.current = false;
         setReviewIndex(null);
         setDraftAnswers({});
         draftAnswersRef.current = {};
@@ -2253,11 +2316,14 @@ export default function StudyRoomLobby({
         lockedAnswersByQRef.current = {};
         setStudyAnswers({});
         studyAnswersRef.current = {};
-        setCurrentIndex(0);
-
+        const startIdx = Math.max(0, Number(started.currentIndex ?? 0));
+        currentIndexRef.current = startIdx;
+        setCurrentIndex(startIdx);
+        revealedRef.current = false;
         setRevealed(false);
         setAnswerState({});
         setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
+        modeRef.current = 'exam';
         setMode('exam');
       })
       .on('broadcast', { event: 'chat_message' }, ({ payload }) => {
@@ -3040,18 +3106,21 @@ export default function StudyRoomLobby({
       lockedAnswersByQRef.current = {};
       setStudyAnswers({});
       studyAnswersRef.current = {};
-      setDiscussionFinished(false);
-      setReviewIndex(null);
-      setMixMode(true);
-      setSubtopicFilter('ALL');
-      setCurrentIndex(0);
-
-      setRevealed(false);
-      setAnswerState({});
-      setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
-      send('mix_change', { selections: activeSelections, questionIds });
-      send('subtopic_change', { subtopic: 'ALL', runId: nextRunId, selection: nextSelection });
-      persistRoomSnapshot();
+        setDiscussionFinished(false);
+        finishedRef.current = false;
+        setReviewIndex(null);
+        setMixMode(true);
+        subtopicFilterRef.current = 'ALL';
+        setSubtopicFilter('ALL');
+        currentIndexRef.current = 0;
+        setCurrentIndex(0);
+        revealedRef.current = false;
+        setRevealed(false);
+        setAnswerState({});
+        setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
+        await pushStudyRoomSnapshot(buildRoomSnapshot(), hostResumeTokenRef.current || undefined).catch(() => {});
+        send('mix_change', { selections: activeSelections, questionIds });
+        send('subtopic_change', { subtopic: 'ALL', runId: nextRunId, selection: nextSelection });
     } finally {
       setStartingMix(false);
     }
@@ -3225,7 +3294,7 @@ export default function StudyRoomLobby({
       prev.map((p) => ({ ...p, answerState: targetAnswers[p.userId] ? 'answered' : 'waiting' }))
     );
     persistRoomSnapshot();
-    send('study_next', { currentIndex: prevIndex, revealed: targetLocked });
+    send('study_next', { currentIndex: prevIndex, revealed: targetLocked, runId: runIdRef.current });
   };
 
   const nextQuestion = () => {
@@ -3243,7 +3312,7 @@ export default function StudyRoomLobby({
       prev.map((p) => ({ ...p, answerState: targetAnswers[p.userId] ? 'answered' : 'waiting' }))
     );
     persistRoomSnapshot();
-    send('study_next', { currentIndex: nextIndex, revealed: targetLocked });
+    send('study_next', { currentIndex: nextIndex, revealed: targetLocked, runId: runIdRef.current });
   };
 
   const handleCloseRoom = useCallback(async () => {
@@ -3261,15 +3330,19 @@ export default function StudyRoomLobby({
     publisherRef.current?.dissolve();
     publisherRef.current = null;
     if (code) {
+      // Persist dissolved status on server BEFORE broadcasting so refetches never see stale open state.
+      await Promise.race([
+        syncRoomDirectoryAction({
+          action: 'dissolve_room',
+          kind: 'study',
+          roomCode: code,
+          requesterUserId: userIdRef.current,
+          confirm: true,
+          hostResumeToken: token || undefined,
+        }).catch(() => null),
+        new Promise((resolve) => window.setTimeout(resolve, 3000)),
+      ]);
       broadcastOpenRoomClosed('study', code);
-      void syncRoomDirectoryAction({
-        action: 'dissolve_room',
-        kind: 'study',
-        roomCode: code,
-        requesterUserId: userIdRef.current,
-        confirm: true,
-        hostResumeToken: token || undefined,
-      }).catch(() => {});
     }
     try {
       await activeChannel?.send({
@@ -4664,17 +4737,25 @@ export default function StudyRoomLobby({
                             disabled={!allReady || !roomSelection?.ids.length}
                             onClick={() => {
                               if (!allReady || !roomSelection?.ids.length) return;
-                              setCurrentIndex(0);
-
-                              setRevealed(false);
-                              setAnswerState({});
-                              setMode('exam');
                               const nextRunId = crypto.randomUUID();
+                              currentIndexRef.current = 0;
+                              revealedRef.current = false;
+                              finishedRef.current = false;
                               runIdRef.current = nextRunId;
+                              selectionRef.current = roomSelection;
+                              modeRef.current = 'exam';
+                              setCurrentIndex(0);
+                              setRevealed(false);
+                              setDiscussionFinished(false);
+                              setAnswerState({});
                               setRunId(nextRunId);
                               setSharedSelection(roomSelection);
-                              send('study_started', { currentIndex: 0, runId: nextRunId, selection: roomSelection });
-                              persistRoomSnapshot();
+                              setMode('exam');
+                              const inlineSelection = roomSelection.ids.length <= 200 ? roomSelection : undefined;
+                              void (async () => {
+                                await pushStudyRoomSnapshot(buildRoomSnapshot(), hostResumeTokenRef.current || undefined).catch(() => {});
+                                send('study_started', { currentIndex: 0, runId: nextRunId, selection: inlineSelection });
+                              })();
                             }}
                             className={`min-h-[46px] rounded-full font-semibold text-sm transition-colors ${
                               allReady

@@ -59,6 +59,9 @@ const subscribeListeners = new Set<() => void>();
 const serverRooms = new Map<string, OpenRoomListing>();
 const broadcastRooms = new Map<string, InternalRoomEntry>();
 const dissolvedRooms = new Map<string, number>();
+const dissolvedAtMap = new Map<string, number>();
+let latestFetchSeq = 0;
+let appliedFetchSeq = 0;
 const roomAnnouncers = new Set<() => void>();
 
 function toListingFromDirectory(entry: RoomDirectoryEntryClient): OpenRoomListing {
@@ -80,7 +83,9 @@ export function purgeClosedRoom(kind: OpenRoomKind, roomCode: string, ttlMs = ST
   const code = roomCode.trim().toUpperCase();
   if (!code) return;
   const key = `${kind}:${code}`;
-  dissolvedRooms.set(key, Date.now() + ttlMs);
+  const now = Date.now();
+  dissolvedRooms.set(key, now + ttlMs);
+  dissolvedAtMap.set(key, now);
   serverRooms.delete(key);
   broadcastRooms.delete(key);
   syncListeners.forEach((fn) => fn());
@@ -98,11 +103,15 @@ export function reconcileRoomCachesWithServerSnapshot(
     serverRooms: Map<string, OpenRoomListing>;
     broadcastRooms: Map<string, InternalRoomEntry>;
     dissolvedRooms: Map<string, number>;
+    dissolvedAtMap?: Map<string, number>;
+    requestStartedAt?: number;
   }
 ): OpenRoomListing[] {
   const targetServer = caches?.serverRooms ?? serverRooms;
   const targetBroadcast = caches?.broadcastRooms ?? broadcastRooms;
   const targetDissolved = caches?.dissolvedRooms ?? dissolvedRooms;
+  const targetDissolvedAt = caches?.dissolvedAtMap ?? dissolvedAtMap;
+  const reqStartedAt = caches?.requestStartedAt ?? now;
 
   const activeKeys = new Set<string>();
   const listings: OpenRoomListing[] = [];
@@ -111,12 +120,19 @@ export function reconcileRoomCachesWithServerSnapshot(
     const key = `${entry.kind}:${entry.roomCode.trim().toUpperCase()}`;
     if (entry.status === 'dissolved' || !entry.isPublic) {
       targetDissolved.set(key, now + STALE_ROOM_MS);
+      targetDissolvedAt.set(key, now);
       targetServer.delete(key);
       targetBroadcast.delete(key);
       continue;
     }
+    const purgedAt = targetDissolvedAt.get(key);
+    // Never let an older in-flight poll resurrect a room that was already purged after it started!
+    if (targetDissolved.has(key) && purgedAt !== undefined && reqStartedAt <= purgedAt) {
+      continue;
+    }
     activeKeys.add(key);
     targetDissolved.delete(key);
+    targetDissolvedAt.delete(key);
     const listing = toListingFromDirectory(entry);
     targetServer.set(key, listing);
     listings.push(listing);
@@ -128,13 +144,17 @@ export function reconcileRoomCachesWithServerSnapshot(
       targetServer.delete(key);
       targetBroadcast.delete(key);
       targetDissolved.set(key, now + STALE_ROOM_MS);
+      targetDissolvedAt.set(key, now);
     }
   }
   for (const [key, item] of targetBroadcast.entries()) {
     if ((kindFilter === 'all' || item.kind === kindFilter) && !activeKeys.has(key)) {
       // Only suppress entries older than the server fetch start or already known absent.
-      targetBroadcast.delete(key);
-      targetDissolved.set(key, now + STALE_ROOM_MS);
+      if (item.receivedAt <= reqStartedAt || !targetServer.has(key)) {
+        targetBroadcast.delete(key);
+        targetDissolved.set(key, now + STALE_ROOM_MS);
+        targetDissolvedAt.set(key, now);
+      }
     }
   }
 
@@ -144,14 +164,25 @@ export function reconcileRoomCachesWithServerSnapshot(
 export async function fetchOpenRoomsFromServer(
   kindFilter: OpenRoomKind | 'all' = 'all'
 ): Promise<OpenRoomListing[]> {
+  const reqSeq = ++latestFetchSeq;
+  const startedAt = Date.now();
   try {
-    const res = await fetch(`/api/rooms/directory?kind=${encodeURIComponent(kindFilter)}`, {
+    const res = await fetch(`/api/rooms/directory?kind=${encodeURIComponent(kindFilter)}&t=${startedAt}`, {
       cache: 'no-store',
     });
     if (!res.ok) return [];
     const data = (await res.json()) as { ok?: boolean; rooms?: RoomDirectoryEntryClient[] };
     if (!data?.ok || !Array.isArray(data.rooms)) return [];
-    return reconcileRoomCachesWithServerSnapshot(kindFilter, data.rooms, Date.now());
+    // Drop out-of-order responses that finished after a newer snapshot.
+    if (reqSeq < appliedFetchSeq) return [];
+    appliedFetchSeq = reqSeq;
+    return reconcileRoomCachesWithServerSnapshot(kindFilter, data.rooms, Date.now(), {
+      serverRooms,
+      broadcastRooms,
+      dissolvedRooms,
+      dissolvedAtMap,
+      requestStartedAt: startedAt,
+    });
   } catch {
     return [];
   }
@@ -209,11 +240,14 @@ export async function syncRoomDirectoryAction(
     if (data.entry) {
       const key = `${data.entry.kind}:${data.entry.roomCode}`;
       if (data.entry.status === 'dissolved') {
-        dissolvedRooms.set(key, Date.now() + STALE_ROOM_MS);
+        const now = Date.now();
+        dissolvedRooms.set(key, now + STALE_ROOM_MS);
+        dissolvedAtMap.set(key, now);
         serverRooms.delete(key);
         broadcastRooms.delete(key);
       } else if (data.entry.isPublic) {
         dissolvedRooms.delete(key);
+        dissolvedAtMap.delete(key);
         const listing = toListingFromDirectory(data.entry);
         serverRooms.set(key, listing);
         broadcastRooms.set(key, { ...listing, receivedAt: Date.now() });
@@ -328,6 +362,7 @@ function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
         const p = payload as { kind?: OpenRoomKind; roomCode?: string };
         if (p?.kind && p?.roomCode) {
           purgeClosedRoom(p.kind, p.roomCode);
+          void fetchOpenRoomsFromServer(p.kind).finally(notify);
         }
       })
       .subscribe((status) => handleOpenRoomsChannelStatus(ch, status));
@@ -542,6 +577,7 @@ export function startOpenRoomPublisher(initialListing: Omit<OpenRoomListing, 'up
     current = { ...current, updatedAt: Date.now() };
     const key = `${current.kind}:${current.roomCode}`;
     dissolvedRooms.delete(key);
+    dissolvedAtMap.delete(key);
     broadcastRooms.set(key, { ...current, receivedAt: Date.now() });
     if (ch && sharedChannelSubscribed) {
       ch.track(current).catch(() => {});
