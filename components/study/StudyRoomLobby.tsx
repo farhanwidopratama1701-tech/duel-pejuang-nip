@@ -164,6 +164,8 @@ export default function StudyRoomLobby({
   const [currentIndex, setCurrentIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [answerState, setAnswerState] = useState<Record<string, string>>({});
+  const [draftAnswers, setDraftAnswers] = useState<Record<string, string>>({});
+  const [lockedQuestions, setLockedQuestions] = useState<Record<string, boolean>>({});
   const [studyAnswers, setStudyAnswers] = useState<StudyAnswers>({});
   const [discussionFinished, setDiscussionFinished] = useState(false);
   const [reviewIndex, setReviewIndex] = useState<number | null>(null);
@@ -235,6 +237,11 @@ export default function StudyRoomLobby({
   const mixQuestionIdsRef = useRef<string[] | null>(null);
   const selectionReqIdRef = useRef(0);
   const answerStateRef = useRef<Record<string, string>>({});
+  const draftAnswersRef = useRef<Record<string, string>>({});
+  const lockedQuestionsRef = useRef<Record<string, boolean>>({});
+  const lockedAnswersByQRef = useRef<Record<string, Record<string, string>>>({});
+  const studyAnswersRef = useRef<StudyAnswers>({});
+  const roomPageRef = useRef<Map<string, Question>>(new Map());
   const nicknameRef = useRef(nickname);
 
   useEffect(() => {
@@ -417,7 +424,11 @@ export default function StudyRoomLobby({
     for (const kat of ['TWK', 'TIU', 'TKP'] as const) score.groups[kat].max = groups[kat];
     return { ...score, max: groups.TWK + groups.TIU + groups.TKP, unanswered: roomCount - score.answered };
   }, [studyAnswers, roomSelection, roomCount, scoreQuestions]);
-  const selectedOption = currentQuestion ? studyAnswers[currentQuestion.id] ?? null : null;
+  const lockedOption = currentQuestion ? studyAnswers[currentQuestion.id] ?? null : null;
+  const draftOption = currentQuestion ? draftAnswers[currentQuestion.id] ?? null : null;
+  const isCurrentLocked = Boolean(currentQuestion && lockedQuestions[currentQuestion.id]);
+  const isQuestionRevealed = revealed || isCurrentLocked;
+  const selectedOption = lockedOption ?? draftOption;
   useEffect(() => { finishedRef.current = discussionFinished; }, [discussionFinished]);
   const currentExplanationSections = useMemo(
     () => currentQuestion?.pembahasan ? parseExplanationSections(currentQuestion.pembahasan) : [],
@@ -477,6 +488,22 @@ export default function StudyRoomLobby({
   useEffect(() => {
     answerStateRef.current = answerState;
   }, [answerState]);
+
+  useEffect(() => {
+    draftAnswersRef.current = draftAnswers;
+  }, [draftAnswers]);
+
+  useEffect(() => {
+    lockedQuestionsRef.current = lockedQuestions;
+  }, [lockedQuestions]);
+
+  useEffect(() => {
+    studyAnswersRef.current = studyAnswers;
+  }, [studyAnswers]);
+
+  useEffect(() => {
+    roomPageRef.current = roomPage;
+  }, [roomPage]);
 
   useEffect(() => {
     nicknameRef.current = nickname;
@@ -557,7 +584,13 @@ export default function StudyRoomLobby({
     setCurrentIndex(0);
     setRevealed(false);
     setAnswerState({});
+    setDraftAnswers({});
+    draftAnswersRef.current = {};
+    setLockedQuestions({});
+    lockedQuestionsRef.current = {};
+    lockedAnswersByQRef.current = {};
     setStudyAnswers({});
+    studyAnswersRef.current = {};
     setDiscussionFinished(false);
     setReviewIndex(null);
     setSharedSelection(null);
@@ -666,6 +699,43 @@ export default function StudyRoomLobby({
 
   const send = (event: string, payload: unknown) =>
     channelRef.current?.send({ type: 'broadcast', event, payload });
+
+  const commitDraftAnswer = useCallback((questionId: string, questionIndex: number) => {
+    const draftOption = draftAnswersRef.current[questionId];
+    if (!draftOption || studyAnswersRef.current[questionId]) return;
+    const question = roomPageRef.current.get(questionId);
+    if (question) {
+      const scoreQuestion: ScoreQuestion = {
+        id: question.id, kategori: question.kategori, jawaban: question.jawaban,
+        tkpScores: question.tkpScores, scoreScale: question.scoreScale,
+      };
+      setScoreQuestions((prev) => new Map(prev).set(scoreQuestion.id, scoreQuestion));
+    }
+    const nextStudyAnswers = { ...studyAnswersRef.current, [questionId]: draftOption };
+    studyAnswersRef.current = nextStudyAnswers;
+    setStudyAnswers(nextStudyAnswers);
+    const uid = userIdRef.current;
+    const prevByQ = lockedAnswersByQRef.current[questionId] ?? {};
+    lockedAnswersByQRef.current[questionId] = { ...prevByQ, [uid]: draftOption };
+    const currentId = selectionRef.current?.ids[currentIndexRef.current];
+    if (!currentId || currentId === questionId) {
+      setAnswerState((prev) => ({ ...prev, [uid]: draftOption }));
+      setParticipants((prev) =>
+        prev.map((p) => (p.userId === uid ? { ...p, answerState: 'answered' } : p))
+      );
+    }
+    channelRef.current?.send({
+      type: 'broadcast',
+      event: 'study_answer',
+      payload: {
+        userId: uid,
+        nickname: nicknameRef.current,
+        option: draftOption,
+        index: questionIndex,
+        questionId,
+      },
+    });
+  }, []);
 
   // Mobile browsers may suspend realtime while another app is in front. Keep the
   // room screen mounted and re-publish presence/request the authoritative state on resume.
@@ -1266,11 +1336,21 @@ export default function StudyRoomLobby({
           setRoomSelection(state.selection);
           if (isNewRun) {
             setRoomPage(new Map());
+            setDraftAnswers({});
+            draftAnswersRef.current = {};
+            setLockedQuestions({});
+            lockedQuestionsRef.current = {};
+            lockedAnswersByQRef.current = {};
             setStudyAnswers({});
+            studyAnswersRef.current = {};
           }
           const saved = readRoomRecovery('study');
           if (saved?.kind === 'study' && saved.roomCode === roomCodeRef.current && saved.runId === state.runId) {
+            studyAnswersRef.current = saved.answers;
             setStudyAnswers(saved.answers);
+            const restoredLocked = Object.fromEntries(Object.keys(saved.answers).map((id) => [id, true]));
+            lockedQuestionsRef.current = { ...lockedQuestionsRef.current, ...restoredLocked };
+            setLockedQuestions((prev) => ({ ...prev, ...restoredLocked }));
             const answer = saved.answers[saved.selection.ids[state.currentIndex]];
             if (answer) setAnswerState(prev => ({ ...prev, [uid]: answer }));
           } else if (saved?.kind === 'study' && saved.roomCode === roomCodeRef.current && saved.runId !== state.runId) {
@@ -1284,7 +1364,13 @@ export default function StudyRoomLobby({
           setSharedSelection(null);
           setRoomSelection(null);
           setRoomPage(new Map());
+          setDraftAnswers({});
+          draftAnswersRef.current = {};
+          setLockedQuestions({});
+          lockedQuestionsRef.current = {};
+          lockedAnswersByQRef.current = {};
           setStudyAnswers({});
+          studyAnswersRef.current = {};
           clearRoomRecovery('study', roomCodeRef.current);
         }
         hostIdRef.current = state.hostId;
@@ -1384,7 +1470,15 @@ export default function StudyRoomLobby({
         }
         setDiscussionFinished(false);
         setReviewIndex(null);
-        if (subtopic !== null) setStudyAnswers({});
+        if (subtopic !== null) {
+          setDraftAnswers({});
+          draftAnswersRef.current = {};
+          setLockedQuestions({});
+          lockedQuestionsRef.current = {};
+          lockedAnswersByQRef.current = {};
+          setStudyAnswers({});
+          studyAnswersRef.current = {};
+        }
         setSubtopicFilter(subtopic);
         setCurrentIndex(0);
 
@@ -1524,21 +1618,47 @@ export default function StudyRoomLobby({
         }
       })
       .on('broadcast', { event: 'study_answer' }, ({ payload }) => {
-        const answer = payload as { userId: string; option: string; index: number };
-        setAnswerState((prev) => ({ ...prev, [answer.userId]: answer.option }));
-        setParticipants((prev) =>
-          prev.map((p) => (p.userId === answer.userId ? { ...p, answerState: 'answered' } : p))
-        );
+        const answer = payload as { userId: string; option: string; index: number; questionId?: string };
+        const qId = answer.questionId ?? selectionRef.current?.ids[answer.index];
+        if (qId) {
+          const prevByQ = lockedAnswersByQRef.current[qId] ?? {};
+          lockedAnswersByQRef.current[qId] = { ...prevByQ, [answer.userId]: answer.option };
+        }
+        const activeId = selectionRef.current?.ids[currentIndexRef.current];
+        if (!qId || !activeId || qId === activeId) {
+          setAnswerState((prev) => ({ ...prev, [answer.userId]: answer.option }));
+          setParticipants((prev) =>
+            prev.map((p) => (p.userId === answer.userId ? { ...p, answerState: 'answered' } : p))
+          );
+        }
       })
       .on('broadcast', { event: 'study_next' }, ({ payload }) => {
         const next = payload as { currentIndex: number; revealed: boolean };
+        const targetId = selectionRef.current?.ids[next.currentIndex];
+        const targetLocked = Boolean(targetId && lockedQuestionsRef.current[targetId]);
+        const targetAnswers = targetId ? lockedAnswersByQRef.current[targetId] ?? {} : {};
+        currentIndexRef.current = next.currentIndex;
         setCurrentIndex(next.currentIndex);
-        setRevealed(next.revealed);
-
-        setAnswerState({});
-        setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
+        revealedRef.current = next.revealed || targetLocked;
+        setRevealed(next.revealed || targetLocked);
+        setAnswerState(targetAnswers);
+        setParticipants((prev) =>
+          prev.map((p) => ({ ...p, answerState: targetAnswers[p.userId] ? 'answered' : 'waiting' }))
+        );
       })
-      .on('broadcast', { event: 'study_reveal' }, () => setRevealed(true))
+      .on('broadcast', { event: 'study_reveal' }, ({ payload }) => {
+        const data = (payload ?? {}) as { currentIndex?: number; questionId?: string };
+        const idx = data.currentIndex ?? currentIndexRef.current;
+        const qId = data.questionId ?? selectionRef.current?.ids[idx];
+        if (qId) {
+          const nextLocked = { ...lockedQuestionsRef.current, [qId]: true };
+          lockedQuestionsRef.current = nextLocked;
+          setLockedQuestions(nextLocked);
+          commitDraftAnswer(qId, idx);
+        }
+        revealedRef.current = true;
+        setRevealed(true);
+      })
       .on('broadcast', { event: 'study_finished' }, () => {
         setDiscussionFinished(true);
         setReviewIndex(null);
@@ -1563,7 +1683,13 @@ export default function StudyRoomLobby({
         }
         setDiscussionFinished(false);
         setReviewIndex(null);
+        setDraftAnswers({});
+        draftAnswersRef.current = {};
+        setLockedQuestions({});
+        lockedQuestionsRef.current = {};
+        lockedAnswersByQRef.current = {};
         setStudyAnswers({});
+        studyAnswersRef.current = {};
         setCurrentIndex(0);
 
         setRevealed(false);
@@ -1762,6 +1888,10 @@ export default function StudyRoomLobby({
       setSharedSelection(recovery.selection);
       setRoomSelection(recovery.selection);
       setStudyAnswers(recovery.answers);
+      studyAnswersRef.current = recovery.answers;
+      const restoredLocked = Object.fromEntries(Object.keys(recovery.answers).map((id) => [id, true]));
+      lockedQuestionsRef.current = restoredLocked;
+      setLockedQuestions(restoredLocked);
       const restoredAnswer = recovery.answers[recovery.selection.ids[recovery.currentIndex]];
       if (restoredAnswer) setAnswerState({ [uid]: restoredAnswer });
       setCurrentIndex(Math.min(recovery.currentIndex, Math.max(0, recovery.selection.ids.length - 1)));
@@ -2039,7 +2169,13 @@ export default function StudyRoomLobby({
       setRoomSelection(nextSelection);
       setRoomPage(new Map());
       setError('');
+      setDraftAnswers({});
+      draftAnswersRef.current = {};
+      setLockedQuestions({});
+      lockedQuestionsRef.current = {};
+      lockedAnswersByQRef.current = {};
       setStudyAnswers({});
+      studyAnswersRef.current = {};
       setDiscussionFinished(false);
       setReviewIndex(null);
       setMixMode(true);
@@ -2102,7 +2238,13 @@ export default function StudyRoomLobby({
     const nextRunId = crypto.randomUUID();
     const nextSelection: StudyRecovery['selection'] = { ids: result.ids, groups: result.groups };
     setError('');
+    setDraftAnswers({});
+    draftAnswersRef.current = {};
+    setLockedQuestions({});
+    lockedQuestionsRef.current = {};
+    lockedAnswersByQRef.current = {};
     setStudyAnswers({});
+    studyAnswersRef.current = {};
     setDiscussionFinished(false);
     setReviewIndex(null);
     setMixMode(false);
@@ -2144,33 +2286,27 @@ export default function StudyRoomLobby({
   };
 
   const handleAnswer = (option: string) => {
-    if (!currentQuestion || revealed) return;
-
-    const scoreQuestion: ScoreQuestion = {
-      id: currentQuestion.id, kategori: currentQuestion.kategori, jawaban: currentQuestion.jawaban,
-      tkpScores: currentQuestion.tkpScores, scoreScale: currentQuestion.scoreScale,
-    };
-    setScoreQuestions(prev => new Map(prev).set(scoreQuestion.id, scoreQuestion));
-    setStudyAnswers((prev) => ({ ...prev, [currentQuestion.id]: option }));
-    const uid = userIdRef.current;
-    setAnswerState((prev) => ({ ...prev, [uid]: option }));
-    setParticipants((prev) =>
-      prev.map((p) => (p.userId === uid ? { ...p, answerState: 'answered' } : p))
-    );
-    send('study_answer', {
-      userId: uid,
-      nickname,
-      option,
-      index: currentIndex,
-    });
+    if (!currentQuestion) return;
+    if (revealedRef.current || lockedQuestionsRef.current[currentQuestion.id]) return;
+    const qId = currentQuestion.id;
+    const nextDrafts = { ...draftAnswersRef.current, [qId]: option };
+    draftAnswersRef.current = nextDrafts;
+    setDraftAnswers(nextDrafts);
   };
 
   const canControlRoom = isHost || isCoHost;
 
   const revealAnswer = () => {
-    if (!canControlRoom) return;
+    if (!canControlRoom || !currentQuestion) return;
+    const qId = currentQuestion.id;
+    if (lockedQuestionsRef.current[qId]) return;
+    const nextLocked = { ...lockedQuestionsRef.current, [qId]: true };
+    lockedQuestionsRef.current = nextLocked;
+    setLockedQuestions(nextLocked);
+    commitDraftAnswer(qId, currentIndex);
+    revealedRef.current = true;
     setRevealed(true);
-    send('study_reveal', { currentIndex });
+    send('study_reveal', { currentIndex, questionId: qId });
   };
 
   const finishDiscussion = () => {
@@ -2193,23 +2329,35 @@ export default function StudyRoomLobby({
   const prevQuestion = () => {
     if (!canControlRoom || currentIndex <= 0) return;
     const prevIndex = Math.max(0, currentIndex - 1);
+    const targetId = selectionRef.current?.ids[prevIndex];
+    const targetLocked = Boolean(targetId && lockedQuestionsRef.current[targetId]);
+    const targetAnswers = targetId ? lockedAnswersByQRef.current[targetId] ?? {} : {};
+    currentIndexRef.current = prevIndex;
     setCurrentIndex(prevIndex);
-
-    setRevealed(false);
-    setAnswerState({});
-    setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
-    send('study_next', { currentIndex: prevIndex, revealed: false });
+    revealedRef.current = targetLocked;
+    setRevealed(targetLocked);
+    setAnswerState(targetAnswers);
+    setParticipants((prev) =>
+      prev.map((p) => ({ ...p, answerState: targetAnswers[p.userId] ? 'answered' : 'waiting' }))
+    );
+    send('study_next', { currentIndex: prevIndex, revealed: targetLocked });
   };
 
   const nextQuestion = () => {
     if (!canControlRoom) return;
     const nextIndex = Math.min(currentIndex + 1, roomCount - 1);
+    const targetId = selectionRef.current?.ids[nextIndex];
+    const targetLocked = Boolean(targetId && lockedQuestionsRef.current[targetId]);
+    const targetAnswers = targetId ? lockedAnswersByQRef.current[targetId] ?? {} : {};
+    currentIndexRef.current = nextIndex;
     setCurrentIndex(nextIndex);
-
-    setRevealed(false);
-    setAnswerState({});
-    setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
-    send('study_next', { currentIndex: nextIndex, revealed: false });
+    revealedRef.current = targetLocked;
+    setRevealed(targetLocked);
+    setAnswerState(targetAnswers);
+    setParticipants((prev) =>
+      prev.map((p) => ({ ...p, answerState: targetAnswers[p.userId] ? 'answered' : 'waiting' }))
+    );
+    send('study_next', { currentIndex: nextIndex, revealed: targetLocked });
   };
 
   const handleCloseRoom = useCallback(async () => {
@@ -3841,8 +3989,8 @@ export default function StudyRoomLobby({
                 if (!text) return null;
                 const chosen = selectedOption === key;
                 const scoredQuestion = currentQuestion.kategori === 'TKP' && currentQuestion.tkpScores;
-                const correct = !scoredQuestion && revealed && currentQuestion.jawaban === key;
-                const pickers = revealed
+                const correct = !scoredQuestion && isQuestionRevealed && currentQuestion.jawaban === key;
+                const pickers = isQuestionRevealed
                   ? Object.entries(answerState)
                       .filter(([, opt]) => opt === key)
                       .map(([uid]) => participants.find((p) => p.userId === uid)?.nickname || 'Pejuang')
@@ -3851,12 +3999,13 @@ export default function StudyRoomLobby({
                   <button
                     key={key}
                     type="button"
-                    disabled={Boolean(selectedOption) || revealed}
+                    disabled={isQuestionRevealed}
+                    aria-pressed={chosen}
                     onClick={() => handleAnswer(key)}
                     className={`min-h-[48px] rounded-[16px] border px-4 py-2.5 text-left text-xs sm:text-sm transition-colors cursor-pointer disabled:cursor-default flex flex-col gap-1.5 ${
                       correct
                         ? 'border-success bg-success-soft text-on-success-soft font-semibold'
-                        : !scoredQuestion && chosen && revealed && !correct
+                        : !scoredQuestion && chosen && isQuestionRevealed && !correct
                           ? 'border-danger bg-danger-soft text-on-danger-soft font-semibold'
                           : chosen
                             ? 'border-2 border-primary bg-primary-soft/60 text-on-primary-soft font-semibold'
@@ -3869,8 +4018,9 @@ export default function StudyRoomLobby({
                         {renderMathInline(text, `sr-opt-${currentQuestion.id}-${key}`)}
                       </span>
                       {scoredQuestion && <span className="shrink-0 rounded-full bg-primary-soft px-2 py-0.5 text-[10px] font-bold text-on-primary-soft">{currentQuestion.tkpScores?.[key]} poin</span>}
+                      {!isQuestionRevealed && chosen && <span className="shrink-0 rounded-full bg-primary/15 px-2 py-0.5 text-[10px] font-bold text-primary">Sementara</span>}
                     </div>
-                    {revealed && pickers.length > 0 && (
+                    {isQuestionRevealed && pickers.length > 0 && (
                       <div className="flex flex-wrap gap-1 pl-6">
                         {pickers.map((name, i) => (
                           <span
@@ -3893,7 +4043,7 @@ export default function StudyRoomLobby({
               })}
             </div>
 
-            {revealed && (
+            {isQuestionRevealed && (
               <div className="rounded-[18px] border border-line bg-background p-4 flex flex-col gap-3">
                 <p className="text-xs font-bold text-ink">Rekap Jawaban Peserta</p>
                 {currentQuestion.kategori === 'TKP' && currentQuestion.tkpScores ? (
@@ -3941,7 +4091,7 @@ export default function StudyRoomLobby({
               </div>
             )}
 
-            {revealed && currentQuestion.pembahasan && (
+            {isQuestionRevealed && currentQuestion.pembahasan && (
               <div className="min-w-0 rounded-[16px] border border-success/30 bg-success-soft/60 p-3.5 sm:p-4 text-sm text-on-success-soft break-words [overflow-wrap:anywhere]">
                 <span className="font-bold block mb-2">Pembahasan:</span>
                 <div className="flex min-w-0 flex-col gap-2.5">
@@ -3972,7 +4122,7 @@ export default function StudyRoomLobby({
                 <button
                   type="button"
                   onClick={revealAnswer}
-                  disabled={revealed}
+                  disabled={isQuestionRevealed}
                   className="min-h-[44px] rounded-full bg-warning-soft hover:opacity-90 text-xs font-semibold text-on-warning-soft disabled:opacity-40 cursor-pointer"
                 >
                   Kunci Jawaban
