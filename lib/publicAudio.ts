@@ -4,7 +4,19 @@ import { supabase } from './supabase';
 import { getOrCreateUserId } from './gameLogic';
 import { createCleanMicStream, type CleanMicResult } from './voiceAudioFilter';
 import { claimAudioShareRoute, releaseAudioShareRoute } from './audioShareRoute';
-import { getAudioIceServers } from './audioRtc';
+import {
+  DEFAULT_RTC_CONFIG,
+  acquireMicStream,
+  applyTurnRelayConfig,
+  attachAndPlayRemoteAudio,
+  attachTrackToPeer,
+  describeMicError,
+  flushIceCandidates,
+  isFatalConnectionState,
+  isPolitePeer,
+  queueOrAddIceCandidate,
+  removeSpecificTracksFromPeer,
+} from './webrtcMedia';
 
 export interface OnlineUser {
   userId: string;
@@ -27,9 +39,7 @@ export interface PublicAudioState {
 type StateListener = (state: PublicAudioState) => void;
 
 const CHANNEL_NAME = 'dpn-public-audio';
-const RTC_CONFIG: RTCConfiguration = {
-  iceServers: [{ urls: 'stun:stun.l.google.com:19302' }],
-};
+const RTC_CONFIG: RTCConfiguration = DEFAULT_RTC_CONFIG;
 
 let initialized = false;
 let myPeerId = '';
@@ -44,7 +54,10 @@ const pendingIceCandidates = new Map<string, RTCIceCandidateInit[]>();
 const pendingOffers = new Set<string>();
 const offersInFlight = new Set<string>();
 const audioEls = new Map<string, HTMLAudioElement>();
+const micTrackIds = new Set<string>();
 const sharedAudioTracks = new Set<MediaStreamTrack>();
+const makingOffer = new Set<string>();
+const pendingSignalQueue: Array<{ event: string; payload: Record<string, unknown> }> = [];
 const remoteSpeakerIds = new Set<string>();
 const announcedUsers = new Map<string, OnlineUser>();
 const stateListeners = new Set<StateListener>();
@@ -76,8 +89,41 @@ function getPeerId(): string {
 }
 
 function sendSignal(event: string, payload: Record<string, unknown>) {
-  if (!channel || !subscribed) return;
+  if (!channel || !subscribed) {
+    // Queue important presence/join signals until Realtime finishes subscribing on HP.
+    if (
+      event === 'pub_listener_join' ||
+      event === 'pub_speaker_join' ||
+      event === 'pub_listener_leave' ||
+      event === 'pub_speaker_leave' ||
+      event === 'pub_presence_request'
+    ) {
+      pendingSignalQueue.push({ event, payload });
+      if (pendingSignalQueue.length > 16) pendingSignalQueue.shift();
+    }
+    return;
+  }
   channel.send({ type: 'broadcast', event, payload }).catch(() => {});
+}
+
+function flushQueuedSignals() {
+  if (!channel || !subscribed || pendingSignalQueue.length === 0) return;
+  const queued = pendingSignalQueue.splice(0, pendingSignalQueue.length);
+  for (const item of queued) {
+    channel.send({ type: 'broadcast', event: item.event, payload: item.payload }).catch(() => {});
+  }
+}
+
+function collectListeningPeerIds(): Set<string> {
+  const myId = getPeerId();
+  const ids = new Set<string>(peerConnections.keys());
+  for (const user of state.onlineUsers) {
+    if (user.userId !== myId && user.speakerOn) ids.add(user.userId);
+  }
+  for (const [id, user] of announcedUsers.entries()) {
+    if (id !== myId && user.speakerOn) ids.add(id);
+  }
+  return ids;
 }
 
 function trackMyPresence() {
@@ -174,27 +220,18 @@ function cleanupPeer(peerId: string) {
 }
 
 async function applyRelayConfiguration(pc: RTCPeerConnection): Promise<void> {
-  const relayServers = await getAudioIceServers();
-  if (pc.signalingState !== 'closed' && relayServers?.length) {
-    pc.setConfiguration({ ...RTC_CONFIG, iceServers: relayServers });
+  const ok = await applyTurnRelayConfig(pc);
+  if (ok) {
     state.error = '';
     notifyState();
-  } else if (!relayServers) {
+  } else if (pc.signalingState !== 'closed') {
     state.error = 'Relay audio belum tersambung. Periksa METERED_APP_NAME dan METERED_API_KEY di Vercel.';
     notifyState();
   }
 }
 
 async function flushPendingIceCandidates(peerId: string, pc: RTCPeerConnection) {
-  const pending = pendingIceCandidates.get(peerId) ?? [];
-  pendingIceCandidates.delete(peerId);
-  for (const candidate of pending) {
-    try {
-      await pc.addIceCandidate(new RTCIceCandidate(candidate));
-    } catch {
-      // A stale candidate can be discarded; the remaining candidates may still connect.
-    }
-  }
+  await flushIceCandidates(pc, pendingIceCandidates, peerId);
 }
 
 function cleanupAllPeers() {
@@ -233,26 +270,18 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
     let el = audioEls.get(remoteId);
     if (!el) {
       el = document.createElement('audio');
-      el.autoplay = true;
-      el.setAttribute('playsinline', 'true');
-      el.volume = 0.85;
       el.setAttribute('data-dpn-public-audio', remoteId);
       document.body.appendChild(el);
       audioEls.set(remoteId, el);
     }
-    el.srcObject = stream;
-    // Start silently first so mobile browsers can attach the remote stream before
-    // the listener unmutes it with the Sound button.
-    el.muted = true;
-    void el.play().then(() => {
-      el!.muted = !state.speakerOn;
-      if (state.speakerOn) {
+    void attachAndPlayRemoteAudio(el, stream, state.speakerOn).then((result) => {
+      if (state.speakerOn && result === 'playing') {
         state.error = '';
         notifyState();
+      } else if (state.speakerOn && result === 'autoplay_blocked') {
+        state.error = 'Browser HP memblokir autoplay audio. Ketuk tombol Sound Public sekali lagi untuk mendengar.';
+        notifyState();
       }
-    }).catch(() => {
-      state.error = 'Browser memblokir audio. Tekan Sound Public sekali lagi untuk mengaktifkannya.';
-      notifyState();
     });
     remoteSpeakerIds.add(remoteId);
     notifyState();
@@ -262,10 +291,20 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
     if (pc.connectionState === 'connected') {
       state.error = '';
       notifyState();
+      return;
     }
-    if (pc.connectionState === 'failed' || pc.connectionState === 'closed' || pc.connectionState === 'disconnected') {
+    if (pc.connectionState === 'disconnected') {
+      // Brief mobile Wi-Fi/cellular jitter: attempt ICE restart instead of killing peer!
+      try {
+        if (typeof pc.restartIce === 'function') pc.restartIce();
+      } catch {
+        // ignore
+      }
+      return;
+    }
+    if (isFatalConnectionState(pc.connectionState)) {
       if (pc.connectionState === 'failed') {
-        state.error = 'Audio gagal tersambung antarjaringan. Periksa konfigurasi relay audio gratis di server, lalu coba lagi.';
+        state.error = 'Audio gagal tersambung antarjaringan. Ketuk Sound Public untuk mencoba lagi.';
         notifyState();
       }
       cleanupPeer(remoteId);
@@ -288,46 +327,27 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
 async function sendOfferTo(remoteId: string) {
   if ((!cleanMic?.stream && !sharedAudioStream) || remoteId === getPeerId()) return;
   const existingPc = peerConnections.get(remoteId);
-  if (existingPc && (existingPc.connectionState === 'failed' || existingPc.connectionState === 'closed' || existingPc.connectionState === 'disconnected')) {
+  if (existingPc && isFatalConnectionState(existingPc.connectionState)) {
     cleanupPeer(remoteId);
   }
   const pc = getOrCreatePeerConnection(remoteId);
-  if (offersInFlight.has(remoteId) || pc.signalingState !== 'stable') {
+  if (offersInFlight.has(remoteId) || makingOffer.has(remoteId) || pc.signalingState !== 'stable') {
     pendingOffers.add(remoteId);
     return;
   }
   offersInFlight.add(remoteId);
+  makingOffer.add(remoteId);
   try {
     await applyRelayConfiguration(pc);
     if (pc.signalingState !== 'stable') {
       pendingOffers.add(remoteId);
       return;
     }
-    const senders = pc.getSenders();
-    const attachTrack = async (track: MediaStreamTrack, stream: MediaStream) => {
-      if (senders.some((sender) => sender.track?.id === track.id)) return;
-      const existingAudioTransceiver = pc
-        .getTransceivers()
-        .find((t) => t.receiver.track?.kind === 'audio' && (!t.sender.track || t.sender.track.readyState === 'ended'));
-      if (existingAudioTransceiver) {
-        existingAudioTransceiver.direction = 'sendrecv';
-        try {
-          await existingAudioTransceiver.sender.replaceTrack(track);
-          if (typeof existingAudioTransceiver.sender.setStreams === 'function') {
-            existingAudioTransceiver.sender.setStreams(stream);
-          }
-        } catch {
-          pc.addTrack(track, stream);
-        }
-      } else {
-        pc.addTrack(track, stream);
-      }
-    };
     for (const track of cleanMic?.stream.getTracks() ?? []) {
-      await attachTrack(track, cleanMic!.stream);
+      await attachTrackToPeer(pc, track, cleanMic!.stream);
     }
     for (const track of sharedAudioStream?.getAudioTracks() ?? []) {
-      await attachTrack(track, sharedAudioStream!);
+      await attachTrackToPeer(pc, track, sharedAudioStream!);
     }
     const offer = await pc.createOffer();
     await pc.setLocalDescription(offer);
@@ -340,6 +360,7 @@ async function sendOfferTo(remoteId: string) {
     if (pc.signalingState !== 'stable') pendingOffers.add(remoteId);
   } finally {
     offersInFlight.delete(remoteId);
+    makingOffer.delete(remoteId);
     if (pendingOffers.has(remoteId) && pc.signalingState === 'stable') {
       pendingOffers.delete(remoteId);
       window.setTimeout(() => void sendOfferTo(remoteId), 0);
@@ -423,36 +444,37 @@ function ensureChannel() {
     .on('broadcast', { event: 'pub_offer' }, async ({ payload }) => {
       const p = payload as { targetId?: string; fromId?: string; sdp?: RTCSessionDescriptionInit };
       if (p?.targetId !== uid || !p.fromId || !p.sdp) return;
-      const answerWithFreshPc = async () => {
-        cleanupPeer(p.fromId!);
-        const fresh = getOrCreatePeerConnection(p.fromId!);
-        await applyRelayConfiguration(fresh);
-        await fresh.setRemoteDescription(new RTCSessionDescription(p.sdp!));
-        await flushPendingIceCandidates(p.fromId!, fresh);
-        const answer = await fresh.createAnswer();
-        await fresh.setLocalDescription(answer);
-        sendSignal('pub_answer', { targetId: p.fromId, fromId: uid, sdp: answer });
-      };
+      const pc = getOrCreatePeerConnection(p.fromId);
+      const offerCollision = makingOffer.has(p.fromId) || pc.signalingState !== 'stable';
+      const polite = isPolitePeer(uid, p.fromId);
+      // Perfect negotiation glare guard: impolite peer ignores colliding offer.
+      if (offerCollision && !polite) {
+        return;
+      }
       try {
-        const pc = getOrCreatePeerConnection(p.fromId);
-        if (
-          pc.connectionState === 'failed' ||
-          pc.connectionState === 'closed' ||
-          pc.connectionState === 'disconnected' ||
-          pc.signalingState !== 'stable'
-        ) {
-          await answerWithFreshPc();
-          return;
-        }
         await applyRelayConfiguration(pc);
-        await pc.setRemoteDescription(new RTCSessionDescription(p.sdp));
+        if (offerCollision && polite) {
+          await Promise.all([
+            pc.setLocalDescription({ type: 'rollback' }).catch(() => {}),
+            pc.setRemoteDescription(new RTCSessionDescription(p.sdp)),
+          ]);
+        } else {
+          await pc.setRemoteDescription(new RTCSessionDescription(p.sdp));
+        }
         await flushPendingIceCandidates(p.fromId, pc);
         const answer = await pc.createAnswer();
         await pc.setLocalDescription(answer);
         sendSignal('pub_answer', { targetId: p.fromId, fromId: uid, sdp: answer });
       } catch {
         try {
-          await answerWithFreshPc();
+          cleanupPeer(p.fromId);
+          const fresh = getOrCreatePeerConnection(p.fromId);
+          await applyRelayConfiguration(fresh);
+          await fresh.setRemoteDescription(new RTCSessionDescription(p.sdp));
+          await flushPendingIceCandidates(p.fromId, fresh);
+          const answer = await fresh.createAnswer();
+          await fresh.setLocalDescription(answer);
+          sendSignal('pub_answer', { targetId: p.fromId, fromId: uid, sdp: answer });
         } catch {
           // ignore
         }
@@ -462,9 +484,8 @@ function ensureChannel() {
       const p = payload as { targetId?: string; fromId?: string; sdp?: RTCSessionDescriptionInit };
       if (p?.targetId !== uid || !p.fromId || !p.sdp) return;
       const pc = peerConnections.get(p.fromId);
-      if (!pc) return;
+      if (!pc || pc.signalingState !== 'have-local-offer') return;
       try {
-        await applyRelayConfiguration(pc);
         await pc.setRemoteDescription(new RTCSessionDescription(p.sdp));
         await flushPendingIceCandidates(p.fromId, pc);
       } catch {
@@ -475,18 +496,7 @@ function ensureChannel() {
       const p = payload as { targetId?: string; fromId?: string; candidate?: RTCIceCandidateInit };
       if (p?.targetId !== uid || !p.fromId || !p.candidate) return;
       const pc = peerConnections.get(p.fromId);
-      if (!pc) return;
-      if (!pc.remoteDescription) {
-        const pending = pendingIceCandidates.get(p.fromId) ?? [];
-        pending.push(p.candidate);
-        pendingIceCandidates.set(p.fromId, pending);
-        return;
-      }
-      try {
-        await pc.addIceCandidate(new RTCIceCandidate(p.candidate));
-      } catch {
-        // ignore
-      }
+      await queueOrAddIceCandidate(pc, pendingIceCandidates, p.fromId, p.candidate);
     })
     .on('broadcast', { event: 'pub_speaker_leave' }, ({ payload }) => {
       const p = payload as { userId?: string };
@@ -499,6 +509,7 @@ function ensureChannel() {
       if (status === 'SUBSCRIBED') {
         subscribed = true;
         trackMyPresence();
+        flushQueuedSignals();
         requestPublicRoster();
         if (state.micOn || sharedAudioStream) {
           sendSignal('pub_speaker_join', { userId: uid, nickname: myNickname });
@@ -584,19 +595,20 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
 
   if (state.micOn) {
     state.micOn = false;
+    const removedMicIds = new Set(micTrackIds);
+    micTrackIds.clear();
     cleanMic?.cleanup();
     cleanMic = null;
+    peerConnections.forEach((pc, remoteId) => {
+      void removeSpecificTracksFromPeer(pc, removedMicIds).then((changed) => {
+        if (changed && sharedAudioStream) void sendOfferTo(remoteId);
+      });
+    });
     if (!sharedAudioStream) sendSignal('pub_speaker_leave', { userId: getPeerId() });
-    if (!state.speakerOn) {
+    if (!state.speakerOn && !sharedAudioStream) {
       cleanupAllPeers();
     }
     trackMyPresence();
-    notifyState();
-    return;
-  }
-
-  if (typeof window === 'undefined' || !navigator.mediaDevices?.getUserMedia) {
-    state.error = 'Browser tidak mendukung akses mikrofon.';
     notifyState();
     return;
   }
@@ -606,61 +618,19 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
   notifyState();
 
   try {
-    let rawStream: MediaStream;
-    try {
-      rawStream = await navigator.mediaDevices.getUserMedia({
-        audio: {
-          echoCancellation: { ideal: true },
-          noiseSuppression: { ideal: true },
-          autoGainControl: { ideal: true },
-          channelCount: { ideal: 1 },
-        },
-      });
-    } catch (constraintErr) {
-      const name = constraintErr instanceof Error ? constraintErr.name : '';
-      if (name !== 'OverconstrainedError' && name !== 'TypeError') throw constraintErr;
-      rawStream = await navigator.mediaDevices.getUserMedia({
-        audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
-      });
+    const acquired = await acquireMicStream();
+    cleanMic = await createCleanMicStream(acquired.stream);
+    micTrackIds.clear();
+    cleanMic.stream.getTracks().forEach((t) => micTrackIds.add(t.id));
+    if (acquired.headsetWarning) {
+      state.error = acquired.headsetWarning;
     }
-    const micTrack = rawStream.getAudioTracks()[0];
-    if (!micTrack) {
-      rawStream.getTracks().forEach((track) => track.stop());
-      throw new Error('Perangkat tidak mengirim track audio.');
-    }
-    if (micTrack.getSettings().echoCancellation === false) {
-      try {
-        await micTrack.applyConstraints({ echoCancellation: { exact: true } });
-      } catch {
-        rawStream.getTracks().forEach((track) => track.stop());
-        throw new Error('Peredam gema tidak tersedia. Gunakan headset atau aktifkan echo cancellation di perangkat agar mic tidak berdengung.');
-      }
-      if (micTrack.getSettings().echoCancellation === false) {
-        rawStream.getTracks().forEach((track) => track.stop());
-        throw new Error('Peredam gema tidak tersedia. Gunakan headset atau aktifkan echo cancellation di perangkat agar mic tidak berdengung.');
-      }
-    }
-    micTrack.contentHint = 'speech';
-    cleanMic = await createCleanMicStream(rawStream);
     state.micOn = true;
     trackMyPresence();
     sendSignal('pub_speaker_join', { userId: getPeerId(), nickname: myNickname });
-    const listeningPeers = new Set([
-      ...peerConnections.keys(),
-      ...state.onlineUsers.filter((user) => user.userId !== getPeerId() && user.speakerOn).map((user) => user.userId),
-    ]);
-    listeningPeers.forEach((remoteId) => void sendOfferTo(remoteId));
+    collectListeningPeerIds().forEach((remoteId) => void sendOfferTo(remoteId));
   } catch (err) {
-    const name = err instanceof Error ? err.name : '';
-    if (name === 'NotAllowedError' || name === 'PermissionDeniedError') {
-      state.error = 'Izin mikrofon ditolak browser. Izinkan di pengaturan situs lalu coba lagi.';
-    } else if (name === 'NotFoundError') {
-      state.error = 'Perangkat mikrofon tidak ditemukan.';
-    } else if (err instanceof Error && /peredam gema/i.test(err.message)) {
-      state.error = err.message;
-    } else {
-      state.error = 'Gagal membuka mic public.';
-    }
+    state.error = describeMicError(err);
   } finally {
     state.micLoading = false;
     notifyState();
@@ -696,6 +666,7 @@ export async function togglePublicMusicShare(): Promise<void> {
     notifyState();
     return;
   }
+  ensureChannel();
   try {
     const captured = await navigator.mediaDevices.getDisplayMedia({ video: true, audio: true });
     captured.getVideoTracks().forEach((track) => track.stop());
@@ -726,7 +697,8 @@ export async function togglePublicMusicShare(): Promise<void> {
     }, { once: true });
     trackMyPresence();
     sendSignal('pub_speaker_join', { userId: getPeerId(), nickname: myNickname });
-    peerConnections.forEach((_pc, remoteId) => void sendOfferTo(remoteId));
+    // Send to ALL active Sound Public listeners (including those waiting before music started)!
+    collectListeningPeerIds().forEach((remoteId) => void sendOfferTo(remoteId));
   } catch (err) {
     releaseAudioShareRoute('public');
     const name = err instanceof Error ? err.name : '';

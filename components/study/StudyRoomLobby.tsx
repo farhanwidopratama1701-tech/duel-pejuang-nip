@@ -70,7 +70,20 @@ import {
 import { supabase } from '@/lib/supabase';
 import { getOrCreateUserId, isPlayableQuestion } from '@/lib/gameLogic';
 import { createCleanMicStream, type CleanMicResult } from '@/lib/voiceAudioFilter';
-import { getAudioIceServers } from '@/lib/audioRtc';
+import {
+  DEFAULT_RTC_CONFIG,
+  acquireMicStream,
+  applyTurnRelayConfig,
+  attachAndPlayRemoteAudio,
+  attachAndPlayRemoteVideo,
+  attachTrackToPeer,
+  describeMicError,
+  flushIceCandidates,
+  isFatalConnectionState,
+  isPolitePeer,
+  queueOrAddIceCandidate,
+  removeSpecificTracksFromPeer,
+} from '@/lib/webrtcMedia';
 import { claimAudioShareRoute, releaseAudioShareRoute } from '@/lib/audioShareRoute';
 import { clearRoomRecovery, readRoomRecovery, requestedRoomRecovery, saveRoomRecovery, type StudyRecovery } from '@/lib/roomRecovery';
 import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
@@ -158,10 +171,6 @@ function extractAccountIdFromEmail(email?: string | null): string | null {
     );
   return match ? match[1].toLowerCase() : null;
 }
-
-const RTC_CONFIG: RTCConfiguration = {
-  iceServers: [{ urls: 'stun:stun.l.google.com:19302' }],
-};
 
 export default function StudyRoomLobby({
   nickname,
@@ -263,6 +272,9 @@ export default function StudyRoomLobby({
   const screenVideoRef = useRef<HTMLVideoElement | null>(null);
   const peerConnectionsRef = useRef<Map<string, RTCPeerConnection>>(new Map());
   const pendingVoiceIceRef = useRef<Map<string, RTCIceCandidateInit[]>>(new Map());
+  const pendingScreenIceRef = useRef<Map<string, RTCIceCandidateInit[]>>(new Map());
+  const micTrackIdsRef = useRef<Set<string>>(new Set());
+  const makingVoiceOfferRef = useRef<Set<string>>(new Set());
   const screenPeersRef = useRef<Map<string, RTCPeerConnection>>(new Map());
   const audioElementsRef = useRef<Map<string, HTMLAudioElement>>(new Map());
   const closingRoomRef = useRef(false);
@@ -581,10 +593,8 @@ export default function StudyRoomLobby({
     const videoEl = screenVideoRef.current;
     if (!videoEl) return;
     const stream = localScreenStream ?? remoteScreenStream ?? null;
-    if (videoEl.srcObject !== stream) {
-      videoEl.srcObject = stream;
-    }
-  }, [localScreenStream, remoteScreenStream]);
+    void attachAndPlayRemoteVideo(videoEl, stream);
+  }, [localScreenStream, remoteScreenStream, remoteScreenPresenter]);
 
   useEffect(() => {
     if (mode !== 'choose' || !supabase) return;
@@ -1102,6 +1112,12 @@ export default function StudyRoomLobby({
             setReconnectAttempt(0);
             reconnectingRef.current = false;
             dispatchConnectionEvent({ type: 'HANDSHAKE_OK' });
+            // Re-pull any active mic/music/screen-share tracks after network recovery or mobile wake.
+            void nextChannel.send({
+              type: 'broadcast',
+              event: 'media_request',
+              payload: { userId: uid },
+            }).catch(() => {});
           } catch {
             if (seq !== reconnectSeqRef.current || channelRef.current !== nextChannel) return;
             reconnectingRef.current = false;
@@ -1220,29 +1236,22 @@ export default function StudyRoomLobby({
       audio.muted = nextMuted;
       if (!nextMuted) {
         void audio.play().catch(() => {
-          setError('Browser memblokir suara otomatis. Tekan Speaker Room sekali lagi untuk mengizinkan audio.');
+          setError('Browser memblokir suara otomatis. Ketuk Sound Room sekali lagi untuk mengizinkan audio.');
         });
       }
     });
+    if (!nextMuted) {
+      // Request active mic/music/screen publishers to send fresh offers (late listener & HP resume).
+      send('media_request', { userId: userIdRef.current });
+    }
   };
 
   const flushVoiceIce = async (peerUserId: string, pc: RTCPeerConnection) => {
-    const pending = pendingVoiceIceRef.current.get(peerUserId) ?? [];
-    pendingVoiceIceRef.current.delete(peerUserId);
-    for (const candidate of pending) {
-      try {
-        await pc.addIceCandidate(candidate);
-      } catch {
-        // Ignore stale ICE candidates from a connection that was replaced.
-      }
-    }
+    await flushIceCandidates(pc, pendingVoiceIceRef.current, peerUserId);
   };
 
   const configureVoiceRelay = async (pc: RTCPeerConnection) => {
-    const iceServers = await getAudioIceServers();
-    if (iceServers?.length && pc.signalingState !== 'closed') {
-      pc.setConfiguration({ ...RTC_CONFIG, iceServers });
-    }
+    await applyTurnRelayConfig(pc);
   };
 
   // =========================================================
@@ -1251,51 +1260,36 @@ export default function StudyRoomLobby({
   const ensureVoicePeer = (peerUserId: string, initiator: boolean) => {
     if (!channelRef.current) return null;
     const existing = peerConnectionsRef.current.get(peerUserId);
-    if (existing) {
+    if (existing && !isFatalConnectionState(existing.connectionState)) {
       if (initiator) {
         const attachAndNegotiate = async () => {
-          const senders = existing.getSenders();
-          const attachTrack = async (track: MediaStreamTrack, stream: MediaStream) => {
-            if (senders.some((sender) => sender.track?.id === track.id)) return;
-            const existingTransceiver = existing
-              .getTransceivers()
-              .find((t) => t.receiver.track?.kind === 'audio' && (!t.sender.track || t.sender.track.readyState === 'ended'));
-            if (existingTransceiver) {
-              existingTransceiver.direction = 'sendrecv';
-              try {
-                await existingTransceiver.sender.replaceTrack(track);
-                if (typeof existingTransceiver.sender.setStreams === 'function') {
-                  existingTransceiver.sender.setStreams(stream);
-                }
-              } catch {
-                existing.addTrack(track, stream);
-              }
-            } else {
-              existing.addTrack(track, stream);
-            }
-          };
           for (const track of localStreamRef.current?.getTracks() ?? []) {
-            await attachTrack(track, localStreamRef.current!);
+            await attachTrackToPeer(existing, track, localStreamRef.current!);
           }
           for (const track of roomAudioStreamRef.current?.getAudioTracks() ?? []) {
-            await attachTrack(track, roomAudioStreamRef.current!);
+            await attachTrackToPeer(existing, track, roomAudioStreamRef.current!);
           }
-          if (existing.signalingState === 'stable') {
-            await configureVoiceRelay(existing);
-            const offer = await existing.createOffer();
-            await existing.setLocalDescription(offer);
-            send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
+          if (existing.signalingState === 'stable' && !makingVoiceOfferRef.current.has(peerUserId)) {
+            makingVoiceOfferRef.current.add(peerUserId);
+            try {
+              await configureVoiceRelay(existing);
+              const offer = await existing.createOffer();
+              await existing.setLocalDescription(offer);
+              send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
+            } finally {
+              makingVoiceOfferRef.current.delete(peerUserId);
+            }
           }
         };
         void attachAndNegotiate().catch(() => undefined);
       }
       return existing;
     }
+    if (existing) closeVoicePeer(peerUserId);
 
-    const pc = new RTCPeerConnection(RTC_CONFIG);
+    const pc = new RTCPeerConnection(DEFAULT_RTC_CONFIG);
     peerConnectionsRef.current.set(peerUserId, pc);
 
-    // Attach local mic track ONLY if the user has turned on their mic
     if (localStreamRef.current) {
       localStreamRef.current.getTracks().forEach((track) => pc.addTrack(track, localStreamRef.current!));
     }
@@ -1308,17 +1302,28 @@ export default function StudyRoomLobby({
       let audio = audioElementsRef.current.get(peerUserId);
       if (!audio) {
         audio = document.createElement('audio');
-        audio.autoplay = true;
-        audio.setAttribute('playsinline', 'true');
-        audio.volume = 0.85;
         document.body.appendChild(audio);
         audioElementsRef.current.set(peerUserId, audio);
       }
-      audio.muted = speakerMutedRef.current;
-      audio.srcObject = stream;
-      void audio.play().catch(() => {
-        // Browser may require a click gesture before autoplay; user can click speaker button
+      void attachAndPlayRemoteAudio(audio, stream, !speakerMutedRef.current).then((res) => {
+        if (!speakerMutedRef.current && res === 'autoplay_blocked') {
+          setError('Browser HP memblokir autoplay audio. Ketuk tombol Sound Room sekali lagi untuk mendengar.');
+        }
       });
+    };
+
+    pc.onconnectionstatechange = () => {
+      if (pc.connectionState === 'disconnected') {
+        try {
+          if (typeof pc.restartIce === 'function') pc.restartIce();
+        } catch {
+          // ignore
+        }
+        return;
+      }
+      if (isFatalConnectionState(pc.connectionState)) {
+        closeVoicePeer(peerUserId);
+      }
     };
 
     pc.onicecandidate = (event) => {
@@ -1326,21 +1331,22 @@ export default function StudyRoomLobby({
         send('voice_ice', {
           targetUserId: peerUserId,
           fromUserId: userIdRef.current,
-          candidate: event.candidate,
+          candidate: event.candidate.toJSON ? event.candidate.toJSON() : event.candidate,
         });
       }
     };
 
     if (initiator) {
-      void configureVoiceRelay(pc).then(() => pc.createOffer()).then((offer) => {
-        void pc.setLocalDescription(offer).then(() => {
-          send('voice_offer', {
-            targetUserId: peerUserId,
-            fromUserId: userIdRef.current,
-            offer,
-          });
+      makingVoiceOfferRef.current.add(peerUserId);
+      void configureVoiceRelay(pc)
+        .then(() => pc.createOffer())
+        .then((offer) => pc.setLocalDescription(offer).then(() => {
+          send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
+        }))
+        .catch(() => undefined)
+        .finally(() => {
+          makingVoiceOfferRef.current.delete(peerUserId);
         });
-      }).catch(() => undefined);
     }
     return pc;
   };
@@ -1348,18 +1354,25 @@ export default function StudyRoomLobby({
   const stopRoomAudioShare = () => {
     const stream = roomAudioStreamRef.current;
     if (!stream) return;
-    const trackIds = stream.getAudioTracks().map((track) => track.id);
+    const trackIds = new Set(stream.getAudioTracks().map((track) => track.id));
     roomAudioStreamRef.current = null;
     stream.getTracks().forEach((track) => track.stop());
     if (roomAudioRouteRef.current) releaseAudioShareRoute(roomAudioRouteRef.current);
     roomAudioRouteRef.current = '';
     peerConnectionsRef.current.forEach((pc, peerUserId) => {
-      pc.getSenders().filter((sender) => sender.track && trackIds.includes(sender.track.id)).forEach((sender) => pc.removeTrack(sender));
-      if (pc.signalingState === 'stable') {
-        void pc.createOffer().then((offer) => pc.setLocalDescription(offer).then(() => {
-          send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
-        }));
-      }
+      void removeSpecificTracksFromPeer(pc, trackIds).then((changed) => {
+        if (!changed || pc.signalingState !== 'stable' || makingVoiceOfferRef.current.has(peerUserId)) return;
+        makingVoiceOfferRef.current.add(peerUserId);
+        void configureVoiceRelay(pc)
+          .then(() => pc.createOffer())
+          .then((offer) => pc.setLocalDescription(offer).then(() => {
+            send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
+          }))
+          .catch(() => undefined)
+          .finally(() => {
+            makingVoiceOfferRef.current.delete(peerUserId);
+          });
+      });
     });
     send('room_audio_leave', { userId: userIdRef.current });
   };
@@ -1433,11 +1446,12 @@ export default function StudyRoomLobby({
   const toggleMicrophone = async () => {
     if (micLoading) return;
     if (micEnabled) {
+      // Only remove MIC tracks so shared room music keeps playing!
+      const removedMicIds = new Set(micTrackIdsRef.current);
+      micTrackIdsRef.current.clear();
       await Promise.allSettled(
-        Array.from(peerConnectionsRef.current.values()).flatMap((pc) =>
-          pc.getSenders()
-            .filter((sender) => sender.track?.kind === 'audio')
-            .map((sender) => sender.replaceTrack(null))
+        Array.from(peerConnectionsRef.current.values()).map((pc) =>
+          removeSpecificTracksFromPeer(pc, removedMicIds)
         )
       );
       cleanMicRef.current?.cleanup();
@@ -1449,93 +1463,40 @@ export default function StudyRoomLobby({
       send('voice_mute', { userId: userIdRef.current });
       return;
     }
-    if (!window.isSecureContext) {
-      setError('Mikrofon hanya bisa dibuka lewat koneksi aman HTTPS. Buka ulang aplikasi dari alamat https://duel-pejuang-nip.vercel.app.');
-      return;
-    }
-    if (!navigator.mediaDevices?.getUserMedia) {
-      setError('Browser ini tidak menyediakan akses mikrofon. Coba buka aplikasi di Chrome atau Edge versi terbaru.');
-      return;
-    }
     setMicLoading(true);
     setError('');
     try {
-      let stream: MediaStream;
-      try {
-        stream = await navigator.mediaDevices.getUserMedia({
-          audio: {
-            echoCancellation: { ideal: true },
-            noiseSuppression: { ideal: true },
-            autoGainControl: { ideal: true },
-            channelCount: { ideal: 1 },
-          },
-        });
-      } catch (constraintErr) {
-        const name = constraintErr instanceof Error ? constraintErr.name : '';
-        if (name === 'OverconstrainedError' || name === 'TypeError') {
-          // Keep echo cancellation in the fallback; raw audio can feed room speakers back into the mic.
-          stream = await navigator.mediaDevices.getUserMedia({
-            audio: { echoCancellation: true, noiseSuppression: true },
-          });
-        } else {
-          throw constraintErr;
-        }
-      }
-      const audioTrack = stream.getAudioTracks()[0];
-      if (!audioTrack) {
-        stream.getTracks().forEach((track) => track.stop());
-        throw new Error('Perangkat tidak mengirim track audio.');
-      }
-      audioTrack.contentHint = 'speech';
-      if (audioTrack.getSettings().echoCancellation === false) {
-        try {
-          await audioTrack.applyConstraints({ echoCancellation: { exact: true } });
-        } catch {
-          stream.getTracks().forEach((track) => track.stop());
-          throw new Error('Browser/perangkat tidak mengaktifkan peredam gema. Perbarui browser atau gunakan headset agar suara room tidak berdengung.');
-        }
-        if (audioTrack.getSettings().echoCancellation === false) {
-          stream.getTracks().forEach((track) => track.stop());
-          throw new Error('Peredam gema tidak tersedia di perangkat ini. Perbarui browser atau gunakan headset agar suara room tidak berdengung.');
-        }
-      }
+      const acquired = await acquireMicStream();
       cleanMicRef.current?.cleanup();
-      const filtered = await createCleanMicStream(stream);
+      const filtered = await createCleanMicStream(acquired.stream);
       cleanMicRef.current = filtered;
       localStreamRef.current = filtered.stream;
+      micTrackIdsRef.current = new Set(filtered.stream.getTracks().map((t) => t.id));
+      if (acquired.headsetWarning) {
+        setError(acquired.headsetWarning);
+      }
       setMicEnabled(true);
       setActiveSpeakers((prev) => (prev.includes(userIdRef.current) ? prev : [...prev, userIdRef.current]));
       send('voice_join', { userId: userIdRef.current, nickname });
 
-      // Upgrade existing healthy peer connections to sendrecv (only replace dead PCs)
+      // Upgrade existing healthy peer connections (only replace fatally dead PCs).
       participantsRef.current.forEach((p) => {
         if (p.userId === userIdRef.current) return;
         const old = peerConnectionsRef.current.get(p.userId);
-        if (old && (old.connectionState === 'failed' || old.connectionState === 'closed' || old.connectionState === 'disconnected')) {
+        if (old && isFatalConnectionState(old.connectionState)) {
           closeVoicePeer(p.userId);
         }
         ensureVoicePeer(p.userId, true);
       });
     } catch (err) {
-      const name = err instanceof Error ? err.name : '';
-      if (name === 'NotAllowedError' || name === 'PermissionDeniedError') {
-        setError('Izin microphone diblokir browser. Klik ikon pengaturan situs di sebelah kiri URL lalu izinkan Microphone, kemudian coba lagi.');
-      } else if (name === 'NotFoundError' || name === 'DevicesNotFoundError') {
-        setError('Perangkat microphone tidak ditemukan di perangkat ini.');
-      } else if (name === 'NotReadableError' || name === 'TrackStartError') {
-        setError('Microphone sedang digunakan aplikasi lain (mis. Zoom/Meet/Discord). Tutup lalu coba lagi.');
-      } else if (err instanceof Error && /peredam gema/i.test(err.message)) {
-        setError(err.message);
-      } else {
-        setError(`Gagal membuka microphone${err instanceof Error ? `: ${err.message}` : '.'}`);
-      }
+      setError(describeMicError(err));
     } finally {
       setMicLoading(false);
     }
   };
 
   // =========================================================
-  // SCREEN SHARE WEBRTC (Zoom-like screen sharing!)
+  // SCREEN SHARE WEBRTC (TURN relay + ICE queueing + late joiner!)
   // =========================================================
   const ensureScreenPeer = (peerUserId: string, initiator: boolean) => {
     if (!channelRef.current) return null;
@@ -1545,7 +1506,7 @@ export default function StudyRoomLobby({
       screenPeersRef.current.delete(peerUserId);
     }
 
-    const pc = new RTCPeerConnection(RTC_CONFIG);
+    const pc = new RTCPeerConnection(DEFAULT_RTC_CONFIG);
     screenPeersRef.current.set(peerUserId, pc);
 
     if (initiator && localScreenRef.current) {
@@ -1553,9 +1514,29 @@ export default function StudyRoomLobby({
     }
 
     pc.ontrack = (event) => {
-      const stream = event.streams[0];
-      if (stream) {
-        setRemoteScreenStream(stream);
+      const stream = event.streams[0] ?? new MediaStream([event.track]);
+      setRemoteScreenStream(stream);
+      event.track.onended = () => {
+        setRemoteScreenStream(null);
+        setRemoteScreenPresenter(null);
+      };
+    };
+
+    pc.onconnectionstatechange = () => {
+      if (pc.connectionState === 'disconnected') {
+        try {
+          if (typeof pc.restartIce === 'function') pc.restartIce();
+        } catch {
+          // ignore
+        }
+        return;
+      }
+      if (pc.connectionState === 'failed') {
+        setError('Layar gagal tersambung antarjaringan. Pastikan pengirim menekan Bagikan App ulang atau coba Refresh Jaringan.');
+        pc.close();
+        if (screenPeersRef.current.get(peerUserId) === pc) {
+          screenPeersRef.current.delete(peerUserId);
+        }
       }
     };
 
@@ -1564,22 +1545,29 @@ export default function StudyRoomLobby({
         send('screen_ice', {
           targetUserId: peerUserId,
           fromUserId: userIdRef.current,
-          candidate: event.candidate,
+          candidate: event.candidate.toJSON ? event.candidate.toJSON() : event.candidate,
         });
       }
     };
 
     if (initiator) {
-      void pc.createOffer().then((offer) => {
-        void pc.setLocalDescription(offer).then(() => {
-          send('screen_offer', {
-            targetUserId: peerUserId,
-            fromUserId: userIdRef.current,
-            presenterName: nickname,
-            offer,
+      void applyTurnRelayConfig(pc)
+        .then(() => {
+          if (pc.signalingState === 'closed') return null;
+          return pc.createOffer();
+        })
+        .then((offer) => {
+          if (!offer || pc.signalingState === 'closed') return;
+          return pc.setLocalDescription(offer).then(() => {
+            send('screen_offer', {
+              targetUserId: peerUserId,
+              fromUserId: userIdRef.current,
+              presenterName: nicknameRef.current,
+              offer,
+            });
           });
-        });
-      });
+        })
+        .catch(() => undefined);
     }
     return pc;
   };
@@ -1887,6 +1875,7 @@ export default function StudyRoomLobby({
         }
         if (state.screenPresenter && state.hostId !== uid) {
           setRemoteScreenPresenter(state.screenPresenter);
+          send('screen_request', { targetUserId: state.hostId, fromUserId: uid });
         }
       })
       .on('broadcast', { event: 'ready_toggle' }, ({ payload }) => {
@@ -2199,6 +2188,16 @@ export default function StudyRoomLobby({
         }
       })
       // --- Voice WebRTC Signaling (listeners WITHOUT mic still receive offers & hear speakers!) ---
+      .on('broadcast', { event: 'media_request' }, ({ payload }) => {
+        const req = payload as { userId?: string };
+        if (!req?.userId || req.userId === uid) return;
+        if (localStreamRef.current || roomAudioStreamRef.current) {
+          ensureVoicePeer(req.userId, true);
+        }
+        if (localScreenRef.current) {
+          ensureScreenPeer(req.userId, true);
+        }
+      })
       .on('broadcast', { event: 'voice_join' }, ({ payload }) => {
         const peer = payload as { userId: string };
         setActiveSpeakers((prev) => (prev.includes(peer.userId) ? prev : [...prev, peer.userId]));
@@ -2214,7 +2213,28 @@ export default function StudyRoomLobby({
           offer: RTCSessionDescriptionInit;
         };
         if (offer.targetUserId !== uid) return;
-        const answerOnFreshPc = async () => {
+        const pc = ensureVoicePeer(offer.fromUserId, false);
+        if (!pc) return;
+        const offerCollision = makingVoiceOfferRef.current.has(offer.fromUserId) || pc.signalingState !== 'stable';
+        const polite = isPolitePeer(uid, offer.fromUserId);
+        if (offerCollision && !polite) return;
+
+        const handle = async () => {
+          await configureVoiceRelay(pc);
+          if (offerCollision && polite) {
+            await Promise.all([
+              pc.setLocalDescription({ type: 'rollback' }).catch(() => {}),
+              pc.setRemoteDescription(offer.offer),
+            ]);
+          } else {
+            await pc.setRemoteDescription(offer.offer);
+          }
+          await flushVoiceIce(offer.fromUserId, pc);
+          const answer = await pc.createAnswer();
+          await pc.setLocalDescription(answer);
+          send('voice_answer', { targetUserId: offer.fromUserId, fromUserId: uid, answer });
+        };
+        void handle().catch(async () => {
           closeVoicePeer(offer.fromUserId);
           const fresh = ensureVoicePeer(offer.fromUserId, false);
           if (!fresh) return;
@@ -2224,26 +2244,7 @@ export default function StudyRoomLobby({
           const answer = await fresh.createAnswer();
           await fresh.setLocalDescription(answer);
           send('voice_answer', { targetUserId: offer.fromUserId, fromUserId: uid, answer });
-        };
-        const pc = ensureVoicePeer(offer.fromUserId, false);
-        if (!pc) return;
-        if (
-          pc.connectionState === 'failed' ||
-          pc.connectionState === 'closed' ||
-          pc.connectionState === 'disconnected' ||
-          pc.signalingState !== 'stable'
-        ) {
-          void answerOnFreshPc().catch(() => undefined);
-          return;
-        }
-        void configureVoiceRelay(pc).then(() => pc.setRemoteDescription(offer.offer)).then(async () => {
-          await flushVoiceIce(offer.fromUserId, pc);
-          const answer = await pc.createAnswer();
-          await pc.setLocalDescription(answer);
-          send('voice_answer', { targetUserId: offer.fromUserId, fromUserId: uid, answer });
-        }).catch(() => {
-          void answerOnFreshPc().catch(() => undefined);
-        });
+        }).catch(() => undefined);
       })
       .on('broadcast', { event: 'voice_answer' }, ({ payload }) => {
         const answer = payload as {
@@ -2253,7 +2254,9 @@ export default function StudyRoomLobby({
         };
         if (answer.targetUserId !== uid) return;
         const pc = peerConnectionsRef.current.get(answer.fromUserId);
-        if (pc) void configureVoiceRelay(pc).then(() => pc.setRemoteDescription(answer.answer)).then(() => flushVoiceIce(answer.fromUserId, pc)).catch(() => undefined);
+        if (pc && pc.signalingState === 'have-local-offer') {
+          void pc.setRemoteDescription(answer.answer).then(() => flushVoiceIce(answer.fromUserId, pc)).catch(() => undefined);
+        }
       })
       .on('broadcast', { event: 'voice_ice' }, ({ payload }) => {
         const ice = payload as {
@@ -2263,24 +2266,25 @@ export default function StudyRoomLobby({
         };
         if (ice.targetUserId !== uid) return;
         const pc = peerConnectionsRef.current.get(ice.fromUserId);
-        if (pc?.remoteDescription) {
-          void pc.addIceCandidate(ice.candidate).catch(() => undefined);
-        } else {
-          const pending = pendingVoiceIceRef.current.get(ice.fromUserId) ?? [];
-          pending.push(ice.candidate);
-          pendingVoiceIceRef.current.set(ice.fromUserId, pending);
-        }
+        void queueOrAddIceCandidate(pc, pendingVoiceIceRef.current, ice.fromUserId, ice.candidate);
       })
       .on('broadcast', { event: 'voice_left' }, ({ payload }) => {
         const peer = payload as { userId: string };
         setActiveSpeakers((prev) => prev.filter((id) => id !== peer.userId));
         closeVoicePeer(peer.userId);
       })
-      // --- Screen Share WebRTC Signaling ---
+      // --- Screen Share WebRTC Signaling (TURN + ICE queue + late joiner!) ---
       .on('broadcast', { event: 'screen_start' }, ({ payload }) => {
         const p = payload as { userId: string; presenterName: string };
         if (p.userId !== uid) {
           setRemoteScreenPresenter(p.presenterName);
+          send('screen_request', { targetUserId: p.userId, fromUserId: uid });
+        }
+      })
+      .on('broadcast', { event: 'screen_request' }, ({ payload }) => {
+        const p = payload as { targetUserId?: string; fromUserId?: string };
+        if (p.targetUserId === uid && p.fromUserId && localScreenRef.current) {
+          ensureScreenPeer(p.fromUserId, true);
         }
       })
       .on('broadcast', { event: 'screen_offer' }, ({ payload }) => {
@@ -2294,17 +2298,18 @@ export default function StudyRoomLobby({
         setRemoteScreenPresenter(offer.presenterName);
         const pc = ensureScreenPeer(offer.fromUserId, false);
         if (!pc) return;
-        void pc.setRemoteDescription(offer.offer).then(() => {
-          void pc.createAnswer().then((answer) => {
-            void pc.setLocalDescription(answer).then(() => {
-              send('screen_answer', {
-                targetUserId: offer.fromUserId,
-                fromUserId: uid,
-                answer,
-              });
+        void applyTurnRelayConfig(pc)
+          .then(() => pc.setRemoteDescription(offer.offer))
+          .then(() => flushIceCandidates(pc, pendingScreenIceRef.current, offer.fromUserId))
+          .then(() => pc.createAnswer())
+          .then((answer) => pc.setLocalDescription(answer).then(() => {
+            send('screen_answer', {
+              targetUserId: offer.fromUserId,
+              fromUserId: uid,
+              answer,
             });
-          });
-        });
+          }))
+          .catch(() => undefined);
       })
       .on('broadcast', { event: 'screen_answer' }, ({ payload }) => {
         const answer = payload as {
@@ -2314,7 +2319,11 @@ export default function StudyRoomLobby({
         };
         if (answer.targetUserId !== uid) return;
         const pc = screenPeersRef.current.get(answer.fromUserId);
-        if (pc) void pc.setRemoteDescription(answer.answer);
+        if (pc && pc.signalingState === 'have-local-offer') {
+          void pc.setRemoteDescription(answer.answer)
+            .then(() => flushIceCandidates(pc, pendingScreenIceRef.current, answer.fromUserId))
+            .catch(() => undefined);
+        }
       })
       .on('broadcast', { event: 'screen_ice' }, ({ payload }) => {
         const ice = payload as {
@@ -2324,13 +2333,14 @@ export default function StudyRoomLobby({
         };
         if (ice.targetUserId !== uid) return;
         const pc = screenPeersRef.current.get(ice.fromUserId);
-        if (pc) void pc.addIceCandidate(ice.candidate);
+        void queueOrAddIceCandidate(pc, pendingScreenIceRef.current, ice.fromUserId, ice.candidate);
       })
       .on('broadcast', { event: 'screen_stop' }, ({ payload }) => {
         const p = payload as { userId: string };
         if (p.userId !== uid) {
           setRemoteScreenStream(null);
           setRemoteScreenPresenter(null);
+          pendingScreenIceRef.current.delete(p.userId);
           const pc = screenPeersRef.current.get(p.userId);
           pc?.close();
           screenPeersRef.current.delete(p.userId);
@@ -4181,9 +4191,26 @@ export default function StudyRoomLobby({
               ref={screenVideoRef}
               autoPlay
               playsInline
+              muted
               className="w-full max-h-[60vh] object-contain"
             />
           </div>
+        </div>
+      ) : remoteScreenPresenter ? (
+        <div className="rounded-[20px] border border-primary/30 bg-inverse text-on-inverse px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <span className="w-2.5 h-2.5 rounded-full bg-warning animate-pulse shrink-0" />
+            <p className="text-xs sm:text-sm font-semibold truncate">
+              Menghubungkan tampilan layar dari {remoteScreenPresenter}…
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => send('media_request', { userId: userIdRef.current })}
+            className="min-h-[44px] sm:min-h-0 px-4 py-1.5 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold cursor-pointer shrink-0"
+          >
+            Minta Layar Ulang
+          </button>
         </div>
       ) : null}
 
