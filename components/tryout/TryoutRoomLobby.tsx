@@ -13,13 +13,27 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X, AlertCircle, Globe, Lock } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
 import { subscribeOpenRooms, startOpenRoomPublisher, type OpenRoomListing } from '@/lib/openRoomsSupabase';
-import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
+import {
+  formatSourceShortageMessage,
+  generateTryoutRoomCode,
+  getAvailableStockForPilarSource,
+  validateSkdSourceSelection,
+} from '@/lib/tryoutLogic';
 import { getOrCreateUserId } from '@/lib/gameLogic';
-import { lookupQuestions } from '@/lib/skdClient';
+import { loadSkdOverview, lookupQuestions } from '@/lib/skdClient';
 import { toTryoutQuestions } from '@/lib/questionBankClient';
-import { startTryoutExamFromServer } from '@/lib/tryoutSupabase';
+import { startTryoutExamWithMetaFromServer } from '@/lib/tryoutSupabase';
 import { detectDevice } from '@/lib/presenceSupabase';
-import { EXAM_DURATION_SECONDS, type TryoutParticipant, type TryoutQuestion, type TryoutSourceSelection } from '@/lib/tryoutTypes';
+import {
+  TRYOUT_MODE_INFO,
+  TRYOUT_PILAR_SOURCE_INFO,
+  type TryoutMode,
+  type TryoutParticipant,
+  type TryoutPilarSource,
+  type TryoutQuestion,
+  type TryoutSourceSelection,
+  type TryoutSourceStockMatrix,
+} from '@/lib/tryoutTypes';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import PlayerAvatar from '../PlayerAvatar';
 import RoomInvitePicker from '../RoomInvitePicker';
@@ -62,8 +76,11 @@ export default function TryoutRoomLobby({
   const [isCreating, setIsCreating] = useState(false);
   const [isJoining, setIsJoining] = useState(false);
   const [isStartingExam, setIsStartingExam] = useState(false);
-  const durationSeconds = EXAM_DURATION_SECONDS;
+  const [roomExamMode, setRoomExamMode] = useState<TryoutMode>('full');
+  const durationSeconds = TRYOUT_MODE_INFO[roomExamMode].durationSeconds;
+  const expectedQuestionCount = TRYOUT_MODE_INFO[roomExamMode].composition.TOTAL;
   const [sourceSelection, setSourceSelection] = useState<TryoutSourceSelection>({ TWK: 'model-lama', TIU: 'model-lama', TKP: 'model-lama' });
+  const [sourceStock, setSourceStock] = useState<TryoutSourceStockMatrix | null>(null);
   const [openTryoutRooms, setOpenTryoutRooms] = useState<OpenRoomListing[]>([]);
   const [isPublicRoom, setIsPublicRoom] = useState(true);
   const channelRef = useRef<RealtimeChannel | null>(null);
@@ -97,6 +114,13 @@ export default function TryoutRoomLobby({
       if (!active) return;
       setMyUserId(getStableTryoutUserId(getOrCreateUserId()));
     });
+    loadSkdOverview()
+      .then((overview) => {
+        if (active && overview.sourceStock) {
+          setSourceStock(overview.sourceStock);
+        }
+      })
+      .catch(() => {});
     return () => {
       active = false;
     };
@@ -542,24 +566,44 @@ export default function TryoutRoomLobby({
     });
   };
 
+  const roomStockValidation = roomExamMode === 'full' && sourceStock
+    ? validateSkdSourceSelection(sourceStock, 'full', 'all', sourceSelection)
+    : { ok: true, shortages: [] };
+  const hasRoomShortage = roomStockValidation.shortages.length > 0;
+  const roomShortageText = formatSourceShortageMessage(roomStockValidation.shortages);
+
   // ── Host Mulai ──────────────────────────────────────────
   const handleHostStart = async () => {
     if (actionLockRef.current || isStartingExam || !channelRef.current) return;
+    if (hasRoomShortage) {
+      setError(roomShortageText);
+      return;
+    }
     actionLockRef.current = true;
     setIsStartingExam(true);
     const uid = ensureClientUserId();
     let selected: TryoutQuestion[];
     try {
-      const exam = await startTryoutExamFromServer(uid, 'full', 'all', undefined, 'all', sourceSelection);
-      if (!exam || exam.length !== 110) throw new Error('Paket tidak lengkap.');
+      const serverRes = await startTryoutExamWithMetaFromServer(
+        uid,
+        roomExamMode,
+        'all',
+        undefined,
+        roomExamMode === 'skb-prakom-irittech' ? 'irittech' : 'all',
+        roomExamMode === 'full' ? sourceSelection : undefined
+      );
+      if (!serverRes.questions || serverRes.questions.length !== expectedQuestionCount) {
+        throw new Error(serverRes.error || `Paket tidak lengkap (${serverRes.questions?.length ?? 0}/${expectedQuestionCount} soal).`);
+      }
+      const exam = serverRes.questions;
       const questions = await lookupQuestions(exam.map((q) => q.id));
       const byId = new Map(toTryoutQuestions(questions).map((q) => [q.id, q]));
       selected = exam.flatMap((q) => byId.has(q.id) ? [byId.get(q.id)!] : []);
       if (selected.length !== exam.length || !channelRef.current) throw new Error('Soal tidak lengkap.');
-    } catch {
+    } catch (err) {
       actionLockRef.current = false;
       setIsStartingExam(false);
-      setError('Gagal menyiapkan paket soal. Periksa koneksi lalu coba lagi.');
+      setError(err instanceof Error && err.message ? err.message : 'Gagal menyiapkan paket soal. Periksa koneksi lalu coba lagi.');
       return;
     }
 
@@ -689,33 +733,95 @@ export default function TryoutRoomLobby({
           </motion.div>
 
           <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="bg-surface rounded-2xl border border-line p-4">
-            <p className="font-display font-extrabold text-ink-2 text-xs uppercase tracking-wider">Durasi Ujian</p>
-            <p className="mt-2 font-display text-xl font-black text-ink">100 menit</p>
-            <p className="mt-1 text-[11px] text-ink-2">Timer dimulai bersamaan saat host memulai tryout.</p>
+            <p className="font-display font-extrabold text-ink-2 text-xs uppercase tracking-wider mb-2">Paket &amp; Durasi Ujian</p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              {([
+                { mode: 'full' as TryoutMode, title: 'Tryout SKD Penuh', meta: '110 soal · 100 menit' },
+                { mode: 'skb-prakom-irittech' as TryoutMode, title: 'SKB Prakom · Irit Tech ID', meta: `${sourceStock?.iritTechCount ?? 90} soal · 90 menit` },
+              ]).map((opt) => {
+                const active = roomExamMode === opt.mode;
+                return (
+                  <button
+                    key={opt.mode}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => {
+                      setRoomExamMode(opt.mode);
+                      setError('');
+                    }}
+                    className={`rounded-xl border p-2.5 text-left cursor-pointer transition-all ${
+                      active
+                        ? 'border-emerald-400 bg-emerald-500/15 text-ink'
+                        : 'border-line bg-background text-ink-2 hover:bg-surface-2'
+                    }`}
+                  >
+                    <p className="font-display font-black text-xs">{opt.title}</p>
+                    <p className="text-[11px] font-semibold text-ink-2 mt-0.5">{opt.meta}</p>
+                  </button>
+                );
+              })}
+            </div>
+            <p className="mt-2 text-[11px] text-ink-2">Timer dimulai bersamaan saat host memulai tryout.</p>
           </motion.div>
 
-          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.12 }} className="bg-surface rounded-2xl border border-line p-4">
-            <label className="font-display font-extrabold text-ink-2 text-xs uppercase tracking-wider block mb-1.5">Sumber Soal per Subtes</label>
-            <p className="mb-3 text-[11px] text-ink-2">Pilihan host dipakai untuk semua peserta: 30 TWK, 35 TIU, 45 TKP.</p>
-            <div className="grid grid-cols-3 gap-2">
-              {(['TWK', 'TIU', 'TKP'] as const).map((pilar) => <label key={pilar} className="min-w-0">
-                <span className="mb-1 block text-[11px] font-bold text-ink">{pilar}</span>
-                <select value={sourceSelection[pilar]} onChange={(event) => setSourceSelection((current) => ({ ...current, [pilar]: event.target.value as typeof current[typeof pilar] }))} className="w-full rounded-lg border border-line bg-background px-2 py-2 text-[11px] font-semibold text-ink">
-                  <option value="model-lama">Model Lama</option>
-                  <option value="yudi">Yudi</option>
-                  <option value="mixed">Campuran</option>
-                  <option value="tegar">Tegar</option>
-                </select>
-              </label>)}
-            </div>
-            <p className="mt-2 text-[10px] text-ink-2">Saat ujian, nomor tetap TWK 1–30, TIU 31–65, lalu TKP 66–110.</p>
-          </motion.div>
+          {roomExamMode === 'full' ? (
+            <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.12 }} className="bg-surface rounded-2xl border border-line p-4">
+              <label className="font-display font-extrabold text-ink-2 text-xs uppercase tracking-wider block mb-1.5">Sumber Soal per Subtes</label>
+              <p className="mb-3 text-[11px] text-ink-2">Pilihan host dipakai identik untuk semua peserta: 30 TWK, 35 TIU, 45 TKP.</p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                {(['TWK', 'TIU', 'TKP'] as const).map((pilar) => {
+                  const needed = TRYOUT_MODE_INFO.full.composition[pilar];
+                  const curSrc = sourceSelection[pilar];
+                  const curAvail = sourceStock ? getAvailableStockForPilarSource(sourceStock, pilar, curSrc) : null;
+                  const isShort = curAvail !== null && curAvail < needed;
+                  return (
+                    <label key={pilar} className="min-w-0">
+                      <span className="mb-1 block text-[11px] font-bold text-ink">{pilar} (butuh {needed})</span>
+                      <select
+                        value={curSrc}
+                        onChange={(event) => {
+                          setError('');
+                          setSourceSelection((current) => ({ ...current, [pilar]: event.target.value as TryoutPilarSource }));
+                        }}
+                        className={`w-full rounded-lg border bg-background px-2 py-2 text-[11px] font-semibold text-ink ${isShort ? 'border-rose-500' : 'border-line'}`}
+                      >
+                        {(['model-lama', 'yudi', 'mixed', 'tegar'] as const).map((srcKey) => {
+                          const info = TRYOUT_PILAR_SOURCE_INFO[srcKey];
+                          const avail = sourceStock ? getAvailableStockForPilarSource(sourceStock, pilar, srcKey) : null;
+                          const short = avail !== null && avail < needed;
+                          return (
+                            <option key={srcKey} value={srcKey} disabled={short && srcKey !== curSrc}>
+                              {info.shortLabel}{avail !== null ? (short ? ` (${avail} — kurang ${needed - avail})` : ` (${avail.toLocaleString('id-ID')})`) : ''}
+                            </option>
+                          );
+                        })}
+                      </select>
+                    </label>
+                  );
+                })}
+              </div>
+              {hasRoomShortage && (
+                <div role="alert" className="mt-2.5 rounded-xl border border-rose-500/50 bg-rose-500/10 p-2.5 text-[11px] font-semibold text-rose-800">
+                  {roomShortageText}
+                </div>
+              )}
+              <p className="mt-2 text-[10px] text-ink-2">Saat ujian, nomor tetap TWK 1–30, TIU 31–65, lalu TKP 66–110.</p>
+            </motion.div>
+          ) : (
+            <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.12 }} className="bg-surface rounded-2xl border border-amber-500/40 p-4">
+              <p className="font-display font-extrabold text-amber-800 text-xs uppercase tracking-wider mb-1">SKB Prakom · Irit Tech ID</p>
+              <p className="text-[11px] text-ink-2 leading-relaxed">
+                Seluruh peserta room menerima tepat {sourceStock?.iritTechCount ?? 90} soal SKB Pranata Komputer dari Irit Tech ID dengan urutan identik.
+                Soal SKB Prakom terpisah total dari paket SKD.
+              </p>
+            </motion.div>
+          )}
 
           {/* Tombol buat / gabung */}
           <motion.button
             type="button"
             onClick={() => handleCreateRoom()}
-            disabled={isCreating || isJoining}
+            disabled={isCreating || isJoining || hasRoomShortage}
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.14 }}

@@ -139,7 +139,7 @@ export default function TryoutRoomResult({
                   <span className={`font-display font-black text-lg tabular-nums ${isMe ? 'text-sky-700' : 'text-ink'}`}>
                     {r.skorTotal}
                   </span>
-                  <p className="text-xs text-ink-2/75">/{MAX_SKOR.TOTAL}</p>
+                  <p className="text-xs text-ink-2/75">/{r.totalMaxSkor ?? (r.maxTWK + r.maxTIU + r.maxTKP || MAX_SKOR.TOTAL)}</p>
                 </div>
               </motion.div>
             );
@@ -161,6 +161,13 @@ export default function TryoutRoomResult({
             className="bg-surface rounded-2xl border border-line p-4"
           >
             <h3 className="font-display font-black text-sky-700 mb-3 text-sm">📝 Skorku Detail</h3>
+            {myResult.mode === 'skb-prakom-irittech' ? (
+              <div className={`rounded-xl border p-3 text-center ${myResult.lulusSemua ? 'border-emerald-500/40 bg-emerald-500/15' : 'border-rose-500/40 bg-rose-500/15'}`}>
+                <span className="text-xs font-black px-2 py-0.5 rounded bg-amber-400 text-slate-950">SKB · Prakom (Irit Tech ID)</span>
+                <p className={`text-2xl font-display font-black tabular-nums mt-1.5 ${myResult.lulusSemua ? 'text-emerald-700' : 'text-rose-700'}`}>{myResult.skorTotal}</p>
+                <p className="text-xs text-ink-2 font-semibold">/{myResult.totalMaxSkor ?? (myResult.questions.length * 5)} ({myResult.totalBenar} benar · {myResult.totalSalah} salah · {myResult.totalKosong} kosong)</p>
+              </div>
+            ) : (
             <div className="grid grid-cols-3 gap-2">
               {[
                 { label: 'TWK', skor: myResult.skorTWK, max: myResult.maxTWK || MAX_SKOR.TWK, pg: PASSING_GRADE.TWK, lulus: myResult.lulusTWK, color: 'bg-sky-500' },
@@ -177,6 +184,7 @@ export default function TryoutRoomResult({
                 </div>
               ))}
             </div>
+            )}
           </motion.div>
         )}
 

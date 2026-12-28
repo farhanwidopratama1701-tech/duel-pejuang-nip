@@ -62,7 +62,7 @@ import {
   type TryoutAutosave,
 } from '@/lib/tryoutLogic';
 import { recordAkbarParticipation, selectAkbarExamQuestions } from '@/lib/tryoutAkbar';
-import { startTryoutExamFromServer, saveSesiToDB } from '@/lib/tryoutSupabase';
+import { startTryoutExamWithMetaFromServer, saveSesiToDB } from '@/lib/tryoutSupabase';
 import { lookupQuestions } from '@/lib/skdClient';
 import { calibrateBotDifficultyByRp, findOpenArenaRoomForQuickMatch } from '@/lib/openRoomsSupabase';
 import {
@@ -1823,26 +1823,40 @@ export default function Home() {
       clearTryoutAutosave();
       setActiveTryoutAutosave(null);
       activeAkbarEditionRef.current = akbarEdition ?? null;
-      const effectiveSourcePool: TryoutSourcePool = akbarEdition ? 'all' : sourcePool;
-      activeTryoutSourcePoolRef.current = effectiveSourcePool;
-
       const targetMode: TryoutMode = akbarEdition
         ? 'full'
         : modeArg ?? gameState.tryoutResult?.mode ?? gameState.tryoutMode ?? 'full';
+      const effectiveSourcePool: TryoutSourcePool = akbarEdition
+        ? 'all'
+        : targetMode === 'skb-prakom-irittech'
+          ? 'irittech'
+          : sourcePool;
+      activeTryoutSourcePoolRef.current = effectiveSourcePool;
 
       try {
         const userId = getOrCreateUserId();
+        const mustUseServer =
+          isSkdTryoutMode(targetMode) ||
+          targetMode === 'skb-prakom-irittech' ||
+          effectiveSourcePool === 'irittech';
 
-        // SKD disiapkan di server agar hanya paket aktif yang dikirim ke perangkat.
+        // SKD dan paket sumber Irit Tech ID disiapkan otoritatif di server agar sumber terverifikasi.
         let selected: TryoutQuestion[] | null = null;
-        if (isSkdTryoutMode(targetMode) || (effectiveSourcePool === 'all' && !sourceSelection)) {
-          selected = await startTryoutExamFromServer(
+        if (mustUseServer || (effectiveSourcePool === 'all' && !sourceSelection)) {
+          const serverRes = await startTryoutExamWithMetaFromServer(
             userId, targetMode, focusCluster, akbarEdition, effectiveSourcePool, sourceSelection
           );
-        }
-        if (isSkdTryoutMode(targetMode) && !selected?.length) {
-          setStartTryoutError('Paket SKD belum dapat dimuat. Periksa koneksi lalu coba lagi.');
-          return;
+          if (serverRes.questions?.length) {
+            selected = serverRes.questions;
+          } else if (serverRes.code === 'INSUFFICIENT_SOURCE_STOCK') {
+            setStartTryoutError(serverRes.error || 'Stok sumber soal tidak mencukupi paket ini.');
+            return;
+          } else if (mustUseServer) {
+            setStartTryoutError(
+              serverRes.error || 'Paket soal belum dapat dimuat dari server. Periksa koneksi lalu coba lagi.'
+            );
+            return;
+          }
         }
         if (!selected || selected.length === 0) {
           const packBank = await loadQuestionsForTryoutMode(akbarEdition ? 'full' : targetMode);

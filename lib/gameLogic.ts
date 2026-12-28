@@ -186,6 +186,7 @@ const MODULE_BADGE_MAP: Record<string, string> = {
   'pppk-manajerial': 'PPPK · Manajerial',
   'pppk-sosiokultural': 'PPPK · Sosiokultural',
   'pppk-wawancara': 'PPPK · Wawancara',
+  'skb-komputer': 'SKB · Prakom',
   'skb-psikotes': 'Psikotes SKB',
   'stan-tpa': 'Kedinasan · TPA',
   'stan-tbi': 'Kedinasan · B.Inggris',

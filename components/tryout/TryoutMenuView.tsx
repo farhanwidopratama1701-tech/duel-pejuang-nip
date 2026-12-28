@@ -16,8 +16,11 @@ import {
   TryoutMode,
   TryoutTrackCategory,
   TryoutFocusCluster,
+  TryoutPilarSource,
   TryoutSourcePool,
   TryoutSourceSelection,
+  TryoutSourceStockMatrix,
+  TRYOUT_PILAR_SOURCE_INFO,
   TRYOUT_SOURCE_INFO,
   TRYOUT_FOCUS_BY_MODE,
   TRYOUT_MODE_INFO,
@@ -28,11 +31,15 @@ import {
   isSkdTryoutMode,
 } from '@/lib/tryoutTypes';
 import { loadSesiFromDB } from '@/lib/tryoutSupabase';
+import { loadSkdOverview } from '@/lib/skdClient';
 import {
   evaluateTryoutPassingGrade,
+  formatSourceShortageMessage,
+  getAvailableStockForPilarSource,
   loadTryoutAutosave,
   getTryoutAutosaveDeadline,
   clearTryoutAutosave,
+  validateSkdSourceSelection,
   type TryoutAutosave,
 } from '@/lib/tryoutLogic';
 import { isSupabaseConfigured } from '@/lib/supabase';
@@ -333,6 +340,7 @@ export default function TryoutMenuView({
   const [retryingHistoryKey, setRetryingHistoryKey] = useState<string | null>(null);
   const [akbarInfo, setAkbarInfo] = useState<TryoutAkbarScheduleInfo | null>(null);
   const [akbarRecord, setAkbarRecord] = useState<TryoutAkbarRecord | null>(null);
+  const [sourceStock, setSourceStock] = useState<TryoutSourceStockMatrix | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -348,6 +356,13 @@ export default function TryoutMenuView({
     loadSesiFromDB(profile.nickname || 'Pejuang').then((rows) => {
       if (!cancelled) setRiwayat(rows);
     });
+    loadSkdOverview()
+      .then((overview) => {
+        if (!cancelled && overview.sourceStock) {
+          setSourceStock(overview.sourceStock);
+        }
+      })
+      .catch(() => {});
     return () => {
       cancelled = true;
     };
@@ -391,6 +406,25 @@ export default function TryoutMenuView({
         .join(' · ');
 
   const visibleModes = activeTrackGroup.modes;
+  const PILAR_SOURCE_ORDER: TryoutPilarSource[] = ['model-lama', 'yudi', 'mixed', 'tegar'];
+  const stockValidation = isSkdSelected && sourceStock
+    ? validateSkdSourceSelection(sourceStock, selectedMode, selectedSource, sourceSelection)
+    : { ok: true, shortages: [] };
+  const hasStockShortage = stockValidation.shortages.length > 0;
+  const stockShortageText = formatSourceShortageMessage(stockValidation.shortages);
+  const activeSourceSummaryText = isSkdSelected
+    ? (['TWK', 'TIU', 'TKP'] as const)
+        .filter((p) => activeModeCfg.composition[p] > 0)
+        .map((p) => {
+          const src = sourceSelection[p];
+          const label = TRYOUT_PILAR_SOURCE_INFO[src].shortLabel;
+          const avail = sourceStock ? getAvailableStockForPilarSource(sourceStock, p, src) : null;
+          return avail !== null ? `${p}: ${label} (stok ${avail.toLocaleString('id-ID')})` : `${p}: ${label}`;
+        })
+        .join(' · ')
+    : selectedMode === 'skb-prakom-irittech' || (selectedMode === 'skb-komputer' && selectedSource === 'irittech')
+      ? `Sumber: Irit Tech ID · SKB Prakom (${sourceStock?.iritTechCount ?? 90} soal)`
+      : null;
 
   return (
     <div className="stitch-tryout flex flex-col gap-5">
@@ -543,7 +577,7 @@ export default function TryoutMenuView({
                 <div className="grid grid-cols-2 gap-1.5">
                   {([
                     { id: 'all' as TryoutSourcePool, label: 'Bank SKB (5.000)' },
-                    { id: 'irittech' as TryoutSourcePool, label: 'Irit Tech ID (90)' },
+                    { id: 'irittech' as TryoutSourcePool, label: `Irit Tech ID (50/${sourceStock?.iritTechCount ?? 90})` },
                   ]).map((opt) => {
                     const isSrcActive = selectedSource === opt.id;
                     return (
@@ -592,27 +626,86 @@ export default function TryoutMenuView({
                   </span>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-                  {(['TWK', 'TIU', 'TKP'] as const).map((pilar) => (
-                    <label key={pilar} className="rounded-xl border border-line bg-surface-2 p-2">
-                      <span className="block mb-1 font-display font-extrabold text-[11px] text-ink">{pilar}</span>
-                      <select
-                        value={sourceSelection[pilar]}
-                        onChange={(event) => {
-                          playSound('click');
-                          onClearStartError?.();
-                          setSourceSelection((current) => ({ ...current, [pilar]: event.target.value as typeof current[typeof pilar] }));
-                        }}
-                        className="w-full rounded-lg border border-line bg-background px-2 py-2 text-[11px] font-semibold text-ink"
+                  {(['TWK', 'TIU', 'TKP'] as const).map((pilar) => {
+                    const needed = activeModeCfg.composition[pilar];
+                    const activeForMode = needed > 0;
+                    const currentSource = sourceSelection[pilar];
+                    const currentAvail = sourceStock
+                      ? getAvailableStockForPilarSource(sourceStock, pilar, currentSource)
+                      : null;
+                    const isShort = activeForMode && currentAvail !== null && currentAvail < needed;
+                    return (
+                      <label
+                        key={pilar}
+                        className={`rounded-xl border p-2 ${
+                          isShort
+                            ? 'border-rose-500/60 bg-rose-500/10'
+                            : activeForMode
+                              ? 'border-line bg-surface-2'
+                              : 'border-line/60 bg-surface-2/40 opacity-60'
+                        }`}
                       >
-                        <option value="model-lama">Semua sumber SKD</option>
-                        <option value="yudi">CPNS by Yudi</option>
-                        <option value="mixed">Campuran</option>
-                        <option value="tegar">Tegar / Sahatu</option>
-                      </select>
-                    </label>
-                  ))}
+                        <div className="flex items-center justify-between gap-1 mb-1">
+                          <span className="font-display font-extrabold text-[11px] text-ink">{pilar}</span>
+                          <span className="text-[10px] font-bold text-ink-2 tabular-nums">
+                            {activeForMode ? `butuh ${needed}` : 'tidak dipakai'}
+                          </span>
+                        </div>
+                        <select
+                          value={currentSource}
+                          disabled={!activeForMode}
+                          onChange={(event) => {
+                            playSound('click');
+                            onClearStartError?.();
+                            setSourceSelection((current) => ({ ...current, [pilar]: event.target.value as TryoutPilarSource }));
+                          }}
+                          className="w-full rounded-lg border border-line bg-background px-2 py-2 text-[11px] font-semibold text-ink disabled:cursor-not-allowed"
+                        >
+                          {PILAR_SOURCE_ORDER.map((srcKey) => {
+                            const info = TRYOUT_PILAR_SOURCE_INFO[srcKey];
+                            const avail = sourceStock
+                              ? getAvailableStockForPilarSource(sourceStock, pilar, srcKey)
+                              : null;
+                            const insufficient = activeForMode && avail !== null && avail < needed;
+                            const suffix = avail === null
+                              ? ''
+                              : insufficient
+                                ? ` (${avail} — kurang ${needed - avail})`
+                                : ` (${avail.toLocaleString('id-ID')})`;
+                            return (
+                              <option
+                                key={srcKey}
+                                value={srcKey}
+                                disabled={insufficient && srcKey !== currentSource}
+                              >
+                                {info.shortLabel}{suffix}
+                              </option>
+                            );
+                          })}
+                        </select>
+                        {isShort && currentAvail !== null && (
+                          <p className="mt-1 text-[10px] font-bold text-rose-700 leading-snug">
+                            Stok {currentAvail}/{needed} (kurang {needed - currentAvail} soal).
+                          </p>
+                        )}
+                      </label>
+                    );
+                  })}
                 </div>
-                <p className="text-[10px] text-ink-2 mt-1.5 leading-snug">Paket full tetap 30 TWK, 35 TIU, 45 TKP. Urutan: TWK, lalu TIU, lalu TKP.</p>
+                {hasStockShortage && (
+                  <div
+                    role="alert"
+                    className="mt-2 rounded-xl border border-rose-500/50 bg-rose-500/10 px-3 py-2 text-[11px] font-semibold text-rose-800 flex items-start gap-2"
+                  >
+                    <AlertCircle className="w-4 h-4 text-rose-600 flex-shrink-0 mt-0.5" />
+                    <span>{stockShortageText}</span>
+                  </div>
+                )}
+                <p className="text-[10px] text-ink-2 mt-1.5 leading-snug">
+                  <strong>Semua sumber SKD</strong>: acak terstratifikasi dari seluruh SKD terkurasi (Yudi + Sahatu).{' '}
+                  <strong>Campuran</strong>: porsi seimbang ~50% Yudi + ~50% Sahatu/Tegar lalu diacak.{' '}
+                  Soal SKB Prakom (Irit Tech ID) terpisah di jalur <strong>SKB &amp; Psikotes</strong>.
+                </p>
               </div>
             )}
 
@@ -747,13 +840,13 @@ export default function TryoutMenuView({
 
             <motion.button
               type="button"
-              disabled={isStartingSolo}
+              disabled={isStartingSolo || hasStockShortage}
               onClick={() => {
-                if (isStartingSolo) return;
+                if (isStartingSolo || hasStockShortage) return;
                 playSound('click');
                 setConfirmOpen(true);
               }}
-              whileTap={!isStartingSolo ? { y: 4 } : undefined}
+              whileTap={!isStartingSolo && !hasStockShortage ? { y: 4 } : undefined}
               className="flex w-full cursor-pointer items-center gap-3.5 rounded-md bg-primary hover:bg-primary border-2 border-[#172033] shadow-[3px_3px_0_#172033] px-4 sm:px-5 py-3.5 sm:py-4 text-left text-white disabled:opacity-65 disabled:cursor-not-allowed"
             >
               <div className="w-11 h-11 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0">
@@ -798,7 +891,14 @@ export default function TryoutMenuView({
           {/* Info Simulasi */}
           <div className="rounded-2xl border border-line bg-surface p-4">
             <h2 className="mb-3 font-display text-lg font-bold text-ink">Ringkasan Paket Terpilih</h2>
-            <p className="mb-3 border-y border-[#8890a8] py-3 text-sm font-bold text-ink">{activeModeCfg.label}</p>
+            <p className="mb-3 border-y border-[#8890a8] py-3 text-sm font-bold text-ink">
+              {activeModeCfg.label}
+              {activeSourceSummaryText && (
+                <span className="mt-1 block text-[11px] font-semibold text-ink-2 leading-snug">
+                  {activeSourceSummaryText}
+                </span>
+              )}
+            </p>
             <div className="grid grid-cols-2 gap-2">
               {[
                 {
@@ -867,11 +967,23 @@ export default function TryoutMenuView({
       </div>
 
       {confirmOpen && <TryoutConfirmation config={activeModeCfg}
-        sources={isSkdSelected ? sourceSelection : undefined} busy={isStartingSolo}
+        sources={isSkdSelected ? sourceSelection : undefined}
+        sourceStock={sourceStock ?? undefined}
+        shortages={stockValidation.shortages}
+        sourceLabelOverride={
+          selectedMode === 'skb-prakom-irittech' || (selectedMode === 'skb-komputer' && selectedSource === 'irittech')
+            ? `Irit Tech ID · SKB Prakom (${sourceStock?.iritTechCount ?? 90} soal)`
+            : undefined
+        }
+        busy={isStartingSolo}
         onCancel={() => setConfirmOpen(false)} onConfirm={() => {
           setConfirmOpen(false);
           onStartSolo(selectedMode, activeFocusOption?.id ?? 'all',
-            isSkdSelected || selectedMode === 'skb-komputer' ? selectedSource : 'all',
+            selectedMode === 'skb-prakom-irittech'
+              ? 'irittech'
+              : isSkdSelected || selectedMode === 'skb-komputer'
+                ? selectedSource
+                : 'all',
             isSkdSelected ? sourceSelection : undefined);
         }} />}
 

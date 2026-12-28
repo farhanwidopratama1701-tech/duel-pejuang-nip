@@ -6,15 +6,14 @@ import extraTracksData from '@/data/extraTracks.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
 import { createQuestionBankVersion } from '@/lib/questionBankVersion';
 import {
+  computeSkdSourceStockMatrix,
   evaluateTryoutSessionScores,
   inferPackSlugsFromQuestionIds,
   selectMultiTrackQuestions,
-  selectStratifiedPilarQuestions,
   selectSkdQuestionsBySource,
 } from '@/lib/tryoutLogic';
 import { isValidAkbarEditionKey, selectAkbarExamQuestions } from '@/lib/tryoutAkbar';
 import {
-  TRYOUT_MODE_INFO,
   getPackSlugsForTryoutMode,
   isSkdTryoutMode,
   isValidTryoutMode,
@@ -24,6 +23,8 @@ import {
   type TryoutSectionScore,
   type TryoutSourcePool,
   type TryoutSourceSelection,
+  type TryoutSourceShortage,
+  type TryoutSourceStockMatrix,
 } from '@/lib/tryoutTypes';
 import type {
   Question,
@@ -61,6 +62,7 @@ for (const q of questionsData as Question[]) {
 
 const EXTRA_TRACK_QUESTIONS: Question[] = [];
 const EXTRA_BY_MODULE = new Map<string, Question[]>();
+const IRIT_TECH_QUESTIONS: Question[] = [];
 
 for (const raw of extraTracksData as Question[]) {
   if (!isPlayableQuestion(raw)) continue;
@@ -75,9 +77,27 @@ for (const raw of extraTracksData as Question[]) {
   }
 }
 
-const MAX_CACHED_SERVER_PACKS = 8;
-const SERVER_PACK_CACHE = new Map<string, Question[]>();
-const SERVER_PACK_BY_ID = new Map<string, Map<string, Question>>();
+// Muat bank sumber SKB Prakom Irit Tech ID secara terpisah agar TIDAK pernah
+// masuk ke pool SKD atau pool default SKB Kekomputeran, namun tetap bisa
+// dipilih secara eksplisit, dinilai otoritatif, dan dibahas via server API.
+try {
+  const iritPath = path.resolve(process.cwd(), 'public', 'data', 'source-packs', 'irit-tech-id-skb-prakom.json');
+  if (fs.existsSync(iritPath)) {
+    const rawIrit = JSON.parse(fs.readFileSync(iritPath, 'utf8')) as Question[];
+    if (Array.isArray(rawIrit)) {
+      for (const q of rawIrit) {
+        if (!isPlayableQuestion(q)) continue;
+        IRIT_TECH_QUESTIONS.push(q);
+        if (!QUESTION_MAP.has(q.id)) {
+          QUESTION_MAP.set(q.id, q);
+        }
+      }
+    }
+  }
+} catch {
+  // Biarkan IRIT_TECH_QUESTIONS kosong bila file sumber tidak ada.
+}
+
 const VALID_PACK_SLUGS = new Set([
   'twk',
   'tiu',
@@ -96,7 +116,12 @@ const VALID_PACK_SLUGS = new Set([
   'stan-tpa',
   'stan-tbi',
   'stis-math',
+  'irit-tech-id-skb-prakom',
 ]);
+
+const MAX_CACHED_SERVER_PACKS = 8;
+const SERVER_PACK_CACHE = new Map<string, Question[]>();
+const SERVER_PACK_BY_ID = new Map<string, Map<string, Question>>();
 
 function storeServerPackCache(slug: string, list: Question[]): Question[] {
   if (SERVER_PACK_CACHE.has(slug)) {
@@ -117,6 +142,9 @@ function storeServerPackCache(slug: string, list: Question[]): Question[] {
 }
 
 function getFallbackPackQuestions(slug: string): Question[] {
+  if (slug === 'irit-tech-id-skb-prakom') {
+    return IRIT_TECH_QUESTIONS;
+  }
   if (slug === 'twk' || slug === 'tiu' || slug === 'tkp') {
     return PLAYABLE_BY_PACK[slug];
   }
@@ -124,6 +152,9 @@ function getFallbackPackQuestions(slug: string): Question[] {
 }
 
 function readPackFromDiskSync(slug: string): Question[] | null {
+  if (slug === 'irit-tech-id-skb-prakom') {
+    return IRIT_TECH_QUESTIONS.length > 0 ? IRIT_TECH_QUESTIONS : null;
+  }
   if (!VALID_PACK_SLUGS.has(slug)) return null;
   const cached = SERVER_PACK_CACHE.get(slug);
   if (cached) return cached;
@@ -189,6 +220,21 @@ const QUESTION_BANK_VERSION = createQuestionBankVersion([
 
 export function getPlayableQuestionBank(): Question[] {
   return PLAYABLE_QUESTIONS;
+}
+
+export function getIritTechQuestions(): Question[] {
+  return IRIT_TECH_QUESTIONS;
+}
+
+export function getSkdSourceStockMatrix(): TryoutSourceStockMatrix {
+  return computeSkdSourceStockMatrix(
+    PLAYABLE_QUESTIONS.map((q) => ({
+      id: q.id,
+      kategori: q.kategori,
+      sourceCollection: q.source?.collectionId,
+    })),
+    IRIT_TECH_QUESTIONS.length
+  );
 }
 
 export function getExtraTrackQuestions(moduleSlug?: ExtraTrackSlug | string): Question[] {
@@ -272,6 +318,8 @@ export function sanitizeQuestionForExam(q: Question): TryoutQuestion {
     ...(q.examTrack ? { examTrack: q.examTrack } : {}),
     ...(q.moduleSlug ? { moduleSlug: q.moduleSlug } : {}),
     ...(q.scoreScale ? { scoreScale: q.scoreScale } : {}),
+    ...(q.source?.collectionId ? { sourceCollection: q.source.collectionId } : {}),
+    ...(q.source?.collectionName ? { sourceCollectionName: q.source.collectionName } : {}),
   };
 }
 
@@ -294,31 +342,41 @@ function selectExamFromLoadedPool(
 ): {
   selected: TryoutQuestion[];
   resetCategories: Kategori[];
+  shortages: TryoutSourceShortage[];
 } {
   if (akbarEdition && isValidAkbarEditionKey(akbarEdition)) {
-    const skdPool = pool.filter(
-    (q) => CURATED_SKD_IDS.has(q.id)
-  );
+    const skdPool = pool.filter((q) => CURATED_SKD_IDS.has(q.id));
     return {
       selected: selectAkbarExamQuestions(skdPool, akbarEdition).map((raw) =>
         sanitizeQuestionForExam(raw as Question)
       ),
       resetCategories: [],
+      shortages: [],
     };
   }
 
   if (!isSkdTryoutMode(mode)) {
-    const multi = selectMultiTrackQuestions(pool, mode, { usedIds });
+    const useIritOnly =
+      mode === 'skb-prakom-irittech' || (mode === 'skb-komputer' && sourcePool === 'irittech');
+    const filteredPool = useIritOnly
+      ? IRIT_TECH_QUESTIONS
+      : pool.filter((q) => q.source?.collectionId !== 'irit-tech-id-skb-prakom');
+    const mappedPool = filteredPool.map((q) => ({
+      ...q,
+      sourceCollection: q.source?.collectionId,
+    }));
+    const multi = selectMultiTrackQuestions(mappedPool, mode, { usedIds });
     return {
       selected: multi.picked.map((raw) => sanitizeQuestionForExam(raw as Question)),
       resetCategories: [],
+      shortages: [],
     };
   }
 
   const skdPool = pool.filter(
     (q) => !q.moduleSlug || q.moduleSlug === 'twk' || q.moduleSlug === 'tiu' || q.moduleSlug === 'tkp'
   );
-  const { picked, resetCategories } = selectSkdQuestionsBySource(
+  const { picked, resetCategories, shortages } = selectSkdQuestionsBySource(
     skdPool.filter((q) => CURATED_SKD_IDS.has(q.id)).map((q) => ({
       ...q,
       sourceCollection: q.source?.collectionId,
@@ -328,6 +386,7 @@ function selectExamFromLoadedPool(
   return {
     selected: picked.map(sanitizeQuestionForExam),
     resetCategories,
+    shortages,
   };
 }
 
@@ -339,6 +398,7 @@ export function selectExamQuestionsFromServer(
 ): {
   selected: TryoutQuestion[];
   resetCategories: Kategori[];
+  shortages: TryoutSourceShortage[];
 } {
   const effectiveMode: TryoutMode = akbarEdition ? 'full' : mode;
   const pool = getPackSlugsForTryoutMode(effectiveMode).flatMap(
@@ -358,11 +418,17 @@ export async function selectExamQuestionsFromServerAsync(
 ): Promise<{
   selected: TryoutQuestion[];
   resetCategories: Kategori[];
+  shortages: TryoutSourceShortage[];
 }> {
   const effectiveMode: TryoutMode = akbarEdition ? 'full' : mode;
   if (isSkdTryoutMode(effectiveMode)) {
     return selectExamFromLoadedPool(
       PLAYABLE_QUESTIONS, usedIds, effectiveMode, focusCluster, akbarEdition, sourcePool, sourceSelection
+    );
+  }
+  if (effectiveMode === 'skb-prakom-irittech' || (effectiveMode === 'skb-komputer' && sourcePool === 'irittech')) {
+    return selectExamFromLoadedPool(
+      IRIT_TECH_QUESTIONS, usedIds, effectiveMode, focusCluster, akbarEdition, sourcePool, sourceSelection
     );
   }
   const slugs = getPackSlugsForTryoutMode(effectiveMode);

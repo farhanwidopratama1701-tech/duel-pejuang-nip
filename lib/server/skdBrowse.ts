@@ -3,7 +3,7 @@ import { getStudySourceCollections } from '@/lib/studyCatalog';
 import { createSeededRng } from '@/lib/tryoutAkbar';
 import { selectStratifiedPilarQuestions, shuffleArray } from '@/lib/tryoutLogic';
 import type { Kategori } from '@/lib/types';
-import { getPlayableQuestionBank, getQuestionBankManifest, getServerQuestion } from './questionBank';
+import { getPlayableQuestionBank, getQuestionBankManifest, getServerQuestion, getSkdSourceStockMatrix } from './questionBank';
 import audit from '@/data/skd-source-audit.json';
 import { buildStudyQuestionMix, getQuestionSourceId, type MixSelection } from '@/lib/studyQuestionMix';
 import type { Question } from '@/lib/types';
@@ -95,6 +95,7 @@ export function getSkdOverview() {
     collections: getStudySourceCollections(bank),
     preview,
     topics: getRoomTopics(bank),
+    sourceStock: getSkdSourceStockMatrix(),
     counts: Object.fromEntries(PILLARS.map((kat) => [kat, bank.filter((q) => q.kategori === kat).length])),
   };
 }

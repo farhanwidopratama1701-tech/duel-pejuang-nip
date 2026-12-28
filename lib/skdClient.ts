@@ -3,6 +3,7 @@ import type { Question } from './types';
 import type { Kategori } from './types';
 import type { ClampedMixSelection, MixSelection } from './studyQuestionMix';
 import { formatSubkategori } from './gameLogic';
+import type { TryoutSourceStockMatrix } from './tryoutTypes';
 import { STUDY_MATERIALS, matchModuleQuestions } from './studyMaterials';
 
 export interface SkdOverview {
@@ -12,6 +13,7 @@ export interface SkdOverview {
   collections: StudySourceCollection[];
   preview: Question[];
   topics: { kategori: Kategori; subkategori: string; source: string; count: number }[];
+  sourceStock?: TryoutSourceStockMatrix;
 }
 
 export interface SkdFilters {

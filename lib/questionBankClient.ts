@@ -76,6 +76,12 @@ export function toTryoutQuestions(list: readonly Question[]): TryoutQuestion[] {
               (q as { sourceCollection?: string }).sourceCollection ?? q.source?.collectionId,
           }
         : {}),
+      ...((q as { sourceCollectionName?: string }).sourceCollectionName || q.source?.collectionName
+        ? {
+            sourceCollectionName:
+              (q as { sourceCollectionName?: string }).sourceCollectionName ?? q.source?.collectionName,
+          }
+        : {}),
     }));
 }
 
@@ -439,7 +445,10 @@ export async function loadModulePackQuestions(slug: string): Promise<Question[]>
         }
       }
 
-      const res = await fetch(`/data/packs/${encodeURIComponent(slug)}.json`, {
+      const url = slug === 'irit-tech-id-skb-prakom'
+        ? '/data/source-packs/irit-tech-id-skb-prakom.json'
+        : `/data/packs/${encodeURIComponent(slug)}.json`;
+      const res = await fetch(url, {
         method: 'GET',
         cache: 'no-store',
         signal: controller.signal,

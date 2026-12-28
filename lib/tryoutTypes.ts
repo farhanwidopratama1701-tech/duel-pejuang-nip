@@ -21,6 +21,7 @@ export type TryoutMode =
   | 'stis-math'
   | 'skb-matstat'
   | 'skb-komputer'
+  | 'skb-prakom-irittech'
   | 'skb-hayat'
   | 'skb-sosbud'
   | 'skb-psikotes';
@@ -39,6 +40,60 @@ export type TryoutSourcePool = 'all' | 'yudi' | 'mixed' | 'sahatu-tiu' | 'sahatu
 export type TryoutPilarSource = 'model-lama' | 'yudi' | 'mixed' | 'tegar';
 export type TryoutSourceSelection = Record<TryoutKategori, TryoutPilarSource>;
 export type AnswerStatus = 'unanswered' | 'answered' | 'flagged';
+
+export const TRYOUT_PILAR_SOURCE_INFO: Record<
+  TryoutPilarSource,
+  { label: string; shortLabel: string; description: string }
+> = {
+  'model-lama': {
+    label: 'Semua sumber SKD',
+    shortLabel: 'Semua sumber SKD',
+    description: 'Acak terstratifikasi kisi-kisi BKN dari seluruh bank SKD terkurasi (CPNS by Yudi + Sahatu/Tegar). Tanpa soal PPPK, Kedinasan, atau SKB Prakom.',
+  },
+  yudi: {
+    label: 'CPNS by Yudi',
+    shortLabel: 'CPNS by Yudi',
+    description: '100% soal dari sumber CPNS by Yudi saja (tanpa campur atau fallback dari sumber lain).',
+  },
+  mixed: {
+    label: 'Campuran (Yudi + Sahatu)',
+    shortLabel: 'Campuran',
+    description: 'Kombinasi seimbang ~50% CPNS by Yudi + ~50% Sahatu/Tegar dari bank SKD terkurasi pada subtes terkait, lalu diacak.',
+  },
+  tegar: {
+    label: 'Tegar / Sahatu',
+    shortLabel: 'Tegar / Sahatu',
+    description: '100% soal dari paket Sahatu / Tegar Indera Hidayat pada subtes terkait (tanpa campur atau fallback).',
+  },
+};
+
+export interface TryoutSourceStockByPilar {
+  TWK: number;
+  TIU: number;
+  TKP: number;
+}
+
+export interface TryoutSourceStockMatrix {
+  'model-lama': TryoutSourceStockByPilar;
+  yudi: TryoutSourceStockByPilar;
+  mixed: TryoutSourceStockByPilar;
+  tegar: TryoutSourceStockByPilar;
+  iritTechCount: number;
+  sahatuBreakdown: {
+    'sahatu-twk': number;
+    'sahatu-tiu': number;
+    'sahatu-tkp': number;
+  };
+}
+
+export interface TryoutSourceShortage {
+  kategori: TryoutKategori;
+  source: TryoutPilarSource | TryoutSourcePool;
+  sourceLabel: string;
+  needed: number;
+  available: number;
+  missing: number;
+}
 
 export const TRYOUT_SOURCE_INFO: Record<
   TryoutSourcePool,
@@ -72,7 +127,7 @@ export const TRYOUT_SOURCE_INFO: Record<
   irittech: {
     label: 'Irit Tech ID · SKB Prakom',
     shortLabel: 'Irit Tech ID',
-    hint: '100% soal SKB Pranata Komputer dari Irit Tech ID (50 dari 90 soal, otomatis berganti tiap sesi).',
+    hint: '100% soal SKB Pranata Komputer dari Irit Tech ID (terpisah total dari bank TIU SKD).',
   },
 };
 
@@ -91,6 +146,7 @@ export interface TryoutQuestion {
   moduleSlug?: string;
   scoreScale?: '5-4-3-2-1' | '1-4';
   sourceCollection?: string;
+  sourceCollectionName?: string;
 }
 
 export interface TryoutSectionScore {
@@ -483,6 +539,19 @@ export const TRYOUT_MODE_INFO: Record<TryoutMode, TryoutModeConfig> = {
       { packSlug: 'skb-komputer', sectionKey: 'skb-komputer', label: 'SKB Kekomputeran', count: 50, pointScale: '5-0', minPct: 0.65, color: 'sky' },
     ],
   },
+  'skb-prakom-irittech': {
+    mode: 'skb-prakom-irittech',
+    track: 'skb-rumpun',
+    label: 'SKB Prakom · Irit Tech ID',
+    shortLabel: 'SKB Prakom Irit Tech (90)',
+    description: 'Paket utuh 90 soal SKB Pranata Komputer dari Irit Tech ID (Jaringan, IT Enterprise, Infrastruktur, Data, Risiko & Layanan TI) dalam 90 menit',
+    durationSeconds: 90 * 60,
+    composition: { TWK: 0, TIU: 90, TKP: 0, TOTAL: 90 },
+    passingSummary: 'SKB Prakom Irit Tech ID · Target ≥ 293/450 (65%)',
+    moduleQuotas: [
+      { packSlug: 'irit-tech-id-skb-prakom', sectionKey: 'skb-komputer', label: 'SKB Prakom (Irit Tech ID)', count: 90, pointScale: '5-0', minPct: 0.65, color: 'amber' },
+    ],
+  },
   'skb-hayat': {
     mode: 'skb-hayat',
     track: 'skb-rumpun',
@@ -559,7 +628,7 @@ export const TRYOUT_TRACK_GROUPS: TryoutTrackGroupInfo[] = [
     label: 'SKB & Psikotes',
     badge: '25.000 Soal',
     poolLabel: 'Rumpun jabatan Keppres 87/1999 & Psikotes Kecermatan',
-    modes: ['skb-matstat', 'skb-komputer', 'skb-hayat', 'skb-sosbud', 'skb-psikotes'],
+    modes: ['skb-matstat', 'skb-komputer', 'skb-prakom-irittech', 'skb-hayat', 'skb-sosbud', 'skb-psikotes'],
   },
 ];
 

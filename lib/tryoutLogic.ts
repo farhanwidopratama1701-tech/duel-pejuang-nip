@@ -4,9 +4,14 @@ import {
   TryoutMode,
   TryoutFocusCluster,
   TryoutSourcePool,
+  TryoutPilarSource,
   TryoutSourceSelection,
+  TryoutSourceStockMatrix,
+  TryoutSourceShortage,
   TryoutSectionScore,
   TRYOUT_FOCUS_BY_MODE,
+  TRYOUT_PILAR_SOURCE_INFO,
+  TRYOUT_SOURCE_INFO,
   AnswerSlot,
   PASSING_GRADE,
   SOAL_COMPOSITION,
@@ -79,9 +84,12 @@ export function inferTryoutModeFromCounts(
   countTWK: number,
   countTIU: number,
   countTKP: number,
-  questions?: readonly Pick<TryoutQuestion, 'moduleSlug' | 'kategori'>[]
+  questions?: readonly Pick<TryoutQuestion, 'id' | 'moduleSlug' | 'kategori' | 'sourceCollection'>[]
 ): TryoutMode {
   if (questions && questions.length > 0) {
+    if (questions.every((q) => isIritTechTryoutQuestion(q))) {
+      return questions.length > 50 ? 'skb-prakom-irittech' : 'skb-komputer';
+    }
     const slugs = new Set(questions.map((q) => q.moduleSlug).filter((s): s is string => Boolean(s)));
     if (slugs.size > 0) {
       if (slugs.has('pppk-teknis-pendidikan')) return 'pppk-pendidikan';
@@ -247,12 +255,15 @@ export function evaluateTryoutSessionScores(
       }
     }
 
-    if (q.moduleSlug) {
-      const prev = perModuleBucket.get(q.moduleSlug) ?? { skor: 0, maxSkor: 0, count: 0 };
+    const bucketKey = isIritTechTryoutQuestion(q) && options?.mode === 'skb-prakom-irittech'
+      ? 'irit-tech-id-skb-prakom'
+      : q.moduleSlug;
+    if (bucketKey) {
+      const prev = perModuleBucket.get(bucketKey) ?? { skor: 0, maxSkor: 0, count: 0 };
       prev.skor += skor;
       prev.maxSkor += qMax;
       prev.count += 1;
-      perModuleBucket.set(q.moduleSlug, prev);
+      perModuleBucket.set(bucketKey, prev);
     }
   });
 
@@ -649,7 +660,7 @@ export function selectStratifiedPilarQuestions<
  * Menghindari pengulangan ID dalam `usedIds` sambil merotasikan subtopik agar sebaran soal merata.
  */
 export function selectMultiTrackQuestions<
-  T extends Pick<TryoutQuestion, 'id' | 'kategori' | 'subkategori' | 'moduleSlug'>,
+  T extends Pick<TryoutQuestion, 'id' | 'kategori' | 'subkategori' | 'moduleSlug' | 'sourceCollection'>,
 >(
   pool: readonly T[],
   mode: TryoutMode,
@@ -669,7 +680,9 @@ export function selectMultiTrackQuestions<
   const resetPackSlugs: string[] = [];
 
   for (const quota of cfg.moduleQuotas) {
-    const modItems = pool.filter((q) => q.moduleSlug === quota.packSlug);
+    const modItems = quota.packSlug === 'irit-tech-id-skb-prakom'
+      ? pool.filter((q) => isIritTechTryoutQuestion(q))
+      : pool.filter((q) => q.moduleSlug === quota.packSlug);
     if (modItems.length === 0) continue;
 
     const freshItems = modItems.filter((q) => !usedIds.has(q.id));
@@ -684,6 +697,7 @@ export function selectMultiTrackQuestions<
 }
 
 const ID_PREFIX_PACK_RULES: readonly [RegExp, string][] = [
+  [/^SRC-IRITTECH-/i, 'irit-tech-id-skb-prakom'],
   [/^pppk-man/i, 'pppk-manajerial'],
   [/^pppk-sos/i, 'pppk-sosiokultural'],
   [/^pppk-waw/i, 'pppk-wawancara'],
@@ -740,12 +754,18 @@ export function isYudiTryoutQuestion(
   return q.id.toUpperCase().includes('YUDI') || q.sourceCollection === 'cpns-by-yudi';
 }
 
+function getQuestionSourceCollectionId(
+  q: Pick<TryoutQuestion, 'sourceCollection'> & { source?: { collectionId?: string } }
+): string | undefined {
+  return q.sourceCollection ?? q.source?.collectionId;
+}
+
 export function isIritTechTryoutQuestion(
-  q: Pick<TryoutQuestion, 'id' | 'sourceCollection'>
+  q: Pick<TryoutQuestion, 'id' | 'sourceCollection'> & { source?: { collectionId?: string } }
 ): boolean {
   return (
     q.id.toUpperCase().includes('IRITTECH') ||
-    q.sourceCollection === 'irit-tech-id-skb-prakom'
+    getQuestionSourceCollectionId(q) === 'irit-tech-id-skb-prakom'
   );
 }
 
@@ -763,7 +783,119 @@ export function getWrongOrUnansweredQuestions(result: TryoutResult): TryoutQuest
   });
 }
 
-/** Select from the supplied curated SKD pool, respecting per-pillar source choices. */
+export function isCuratedSkdSourceId(sourceCollection?: string): boolean {
+  return (
+    sourceCollection === 'cpns-by-yudi' ||
+    sourceCollection === 'sahatu-twk' ||
+    sourceCollection === 'sahatu-tiu' ||
+    sourceCollection === 'sahatu-tkp'
+  );
+}
+
+export function getTryoutPilarSourceLabel(source: TryoutPilarSource | TryoutSourcePool): string {
+  if (source in TRYOUT_PILAR_SOURCE_INFO) {
+    return TRYOUT_PILAR_SOURCE_INFO[source as TryoutPilarSource].label;
+  }
+  if (source in TRYOUT_SOURCE_INFO) {
+    return TRYOUT_SOURCE_INFO[source as TryoutSourcePool].label;
+  }
+  return String(source);
+}
+
+export function computeSkdSourceStockMatrix(
+  pool: readonly (Pick<TryoutQuestion, 'id' | 'kategori' | 'sourceCollection'> & { source?: { collectionId?: string } })[],
+  iritTechCount = 0
+): TryoutSourceStockMatrix {
+  const matrix: TryoutSourceStockMatrix = {
+    'model-lama': { TWK: 0, TIU: 0, TKP: 0 },
+    yudi: { TWK: 0, TIU: 0, TKP: 0 },
+    mixed: { TWK: 0, TIU: 0, TKP: 0 },
+    tegar: { TWK: 0, TIU: 0, TKP: 0 },
+    iritTechCount,
+    sahatuBreakdown: { 'sahatu-twk': 0, 'sahatu-tiu': 0, 'sahatu-tkp': 0 },
+  };
+  for (const q of pool) {
+    if (isIritTechTryoutQuestion(q)) continue;
+    const srcId = getQuestionSourceCollectionId(q);
+    if (!isCuratedSkdSourceId(srcId)) continue;
+    const kat = q.kategori;
+    if (kat !== 'TWK' && kat !== 'TIU' && kat !== 'TKP') continue;
+    matrix['model-lama'][kat] += 1;
+    matrix.mixed[kat] += 1;
+    if (srcId === 'cpns-by-yudi') {
+      matrix.yudi[kat] += 1;
+    } else if (srcId === `sahatu-${kat.toLowerCase()}`) {
+      matrix.tegar[kat] += 1;
+      matrix.sahatuBreakdown[srcId as 'sahatu-twk' | 'sahatu-tiu' | 'sahatu-tkp'] += 1;
+    }
+  }
+  return matrix;
+}
+
+export function resolveEffectivePilarSource(
+  kategori: Kategori,
+  sourcePool: TryoutSourcePool,
+  sourceSelection?: TryoutSourceSelection
+): TryoutPilarSource | TryoutSourcePool {
+  if (sourceSelection?.[kategori]) return sourceSelection[kategori];
+  if (sourcePool === 'all') return 'model-lama';
+  return sourcePool;
+}
+
+export function getAvailableStockForPilarSource(
+  stock: TryoutSourceStockMatrix,
+  kategori: Kategori,
+  source: TryoutPilarSource | TryoutSourcePool
+): number {
+  if (source === 'yudi') return stock.yudi[kategori];
+  if (source === 'tegar') return stock.tegar[kategori];
+  if (source === 'sahatu-twk') return kategori === 'TWK' ? stock.sahatuBreakdown['sahatu-twk'] : 0;
+  if (source === 'sahatu-tiu') return kategori === 'TIU' ? stock.sahatuBreakdown['sahatu-tiu'] : 0;
+  if (source === 'mixed') return stock.mixed[kategori];
+  if (source === 'irittech') return 0;
+  return stock['model-lama'][kategori];
+}
+
+export function validateSkdSourceSelection(
+  stock: TryoutSourceStockMatrix,
+  mode: TryoutMode,
+  sourcePool: TryoutSourcePool = 'all',
+  sourceSelection?: TryoutSourceSelection
+): { ok: boolean; shortages: TryoutSourceShortage[] } {
+  const composition = TRYOUT_MODE_INFO[mode].composition;
+  const shortages: TryoutSourceShortage[] = [];
+  for (const kategori of ['TWK', 'TIU', 'TKP'] as const) {
+    const needed = composition[kategori];
+    if (!needed) continue;
+    const source = resolveEffectivePilarSource(kategori, sourcePool, sourceSelection);
+    const available = getAvailableStockForPilarSource(stock, kategori, source);
+    if (available < needed) {
+      shortages.push({
+        kategori,
+        source,
+        sourceLabel: getTryoutPilarSourceLabel(source),
+        needed,
+        available,
+        missing: needed - available,
+      });
+    }
+  }
+  return { ok: shortages.length === 0, shortages };
+}
+
+export function formatSourceShortageMessage(shortages: readonly TryoutSourceShortage[]): string {
+  if (shortages.length === 0) return '';
+  const details = shortages.map(
+    (s) =>
+      `${s.kategori} dari "${s.sourceLabel}" hanya tersedia ${s.available} soal (butuh ${s.needed}, kurang ${s.missing})`
+  );
+  return `Stok sumber soal tidak mencukupi: ${details.join('; ')}. Tidak ada pengisian otomatis dari sumber lain — silakan ganti sumber subtes atau pilih paket dengan kuota lebih kecil.`;
+}
+
+/**
+ * Select strictly from the supplied curated SKD pool, honoring per-pillar source choices.
+ * NEVER silently falls back to another source when a specific source lacks enough stock.
+ */
 export function selectSkdQuestionsBySource<
   T extends Pick<TryoutQuestion, 'id' | 'kategori' | 'subkategori' | 'sourceCollection'>,
 >(
@@ -774,23 +906,42 @@ export function selectSkdQuestionsBySource<
   sourceSelection: TryoutSourceSelection | undefined,
   usedIds: ReadonlySet<string>,
   rng: () => number = Math.random
-): { picked: T[]; resetCategories: Kategori[] } {
+): { picked: T[]; resetCategories: Kategori[]; shortages: TryoutSourceShortage[] } {
   const composition = TRYOUT_MODE_INFO[mode].composition;
   const picked: T[] = [];
   const resetCategories: Kategori[] = [];
+  const shortages: TryoutSourceShortage[] = [];
+
   for (const kategori of ['TWK', 'TIU', 'TKP'] as const) {
     const count = composition[kategori];
     if (!count) continue;
-    const pillar = pool.filter((q) => q.kategori === kategori);
-    const yudi = pillar.filter((q) => q.sourceCollection === 'cpns-by-yudi');
-    const other = pillar.filter((q) => q.sourceCollection !== 'cpns-by-yudi');
-    const selection = sourceSelection?.[kategori] ?? sourcePool;
+    const sahatuId = `sahatu-${kategori.toLowerCase()}`;
+    // Strictly isolate SKD curated pool from any non-SKD / Irit Tech records.
+    const pillar = pool.filter((q) => {
+      const srcId = getQuestionSourceCollectionId(q as Pick<TryoutQuestion, 'sourceCollection'> & { source?: { collectionId?: string } });
+      return (
+        q.kategori === kategori &&
+        !isIritTechTryoutQuestion(q) &&
+        (srcId === 'cpns-by-yudi' || srcId === sahatuId)
+      );
+    });
+    const yudi = pillar.filter(
+      (q) => getQuestionSourceCollectionId(q as Pick<TryoutQuestion, 'sourceCollection'> & { source?: { collectionId?: string } }) === 'cpns-by-yudi'
+    );
+    const sahatu = pillar.filter(
+      (q) => getQuestionSourceCollectionId(q as Pick<TryoutQuestion, 'sourceCollection'> & { source?: { collectionId?: string } }) === sahatuId
+    );
+    const selection = resolveEffectivePilarSource(kategori, sourcePool, sourceSelection);
     const chosen: T[] = [];
     const chosenIds = new Set<string>();
+
     const take = (items: readonly T[], amount: number) => {
       if (amount <= 0) return;
+      const availableItems = items.filter((q) => !chosenIds.has(q.id));
+      if (availableItems.length === 0) return;
+      const target = Math.min(amount, availableItems.length);
       const result = selectStratifiedPilarQuestions(
-        items.filter((q) => !chosenIds.has(q.id)), kategori, amount,
+        availableItems, kategori, target,
         { usedIds, focusCluster, rng }
       );
       if (result.usedReset && !resetCategories.includes(kategori)) resetCategories.push(kategori);
@@ -800,19 +951,49 @@ export function selectSkdQuestionsBySource<
         chosen.push(q);
       }
     };
-    if (selection === 'yudi') take(yudi, count);
-    else if (selection === 'mixed') {
-      take(yudi, Math.ceil(count / 2));
-      take(other, count - chosen.length);
-    } else if (selection === 'tegar' || selection === 'sahatu-tiu' || selection === 'sahatu-twk') {
-      take(pillar.filter((q) => q.sourceCollection === 'sahatu-' + kategori.toLowerCase()), count);
-    } else take(pillar, count);
-    // A source may have fewer questions for a pillar than the configured quota.
-    // Fill only from the same curated SKD pool, without duplicate IDs.
-    take(pillar, count - chosen.length);
+
+    let allowedPool: readonly T[] = pillar;
+    if (selection === 'yudi') {
+      allowedPool = yudi;
+      take(yudi, count);
+    } else if (selection === 'tegar') {
+      allowedPool = sahatu;
+      take(sahatu, count);
+    } else if (selection === 'sahatu-twk') {
+      allowedPool = kategori === 'TWK' ? sahatu : [];
+      take(allowedPool, count);
+    } else if (selection === 'sahatu-tiu') {
+      allowedPool = kategori === 'TIU' ? sahatu : [];
+      take(allowedPool, count);
+    } else if (selection === 'mixed') {
+      allowedPool = pillar;
+      // Balanced mix: ~50% CPNS by Yudi + ~50% Sahatu/Tegar (strictly curated SKD for this pillar).
+      const yudiTarget = Math.min(Math.ceil(count / 2), yudi.length);
+      const sahatuTarget = Math.min(count - yudiTarget, sahatu.length);
+      take(yudi, yudiTarget);
+      take(sahatu, sahatuTarget);
+      if (chosen.length < count) {
+        take(pillar, count - chosen.length);
+      }
+    } else {
+      allowedPool = pillar;
+      take(pillar, count);
+    }
+
+    if (chosen.length < count) {
+      shortages.push({
+        kategori,
+        source: selection,
+        sourceLabel: getTryoutPilarSourceLabel(selection),
+        needed: count,
+        available: allowedPool.length,
+        missing: count - chosen.length,
+      });
+    }
+
     picked.push(...(selection === 'mixed' ? shuffleArray(chosen, rng) : chosen));
   }
-  return { picked, resetCategories };
+  return { picked, resetCategories, shortages };
 }
 
 // ── Seleksi soal sesuai mode dari pool ──────────────────
@@ -839,12 +1020,9 @@ export function selectQuestionsLocal(
   let selected: TryoutQuestion[] = [];
   if (!isSkdTryoutMode(mode)) {
     const filteredPlayable =
-      sourcePool === 'irittech' && mode === 'skb-komputer'
-        ? (() => {
-            const irit = playable.filter(isIritTechTryoutQuestion);
-            return irit.length > 0 ? irit : playable;
-          })()
-        : playable;
+      mode === 'skb-prakom-irittech' || (sourcePool === 'irittech' && mode === 'skb-komputer')
+        ? playable.filter(isIritTechTryoutQuestion)
+        : playable.filter((q) => !isIritTechTryoutQuestion(q));
     const multi = selectMultiTrackQuestions(filteredPlayable, mode, { usedIds: historySet });
     selected = multi.picked;
     if (multi.resetPackSlugs.length > 0) {

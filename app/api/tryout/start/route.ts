@@ -11,7 +11,7 @@ import {
   selectExamQuestionsFromServerAsync,
 } from '@/lib/server/questionBank';
 import { getPackSlugsForTryoutMode, isSkdTryoutMode, TRYOUT_MODE_INFO, type TryoutSourcePool, type TryoutSourceSelection } from '@/lib/tryoutTypes';
-import { isValidTryoutFocusCluster } from '@/lib/tryoutLogic';
+import { formatSourceShortageMessage, isValidTryoutFocusCluster } from '@/lib/tryoutLogic';
 import { isValidAkbarEditionKey } from '@/lib/tryoutAkbar';
 
 export async function POST(req: Request) {
@@ -85,7 +85,7 @@ export async function POST(req: Request) {
       : Promise.all(packSlugs.map((slug) => loadServerPackQuestions(slug, req))),
   ]);
 
-  const { selected, resetCategories } = await selectExamQuestionsFromServerAsync(
+  const { selected, resetCategories, shortages } = await selectExamQuestionsFromServerAsync(
     usedSet,
     effectiveMode,
     focusCluster,
@@ -94,11 +94,41 @@ export async function POST(req: Request) {
     sourcePool,
     sourceSelection
   );
-  const expected = isSkdTryoutMode(effectiveMode) ? TRYOUT_MODE_INFO[effectiveMode].composition.TOTAL : undefined;
+  if (shortages.length > 0) {
+    return NextResponse.json(
+      {
+        ok: false,
+        code: 'INSUFFICIENT_SOURCE_STOCK',
+        shortages,
+        error: formatSourceShortageMessage(shortages),
+      },
+      { status: 409, headers: { 'Cache-Control': 'no-store' } }
+    );
+  }
+  const expected = isSkdTryoutMode(effectiveMode)
+    ? TRYOUT_MODE_INFO[effectiveMode].composition.TOTAL
+    : effectiveMode === 'skb-prakom-irittech'
+      ? TRYOUT_MODE_INFO[effectiveMode].composition.TOTAL
+      : undefined;
   if (expected && selected.length !== expected) {
-    return NextResponse.json({ ok: false, error: 'Soal sumber belum mencukupi paket ini.' }, { status: 503 });
+    return NextResponse.json(
+      {
+        ok: false,
+        code: 'INSUFFICIENT_SOURCE_STOCK',
+        error: `Soal sumber belum mencukupi paket ini (${selected.length}/${expected} soal tersedia).`,
+      },
+      { status: 409, headers: { 'Cache-Control': 'no-store' } }
+    );
   }
   const selectedIds = selected.map((q) => q.id);
+  const manifest = selected.map((q, idx) => ({
+    no: idx + 1,
+    id: q.id,
+    kategori: q.kategori,
+    subkategori: q.subkategori,
+    sourceCollection: q.sourceCollection ?? null,
+    moduleSlug: q.moduleSlug ?? null,
+  }));
 
   if (ctx && selectedIds.length > 0) {
     try {
@@ -130,7 +160,7 @@ export async function POST(req: Request) {
   }
 
   return NextResponse.json(
-    { ok: true, mode: akbarEdition ? 'full' : mode, focusCluster, akbarEdition, questions: selected },
+    { ok: true, mode: akbarEdition ? 'full' : mode, focusCluster, akbarEdition, sourcePool, sourceSelection, manifest, questions: selected },
     { headers: { 'Cache-Control': 'no-store' } }
   );
 }

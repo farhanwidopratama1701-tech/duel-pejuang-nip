@@ -6,7 +6,7 @@
  */
 
 import { supabase } from './supabase';
-import type { AnswerSlot, TryoutFocusCluster, TryoutMode, TryoutQuestion, TryoutResult, TryoutSectionScore, TryoutSesiRingkas, TryoutSourcePool, TryoutSourceSelection } from './tryoutTypes';
+import type { AnswerSlot, TryoutFocusCluster, TryoutMode, TryoutQuestion, TryoutResult, TryoutSectionScore, TryoutSesiRingkas, TryoutSourcePool, TryoutSourceSelection, TryoutSourceShortage } from './tryoutTypes';
 import { TRYOUT_MODE_INFO } from './tryoutTypes';
 import type { Formasi } from './types';
 import { saveSesiToLocal, loadSesiFromLocal, shuffleArray, hitungHasilSesi } from './tryoutLogic';
@@ -241,6 +241,57 @@ export function hydrateTryoutResultWithKeys(
   );
 }
 
+export interface StartTryoutServerResponse {
+  questions: TryoutQuestion[] | null;
+  error?: string;
+  code?: string;
+  shortages?: TryoutSourceShortage[];
+}
+
+/**
+ * Ambil paket soal Tryout sesuai mode dari endpoint server (beserta detail kekurangan stok bila ada).
+ */
+export async function startTryoutExamWithMetaFromServer(
+  userId: string,
+  mode: TryoutMode = 'full',
+  focusCluster: TryoutFocusCluster = 'all',
+  akbarEdition?: string,
+  sourcePool: TryoutSourcePool = 'all',
+  sourceSelection?: TryoutSourceSelection
+): Promise<StartTryoutServerResponse> {
+  if (!userId) return { questions: null, error: 'Identitas pengguna tidak valid.' };
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 20000);
+  try {
+    const res = await fetch('/api/tryout/start', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ userId, mode, focusCluster, akbarEdition, sourcePool, sourceSelection }),
+      signal: controller.signal,
+    });
+    const json = (await res.json().catch(() => null)) as {
+      ok?: boolean;
+      questions?: TryoutQuestion[];
+      error?: string;
+      code?: string;
+      shortages?: TryoutSourceShortage[];
+    } | null;
+    if (!res.ok || !json?.ok || !Array.isArray(json.questions) || json.questions.length === 0) {
+      return {
+        questions: null,
+        error: json?.error,
+        code: json?.code,
+        shortages: json?.shortages,
+      };
+    }
+    return { questions: json.questions };
+  } catch {
+    return { questions: null, error: 'Gagal menghubungi server paket tryout.' };
+  } finally {
+    clearTimeout(timeoutId);
+  }
+}
+
 /**
  * Ambil paket soal Tryout Solo sesuai mode dari endpoint server (tanpa membocorkan kunci saat ujian).
  */
@@ -252,27 +303,10 @@ export async function startTryoutExamFromServer(
   sourcePool: TryoutSourcePool = 'all',
   sourceSelection?: TryoutSourceSelection
 ): Promise<TryoutQuestion[] | null> {
-  if (!userId) return null;
-  const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 20000);
-  try {
-    const res = await fetch('/api/tryout/start', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ userId, mode, focusCluster, akbarEdition, sourcePool, sourceSelection }),
-      signal: controller.signal,
-    });
-    if (!res.ok) return null;
-    const json = (await res.json()) as { ok?: boolean; questions?: TryoutQuestion[] };
-    if (!json?.ok || !Array.isArray(json.questions) || json.questions.length === 0) {
-      return null;
-    }
-    return json.questions;
-  } catch {
-    return null;
-  } finally {
-    clearTimeout(timeoutId);
-  }
+  const res = await startTryoutExamWithMetaFromServer(
+    userId, mode, focusCluster, akbarEdition, sourcePool, sourceSelection
+  );
+  return res.questions;
 }
 
 // ── Simpan hasil sesi via Server API (skor & pembahasan dihidrasi otoritatif di server) ─
