@@ -341,10 +341,18 @@ export default function TryoutRoomExamView({
       const data = await fetchTryoutRoomSync(roomCode);
       const sess = data.session;
       if (sess) {
+        if ((sess as { dissolved?: boolean }).dissolved && !revealedRef.current && !isSubmittedRef.current) {
+          intentionalExitRef.current = true;
+          onExit();
+          return false;
+        }
         if (sess.sessionEpoch) sessionEpochRef.current = sess.sessionEpoch;
         if (sess.startedAtMs > 0) {
           baseStartedAtRef.current = sess.startedAtMs;
           deadlineMsRef.current = sess.startedAtMs + (sess.durationSeconds || durationSeconds) * 1000;
+          const remaining = Math.max(0, Math.round((deadlineMsRef.current - Date.now()) / 1000));
+          timeLeftRef.current = remaining;
+          setTimeLeft(remaining);
         }
         const serverMine = data.answersByUser[userId] ?? [];
         const localStored = getStoredTryoutAnswers(roomCode, sessionEpochRef.current, userId);
@@ -470,6 +478,11 @@ export default function TryoutRoomExamView({
     }
   }, [durationSeconds, roomCode, userId, questions, nickname, persistRecovery, flushOutboxToServer, syncFromServer]);
 
+  // Hydrate saved server answers, flags, and server deadline immediately on mount/rejoin.
+  useEffect(() => {
+    void syncFromServer();
+  }, [syncFromServer]);
+
   // Ensure initial restored submission is synced to server.
   useEffect(() => {
     if (state.isSubmitted) {
@@ -544,6 +557,11 @@ export default function TryoutRoomExamView({
           return next;
         });
         void syncFromServer();
+      })
+      .on('broadcast', { event: 'room_closed' }, () => {
+        if (revealedRef.current || isSubmittedRef.current) return;
+        intentionalExitRef.current = true;
+        onExit();
       })
       .on('broadcast', { event: 'result_reveal' }, ({ payload }) => {
         const { participants: all } = payload as { participants: TryoutParticipant[] };

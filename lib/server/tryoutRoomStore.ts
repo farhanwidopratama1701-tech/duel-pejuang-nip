@@ -581,6 +581,17 @@ export async function getTryoutRoomSyncServer(rawRoomCode: string): Promise<{
   };
 }
 
+export async function dissolveTryoutRoomServer(rawRoomCode: string): Promise<void> {
+  const code = normalizeTryoutRoomCode(rawRoomCode);
+  const store = getStore();
+  const rec = store.get(code);
+  if (rec) {
+    rec.session = { ...rec.session, status: 'revealed' as 'active' | 'revealed', updatedAtMs: Date.now() };
+    (rec.session as { dissolved?: boolean }).dissolved = true;
+    rec.updatedAtMs = Date.now();
+  }
+}
+
 export function __resetTryoutRoomMemoryStoreForTests(): void {
   globalThis.__dpnTryoutRoomStore = new Map();
 }

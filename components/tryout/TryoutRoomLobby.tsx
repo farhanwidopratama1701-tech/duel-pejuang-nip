@@ -12,7 +12,15 @@ import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X, AlertCircle, Globe, Lock } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
-import { subscribeOpenRooms, startOpenRoomPublisher, type OpenRoomListing } from '@/lib/openRoomsSupabase';
+import {
+  subscribeOpenRooms,
+  startOpenRoomPublisher,
+  fetchRoomDirectoryEntry,
+  syncRoomDirectoryAction,
+  broadcastOpenRoomClosed,
+  type OpenRoomListing,
+  type RoomDirectoryEntryClient,
+} from '@/lib/openRoomsSupabase';
 import {
   formatSourceShortageMessage,
   generateTryoutRoomCode,
@@ -70,12 +78,17 @@ export default function TryoutRoomLobby({
   const [participants, setParticipants] = useState<TryoutParticipant[]>([]);
   const [copied, setCopied] = useState(false);
   const [isHost, setIsHost] = useState(false);
+  const [hostUserId, setHostUserId] = useState('');
   const [maxP, setMaxP] = useState(10);
   const [error, setError] = useState('');
+  const [notice, setNotice] = useState('');
   const [myUserId, setMyUserId] = useState('');
   const [isCreating, setIsCreating] = useState(false);
   const [isJoining, setIsJoining] = useState(false);
   const [isStartingExam, setIsStartingExam] = useState(false);
+  const [isTogglingReady, setIsTogglingReady] = useState(false);
+  const [showHostLeaveModal, setShowHostLeaveModal] = useState(false);
+  const [showDissolveConfirm, setShowDissolveConfirm] = useState(false);
   const [roomExamMode, setRoomExamMode] = useState<TryoutMode>('full');
   const durationSeconds = TRYOUT_MODE_INFO[roomExamMode].durationSeconds;
   const expectedQuestionCount = TRYOUT_MODE_INFO[roomExamMode].composition.TOTAL;
@@ -83,6 +96,9 @@ export default function TryoutRoomLobby({
   const [sourceStock, setSourceStock] = useState<TryoutSourceStockMatrix | null>(null);
   const [openTryoutRooms, setOpenTryoutRooms] = useState<OpenRoomListing[]>([]);
   const [isPublicRoom, setIsPublicRoom] = useState(true);
+  const hostUserIdRef = useRef('');
+  const isHostRef = useRef(false);
+  const myUserIdRef = useRef('');
   const channelRef = useRef<RealtimeChannel | null>(null);
   const publisherRef = useRef<ReturnType<typeof startOpenRoomPublisher> | null>(null);
   const connectTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -106,6 +122,54 @@ export default function TryoutRoomLobby({
   useEffect(() => {
     maxPRef.current = maxP;
   }, [maxP]);
+  useEffect(() => {
+    hostUserIdRef.current = hostUserId;
+  }, [hostUserId]);
+  useEffect(() => {
+    isHostRef.current = isHost;
+  }, [isHost]);
+  useEffect(() => {
+    myUserIdRef.current = myUserId;
+  }, [myUserId]);
+
+  const applyServerDirectoryEntry = (entry: RoomDirectoryEntryClient, uid?: string) => {
+    const activeUid = uid || myUserIdRef.current;
+    if (entry.status === 'dissolved') {
+      clearPendingTimeout();
+      publisherRef.current?.stop();
+      publisherRef.current = null;
+      channelRef.current?.unsubscribe();
+      channelRef.current = null;
+      actionLockRef.current = false;
+      setMode('choose');
+      setParticipants([]);
+      setIsHost(false);
+      setHostUserId('');
+      setNotice('Room telah dibubarkan oleh host.');
+      return;
+    }
+    hostUserIdRef.current = entry.hostUserId;
+    setHostUserId(entry.hostUserId);
+    const amHost = Boolean(activeUid) && entry.hostUserId === activeUid;
+    setIsHost(amHost);
+    isHostRef.current = amHost;
+    setMaxP(entry.maxPlayers);
+    const existingById = new Map(participantsRef.current.map((p) => [p.userId, p]));
+    const nextList: TryoutParticipant[] = entry.participants.map((p) => {
+      const prev = existingById.get(p.userId);
+      return {
+        userId: p.userId,
+        nickname: p.nickname,
+        isReady: Boolean(p.isReady),
+        isSubmitted: prev?.isSubmitted ?? false,
+        answeredCount: prev?.answeredCount ?? 0,
+        deviceType: prev?.deviceType ?? (p.userId === activeUid ? detectDevice() : undefined),
+        result: prev?.result,
+      };
+    });
+    participantsRef.current = nextList;
+    setParticipants(nextList);
+  };
 
   // Generate tab-stable userId outside render so reconnects/refreshes keep the same identity.
   useEffect(() => {
@@ -155,19 +219,57 @@ export default function TryoutRoomLobby({
     const pub = startOpenRoomPublisher({
       kind: 'tryout',
       roomCode,
-      hostUserId: myUserId,
-      hostName: 'Host',
-      playerCount: 1,
+      hostUserId: hostUserId || myUserId,
+      hostName: nickname || 'Host',
+      modeLabel: TRYOUT_MODE_INFO[roomExamMode].label,
+      status: 'waiting',
+      playerCount: Math.max(1, participants.length),
       maxPlayers: maxP,
     });
     publisherRef.current = pub;
+    void syncRoomDirectoryAction({
+      action: 'register_or_update',
+      kind: 'tryout',
+      roomCode,
+      hostUserId: hostUserId || myUserId,
+      hostNickname: nickname || 'Host',
+      isPublic: isPublicRoom,
+      status: 'waiting',
+      maxPlayers: maxP,
+      modeLabel: TRYOUT_MODE_INFO[roomExamMode].label,
+    });
     return () => {
+      // stop() only pauses local heartbeat; NEVER dissolves the room!
       pub.stop();
       if (publisherRef.current === pub) {
         publisherRef.current = null;
       }
     };
-  }, [mode, isHost, isPublicRoom, roomCode, myUserId, maxP, isStartingExam]);
+  }, [mode, isHost, isPublicRoom, roomCode, myUserId, hostUserId, maxP, isStartingExam, roomExamMode, nickname, participants.length]);
+
+  useEffect(() => {
+    if (mode !== 'waiting' || !roomCode) return;
+    const poll = () => {
+      void fetchRoomDirectoryEntry('tryout', roomCode).then((entry) => {
+        if (entry) applyServerDirectoryEntry(entry);
+      });
+    };
+    const timer = window.setInterval(() => {
+      if (document.visibilityState !== 'hidden') poll();
+    }, 3500);
+    const onWake = () => {
+      if (document.visibilityState === 'visible') poll();
+    };
+    document.addEventListener('visibilitychange', onWake);
+    window.addEventListener('focus', onWake);
+    window.addEventListener('online', onWake);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener('visibilitychange', onWake);
+      window.removeEventListener('focus', onWake);
+      window.removeEventListener('online', onWake);
+    };
+  }, [mode, roomCode]);
 
   useEffect(() => {
     publisherRef.current?.update({ hostName: nickname || 'Host', playerCount: participants.length });
@@ -198,7 +300,11 @@ export default function TryoutRoomLobby({
     handingOffChannelRef.current = false;
     setRoomCode(code);
     setIsHost(true);
+    isHostRef.current = true;
+    setHostUserId(uid);
+    hostUserIdRef.current = uid;
     setError('');
+    setNotice('');
     setIsCreating(true);
 
     const me: TryoutParticipant = {
@@ -211,6 +317,20 @@ export default function TryoutRoomLobby({
     };
     participantsRef.current = [me];
     setParticipants([me]);
+
+    // Register immediately in persistent server directory before waiting for realtime clients.
+    void syncRoomDirectoryAction({
+      action: 'register_or_update',
+      kind: 'tryout',
+      roomCode: code,
+      hostUserId: uid,
+      hostNickname: nickname || 'Host',
+      isPublic: isPublicRoom,
+      status: 'waiting',
+      maxPlayers: maxP,
+      modeLabel: TRYOUT_MODE_INFO[roomExamMode].label,
+      participants: [{ userId: uid, nickname: nickname || 'Host', isHost: true, isReady: false }],
+    });
 
     const channel = supabase.channel(`tryout-room-${code}`, {
       config: { presence: { key: uid } },
@@ -243,8 +363,8 @@ export default function TryoutRoomLobby({
           return;
         }
         const nextList = exists
-          ? curr.map((x) => (x.userId === p.userId ? { ...x, ...p } : x))
-          : [...curr, p];
+          ? curr.map((x) => (x.userId === p.userId ? { ...x, nickname: p.nickname || x.nickname, deviceType: p.deviceType ?? x.deviceType } : x))
+          : [...curr, { ...p, isReady: false }];
         participantsRef.current = nextList;
         setParticipants(nextList);
 
@@ -253,7 +373,7 @@ export default function TryoutRoomLobby({
           type: 'broadcast',
           event: 'room_state',
           payload: {
-            hostId: uid,
+            hostId: hostUserIdRef.current || uid,
             maxParticipants: maxPRef.current,
             participants: nextList,
           },
@@ -262,10 +382,37 @@ export default function TryoutRoomLobby({
       .on('broadcast', { event: 'participant_ready' }, ({ payload }) => {
         const { userId, isReady } = payload as { userId: string; isReady: boolean };
         setParticipants((prev) => {
-          const next = prev.map((p) => (p.userId === userId ? { ...p, isReady } : p));
+          const next = prev.map((p) => (p.userId === userId ? { ...p, isReady: Boolean(isReady) } : p));
           participantsRef.current = next;
           return next;
         });
+        void fetchRoomDirectoryEntry('tryout', code).then((entry) => {
+          if (entry) applyServerDirectoryEntry(entry, uid);
+        });
+      })
+      .on('broadcast', { event: 'transfer_host' }, ({ payload }) => {
+        const { newHostId } = payload as { newHostId: string };
+        hostUserIdRef.current = newHostId;
+        setHostUserId(newHostId);
+        const amHost = newHostId === uid;
+        setIsHost(amHost);
+        isHostRef.current = amHost;
+        void fetchRoomDirectoryEntry('tryout', code).then((entry) => {
+          if (entry) applyServerDirectoryEntry(entry, uid);
+        });
+      })
+      .on('broadcast', { event: 'room_closed' }, () => {
+        clearPendingTimeout();
+        publisherRef.current?.stop();
+        publisherRef.current = null;
+        channelRef.current?.unsubscribe();
+        channelRef.current = null;
+        actionLockRef.current = false;
+        setMode('choose');
+        setParticipants([]);
+        setIsHost(false);
+        setHostUserId('');
+        setNotice('Room telah dibubarkan oleh host.');
       })
       .on('broadcast', { event: 'participant_leave' }, ({ payload }) => {
         const { userId } = payload as { userId: string };
@@ -344,12 +491,91 @@ export default function TryoutRoomLobby({
     channelRef.current = channel;
 
     let joined = false;
-    const resumeFromServerFallback = async () => {
+    const checkDissolvedOrResumeImmediately = async () => {
+      try {
+        const dir = await fetchRoomDirectoryEntry('tryout', code);
+        if (joined) return false;
+        if (dir?.status === 'dissolved') {
+          joined = true;
+          clearPendingTimeout();
+          channel.unsubscribe();
+          channelRef.current = null;
+          actionLockRef.current = false;
+          setIsJoining(false);
+          setMode('choose');
+          setError('Room ini sudah dibubarkan oleh host.');
+          return true;
+        }
+        const resumed = await resumeFromServerFallback(true);
+        if (resumed) return true;
+        if (dir && dir.status === 'waiting') {
+          const joinRes = await syncRoomDirectoryAction({
+            action: 'join_participant',
+            kind: 'tryout',
+            roomCode: code,
+            userId: uid,
+            nickname: nickname || 'Pejuang',
+          });
+          if (joined) return false;
+          if (!joinRes.ok && joinRes.code === 'ROOM_DISSOLVED') {
+            joined = true;
+            clearPendingTimeout();
+            channel.unsubscribe();
+            channelRef.current = null;
+            actionLockRef.current = false;
+            setIsJoining(false);
+            setMode('choose');
+            setError('Room ini sudah dibubarkan oleh host.');
+            return true;
+          }
+          if (joinRes.entry) {
+            joined = true;
+            clearPendingTimeout();
+            actionLockRef.current = false;
+            setIsJoining(false);
+            applyServerDirectoryEntry(joinRes.entry, uid);
+            setMode('waiting');
+            return true;
+          }
+        }
+      } catch {
+        // Fallback to realtime broadcast below
+      }
+      return false;
+    };
+
+    const resumeFromServerFallback = async (enforceMemberPolicy = false) => {
       if (joined) return false;
       try {
         const sync = await fetchTryoutRoomSync(code);
         const sess = sync.session;
+        if (sess && (sess as { dissolved?: boolean }).dissolved) {
+          joined = true;
+          clearPendingTimeout();
+          channel.unsubscribe();
+          channelRef.current = null;
+          actionLockRef.current = false;
+          setIsJoining(false);
+          setMode('choose');
+          setError('Room ini sudah dibubarkan oleh host.');
+          return true;
+        }
         if (sess && sess.questionIds.length > 0 && sess.startedAtMs > 0) {
+          const isExistingMember =
+            sess.hostUserId === uid ||
+            sess.participants.some((p) => p.userId === uid) ||
+            Boolean(recovering?.kind === 'tryout-room');
+          if (enforceMemberPolicy && sess.participants.length > 0 && !isExistingMember) {
+            joined = true;
+            clearPendingTimeout();
+            channel.unsubscribe();
+            channelRef.current = null;
+            actionLockRef.current = false;
+            setIsJoining(false);
+            setMode('choose');
+            setError('Ujian di room ini sudah dimulai. Hanya peserta terdaftar yang dapat masuk kembali.');
+            return true;
+          }
           const qs = await lookupQuestions(sess.questionIds);
           const byId = new Map(toTryoutQuestions(qs).map((q) => [q.id, q]));
           const selected = sess.questionIds.flatMap((id) => (byId.has(id) ? [byId.get(id)!] : []));
@@ -396,8 +622,11 @@ export default function TryoutRoomLobby({
       return false;
     };
 
+    // Immediately check persistent server directory & active session (do NOT wait 6s!).
+    void checkDissolvedOrResumeImmediately();
+
     connectTimeoutRef.current = setTimeout(() => {
-      void resumeFromServerFallback().then((resumed) => {
+      void resumeFromServerFallback(true).then((resumed) => {
         if (resumed || joined) return;
         channel.unsubscribe();
         channelRef.current = null;
@@ -548,22 +777,130 @@ export default function TryoutRoomLobby({
     return () => window.clearTimeout(timer);
   }, [initialJoinCode, handleJoinRoom, onInitialJoinCodeConsumed]);
 
-  // ── Toggle Siap ────────────────────────────────────────
-  const handleToggleReady = () => {
+  // ── Toggle Siap (server-authoritative, explicit boolean) ──
+  const handleToggleReady = async () => {
+    if (isTogglingReady) return;
     const uid = ensureClientUserId();
-    const me = participants.find((p) => p.userId === uid);
+    const me = participantsRef.current.find((p) => p.userId === uid);
     if (!me) return;
-    const newReady = !me.isReady;
+    const prevReady = Boolean(me.isReady);
+    const nextReady = !prevReady;
+    setIsTogglingReady(true);
+    setError('');
     setParticipants((prev) => {
-      const next = prev.map((p) => (p.userId === uid ? { ...p, isReady: newReady } : p));
+      const next = prev.map((p) => (p.userId === uid ? { ...p, isReady: nextReady } : p));
       participantsRef.current = next;
       return next;
     });
+
+    const res = await syncRoomDirectoryAction({
+      action: 'set_ready',
+      kind: 'tryout',
+      roomCode,
+      userId: uid,
+      nickname: nickname || 'Pejuang',
+      isReady: nextReady,
+    });
+    setIsTogglingReady(false);
+    if (!res.ok) {
+      // Revert optimistic update and inform the user clearly.
+      setParticipants((prev) => {
+        const reverted = prev.map((p) => (p.userId === uid ? { ...p, isReady: prevReady } : p));
+        participantsRef.current = reverted;
+        return reverted;
+      });
+      setError(res.error || 'Gagal menyimpan status Siap ke server.');
+      return;
+    }
+    if (res.entry) applyServerDirectoryEntry(res.entry, uid);
     channelRef.current?.send({
       type: 'broadcast',
       event: 'participant_ready',
-      payload: { userId: uid, isReady: newReady },
+      payload: { userId: uid, isReady: nextReady },
     });
+  };
+
+  const handleTransferHost = async (newHostId: string, leaveAfter = false) => {
+    const uid = ensureClientUserId();
+    if (!isHostRef.current || newHostId === uid) return;
+    const res = await syncRoomDirectoryAction({
+      action: 'transfer_host',
+      kind: 'tryout',
+      roomCode,
+      requesterUserId: uid,
+      newHostUserId: newHostId,
+    });
+    if (!res.ok) {
+      setError(res.error || 'Gagal memindahkan host.');
+      return;
+    }
+    if (res.entry) applyServerDirectoryEntry(res.entry, uid);
+    await channelRef.current?.send({
+      type: 'broadcast',
+      event: 'transfer_host',
+      payload: { newHostId },
+    });
+    if (leaveAfter) {
+      setShowHostLeaveModal(false);
+      await performNonHostLeave();
+    }
+  };
+
+  const performNonHostLeave = async () => {
+    const uid = ensureClientUserId();
+    clearPendingTimeout();
+    actionLockRef.current = false;
+    setIsStartingExam(false);
+    await syncRoomDirectoryAction({
+      action: 'leave_participant',
+      kind: 'tryout',
+      roomCode,
+      userId: uid,
+    });
+    channelRef.current?.send({ type: 'broadcast', event: 'participant_leave', payload: { userId: uid } });
+    publisherRef.current?.stop();
+    publisherRef.current = null;
+    channelRef.current?.unsubscribe();
+    channelRef.current = null;
+    setMode('choose');
+    setParticipants([]);
+    setIsHost(false);
+    setHostUserId('');
+  };
+
+  const handleDissolveRoom = async () => {
+    const uid = ensureClientUserId();
+    setShowDissolveConfirm(false);
+    setShowHostLeaveModal(false);
+    clearPendingTimeout();
+    actionLockRef.current = false;
+    setIsStartingExam(false);
+    const res = await syncRoomDirectoryAction({
+      action: 'dissolve_room',
+      kind: 'tryout',
+      roomCode,
+      requesterUserId: uid,
+      confirm: true,
+    });
+    if (!res.ok) {
+      setError(res.error || 'Gagal membubarkan room.');
+      return;
+    }
+    publisherRef.current?.dissolve();
+    publisherRef.current = null;
+    broadcastOpenRoomClosed('tryout', roomCode);
+    await channelRef.current?.send({
+      type: 'broadcast',
+      event: 'room_closed',
+      payload: { hostId: uid },
+    });
+    channelRef.current?.unsubscribe();
+    channelRef.current = null;
+    setMode('choose');
+    setParticipants([]);
+    setIsHost(false);
+    setHostUserId('');
+    setNotice('Room telah dibubarkan.');
   };
 
   const roomStockValidation = roomExamMode === 'full' && sourceStock
@@ -572,16 +909,26 @@ export default function TryoutRoomLobby({
   const hasRoomShortage = roomStockValidation.shortages.length > 0;
   const roomShortageText = formatSourceShortageMessage(roomStockValidation.shortages);
 
-  // ── Host Mulai ──────────────────────────────────────────
+  // ── Host Mulai (validasi readiness dari server) ─────────
   const handleHostStart = async () => {
     if (actionLockRef.current || isStartingExam || !channelRef.current) return;
     if (hasRoomShortage) {
       setError(roomShortageText);
       return;
     }
+    const uid = ensureClientUserId();
+    // Validate readiness against authoritative server roster before starting.
+    const latestDir = await fetchRoomDirectoryEntry('tryout', roomCode);
+    if (latestDir) {
+      applyServerDirectoryEntry(latestDir, uid);
+      if (latestDir.status === 'dissolved') return;
+      if (latestDir.participants.length < 2 || !latestDir.participants.every((p) => p.isReady)) {
+        setError('Belum semua peserta berstatus Siap menurut server. Tunggu konfirmasi Siap terlebih dahulu.');
+        return;
+      }
+    }
     actionLockRef.current = true;
     setIsStartingExam(true);
-    const uid = ensureClientUserId();
     let selected: TryoutQuestion[];
     try {
       const serverRes = await startTryoutExamWithMetaFromServer(
@@ -617,10 +964,28 @@ export default function TryoutRoomLobby({
     const startedAtMs = Date.now();
     const roster = participantsRef.current.length > 0 ? participantsRef.current : participants;
 
+    void syncRoomDirectoryAction({
+      action: 'register_or_update',
+      kind: 'tryout',
+      roomCode,
+      hostUserId: hostUserIdRef.current || uid,
+      hostNickname: nickname || 'Host',
+      isPublic: isPublicRoom,
+      status: 'active',
+      maxPlayers: maxP,
+      modeLabel: TRYOUT_MODE_INFO[roomExamMode].label,
+      participants: roster.map((p) => ({
+        userId: p.userId,
+        nickname: p.nickname,
+        isHost: p.userId === (hostUserIdRef.current || uid),
+        isReady: p.isReady,
+      })),
+    });
+
     void saveTryoutRoomSessionToServer({
       roomCode,
       sessionEpoch: makeTryoutSessionEpoch(startedAtMs),
-      hostUserId: uid,
+      hostUserId: hostUserIdRef.current || uid,
       questionIds,
       startedAtMs,
       durationSeconds,
@@ -691,6 +1056,12 @@ export default function TryoutRoomLobby({
         </div>
 
         <div className="max-w-xl mx-auto px-4 py-5 pb-6 flex flex-col gap-4">
+          {notice && (
+            <div role="status" className="bg-amber-500/15 border border-amber-500/40 rounded-2xl p-3 text-xs sm:text-sm font-bold text-amber-800 flex items-start gap-2">
+              <AlertCircle className="w-4 h-4 text-amber-600 flex-shrink-0 mt-0.5" />
+              <span className="flex-1">{notice}</span>
+            </div>
+          )}
           {error && (
             <div role="alert" className="bg-rose-500/15 border border-rose-500/40 rounded-2xl p-3 text-xs sm:text-sm font-bold text-rose-200 flex items-start gap-2">
               <AlertCircle className="w-4 h-4 text-rose-400 flex-shrink-0 mt-0.5" />
@@ -896,6 +1267,8 @@ export default function TryoutRoomLobby({
                         </p>
                         <p className="text-[10px] text-ink-2">
                           Kode {room.roomCode} · {room.playerCount}/{room.maxPlayers} peserta
+                          {room.modeLabel ? ` · ${room.modeLabel}` : ''}
+                          {room.status === 'active' ? ' · Sedang Ujian' : ' · Menunggu'}
                         </p>
                       </div>
                       <button
@@ -926,14 +1299,11 @@ export default function TryoutRoomLobby({
           <motion.button
             type="button"
             onClick={() => {
-              clearPendingTimeout();
-              actionLockRef.current = false;
-              setIsStartingExam(false);
-              channelRef.current?.send({ type: 'broadcast', event: 'participant_leave', payload: { userId: myUserId } });
-              channelRef.current?.unsubscribe();
-              channelRef.current = null;
-              setMode('choose');
-              setParticipants([]);
+              if (isHost) {
+                setShowHostLeaveModal(true);
+                return;
+              }
+              void performNonHostLeave();
             }}
             aria-label="Kembali ke pilihan room"
             className="w-11 h-11 rounded-xl border border-line bg-surface-2 text-ink hover:bg-surface-2 flex items-center justify-center transition-colors cursor-pointer flex-shrink-0"
@@ -1003,9 +1373,14 @@ export default function TryoutRoomLobby({
 
         {/* Daftar peserta */}
         <div className="bg-surface rounded-2xl border border-line overflow-hidden">
-          <div className="px-4 py-3 border-b border-line bg-surface-2/70 flex items-center gap-2">
-            <Users className="w-4 h-4 text-sky-400" />
-            <h3 className="font-display font-black text-ink text-sm">Peserta ({participants.length})</h3>
+          <div className="px-4 py-3 border-b border-line bg-surface-2/70 flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <Users className="w-4 h-4 text-sky-400" />
+              <h3 className="font-display font-black text-ink text-sm">Peserta ({participants.length})</h3>
+            </div>
+            <span className="text-[11px] font-bold text-ink-2 tabular-nums">
+              {participants.filter((p) => p.isReady).length} Siap · {participants.filter((p) => !p.isReady).length} Belum Siap
+            </span>
           </div>
 
           <AnimatePresence>
@@ -1039,24 +1414,34 @@ export default function TryoutRoomLobby({
                         {p.deviceType === 'mobile' ? '📱' : '💻'}
                       </span>
                     )}
-                    {i === 0 && <Crown className="w-3.5 h-3.5 text-amber-400 fill-amber-400 flex-shrink-0" />}
+                    {p.userId === (hostUserId || participants[0]?.userId) && <Crown className="w-3.5 h-3.5 text-amber-400 fill-amber-400 flex-shrink-0" />}
                     {p.userId === myUserId && <span className="text-xs text-ink-2">(kamu)</span>}
                   </div>
                 </div>
                 {/* Status ready */}
                 <span className={`text-xs font-black px-2 py-1 rounded-lg flex-shrink-0 ${p.isReady ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30' : 'bg-surface-2 text-ink-2 border border-line'}`}>
-                  {p.isReady ? '✅ Siap' : '⏳ Belum'}
+                  {p.isReady ? '✅ Siap' : '⏳ Belum Siap'}
                 </span>
-                {/* Kick button (host only, bukan diri sendiri) */}
+                {/* Transfer host & Kick button (host only, bukan diri sendiri) */}
                 {isHost && p.userId !== myUserId && (
-                  <button
-                    type="button"
-                    aria-label={`Keluarkan ${p.nickname}`}
-                    onClick={() => handleKick(p.userId)}
-                    className="w-9 h-9 rounded-lg bg-rose-500/15 border border-rose-500/30 flex items-center justify-center text-rose-300 hover:bg-rose-500/25 transition-colors flex-shrink-0 cursor-pointer"
-                  >
-                    <X className="w-4 h-4" />
-                  </button>
+                  <div className="flex items-center gap-1 flex-shrink-0">
+                    <button
+                      type="button"
+                      title={`Jadikan ${p.nickname} sebagai Host`}
+                      onClick={() => void handleTransferHost(p.userId, false)}
+                      className="h-9 px-2 rounded-lg bg-amber-500/15 border border-amber-500/35 text-[10px] font-extrabold text-amber-700 hover:bg-amber-500/25 transition-colors cursor-pointer"
+                    >
+                      Host
+                    </button>
+                    <button
+                      type="button"
+                      aria-label={`Keluarkan ${p.nickname}`}
+                      onClick={() => handleKick(p.userId)}
+                      className="w-9 h-9 rounded-lg bg-rose-500/15 border border-rose-500/30 flex items-center justify-center text-rose-300 hover:bg-rose-500/25 transition-colors cursor-pointer"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  </div>
                 )}
               </motion.div>
             ))}
@@ -1075,8 +1460,9 @@ export default function TryoutRoomLobby({
         {/* Tombol Siap */}
         <motion.button
           type="button"
-          onClick={handleToggleReady}
-          className={`w-full min-h-[44px] py-3.5 font-display font-black text-base rounded-2xl transition-all cursor-pointer ${
+          disabled={isTogglingReady}
+          onClick={() => void handleToggleReady()}
+          className={`w-full min-h-[44px] py-3.5 font-display font-black text-base rounded-2xl transition-all cursor-pointer disabled:opacity-60 ${
             myState?.isReady
               ? 'bg-surface-2 border border-line text-ink hover:bg-primary-soft'
               : 'bg-emerald-500 hover:bg-emerald-400 text-white border-b-4 border-emerald-700 active:border-b-0'
@@ -1084,12 +1470,12 @@ export default function TryoutRoomLobby({
           whileTap={{ y: 3 }}
         >
           <span className="flex items-center justify-center gap-2">
-            <Shield className="w-5 h-5" />
+            {isTogglingReady ? <Loader2 className="w-5 h-5 animate-spin" /> : <Shield className="w-5 h-5" />}
             {myState?.isReady ? '✅ Siap — Batalkan' : 'Saya Siap!'}
           </span>
         </motion.button>
 
-        {/* Host: Mulai Ujian */}
+        {/* Host: Mulai Ujian & Bubarkan Room */}
         {isHost && (
           <AnimatePresence>
             {allReady && (
@@ -1114,7 +1500,76 @@ export default function TryoutRoomLobby({
                 ⏳ Tunggu semua peserta klik Siap...
               </p>
             )}
+            <button
+              type="button"
+              onClick={() => setShowDissolveConfirm(true)}
+              className="w-full min-h-[40px] py-2 rounded-xl border border-rose-500/40 bg-rose-500/10 text-rose-700 font-display font-extrabold text-xs hover:bg-rose-500/20 transition-colors cursor-pointer"
+            >
+              Bubarkan Room
+            </button>
           </AnimatePresence>
+        )}
+
+        {/* Modal Konfirmasi Host Keluar */}
+        {showHostLeaveModal && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4" role="dialog" aria-modal="true">
+            <div className="w-full max-w-sm rounded-2xl border border-line bg-surface p-5 flex flex-col gap-3">
+              <h3 className="font-display font-black text-base text-ink">Kamu adalah Host Room</h3>
+              <p className="text-xs text-ink-2 leading-relaxed">
+                Pilih apakah ingin memindahkan peran host ke peserta lain (room tetap hidup &amp; semua status Siap utuh), atau membubarkan room secara permanen.
+              </p>
+              {participants.filter((p) => p.userId !== myUserId).map((p) => (
+                <button
+                  key={p.userId}
+                  type="button"
+                  onClick={() => void handleTransferHost(p.userId, true)}
+                  className="w-full min-h-[42px] rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-xs cursor-pointer"
+                >
+                  Pindahkan Host ke {p.nickname} &amp; Keluar
+                </button>
+              ))}
+              <button
+                type="button"
+                onClick={() => void handleDissolveRoom()}
+                className="w-full min-h-[42px] rounded-xl border border-rose-500/50 bg-rose-500/15 text-rose-700 font-display font-black text-xs cursor-pointer"
+              >
+                Bubarkan Room untuk Semua Peserta
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowHostLeaveModal(false)}
+                className="w-full min-h-[40px] rounded-xl border border-line bg-surface-2 text-ink font-display font-bold text-xs cursor-pointer"
+              >
+                Batal
+              </button>
+            </div>
+          </div>
+        )}
+
+        {/* Modal Konfirmasi Bubarkan Room */}
+        {showDissolveConfirm && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4" role="dialog" aria-modal="true">
+            <div className="w-full max-w-sm rounded-2xl border border-line bg-surface p-5 flex flex-col gap-3">
+              <h3 className="font-display font-black text-base text-ink">Bubarkan Room {roomCode}?</h3>
+              <p className="text-xs text-ink-2 leading-relaxed">
+                Room akan dihapus dari daftar room terbuka di semua perangkat dan seluruh peserta akan dikembalikan ke halaman awal.
+              </p>
+              <button
+                type="button"
+                onClick={() => void handleDissolveRoom()}
+                className="w-full min-h-[42px] rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-display font-black text-xs cursor-pointer"
+              >
+                Ya, Bubarkan Room
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowDissolveConfirm(false)}
+                className="w-full min-h-[40px] rounded-xl border border-line bg-surface-2 text-ink font-display font-bold text-xs cursor-pointer"
+              >
+                Batal
+              </button>
+            </div>
+          </div>
         )}
       </div>
     </div>

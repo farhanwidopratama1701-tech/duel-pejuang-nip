@@ -80,7 +80,11 @@ import QuestionSourceStatus from '../QuestionSourceStatus';
 import {
   subscribeOpenRooms,
   startOpenRoomPublisher,
+  fetchRoomDirectoryEntry,
+  syncRoomDirectoryAction,
+  broadcastOpenRoomClosed,
   type OpenRoomListing,
+  type RoomDirectoryEntryClient,
 } from '@/lib/openRoomsSupabase';
 import {
   joinPartyAsMember,
@@ -191,6 +195,7 @@ export default function StudyRoomLobby({
   const [mixQuestionIds, setMixQuestionIds] = useState<string[] | null>(null);
   const [participants, setParticipants] = useState<Participant[]>([]);
   const [openRooms, setOpenRooms] = useState<OpenRoomListing[]>([]);
+  const [showHostLeaveModal, setShowHostLeaveModal] = useState(false);
   const [error, setError] = useState('');
   const [copied, setCopied] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -293,6 +298,7 @@ export default function StudyRoomLobby({
   const intentionalExitRef = useRef(false);
   const hostResumeTokenRef = useRef('');
   const attachRoomEventsRef = useRef<((channel: RealtimeChannel, uid: string) => void) | null>(null);
+  const applyStudyDirectoryEntryRef = useRef<((entry: RoomDirectoryEntryClient) => void) | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -1658,37 +1664,57 @@ export default function StudyRoomLobby({
     channel
       .on('presence', { event: 'sync' }, () => {
         const presence = channel.presenceState() as Record<string, Array<Record<string, unknown>>>;
-        const onlineParticipants = Object.values(presence).flatMap((metas) => metas.map((meta) => ({
-          userId: typeof meta.userId === 'string' ? meta.userId : '',
-          nickname: typeof meta.nickname === 'string' ? meta.nickname : 'Pejuang',
-          isHost: typeof meta.isHost === 'boolean' ? meta.isHost : meta.userId === hostIdRef.current,
-          isReady: Boolean(meta.isReady),
-        }))).filter((participant) => participant.userId);
+        const knownById = new Map(participantsRef.current.map((p) => [p.userId, p]));
+        const onlineParticipants = Object.values(presence).flatMap((metas) => metas.map((meta) => {
+          const id = typeof meta.userId === 'string' ? meta.userId : '';
+          const prev = knownById.get(id);
+          return {
+            userId: id,
+            nickname: typeof meta.nickname === 'string' ? meta.nickname : (prev?.nickname || 'Pejuang'),
+            isHost: id === hostIdRef.current,
+            // Preserve authoritative server/local isReady; never revert from stale presence meta!
+            isReady: prev?.isReady ?? Boolean(meta.isReady),
+            answerState: prev?.answerState,
+          };
+        })).filter((participant) => participant.userId);
         if (onlineParticipants.length) {
           if (hostIdRef.current && onlineParticipants.some((p) => p.userId === hostIdRef.current)) {
             setHostOffline(false);
-            setError((prev) => (prev.includes('Host sedang offline') ? '' : prev));
+            setError((prev) => (prev.includes('Host sedang') ? '' : prev));
           }
-          participantsRef.current = onlineParticipants;
-          setParticipants(onlineParticipants);
+          // Retain known host placeholder if temporarily absent during reconnect blip.
+          const merged = hostIdRef.current && !onlineParticipants.some((p) => p.userId === hostIdRef.current)
+            ? [...onlineParticipants, ...(knownById.has(hostIdRef.current) ? [knownById.get(hostIdRef.current)!] : [])]
+            : onlineParticipants;
+          participantsRef.current = merged;
+          setParticipants(merged);
         }
       })
       .on('presence', { event: 'join' }, () => {
         window.setTimeout(() => {
           const presence = channel.presenceState() as Record<string, Array<Record<string, unknown>>>;
-          const onlineParticipants = Object.values(presence).flatMap((metas) => metas.map((meta) => ({
-            userId: typeof meta.userId === 'string' ? meta.userId : '',
-            nickname: typeof meta.nickname === 'string' ? meta.nickname : 'Pejuang',
-            isHost: typeof meta.isHost === 'boolean' ? meta.isHost : meta.userId === hostIdRef.current,
-            isReady: Boolean(meta.isReady),
-          }))).filter((participant) => participant.userId);
+          const knownById = new Map(participantsRef.current.map((p) => [p.userId, p]));
+          const onlineParticipants = Object.values(presence).flatMap((metas) => metas.map((meta) => {
+            const id = typeof meta.userId === 'string' ? meta.userId : '';
+            const prev = knownById.get(id);
+            return {
+              userId: id,
+              nickname: typeof meta.nickname === 'string' ? meta.nickname : (prev?.nickname || 'Pejuang'),
+              isHost: id === hostIdRef.current,
+              isReady: prev?.isReady ?? Boolean(meta.isReady),
+              answerState: prev?.answerState,
+            };
+          })).filter((participant) => participant.userId);
           if (onlineParticipants.length) {
             if (hostIdRef.current && onlineParticipants.some((p) => p.userId === hostIdRef.current)) {
               setHostOffline(false);
-              setError((prev) => (prev.includes('Host sedang offline') ? '' : prev));
+              setError((prev) => (prev.includes('Host sedang') ? '' : prev));
             }
-            participantsRef.current = onlineParticipants;
-            setParticipants(onlineParticipants);
+            const merged = hostIdRef.current && !onlineParticipants.some((p) => p.userId === hostIdRef.current)
+              ? [...onlineParticipants, ...(knownById.has(hostIdRef.current) ? [knownById.get(hostIdRef.current)!] : [])]
+              : onlineParticipants;
+            participantsRef.current = merged;
+            setParticipants(merged);
           }
         }, 0);
       })
@@ -1698,27 +1724,24 @@ export default function StudyRoomLobby({
           const presence = channel.presenceState() as Record<string, Array<Record<string, unknown>>>;
           const onlineIds = new Set(Object.values(presence).flatMap((metas) => metas.map((meta) => meta.userId).filter((id): id is string => typeof id === 'string')));
           if (hostIdRef.current && !onlineIds.has(hostIdRef.current)) {
-            // If I AM the host and my own presence disappeared (sleep/network blip),
-            // auto-reconnect instead of locking myself out with a host-offline error.
             if (uid === hostIdRef.current) {
               setRoomRealtimeStatus('reconnecting');
               scheduleAutoReconnectRef.current?.();
               return;
             }
-            // Keep members in the room while the host is offline. A host leave is
-            // not a room-close signal; only the explicit room_closed broadcast closes it.
+            // Host disconnect is NEVER a close or ready-reset signal; keep host slot & isReady intact!
             setHostOffline(true);
             setError('Host sedang terkendala jaringan. Room tetap terbuka — gunakan Refresh Jaringan bila status belum pulih.');
             const stillOnline = participantsRef.current.filter((participant) => onlineIds.has(participant.userId));
             const hostPlaceholder = participantsRef.current.find((participant) => participant.userId === hostIdRef.current);
-            participantsRef.current = hostPlaceholder ? [...stillOnline, { ...hostPlaceholder, isReady: false }] : stillOnline;
+            participantsRef.current = hostPlaceholder ? [...stillOnline, hostPlaceholder] : stillOnline;
             setParticipants(participantsRef.current);
             peerConnectionsRef.current.forEach((_pc, peerId) => {
               if (!onlineIds.has(peerId)) closeVoicePeer(peerId);
             });
             return;
           }
-          participantsRef.current = participantsRef.current.filter((participant) => onlineIds.has(participant.userId));
+          participantsRef.current = participantsRef.current.filter((participant) => onlineIds.has(participant.userId) || participant.userId === hostIdRef.current);
           setParticipants(participantsRef.current);
           peerConnectionsRef.current.forEach((_pc, peerId) => {
             if (!onlineIds.has(peerId)) closeVoicePeer(peerId);
@@ -1869,9 +1892,18 @@ export default function StudyRoomLobby({
         const { userId, isReady } = payload as { userId: string; isReady: boolean };
         const peerName =
           participantsRef.current.find((p) => p.userId === userId)?.nickname || 'Peserta';
-        setParticipants((prev) =>
-          prev.map((p) => (p.userId === userId ? { ...p, isReady } : p))
-        );
+        setParticipants((prev) => {
+          const next = prev.map((p) => (p.userId === userId ? { ...p, isReady: Boolean(isReady) } : p));
+          participantsRef.current = next;
+          return next;
+        });
+        if (userId === uid) setMyReady(Boolean(isReady));
+        const activeCode = roomCodeRef.current;
+        if (activeCode) {
+          void fetchRoomDirectoryEntry('study', activeCode).then((entry) => {
+            if (entry) applyStudyDirectoryEntryRef.current?.(entry);
+          });
+        }
         setChat((prev) =>
           [
             ...prev,
@@ -1891,13 +1923,21 @@ export default function StudyRoomLobby({
         const amHost = newHostId === uid;
         setIsHost(amHost);
         setIsCoHost(amHost);
-        setParticipants((prev) =>
-          prev.map((p) => ({
+        // Preserve EVERY participant's server isReady status across host transfer!
+        setParticipants((prev) => {
+          const next = prev.map((p) => ({
             ...p,
             isHost: p.userId === newHostId,
-            isReady: p.userId === newHostId ? true : p.isReady,
-          }))
-        );
+          }));
+          participantsRef.current = next;
+          return next;
+        });
+        const activeCode = roomCodeRef.current;
+        if (activeCode) {
+          void fetchRoomDirectoryEntry('study', activeCode).then((entry) => {
+            if (entry) applyStudyDirectoryEntryRef.current?.(entry);
+          });
+        }
       })
       .on('broadcast', { event: 'topic_change' }, ({ payload }) => {
         const { topic } = payload as { topic: TopicFilter };
@@ -2448,17 +2488,99 @@ export default function StudyRoomLobby({
       }
     });
 
+    void syncRoomDirectoryAction({
+      action: 'register_or_update',
+      kind: 'study',
+      roomCode: code,
+      hostUserId: uid,
+      hostNickname: nickname || 'Host',
+      isPublic,
+      status: 'waiting',
+      maxPlayers: maxParticipants,
+      modeLabel: 'Diskusi',
+      participants: [{ userId: uid, nickname: nickname || 'Host', isHost: true, isReady: true }],
+    });
+
     if (isPublic) {
       publisherRef.current = startOpenRoomPublisher({
         kind: 'study',
         roomCode: code,
         hostUserId: uid,
         hostName: nickname || 'Host',
+        modeLabel: 'Diskusi',
+        status: 'waiting',
         playerCount: 1,
         maxPlayers: maxParticipants,
       });
     }
   };
+
+  const applyStudyDirectoryEntry = useCallback((entry: RoomDirectoryEntryClient) => {
+    const uid = userIdRef.current;
+    if (entry.status === 'dissolved') {
+      if (intentionalExitRef.current) return;
+      clearRoomRecovery('study', entry.roomCode);
+      resetStudyMixState();
+      setError('Room telah dibubarkan oleh host.');
+      cleanupMedia();
+      leaveParty();
+      const ch = channelRef.current;
+      channelRef.current = null;
+      if (ch) void ch.unsubscribe();
+      roomCodeRef.current = '';
+      setRoomCode('');
+      setIsHost(false);
+      setIsCoHost(false);
+      setMode('choose');
+      return;
+    }
+    hostIdRef.current = entry.hostUserId;
+    const amHost = Boolean(uid) && entry.hostUserId === uid;
+    setIsHost(amHost);
+    setIsCoHost(amHost);
+    const prevById = new Map(participantsRef.current.map((p) => [p.userId, p]));
+    const merged: Participant[] = entry.participants.map((p) => ({
+      userId: p.userId,
+      nickname: p.nickname,
+      isHost: p.userId === entry.hostUserId,
+      isReady: Boolean(p.isReady),
+      answerState: prevById.get(p.userId)?.answerState,
+    }));
+    if (merged.length > 0) {
+      participantsRef.current = merged;
+      setParticipants(merged);
+      const mine = merged.find((p) => p.userId === uid);
+      if (mine) setMyReady(Boolean(mine.isReady));
+    }
+  }, [cleanupMedia, resetStudyMixState]);
+
+  useEffect(() => {
+    applyStudyDirectoryEntryRef.current = applyStudyDirectoryEntry;
+  }, [applyStudyDirectoryEntry]);
+
+  useEffect(() => {
+    if (mode === 'choose' || !roomCode) return;
+    const poll = () => {
+      void fetchRoomDirectoryEntry('study', roomCode).then((entry) => {
+        if (entry) applyStudyDirectoryEntry(entry);
+      });
+    };
+    const timer = window.setInterval(() => {
+      if (document.visibilityState !== 'hidden') poll();
+    }, 3500);
+    const onWake = () => {
+      if (document.visibilityState === 'visible') poll();
+    };
+    document.addEventListener('visibilitychange', onWake);
+    window.addEventListener('focus', onWake);
+    window.addEventListener('online', onWake);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener('visibilitychange', onWake);
+      window.removeEventListener('focus', onWake);
+      window.removeEventListener('online', onWake);
+    };
+  }, [mode, roomCode, applyStudyDirectoryEntry]);
 
   const handleJoin = useCallback(
     (codeOverride?: string) => {
@@ -2476,6 +2598,28 @@ export default function StudyRoomLobby({
       const uid = userIdRef.current || getStableStudyUserId(getOrCreateUserId());
       userIdRef.current = uid;
       setMyStudyUserId(uid);
+
+      // Check persistent directory immediately so dissolved rooms are rejected cleanly.
+      void fetchRoomDirectoryEntry('study', code).then((entry) => {
+        if (entry?.status === 'dissolved') {
+          intentionalExitRef.current = true;
+          clearRoomRecovery('study', code);
+          setMode('choose');
+          setRoomCode('');
+          roomCodeRef.current = '';
+          setError('Room ini sudah dibubarkan oleh host.');
+          return;
+        }
+        void syncRoomDirectoryAction({
+          action: 'join_participant',
+          kind: 'study',
+          roomCode: code,
+          userId: uid,
+          nickname: nickname || 'Pejuang',
+        }).then((res) => {
+          if (res.entry) applyStudyDirectoryEntry(res.entry);
+        });
+      });
       const me: Participant = {
         userId: uid,
         nickname,
@@ -2572,29 +2716,76 @@ export default function StudyRoomLobby({
     return () => window.clearTimeout(timer);
   }, [initialJoinCode, handleJoin, onInitialJoinCodeConsumed]);
 
-  const toggleMyReady = () => {
-    const next = !myReady;
-    setMyReady(next);
+  const toggleMyReady = async () => {
     const uid = userIdRef.current;
-    setParticipants((prev) =>
-      prev.map((p) => (p.userId === uid ? { ...p, isReady: next } : p))
-    );
+    const prevReady = myReady;
+    const next = !prevReady;
+    setMyReady(next);
+    setParticipants((prev) => {
+      const updated = prev.map((p) => (p.userId === uid ? { ...p, isReady: next } : p));
+      participantsRef.current = updated;
+      return updated;
+    });
+    const code = roomCodeRef.current;
+    if (code) {
+      const res = await syncRoomDirectoryAction({
+        action: 'set_ready',
+        kind: 'study',
+        roomCode: code,
+        userId: uid,
+        nickname: nickname || 'Pejuang',
+        isReady: next,
+      });
+      if (!res.ok) {
+        setMyReady(prevReady);
+        setParticipants((prev) => {
+          const reverted = prev.map((p) => (p.userId === uid ? { ...p, isReady: prevReady } : p));
+          participantsRef.current = reverted;
+          return reverted;
+        });
+        setError(res.error || 'Gagal menyimpan status Siap ke server.');
+        return;
+      }
+      if (res.entry) applyStudyDirectoryEntry(res.entry);
+    }
     send('ready_toggle', { userId: uid, isReady: next });
   };
 
-  const handleTransferHost = (newHostId: string) => {
-    if (!isHost || newHostId === userIdRef.current) return;
+  const handleTransferHost = async (newHostId: string, leaveAfter = false) => {
+    const uid = userIdRef.current;
+    if (!isHost || newHostId === uid) return;
+    const code = roomCodeRef.current;
+    if (code) {
+      const res = await syncRoomDirectoryAction({
+        action: 'transfer_host',
+        kind: 'study',
+        roomCode: code,
+        requesterUserId: uid,
+        newHostUserId: newHostId,
+      });
+      if (!res.ok) {
+        setError(res.error || 'Gagal memindahkan host.');
+        return;
+      }
+      if (res.entry) applyStudyDirectoryEntry(res.entry);
+    }
     hostIdRef.current = newHostId;
     setIsHost(false);
     setIsCoHost(false);
-    setParticipants((prev) =>
-      prev.map((p) => ({
+    // Preserve EVERY participant's isReady status when transferring host!
+    setParticipants((prev) => {
+      const next = prev.map((p) => ({
         ...p,
         isHost: p.userId === newHostId,
-        isReady: p.userId === newHostId ? true : p.isReady,
-      }))
-    );
+      }));
+      participantsRef.current = next;
+      return next;
+    });
     send('transfer_host', { newHostId });
+    if (leaveAfter) {
+      setShowHostLeaveModal(false);
+      await performStudyLeaveAsNonHost();
+    }
   };
 
   const handleChangeTopicInLobby = (nextTopic: TopicFilter) => {
@@ -2910,8 +3101,19 @@ export default function StudyRoomLobby({
     const token = hostResumeTokenRef.current;
     clearRoomRecovery('study', code);
     const activeChannel = channelRef.current;
-    publisherRef.current?.stop();
+    publisherRef.current?.dissolve();
     publisherRef.current = null;
+    if (code) {
+      broadcastOpenRoomClosed('study', code);
+      void syncRoomDirectoryAction({
+        action: 'dissolve_room',
+        kind: 'study',
+        roomCode: code,
+        requesterUserId: userIdRef.current,
+        confirm: true,
+        hostResumeToken: token || undefined,
+      }).catch(() => {});
+    }
     try {
       await activeChannel?.send({
         type: 'broadcast',
@@ -2945,13 +3147,22 @@ export default function StudyRoomLobby({
     return registerHostedRoomCloser(handleCloseRoom);
   }, [isHost, roomCode, mode, handleCloseRoom]);
 
-  const handleLeave = async () => {
+  const performStudyLeaveAsNonHost = async () => {
     intentionalExitRef.current = true;
     if (reconnectTimerRef.current !== null) {
       window.clearTimeout(reconnectTimerRef.current);
       reconnectTimerRef.current = null;
     }
-    clearRoomRecovery('study', roomCode);
+    const code = roomCodeRef.current || roomCode;
+    clearRoomRecovery('study', code);
+    if (code) {
+      await syncRoomDirectoryAction({
+        action: 'leave_participant',
+        kind: 'study',
+        roomCode: code,
+        userId: userIdRef.current,
+      }).catch(() => {});
+    }
     const activeChannel = channelRef.current;
     if (activeChannel) {
       try {
@@ -2972,6 +3183,14 @@ export default function StudyRoomLobby({
     roomCodeRef.current = '';
     setRoomCode('');
     setMode('choose');
+  };
+
+  const handleLeave = async () => {
+    if (isHost && participantsRef.current.some((p) => p.userId !== userIdRef.current)) {
+      setShowHostLeaveModal(true);
+      return;
+    }
+    await performStudyLeaveAsNonHost();
   };
 
   const handleChat = () => {
@@ -4790,6 +5009,43 @@ export default function StudyRoomLobby({
           </div>
         </aside>
       </div>
+      {showHostLeaveModal && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4" role="dialog" aria-modal="true">
+          <div className="w-full max-w-sm rounded-2xl border border-line bg-surface p-5 flex flex-col gap-3">
+            <h3 className="font-display font-black text-base text-ink">Kamu adalah Host Room</h3>
+            <p className="text-xs text-ink-2 leading-relaxed">
+              Pilih apakah ingin memindahkan peran host ke peserta lain (room tetap hidup &amp; status Siap semua peserta utuh), atau membubarkan room secara permanen.
+            </p>
+            {participants.filter((p) => p.userId !== myStudyUserId).map((p) => (
+              <button
+                key={p.userId}
+                type="button"
+                onClick={() => void handleTransferHost(p.userId, true)}
+                className="w-full min-h-[42px] rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-xs cursor-pointer"
+              >
+                Pindahkan Host ke {p.nickname} &amp; Keluar
+              </button>
+            ))}
+            <button
+              type="button"
+              onClick={() => {
+                setShowHostLeaveModal(false);
+                void handleCloseRoom();
+              }}
+              className="w-full min-h-[42px] rounded-xl border border-rose-500/50 bg-rose-500/15 text-rose-700 font-display font-black text-xs cursor-pointer"
+            >
+              Bubarkan Room untuk Semua Peserta
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowHostLeaveModal(false)}
+              className="w-full min-h-[40px] rounded-xl border border-line bg-surface-2 text-ink font-display font-bold text-xs cursor-pointer"
+            >
+              Batal
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
