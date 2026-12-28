@@ -123,4 +123,33 @@ describe('study question mix', () => {
     expect(result.shortage?.available).toBe(0);
     expect(result.questions).toHaveLength(0);
   });
+
+  it('replaces previous mix cleanly across 15 -> 10 -> 5 cycles without carrying over old counts', () => {
+    const bank = [
+      ...makeQuestions('TIU', 'one', 15).map((q) => ({ ...q, id: `ASC-${q.id}`, subkategori: 'Analitis dan Soal Cerita' })),
+      ...makeQuestions('TIU', 'one', 12).map((q) => ({ ...q, id: `FPM-${q.id}`, subkategori: 'Figural Penalaran Matriks' })),
+      ...makeQuestions('TIU', 'one', 15).map((q) => ({ ...q, id: `ANA-${q.id}`, subkategori: 'Analogi' })),
+    ];
+
+    const run15 = buildStudyQuestionMix(bank, [
+      { id: 'r1-a', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Analitis dan Soal Cerita', count: 5 },
+      { id: 'r1-b', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Figural Penalaran Matriks', count: 5 },
+      { id: 'r1-c', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Analogi', count: 5 },
+    ], { clampToAvailable: true });
+    expect(run15.questions).toHaveLength(15);
+
+    const run10 = buildStudyQuestionMix(bank, [
+      { id: 'r2-a', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Analitis dan Soal Cerita', count: 5 },
+      { id: 'r2-b', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Figural Penalaran Matriks', count: 5 },
+    ], { clampToAvailable: true });
+    expect(run10.questions).toHaveLength(10);
+    expect(run10.questions.every((q) => q.subkategori !== 'Analogi')).toBe(true);
+    expect(run10.actualCounts).toEqual({ 'r2-a': 5, 'r2-b': 5 });
+
+    const run5 = buildStudyQuestionMix(bank, [
+      { id: 'r3-a', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Analogi', count: 5 },
+    ], { clampToAvailable: true });
+    expect(run5.questions).toHaveLength(5);
+    expect(run5.questions.every((q) => q.subkategori === 'Analogi')).toBe(true);
+  });
 });

@@ -375,7 +375,8 @@ export default function StudyRoomLobby({
         setRoomSelection(null);
         return;
       }
-      setRoomSelection({ ids: mixMode && mixQuestionIds ? mixQuestionIds : data.ids, groups: data.groups });
+      const useMixIds = mixMode && mixSelections.length > 0 && mixQuestionIds && mixQuestionIds.length > 0;
+      setRoomSelection({ ids: useMixIds ? mixQuestionIds : data.ids, groups: data.groups });
     }).catch(() => { if (active) setError('Gagal memuat sesi belajar.'); });
     return () => { active = false; };
   }, [topicFilter, subtopicFilter, mixMode, mixSelections, mixQuestionIds, mode, sharedSelection]);
@@ -538,6 +539,35 @@ export default function StudyRoomLobby({
     }, 0);
     return () => window.clearTimeout(refreshTimer);
   }, [mode, lobbyTab, refreshFriends]);
+
+  const resetStudyMixState = useCallback(() => {
+    selectionReqIdRef.current += 1;
+    setStartingMix(false);
+    setMixSelections([]);
+    mixSelectionsRef.current = [];
+    setMixActualCounts({});
+    setMixQuestionIds(null);
+    mixQuestionIdsRef.current = null;
+    setMixMode(false);
+    setMixSourceDraft([]);
+    setMixCategoryDraft([]);
+    setMixSubtopicDraft([]);
+    setMixDraftCounts({});
+    setSubtopicFilter(null);
+    setCurrentIndex(0);
+    setRevealed(false);
+    setAnswerState({});
+    setStudyAnswers({});
+    setDiscussionFinished(false);
+    setReviewIndex(null);
+    setSharedSelection(null);
+    setRoomSelection(null);
+    selectionRef.current = null;
+    setRoomPage(new Map());
+    setRunId('');
+    runIdRef.current = '';
+    setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
+  }, []);
 
   const cleanupMedia = useCallback(() => {
     cleanMicRef.current?.cleanup();
@@ -1228,15 +1258,34 @@ export default function StudyRoomLobby({
           screenPresenter?: string | null;
         };
         if (state.mode === 'exam' && state.runId && state.selection) {
+          const isNewRun = state.runId !== runIdRef.current;
           runIdRef.current = state.runId;
           setRunId(state.runId);
+          selectionRef.current = state.selection;
           setSharedSelection(state.selection);
+          setRoomSelection(state.selection);
+          if (isNewRun) {
+            setRoomPage(new Map());
+            setStudyAnswers({});
+          }
           const saved = readRoomRecovery('study');
           if (saved?.kind === 'study' && saved.roomCode === roomCodeRef.current && saved.runId === state.runId) {
             setStudyAnswers(saved.answers);
             const answer = saved.answers[saved.selection.ids[state.currentIndex]];
             if (answer) setAnswerState(prev => ({ ...prev, [uid]: answer }));
+          } else if (saved?.kind === 'study' && saved.roomCode === roomCodeRef.current && saved.runId !== state.runId) {
+            clearRoomRecovery('study', roomCodeRef.current);
           }
+        } else if (state.mode === 'waiting') {
+          selectionReqIdRef.current += 1;
+          runIdRef.current = '';
+          setRunId('');
+          selectionRef.current = null;
+          setSharedSelection(null);
+          setRoomSelection(null);
+          setRoomPage(new Map());
+          setStudyAnswers({});
+          clearRoomRecovery('study', roomCodeRef.current);
         }
         hostIdRef.current = state.hostId;
         const amHost = state.hostId === uid;
@@ -1256,6 +1305,7 @@ export default function StudyRoomLobby({
           mixSelectionsRef.current = state.mixSelections;
           setMixSelections(state.mixSelections);
           setMixMode(state.mixSelections.length > 0);
+          if (state.mixSelections.length === 0) setMixActualCounts({});
         }
         setCurrentIndex(state.currentIndex ?? 0);
         setRevealed(Boolean(state.revealed));
@@ -1330,6 +1380,7 @@ export default function StudyRoomLobby({
           selectionRef.current = nextSelection;
           setSharedSelection(nextSelection);
           setRoomSelection(nextSelection);
+          setRoomPage(new Map());
         }
         setDiscussionFinished(false);
         setReviewIndex(null);
@@ -1494,25 +1545,22 @@ export default function StudyRoomLobby({
       })
       .on('broadcast', { event: 'back_to_lobby' }, () => {
         clearRoomRecovery('study', roomCodeRef.current);
-        setSharedSelection(null);
-        setRunId('');
-        runIdRef.current = '';
-        setDiscussionFinished(false);
-        setReviewIndex(null);
-        setStudyAnswers({});
-        setSubtopicFilter(null);
-
-        setRevealed(false);
-        setAnswerState({});
+        resetStudyMixState();
         setMode('waiting');
       })
       .on('broadcast', { event: 'study_started' }, ({ payload }) => {
         const started = payload as { runId?: string; selection?: StudyRecovery['selection'] };
+        const isNewRun = Boolean(started.runId && started.runId !== runIdRef.current);
         if (started.runId) {
           runIdRef.current = started.runId;
           setRunId(started.runId);
         }
-        if (started.selection) setSharedSelection(started.selection);
+        if (started.selection) {
+          selectionRef.current = started.selection;
+          setSharedSelection(started.selection);
+          setRoomSelection(started.selection);
+          if (isNewRun) setRoomPage(new Map());
+        }
         setDiscussionFinished(false);
         setReviewIndex(null);
         setStudyAnswers({});
@@ -1520,6 +1568,7 @@ export default function StudyRoomLobby({
 
         setRevealed(false);
         setAnswerState({});
+        setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
         setMode('exam');
       })
       .on('broadcast', { event: 'chat_message' }, ({ payload }) => {
@@ -1671,6 +1720,7 @@ export default function StudyRoomLobby({
       })
       .on('broadcast', { event: 'room_closed' }, () => {
         clearRoomRecovery('study', roomCodeRef.current);
+        resetStudyMixState();
         setError('Room ditutup oleh host.');
         cleanupMedia();
         leaveParty();
@@ -1939,7 +1989,7 @@ export default function StudyRoomLobby({
       setError('Jumlah soal tiap pilihan harus bilangan bulat antara 5 sampai 10.000.');
       return;
     }
-    const next = [...mixSelections, ...additions];
+    const next = [...mixSelectionsRef.current, ...additions];
     const result = await selectRoomSkd(topicFilter, null, next).catch(() => null);
     if (!result) { setError('Gagal memeriksa racikan soal.'); return; }
     if (result.shortage) {
@@ -1962,11 +2012,12 @@ export default function StudyRoomLobby({
   };
 
   const startMixedDiscussion = async () => {
-    if (!canControlRoom || !mixSelections.length || startingMix) return;
+    const activeSelections = [...mixSelectionsRef.current];
+    if (!canControlRoom || !activeSelections.length || startingMix) return;
     setStartingMix(true);
     const reqId = ++selectionReqIdRef.current;
     try {
-      const result = await selectRoomSkd(topicFilter, null, mixSelections).catch(() => null);
+      const result = await selectRoomSkd(topicFilter, null, activeSelections).catch(() => null);
       if (reqId !== selectionReqIdRef.current) return;
       if (!result) { setError('Gagal menyiapkan racikan soal.'); return; }
       if (result.shortage || !result.ids.length) {
@@ -1976,6 +2027,8 @@ export default function StudyRoomLobby({
       const questionIds = result.ids;
       const nextRunId = crypto.randomUUID();
       const nextSelection: StudyRecovery['selection'] = { ids: questionIds, groups: result.groups };
+      mixSelectionsRef.current = activeSelections;
+      setMixSelections(activeSelections);
       mixQuestionIdsRef.current = questionIds;
       setMixQuestionIds(questionIds);
       if (result.actualCounts) setMixActualCounts(result.actualCounts);
@@ -1984,6 +2037,7 @@ export default function StudyRoomLobby({
       selectionRef.current = nextSelection;
       setSharedSelection(nextSelection);
       setRoomSelection(nextSelection);
+      setRoomPage(new Map());
       setError('');
       setStudyAnswers({});
       setDiscussionFinished(false);
@@ -1995,7 +2049,7 @@ export default function StudyRoomLobby({
       setRevealed(false);
       setAnswerState({});
       setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
-      send('mix_change', { selections: mixSelections, questionIds });
+      send('mix_change', { selections: activeSelections, questionIds });
       send('subtopic_change', { subtopic: 'ALL', runId: nextRunId, selection: nextSelection });
     } finally {
       setStartingMix(false);
@@ -2003,7 +2057,7 @@ export default function StudyRoomLobby({
   };
 
   const removeMixSelection = (id: string) => {
-    const next = mixSelections.filter((item) => item.id !== id);
+    const next = mixSelectionsRef.current.filter((item) => item.id !== id);
     setMixSelections(next);
     mixSelectionsRef.current = next;
     setMixMode(next.length > 0);
@@ -2062,6 +2116,7 @@ export default function StudyRoomLobby({
     selectionRef.current = nextSelection;
     setSharedSelection(nextSelection);
     setRoomSelection(nextSelection);
+    setRoomPage(new Map());
     setSubtopicFilter(nextSubtopic);
     setCurrentIndex(0);
 
@@ -2127,18 +2182,11 @@ export default function StudyRoomLobby({
 
   const handleBackToLobby = () => {
     if (!canControlRoom) return;
-    setDiscussionFinished(false);
-    setReviewIndex(null);
-    setStudyAnswers({});
-    setSubtopicFilter(null);
-
-    setRevealed(false);
-    setAnswerState({});
-    setMode('waiting');
     clearRoomRecovery('study', roomCodeRef.current);
-    setSharedSelection(null);
-    setRunId('');
-    runIdRef.current = '';
+    resetStudyMixState();
+    setError('');
+    setMode('waiting');
+    send('mix_change', { selections: [], questionIds: null });
     send('back_to_lobby', {});
   };
 
@@ -2186,6 +2234,7 @@ export default function StudyRoomLobby({
       } finally {
         if (channelRef.current === activeChannel) channelRef.current = null;
         await activeChannel?.unsubscribe();
+        resetStudyMixState();
         setRoomCode('');
         setIsHost(false);
         setIsCoHost(false);
@@ -2193,7 +2242,7 @@ export default function StudyRoomLobby({
         closingRoomRef.current = false;
       }
     }
-  }, [isHost, cleanupMedia]);
+  }, [isHost, cleanupMedia, resetStudyMixState]);
 
   useEffect(() => {
     if (!isHost || !roomCode || mode === 'choose') return;
@@ -2217,6 +2266,8 @@ export default function StudyRoomLobby({
     leaveParty(false);
     if (channelRef.current === activeChannel) channelRef.current = null;
     await activeChannel?.unsubscribe();
+    resetStudyMixState();
+    setRoomCode('');
     setMode('choose');
   };
 

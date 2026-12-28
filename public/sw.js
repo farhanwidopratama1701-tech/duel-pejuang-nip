@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pejuang-nip-v14';
+const CACHE_NAME = 'pejuang-nip-v15';
 const APP_SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/data/catalog-manifest.json'];
 
 self.addEventListener('install', (event) => {
