@@ -1,5 +1,5 @@
 import type { PendingStudyAnswer, StudyRoomSnapshot } from '@/lib/studyRoomSync';
-import { getServerSupabase, isMissingRpcError } from './supabaseServer';
+import { callSupabaseRpcWithFallback } from './supabaseServer';
 
 type MemoryRoomRecord = {
   snapshot: StudyRoomSnapshot;
@@ -68,25 +68,17 @@ export async function saveStudyRoomSnapshotServer(
     updatedAt: Date.now(),
   };
 
-  const ctx = getServerSupabase();
-  if (ctx && hostResumeToken) {
-    try {
-      const { error } = await ctx.client.rpc('save_persistent_study_room', {
-        p_room_code: code,
-        p_host_guest_user_id: normalized.hostId,
-        p_host_resume_token: hostResumeToken,
-        p_host_nickname: normalized.hostNickname || 'Host',
-        p_is_public: true,
-        p_room_state: normalized,
-      });
-      if (!error) {
-        return { persistence: 'supabase' };
-      }
-      if (!isMissingRpcError(error)) {
-        // Fall through to memory store so state sync never silently drops
-      }
-    } catch {
-      // Fallback to memory store below
+  if (hostResumeToken) {
+    const rpc = await callSupabaseRpcWithFallback('save_persistent_study_room', {
+      p_room_code: code,
+      p_host_guest_user_id: normalized.hostId,
+      p_host_resume_token: hostResumeToken,
+      p_host_nickname: normalized.hostNickname || 'Host',
+      p_is_public: true,
+      p_room_state: normalized,
+    });
+    if (rpc.usedSupabase) {
+      return { persistence: 'supabase' };
     }
   }
 
@@ -116,29 +108,20 @@ export async function saveStudyAnswersBatchServer(
   const ackKeys: string[] = [];
   let usedSupabase = false;
 
-  const ctx = getServerSupabase();
-  if (ctx) {
-    try {
-      const payload = entries.map((e) => ({
-        room_code: normalizeRoomCode(e.roomCode),
-        run_id: e.runId,
-        user_id: e.userId,
-        nickname: e.nickname || 'Pejuang',
-        question_id: e.questionId,
-        option: e.option,
-        question_index: Number.isInteger(e.index) ? e.index : 0,
-        locked_at: new Date(e.lockedAt || Date.now()).toISOString(),
-      }));
-      const { error } = await ctx.client.rpc('save_study_room_answers_batch', {
-        p_answers: payload,
-      });
-      if (!error) {
-        usedSupabase = true;
-      }
-    } catch {
-      usedSupabase = false;
-    }
-  }
+  const payload = entries.map((e) => ({
+    room_code: normalizeRoomCode(e.roomCode),
+    run_id: e.runId,
+    user_id: e.userId,
+    nickname: e.nickname || 'Pejuang',
+    question_id: e.questionId,
+    option: e.option,
+    question_index: Number.isInteger(e.index) ? e.index : 0,
+    locked_at: new Date(e.lockedAt || Date.now()).toISOString(),
+  }));
+  const batchRpc = await callSupabaseRpcWithFallback('save_study_room_answers_batch', {
+    p_answers: payload,
+  });
+  usedSupabase = batchRpc.usedSupabase;
 
   const store = getStore();
   pruneStore(store);
@@ -204,34 +187,30 @@ export async function getStudyRoomSyncServer(
   const answersByQ: Record<string, Record<string, string>> = {};
   let usedSupabase = false;
 
-  const ctx = getServerSupabase();
-  if (ctx) {
-    try {
-      const { data: roomRows, error: roomErr } = await ctx.client.rpc('get_persistent_study_room', {
-        p_room_code: code,
-      });
-      if (!roomErr && Array.isArray(roomRows)) {
-        usedSupabase = true;
-        if (roomRows[0]?.room_state) {
-          snapshot = roomRows[0].room_state as StudyRoomSnapshot;
-        }
+  const roomRpc = await callSupabaseRpcWithFallback<Array<{ room_state?: StudyRoomSnapshot }>>(
+    'get_persistent_study_room',
+    { p_room_code: code }
+  );
+  if (roomRpc.usedSupabase && Array.isArray(roomRpc.data)) {
+    usedSupabase = true;
+    if (roomRpc.data[0]?.room_state) {
+      snapshot = roomRpc.data[0].room_state;
+    }
+  }
+  const targetRun = runId || snapshot?.runId || '';
+  if (targetRun) {
+    const ansRpc = await callSupabaseRpcWithFallback<
+      Array<{ question_id: string; user_id: string; option: string }>
+    >('get_study_room_answers', {
+      p_room_code: code,
+      p_run_id: targetRun,
+    });
+    if (ansRpc.usedSupabase && Array.isArray(ansRpc.data)) {
+      usedSupabase = true;
+      for (const row of ansRpc.data) {
+        if (!answersByQ[row.question_id]) answersByQ[row.question_id] = {};
+        answersByQ[row.question_id][row.user_id] = row.option;
       }
-      const targetRun = runId || snapshot?.runId || '';
-      if (targetRun) {
-        const { data: ansRows, error: ansErr } = await ctx.client.rpc('get_study_room_answers', {
-          p_room_code: code,
-          p_run_id: targetRun,
-        });
-        if (!ansErr && Array.isArray(ansRows)) {
-          usedSupabase = true;
-          for (const row of ansRows as Array<{ question_id: string; user_id: string; option: string }>) {
-            if (!answersByQ[row.question_id]) answersByQ[row.question_id] = {};
-            answersByQ[row.question_id][row.user_id] = row.option;
-          }
-        }
-      }
-    } catch {
-      // Fallback to memory store below
     }
   }
 
@@ -294,16 +273,11 @@ export async function clearStudyRoomServer(
     }
   }
 
-  const ctx = getServerSupabase();
-  if (ctx && closeRoom && hostResumeToken) {
-    try {
-      await ctx.client.rpc('close_persistent_study_room', {
-        p_room_code: code,
-        p_host_resume_token: hostResumeToken,
-      });
-    } catch {
-      // Safe no-op if migration isn't applied yet
-    }
+  if (closeRoom && hostResumeToken) {
+    await callSupabaseRpcWithFallback('close_persistent_study_room', {
+      p_room_code: code,
+      p_host_resume_token: hostResumeToken,
+    });
   }
 }
 

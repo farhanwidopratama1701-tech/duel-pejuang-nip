@@ -56,6 +56,38 @@ export function getServerSupabasePublicFallback(): ServerSupabaseContext | null 
   };
 }
 
+export async function callSupabaseRpcWithFallback<T>(
+  fn: string,
+  args: Record<string, unknown>
+): Promise<{ data: T | null; error: string | null; usedSupabase: boolean }> {
+  const primary = getServerSupabase();
+  if (!primary) return { data: null, error: 'supabase_unconfigured', usedSupabase: false };
+  try {
+    const res = await primary.client.rpc(fn, args);
+    if (!res.error) return { data: res.data as T, error: null, usedSupabase: true };
+    const firstErr = `${res.error.code ?? 'ERR'}:${(res.error.message ?? '').slice(0, 80)}`;
+    if (primary.isAdmin) {
+      const fallback = getServerSupabasePublicFallback();
+      if (fallback) {
+        const res2 = await fallback.client.rpc(fn, args);
+        if (!res2.error) return { data: res2.data as T, error: null, usedSupabase: true };
+        return {
+          data: null,
+          error: `${firstErr}|fallback:${res2.error.code ?? 'ERR'}:${(res2.error.message ?? '').slice(0, 60)}`,
+          usedSupabase: false,
+        };
+      }
+    }
+    return { data: null, error: firstErr, usedSupabase: false };
+  } catch (err) {
+    return {
+      data: null,
+      error: err instanceof Error ? err.message.slice(0, 80) : 'rpc_exception',
+      usedSupabase: false,
+    };
+  }
+}
+
 /**
  * Ambil Supabase client di sisi server.
  * Menggunakan SUPABASE_SERVICE_ROLE_KEY jika tersedia; jika belum dikonfigurasi

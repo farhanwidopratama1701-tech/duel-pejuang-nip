@@ -7,7 +7,7 @@ import type {
 import { hitungHasilSesi } from '@/lib/tryoutLogic';
 import { toTryoutQuestions } from '@/lib/questionBankClient';
 import { getServerQuestion } from './questionBank';
-import { getServerSupabase } from './supabaseServer';
+import { callSupabaseRpcWithFallback } from './supabaseServer';
 
 type StoredAnswer = {
   questionIndex: number;
@@ -150,25 +150,17 @@ export async function saveTryoutSessionServer(
     updatedAtMs: Date.now(),
   };
 
-  let usedSupabase = false;
-  const ctx = getServerSupabase();
-  if (ctx) {
-    try {
-      const { error } = await ctx.client.rpc('save_tryout_room_session', {
-        p_room_code: code,
-        p_session_epoch: record.sessionEpoch,
-        p_host_user_id: record.hostUserId,
-        p_question_ids: record.questionIds,
-        p_started_at_ms: record.startedAtMs,
-        p_duration_seconds: record.durationSeconds,
-        p_participants: record.participants,
-        p_status: record.status,
-      });
-      if (!error) usedSupabase = true;
-    } catch {
-      usedSupabase = false;
-    }
-  }
+  const saveRpc = await callSupabaseRpcWithFallback('save_tryout_room_session', {
+    p_room_code: code,
+    p_session_epoch: record.sessionEpoch,
+    p_host_user_id: record.hostUserId,
+    p_question_ids: record.questionIds,
+    p_started_at_ms: record.startedAtMs,
+    p_duration_seconds: record.durationSeconds,
+    p_participants: record.participants,
+    p_status: record.status,
+  });
+  const usedSupabase = saveRpc.usedSupabase;
 
   const store = getStore();
   pruneStore(store);
@@ -198,29 +190,20 @@ export async function saveTryoutAnswersBatchServer(
 ): Promise<{ ackKeys: string[]; recomputedResult: TryoutResult | null; persistence: 'supabase' | 'memory' }> {
   if (!entries.length) return { ackKeys: [], recomputedResult: null, persistence: 'memory' };
   const ackKeys: string[] = [];
-  let usedSupabase = false;
-
-  const ctx = getServerSupabase();
-  if (ctx) {
-    try {
-      const payload = entries.map((e) => ({
-        room_code: normalizeTryoutRoomCode(e.roomCode),
-        session_epoch: e.sessionEpoch,
-        user_id: e.userId,
-        question_index: e.questionIndex,
-        question_id: e.questionId,
-        answer: e.answer,
-        status: e.status,
-        updated_at_ms: e.updatedAtMs,
-      }));
-      const { error } = await ctx.client.rpc('upsert_tryout_room_answers_batch', {
-        p_answers: payload,
-      });
-      if (!error) usedSupabase = true;
-    } catch {
-      usedSupabase = false;
-    }
-  }
+  const payload = entries.map((e) => ({
+    room_code: normalizeTryoutRoomCode(e.roomCode),
+    session_epoch: e.sessionEpoch,
+    user_id: e.userId,
+    question_index: e.questionIndex,
+    question_id: e.questionId,
+    answer: e.answer,
+    status: e.status,
+    updated_at_ms: e.updatedAtMs,
+  }));
+  const batchRpc = await callSupabaseRpcWithFallback('upsert_tryout_room_answers_batch', {
+    p_answers: payload,
+  });
+  const usedSupabase = batchRpc.usedSupabase;
 
   const store = getStore();
   pruneStore(store);
@@ -278,20 +261,14 @@ export async function saveTryoutAnswersBatchServer(
     const latest = recomputeIfSubmitted(rec, epoch, uid);
     if (latest) {
       recomputedResult = latest;
-      if (ctx) {
-        try {
-          await ctx.client.rpc('save_tryout_room_submission', {
-            p_room_code: code,
-            p_session_epoch: epoch,
-            p_user_id: uid,
-            p_nickname: rec.submissions.get(`${epoch}:${uid}`)?.nickname || 'Pejuang',
-            p_duration_seconds: rec.submissions.get(`${epoch}:${uid}`)?.durationSeconds || 1,
-            p_result_json: latest,
-          });
-        } catch {
-          // Best-effort sync back to Supabase
-        }
-      }
+      await callSupabaseRpcWithFallback('save_tryout_room_submission', {
+        p_room_code: code,
+        p_session_epoch: epoch,
+        p_user_id: uid,
+        p_nickname: rec.submissions.get(`${epoch}:${uid}`)?.nickname || 'Pejuang',
+        p_duration_seconds: rec.submissions.get(`${epoch}:${uid}`)?.durationSeconds || 1,
+        p_result_json: latest,
+      });
     }
   }
 
@@ -399,34 +376,27 @@ export async function saveTryoutSubmissionServer(input: {
   const status = maybeFinalizeSession(rec, input.sessionEpoch);
   rec.updatedAtMs = Date.now();
 
-  let usedSupabase = false;
-  const ctx = getServerSupabase();
-  if (ctx) {
-    try {
-      await ctx.client.rpc('save_tryout_room_submission', {
-        p_room_code: code,
-        p_session_epoch: input.sessionEpoch,
-        p_user_id: input.userId,
-        p_nickname: input.nickname || 'Pejuang',
-        p_duration_seconds: Math.max(1, input.durationSeconds || 1),
-        p_result_json: authoritative,
-      });
-      if (rec.session.questionIds.length && rec.session.hostUserId) {
-        await ctx.client.rpc('save_tryout_room_session', {
-          p_room_code: code,
-          p_session_epoch: rec.session.sessionEpoch,
-          p_host_user_id: rec.session.hostUserId,
-          p_question_ids: rec.session.questionIds,
-          p_started_at_ms: rec.session.startedAtMs,
-          p_duration_seconds: rec.session.durationSeconds,
-          p_participants: rec.session.participants,
-          p_status: status,
-        });
-      }
-      usedSupabase = true;
-    } catch {
-      usedSupabase = false;
-    }
+  const subRpc = await callSupabaseRpcWithFallback('save_tryout_room_submission', {
+    p_room_code: code,
+    p_session_epoch: input.sessionEpoch,
+    p_user_id: input.userId,
+    p_nickname: input.nickname || 'Pejuang',
+    p_duration_seconds: Math.max(1, input.durationSeconds || 1),
+    p_result_json: authoritative,
+  });
+  let usedSupabase = subRpc.usedSupabase;
+  if (rec.session.questionIds.length && rec.session.hostUserId) {
+    const sessRpc = await callSupabaseRpcWithFallback('save_tryout_room_session', {
+      p_room_code: code,
+      p_session_epoch: rec.session.sessionEpoch,
+      p_host_user_id: rec.session.hostUserId,
+      p_question_ids: rec.session.questionIds,
+      p_started_at_ms: rec.session.startedAtMs,
+      p_duration_seconds: rec.session.durationSeconds,
+      p_participants: rec.session.participants,
+      p_status: status,
+    });
+    usedSupabase = usedSupabase || sessRpc.usedSupabase;
   }
 
   return { result: authoritative, status, persistence: usedSupabase ? 'supabase' : 'memory' };
@@ -442,76 +412,65 @@ export async function getTryoutRoomSyncServer(rawRoomCode: string): Promise<{
   let session: TryoutRoomSessionRecord | null = null;
   const answersByUser: Record<string, AnswerSlot[]> = {};
   const submissionsMap = new Map<string, TryoutSubmissionRecord>();
-  let usedSupabase = false;
-
-  const ctx = getServerSupabase();
-  if (ctx) {
-    try {
-      const { data, error } = await ctx.client.rpc('get_tryout_room_sync', {
-        p_room_code: code,
+  const syncRpc = await callSupabaseRpcWithFallback<{
+    session?: {
+      room_code: string;
+      session_epoch: string;
+      host_user_id: string;
+      question_ids: string[];
+      started_at_ms: number;
+      duration_seconds: number;
+      participants: TryoutParticipant[];
+      status: 'active' | 'revealed';
+    } | null;
+    answers?: Array<{
+      user_id: string;
+      question_index: number;
+      answer: string | null;
+      status: AnswerStatus;
+      updated_at_ms: number;
+    }>;
+    submissions?: Array<{
+      user_id: string;
+      nickname: string;
+      duration_seconds: number;
+      result_json: TryoutResult | null;
+      submitted_at: string;
+    }>;
+  }>('get_tryout_room_sync', { p_room_code: code });
+  const usedSupabase = syncRpc.usedSupabase;
+  if (usedSupabase && syncRpc.data && typeof syncRpc.data === 'object') {
+    const payload = syncRpc.data;
+    if (payload.session) {
+      session = {
+        roomCode: payload.session.room_code,
+        sessionEpoch: payload.session.session_epoch,
+        hostUserId: payload.session.host_user_id,
+        questionIds: Array.isArray(payload.session.question_ids) ? payload.session.question_ids : [],
+        startedAtMs: Number(payload.session.started_at_ms) || 0,
+        durationSeconds: Number(payload.session.duration_seconds) || 6000,
+        participants: Array.isArray(payload.session.participants) ? payload.session.participants : [],
+        status: payload.session.status === 'revealed' ? 'revealed' : 'active',
+        updatedAtMs: Date.now(),
+      };
+    }
+    for (const a of payload.answers ?? []) {
+      if (!answersByUser[a.user_id]) answersByUser[a.user_id] = [];
+      answersByUser[a.user_id].push({
+        questionIndex: a.question_index,
+        answer: a.answer,
+        status: a.status,
+        timeAnswered: Number(a.updated_at_ms) || undefined,
       });
-      if (!error && data && typeof data === 'object') {
-        usedSupabase = true;
-        const payload = data as {
-          session?: {
-            room_code: string;
-            session_epoch: string;
-            host_user_id: string;
-            question_ids: string[];
-            started_at_ms: number;
-            duration_seconds: number;
-            participants: TryoutParticipant[];
-            status: 'active' | 'revealed';
-          } | null;
-          answers?: Array<{
-            user_id: string;
-            question_index: number;
-            answer: string | null;
-            status: AnswerStatus;
-            updated_at_ms: number;
-          }>;
-          submissions?: Array<{
-            user_id: string;
-            nickname: string;
-            duration_seconds: number;
-            result_json: TryoutResult | null;
-            submitted_at: string;
-          }>;
-        };
-        if (payload.session) {
-          session = {
-            roomCode: payload.session.room_code,
-            sessionEpoch: payload.session.session_epoch,
-            hostUserId: payload.session.host_user_id,
-            questionIds: Array.isArray(payload.session.question_ids) ? payload.session.question_ids : [],
-            startedAtMs: Number(payload.session.started_at_ms) || 0,
-            durationSeconds: Number(payload.session.duration_seconds) || 6000,
-            participants: Array.isArray(payload.session.participants) ? payload.session.participants : [],
-            status: payload.session.status === 'revealed' ? 'revealed' : 'active',
-            updatedAtMs: Date.now(),
-          };
-        }
-        for (const a of payload.answers ?? []) {
-          if (!answersByUser[a.user_id]) answersByUser[a.user_id] = [];
-          answersByUser[a.user_id].push({
-            questionIndex: a.question_index,
-            answer: a.answer,
-            status: a.status,
-            timeAnswered: Number(a.updated_at_ms) || undefined,
-          });
-        }
-        for (const s of payload.submissions ?? []) {
-          submissionsMap.set(s.user_id, {
-            userId: s.user_id,
-            nickname: s.nickname,
-            durationSeconds: s.duration_seconds,
-            result: s.result_json,
-            submittedAtMs: Date.parse(s.submitted_at) || Date.now(),
-          });
-        }
-      }
-    } catch {
-      usedSupabase = false;
+    }
+    for (const s of payload.submissions ?? []) {
+      submissionsMap.set(s.user_id, {
+        userId: s.user_id,
+        nickname: s.nickname,
+        durationSeconds: s.duration_seconds,
+        result: s.result_json,
+        submittedAtMs: Date.parse(s.submitted_at) || Date.now(),
+      });
     }
   }
 
