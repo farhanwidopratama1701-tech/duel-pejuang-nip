@@ -25,7 +25,7 @@ import {
 } from '@/lib/bossRaid';
 import { getOrCreateUserId } from '@/lib/gameLogic';
 import { parseExplanationSections } from '@/lib/studyReview';
-import RichMathText from './RichMathText';
+import RichMathText, { renderMathInline } from './RichMathText';
 import { FORMASI_TO_ROLE } from '@/lib/heroModels';
 import type { Formasi } from '@/lib/types';
 import { startOpenRoomPublisher, subscribeOpenRooms, type OpenRoomListing } from '@/lib/openRoomsSupabase';
@@ -958,7 +958,19 @@ export default function BossRaidView({
             <span className="rounded-full border border-sky-400/30 bg-sky-500/10 px-3 py-1 text-[10px] font-black uppercase text-sky-200">{activeQuestion.moduleSlug ?? activeQuestion.kategori}</span>
             <span className="text-[10px] font-black uppercase tracking-wider text-amber-200">Jawaban benar = serang</span>
           </div>
-          <h2 className="whitespace-pre-line text-sm font-extrabold leading-relaxed text-white sm:text-base">{activeQuestion.pertanyaan}</h2>
+          <div className="text-sm font-extrabold leading-relaxed text-white sm:text-base">
+            <RichMathText text={activeQuestion.pertanyaan} />
+          </div>
+          {activeQuestion.imageSrc && (
+            <div className="mt-3 overflow-hidden rounded-xl border border-slate-700 bg-slate-950/50">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={activeQuestion.imageSrc}
+                alt={activeQuestion.imageAlt || `Gambar soal ${activeQuestion.id}`}
+                className="block max-h-72 w-full object-contain"
+              />
+            </div>
+          )}
           <div className="mt-4 grid gap-2 sm:grid-cols-2">
             {(Object.entries(activeQuestion.pilihan) as [string, string][]).filter(([, text]) => Boolean(text?.trim())).map(([key, text]) => {
               const correct = correctKeys.some((item) => item === key);
@@ -975,7 +987,7 @@ export default function BossRaidView({
               return (
                 <button key={key} type="button" disabled={Boolean(selectedOption) || isResolved || myHp <= 0} onClick={() => submitAnswer(key)} className={`flex min-h-11 items-center gap-3 rounded-xl border px-3 py-2 text-left text-xs font-bold transition disabled:cursor-default ${style}`}>
                   <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-lg border border-current/20 text-[10px] font-black">{key}</span>
-                  <span>{text}</span>
+                  <span>{renderMathInline(text, `br-${activeQuestion.id}-${key}`)}</span>
                 </button>
               );
             })}

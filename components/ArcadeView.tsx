@@ -20,7 +20,7 @@ import {
 } from 'lucide-react';
 import type { Formasi, Question } from '@/lib/types';
 import { parseExplanationSections } from '@/lib/studyReview';
-import RichMathText from './RichMathText';
+import RichMathText, { renderMathInline } from './RichMathText';
 import BossRaidView from './BossRaidView';
 import {
   ARCADE_GAME_INFO,
@@ -717,9 +717,9 @@ export default function ArcadeView({
             </span>
           )}
         </div>
-        <h2 className="whitespace-pre-line text-base font-extrabold leading-relaxed text-white sm:text-lg">
-          {currentPrompt.text}
-        </h2>
+        <div className="text-base font-extrabold leading-relaxed text-white sm:text-lg">
+          <RichMathText text={currentPrompt.text} />
+        </div>
         <div className="mt-5 grid gap-2">
           {currentPrompt.options.map((option) => {
             const isSelected = session.selectedKey === option.key;
@@ -742,7 +742,7 @@ export default function ArcadeView({
                 <span className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-lg border border-current/20 bg-black/15 text-xs font-black">
                   {option.key}
                 </span>
-                <span className="leading-relaxed">{option.text}</span>
+                <span className="leading-relaxed">{renderMathInline(option.text, `arc-${currentPrompt.id}-${option.key}`)}</span>
               </button>
             );
           })}

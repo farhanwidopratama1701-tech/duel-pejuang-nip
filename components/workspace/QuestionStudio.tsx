@@ -4,6 +4,7 @@ import { useEffect, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { Download, FileUp, Plus } from 'lucide-react';
 import WorkspaceFrame from './WorkspaceFrame';
+import RichMathText from '../RichMathText';
 import { downloadWorkspaceFile } from '@/lib/studyWorkspace';
 
 const sections = [
@@ -187,9 +188,16 @@ export default function QuestionStudio({ initialSection }: { initialSection?: st
         {data.drafts.map((d, i) => <details key={d.id} className="border-b border-line py-3">
           <summary className="cursor-pointer text-sm font-bold">{i + 1}. {d.kategori} · {d.pertanyaan || 'Tanpa pertanyaan'}</summary>
           <div className="mt-3 space-y-2 text-sm">
+            <RichMathText text={d.pertanyaan} />
             {d.imageSrc && <img src={d.imageSrc} alt="Gambar soal" className="max-h-56" />}
-            {Object.entries(d.pilihan).map(([k, v]) => <p key={k}>{k}. {v}</p>)}
-            <p className="font-bold">Kunci {d.jawaban}</p><p>{d.pembahasan}</p>
+            {Object.entries(d.pilihan).map(([k, v]) => (
+              <div key={k} className="flex gap-1.5">
+                <span className="font-bold">{k}.</span>
+                <RichMathText text={v} />
+              </div>
+            ))}
+            <p className="font-bold">Kunci {d.jawaban}</p>
+            <RichMathText text={d.pembahasan} />
           </div>
         </details>)}
         {!data.drafts.length && <p className="text-sm">Belum ada draf. Impor JSON atau buat soal melalui pemeriksaan.</p>}

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import RichMathText, { renderMathInline } from '@/components/RichMathText';
+import { FiguralOptionText } from '@/components/FiguralVisual';
 import questionsData from '@/data/questions.json';
 import type { Question } from '@/lib/types';
 
@@ -52,5 +53,12 @@ describe('RichMathText & normalized question bank quality', () => {
     const fallbackHtml = renderToStaticMarkup(React.createElement('span', null, renderMathInline('5 ¹ 4 + 1 ² 3', 'f')));
     expect(fallbackHtml).toContain('aria-label="1 per 4"');
     expect(fallbackHtml).toContain('aria-label="2 per 3"');
+
+    const optHtml = renderToStaticMarkup(
+      React.createElement(FiguralOptionText, { text: '1 2/3 + 2akar2 + x^2', subkategori: 'Operasi Pecahan', theme: 'light' })
+    );
+    expect(optHtml).toContain('aria-label="2 per 3"');
+    expect(optHtml).toContain('aria-label="akar pangkat 2 dari 2"');
+    expect(optHtml).toContain('<sup');
   });
 });

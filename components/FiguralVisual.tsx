@@ -1,5 +1,6 @@
 'use client';
 
+import { renderMathInline } from './RichMathText';
 import {
   FIGURAL_PROMPT_SPECS,
   isFiguralSubcategory,
@@ -545,12 +546,12 @@ export function FiguralDiagram({ questionId, theme = 'light' }: FiguralDiagramPr
  */
 export function FiguralOptionText({ text, subkategori, theme = 'light' }: FiguralOptionTextProps) {
   if (!isFiguralSubcategory(subkategori)) {
-    return <>{text}</>;
+    return <>{renderMathInline(text, 'fo')}</>;
   }
 
   const { symbols, caption } = parseOptionSymbols(text);
   if (symbols.length === 0) {
-    return <>{text}</>;
+    return <>{renderMathInline(text, 'fo')}</>;
   }
 
   const stroke = theme === 'dark' ? '#e2e8f0' : '#0f172a';
@@ -562,7 +563,7 @@ export function FiguralOptionText({ text, subkategori, theme = 'light' }: Figura
       <span className="inline-flex items-center gap-1">
         {symbols.map((sym, idx) => renderSingleSvgSymbol(sym, 20, stroke, fill, emptyFill, idx))}
       </span>
-      {caption && <span>{caption}</span>}
+      {caption && <span>{renderMathInline(caption, 'foc')}</span>}
     </span>
   );
 }
