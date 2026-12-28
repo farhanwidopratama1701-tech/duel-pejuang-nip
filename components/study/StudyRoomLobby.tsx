@@ -85,6 +85,7 @@ import {
   removeSpecificTracksFromPeer,
 } from '@/lib/webrtcMedia';
 import { claimAudioShareRoute, releaseAudioShareRoute } from '@/lib/audioShareRoute';
+import ConnectionAlertBanner from '@/components/shared/ConnectionAlertBanner';
 import { clearRoomRecovery, readRoomRecovery, requestedRoomRecovery, saveRoomRecovery, type StudyRecovery } from '@/lib/roomRecovery';
 import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
 import { parseExplanationSections } from '@/lib/studyReview';
@@ -93,6 +94,7 @@ import QuestionSourceStatus from '../QuestionSourceStatus';
 import {
   subscribeOpenRooms,
   startOpenRoomPublisher,
+  fetchOpenRoomsFromServer,
   fetchRoomDirectoryEntry,
   syncRoomDirectoryAction,
   broadcastOpenRoomClosed,
@@ -1072,6 +1074,12 @@ export default function StudyRoomLobby({
   const reconnectRoomChannel = useCallback(async (opts?: { manual?: boolean }) => {
     const code = roomCodeRef.current;
     if (!supabase || !code || modeRef.current === 'choose' || intentionalExitRef.current) return;
+    if (opts?.manual && typeof navigator !== 'undefined' && !navigator.onLine) {
+      dispatchConnectionEvent({ type: 'BROWSER_OFFLINE' });
+      setError('Perangkat masih offline. Nyalakan Wi-Fi atau data seluler, lalu tekan Refresh Jaringan lagi.');
+      return;
+    }
+    if (reconnectingRef.current) return;
     if (opts?.manual) {
       if (reconnectTimerRef.current !== null) {
         window.clearTimeout(reconnectTimerRef.current);
@@ -1087,6 +1095,21 @@ export default function StudyRoomLobby({
     const seq = ++reconnectSeqRef.current;
     reconnectingRef.current = true;
     dispatchConnectionEvent({ type: 'RECONNECT_START' });
+
+    // Stop reconnect loop immediately if the server says this room was dissolved.
+    const dirCheck = await fetchRoomDirectoryEntry('study', code).catch(() => null);
+    if (seq !== reconnectSeqRef.current || intentionalExitRef.current) {
+      reconnectingRef.current = false;
+      return;
+    }
+    if (dirCheck?.status === 'dissolved') {
+      reconnectingRef.current = false;
+      purgeClosedRoom('study', code);
+      clearRoomRecovery('study', code);
+      dispatchConnectionEvent({ type: 'CHANNEL_LOST' });
+      setError('Room sudah ditutup oleh host.');
+      return;
+    }
 
     const authCheck = await refreshRealtimeAuthForReconnect();
     if (!authCheck.ok) {
@@ -1196,6 +1219,17 @@ export default function StudyRoomLobby({
             reconnectAttemptRef.current = 0;
             setReconnectAttempt(0);
             reconnectingRef.current = false;
+            setError((prev) =>
+              prev.includes('CLOSED') ||
+              prev.includes('CHANNEL_ERROR') ||
+              prev.includes('TIMED_OUT') ||
+              prev.includes('Gagal tersambung') ||
+              prev.includes('terputus') ||
+              prev.includes('offline') ||
+              prev.includes('Host sedang')
+                ? ''
+                : prev
+            );
             dispatchConnectionEvent({ type: 'HANDSHAKE_OK' });
             // Re-pull any active mic/music/screen-share tracks after network recovery or mobile wake.
             void nextChannel.send({
@@ -3603,12 +3637,22 @@ export default function StudyRoomLobby({
         </div>
 
         {error && (
-          <div
-            role="alert"
-            className="rounded-[16px] border border-danger/30 bg-danger-soft px-4 py-3 text-xs sm:text-sm font-semibold text-on-danger-soft"
-          >
-            {error}
-          </div>
+          <ConnectionAlertBanner
+            sticky
+            message={error}
+            status={roomRealtimeStatus}
+            onRefresh={() => {
+              const targetCode = (roomCodeRef.current || joinInput || '').trim().toUpperCase();
+              if (targetCode) {
+                setError('');
+                handleJoin(targetCode);
+              } else {
+                setError('');
+                void fetchOpenRoomsFromServer('study');
+              }
+            }}
+            onDismiss={() => setError('')}
+          />
         )}
 
         {/* TAB 1: RUANG BELAJAR */}
@@ -4316,33 +4360,26 @@ export default function StudyRoomLobby({
         </div>
       </div>
 
-      {/* Room-level Error Alert (previously only shown in lobby picker!) */}
+      {/* Room-level Error Alert with sticky 44px Refresh Jaringan / Kembali ke Lobby button */}
       {error && (
-        <div
-          role="alert"
-          className="rounded-[16px] border border-danger/30 bg-danger-soft px-4 py-3 text-xs sm:text-sm font-semibold text-on-danger-soft flex items-start justify-between gap-3"
-        >
-          <span>{error}</span>
-          <div className="flex items-center gap-1.5 shrink-0">
-            {(hostOffline || roomRealtimeStatus !== 'connected') && (
-              <button
-                type="button"
-                onClick={() => void reconnectRoomChannel({ manual: true })}
-                className="inline-flex items-center gap-1 rounded-full bg-danger/15 px-2.5 py-1 text-[11px] font-bold text-on-danger-soft hover:bg-danger/25 cursor-pointer"
-              >
-                <RefreshCw className="w-3 h-3" /> Sambungkan Ulang
-              </button>
-            )}
-            <button
-              type="button"
-              onClick={() => setError('')}
-              aria-label="Tutup pesan error"
-              className="shrink-0 p-0.5 rounded-full hover:bg-danger/15 cursor-pointer"
-            >
-              <X className="w-4 h-4" />
-            </button>
-          </div>
-        </div>
+        <ConnectionAlertBanner
+          sticky
+          message={error}
+          status={hostOffline && !isHost ? 'disconnected' : roomRealtimeStatus}
+          attempt={reconnectAttempt}
+          busy={roomRealtimeStatus === 'reconnecting' || roomRealtimeStatus === 'syncing'}
+          onRefresh={() => void reconnectRoomChannel({ manual: true })}
+          onBackToLobby={() => {
+            const code = roomCodeRef.current;
+            if (code) clearRoomRecovery('study', code);
+            resetStudyMixState();
+            roomCodeRef.current = '';
+            setRoomCode('');
+            setError('');
+            setMode('choose');
+          }}
+          onDismiss={() => setError('')}
+        />
       )}
 
       {/* Shared View Stage — NO hall-of-mirrors self-preview for Host! */}

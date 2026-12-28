@@ -13,6 +13,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X, AlertCircle, Globe, Lock } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
 import { refreshRealtimeAuthForReconnect } from '@/lib/realtimeRecovery';
+import ConnectionAlertBanner from '@/components/shared/ConnectionAlertBanner';
 import {
   subscribeOpenRooms,
   startOpenRoomPublisher,
@@ -516,7 +517,12 @@ export default function TryoutRoomLobby({
             return;
           }
           setMode('waiting');
-        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
+          if (subscribed) {
+            setWaitingConnStatus('disconnected');
+            setError(`Koneksi room tryout terputus (${status}). Menyambungkan ulang atau tekan Refresh Jaringan.`);
+            return;
+          }
           subscribed = true;
           clearPendingTimeout();
           if (supabase) void supabase.removeChannel(channel).catch(() => {});
@@ -524,7 +530,7 @@ export default function TryoutRoomLobby({
           channelRef.current = null;
           actionLockRef.current = false;
           setIsCreating(false);
-          setError('Gagal membuat room tryout. Coba ulangi beberapa saat lagi.');
+          setError(`Gagal membuat room tryout (${status}). Periksa jaringan lalu tekan Refresh Jaringan.`);
         }
       });
   };
@@ -828,17 +834,23 @@ export default function TryoutRoomLobby({
             channel.send({ type: 'broadcast', event: 'exam_resume_request', payload: { userId: uid } });
             void resumeFromServerFallback();
           }
-        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
+          if (joined) {
+            setWaitingConnStatus('disconnected');
+            setError(`Koneksi room tryout terputus (${status}). Menyambungkan ulang atau tekan Refresh Jaringan.`);
+            return;
+          }
           void resumeFromServerFallback().then((resumed) => {
             if (resumed || joined) return;
             joined = true;
             clearPendingTimeout();
-            channel.unsubscribe();
+            if (supabase) void supabase.removeChannel(channel).catch(() => {});
+            else void channel.unsubscribe();
             channelRef.current = null;
             actionLockRef.current = false;
             setIsJoining(false);
             setMode('choose');
-            setError('Gagal terhubung ke room tryout. Periksa jaringan lalu coba lagi.');
+            setError(`Gagal tersambung ke room tryout (${status}). Periksa jaringan lalu tekan Refresh Jaringan.`);
           });
         }
       });
@@ -1145,10 +1157,22 @@ export default function TryoutRoomLobby({
             </div>
           )}
           {error && (
-            <div role="alert" className="bg-rose-500/15 border border-rose-500/40 rounded-2xl p-3 text-xs sm:text-sm font-bold text-rose-200 flex items-start gap-2">
-              <AlertCircle className="w-4 h-4 text-rose-400 flex-shrink-0 mt-0.5" />
-              <span className="flex-1">{error}</span>
-            </div>
+            <ConnectionAlertBanner
+              sticky
+              variant="dark"
+              message={error}
+              status={waitingConnStatus}
+              onRefresh={() => {
+                const target = (joinInput || '').trim().toUpperCase();
+                if (target) {
+                  setError('');
+                  handleJoinRoom(target);
+                } else {
+                  setError('');
+                }
+              }}
+              onDismiss={() => setError('')}
+            />
           )}
 
           {/* Info cara kerja */}
@@ -1431,10 +1455,61 @@ export default function TryoutRoomLobby({
 
       <div className="max-w-xl mx-auto px-4 py-4 pb-6 flex flex-col gap-4">
         {error && (
-          <div role="alert" className="bg-rose-500/15 border border-rose-500/40 rounded-2xl p-3 text-xs sm:text-sm font-bold text-rose-200 flex items-start gap-2">
-            <AlertCircle className="w-4 h-4 text-rose-400 flex-shrink-0 mt-0.5" />
-            <span className="flex-1">{error}</span>
-          </div>
+          <ConnectionAlertBanner
+            sticky
+            variant="dark"
+            message={error}
+            status={waitingConnStatus}
+            busy={waitingConnStatus === 'reconnecting'}
+            onRefresh={() => {
+              if (typeof navigator !== 'undefined' && !navigator.onLine) {
+                setWaitingConnStatus('disconnected');
+                setError('Perangkat masih offline. Nyalakan Wi-Fi atau data seluler, lalu tekan Refresh Jaringan lagi.');
+                return;
+              }
+              if (waitingReconnectBusyRef.current) return;
+              waitingReconnectBusyRef.current = true;
+              setWaitingConnStatus('reconnecting');
+              void (async () => {
+                try {
+                  await refreshRealtimeAuthForReconnect().catch(() => {});
+                  const entry = await fetchRoomDirectoryEntry('tryout', roomCode);
+                  if (entry?.status === 'dissolved') {
+                    purgeClosedRoom('tryout', roomCode);
+                    setError('Room ini sudah dibubarkan oleh host.');
+                    setWaitingConnStatus('disconnected');
+                    return;
+                  }
+                  const ch = channelRef.current;
+                  if (ch) {
+                    const chState = (ch as { state?: string }).state;
+                    if (chState !== 'joined') ch.subscribe();
+                  }
+                  if (entry) {
+                    applyServerDirectoryEntry(entry);
+                    setError('');
+                    setWaitingConnStatus('connected');
+                  } else {
+                    setWaitingConnStatus('disconnected');
+                    setError('Belum bisa terhubung ke server room. Tekan Refresh Jaringan lagi.');
+                  }
+                } finally {
+                  waitingReconnectBusyRef.current = false;
+                }
+              })();
+            }}
+            onBackToLobby={() => {
+              if (channelRef.current) {
+                if (supabase) void supabase.removeChannel(channelRef.current).catch(() => {});
+                else void channelRef.current.unsubscribe();
+                channelRef.current = null;
+              }
+              setRoomCode('');
+              setError('');
+              setMode('choose');
+            }}
+            onDismiss={() => setError('')}
+          />
         )}
 
         {/* Kode room */}
