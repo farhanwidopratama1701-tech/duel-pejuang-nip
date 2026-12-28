@@ -19,6 +19,14 @@ import {
   type StudyConnectionStatus,
 } from '@/lib/studyRoomSync';
 import {
+  classifyRecoveryError,
+  createInitialDiagnostics,
+  formatDiagnosticHint,
+  recordDiagnosticTransition,
+  refreshRealtimeAuthForReconnect,
+  type RecoveryDiagnostics,
+} from '@/lib/realtimeRecovery';
+import {
   enqueueTryoutAnswer,
   fetchTryoutRoomSync,
   getPendingTryoutAnswers,
@@ -158,12 +166,14 @@ export default function TryoutRoomExamView({
 
   const [connectionStatus, setConnectionStatus] = useState<StudyConnectionStatus>('connecting');
   const [reconnectAttempt, setReconnectAttempt] = useState(0);
+  const [diagHint, setDiagHint] = useState('');
   const [pendingAnswerCount, setPendingAnswerCount] = useState(
     () => getPendingTryoutAnswers(roomCode, initialEpoch).length
   );
   const [hostOffline, setHostOffline] = useState(false);
 
   const connectionStatusRef = useRef<StudyConnectionStatus>('connecting');
+  const diagRef = useRef<RecoveryDiagnostics>(createInitialDiagnostics('tryout-room', roomCode));
   const channelRef = useRef<RealtimeChannel | null>(channel);
   const participantsRef = useRef(participants);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -211,12 +221,21 @@ export default function TryoutRoomExamView({
     onFinishRef.current = onFinish;
   }, [onFinish]);
 
-  const dispatchConnectionEvent = useCallback((event: ConnectionTransitionEvent) => {
+  const dispatchConnectionEvent = useCallback((event: ConnectionTransitionEvent, reason?: string) => {
     const next = reduceStudyConnectionStatus(connectionStatusRef.current, event);
+    const classified = reason ? classifyRecoveryError(reason) : undefined;
+    diagRef.current = recordDiagnosticTransition(diagRef.current, {
+      status: next,
+      attempt: next === 'connected' ? 0 : reconnectAttemptRef.current,
+      reason: reason ?? event.type,
+      errorKind: classified?.kind,
+      lastError: next === 'connected' ? '' : (classified?.message ?? undefined),
+    });
     if (next !== connectionStatusRef.current) {
       connectionStatusRef.current = next;
       setConnectionStatus(next);
     }
+    setDiagHint(formatDiagnosticHint(diagRef.current));
   }, []);
 
   const persistRecovery = useCallback((submittedOverride?: boolean) => {
@@ -475,8 +494,13 @@ export default function TryoutRoomExamView({
         if (channelRef.current !== ch) return;
         const pres = ch.presenceState() as Record<string, Array<{ userId?: string; isHost?: boolean }>>;
         const hasHost = Object.values(pres).some((metas) => metas.some((m) => m.isHost));
-        if (!hasHost && !isHost) {
-          setHostOffline(true);
+        if (!hasHost) {
+          if (isHost) {
+            dispatchConnectionEvent({ type: 'CHANNEL_LOST' }, 'Presence host terputus');
+            scheduleReconnectRef.current?.();
+          } else {
+            setHostOffline(true);
+          }
         }
       })
       .on('broadcast', { event: 'exam_resume_request' }, () => {
@@ -552,6 +576,23 @@ export default function TryoutRoomExamView({
     reconnectingRef.current = true;
     dispatchConnectionEvent({ type: 'RECONNECT_START' });
 
+    const authCheck = await refreshRealtimeAuthForReconnect();
+    if (!authCheck.ok) {
+      diagRef.current = recordDiagnosticTransition(diagRef.current, {
+        status: 'disconnected',
+        errorKind: authCheck.errorKind,
+        lastError: authCheck.errorMessage,
+        reason: authCheck.errorMessage,
+      });
+      setDiagHint(formatDiagnosticHint(diagRef.current));
+    } else if (authCheck.refreshed) {
+      diagRef.current = recordDiagnosticTransition(diagRef.current, {
+        status: 'reconnecting',
+        authRefreshedAtMs: Date.now(),
+        reason: 'Token auth diperbarui sebelum rejoin',
+      });
+    }
+
     const old = channelRef.current;
     channelRef.current = null;
     if (old) {
@@ -623,6 +664,13 @@ export default function TryoutRoomExamView({
     const attempt = reconnectAttemptRef.current + 1;
     reconnectAttemptRef.current = attempt;
     setReconnectAttempt(attempt);
+    diagRef.current = recordDiagnosticTransition(diagRef.current, {
+      status: 'reconnecting',
+      attempt,
+      nextRetryAtMs: Date.now() + delay,
+      reason: 'Menjadwalkan reconnect otomatis',
+    });
+    setDiagHint(formatDiagnosticHint(diagRef.current));
     reconnectTimerRef.current = setTimeout(() => {
       reconnectTimerRef.current = null;
       if (typeof navigator !== 'undefined' && !navigator.onLine) {
@@ -897,6 +945,11 @@ export default function TryoutRoomExamView({
               />
               {statusLabel}
             </span>
+            {diagHint && connectionStatus !== 'connected' && (
+              <span className="hidden sm:inline text-[10px] text-ink-2 truncate max-w-[240px]" title={diagHint}>
+                {diagHint}
+              </span>
+            )}
             {(connectionStatus !== 'connected' || pendingAnswerCount > 0 || (hostOffline && !isHost)) && (
               <button
                 type="button"

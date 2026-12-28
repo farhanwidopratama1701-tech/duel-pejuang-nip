@@ -196,7 +196,8 @@ export default function TryoutRoomLobby({
     let subscribed = false;
     connectTimeoutRef.current = setTimeout(() => {
       if (!subscribed) {
-        channel.unsubscribe();
+        if (supabase) void supabase.removeChannel(channel).catch(() => {});
+        else void channel.unsubscribe();
         channelRef.current = null;
         actionLockRef.current = false;
         setIsCreating(false);
@@ -267,7 +268,8 @@ export default function TryoutRoomLobby({
         } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
           subscribed = true;
           clearPendingTimeout();
-          channel.unsubscribe();
+          if (supabase) void supabase.removeChannel(channel).catch(() => {});
+          else void channel.unsubscribe();
           channelRef.current = null;
           actionLockRef.current = false;
           setIsCreating(false);

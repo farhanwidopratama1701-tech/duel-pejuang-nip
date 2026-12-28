@@ -29,7 +29,10 @@ export function refreshAuthSessionAfterInactivity(): Promise<void> {
     const { data, error } = await supabase.auth.getSession();
     if (error || !data.session) return;
 
-    const { error: refreshError } = await supabase.auth.refreshSession();
+    const { data: refreshed, error: refreshError } = await supabase.auth.refreshSession();
+    if (!refreshError && refreshed.session?.access_token) {
+      supabase.realtime.setAuth(refreshed.session.access_token);
+    }
     if (refreshError && /expired|invalid.*refresh|refresh.*token|session/i.test(refreshError.message)) {
       await supabase.auth.signOut({ scope: 'local' }).catch(() => {});
     }

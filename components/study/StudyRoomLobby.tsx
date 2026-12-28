@@ -34,6 +34,14 @@ import type { RealtimeChannel } from '@supabase/supabase-js';
 import type { Kategori, Question } from '@/lib/types';
 import { getQuestionSourceId, type MixSelection } from '@/lib/studyQuestionMix';
 import { loadSkdOverview, lookupQuestions, selectRoomSkd, type SkdOverview } from '@/lib/skdClient';
+import {
+  classifyRecoveryError,
+  createInitialDiagnostics,
+  formatDiagnosticHint,
+  recordDiagnosticTransition,
+  refreshRealtimeAuthForReconnect,
+  type RecoveryDiagnostics,
+} from '@/lib/realtimeRecovery';
 import { scoreStudyDiscussion, type StudyAnswers } from '@/lib/studyDiscussionScore';
 import {
   clearStudyDrafts,
@@ -231,11 +239,13 @@ export default function StudyRoomLobby({
   const [busyRequestId, setBusyRequestId] = useState('');
   const [roomRealtimeStatus, setRoomRealtimeStatus] = useState<StudyConnectionStatus>('connecting');
   const [reconnectAttempt, setReconnectAttempt] = useState(0);
+  const [diagHint, setDiagHint] = useState('');
   const [pendingAnswerCount, setPendingAnswerCount] = useState(0);
   const [hostOffline, setHostOffline] = useState(false);
   const [myStudyUserId, setMyStudyUserId] = useState('');
   const roomRealtimeStatusRef = useRef<StudyConnectionStatus>('connecting');
   const heartbeatFailuresRef = useRef(0);
+  const diagRef = useRef<RecoveryDiagnostics>(createInitialDiagnostics('study', ''));
 
   const channelRef = useRef<RealtimeChannel | null>(null);
   const chatIdRef = useRef(0);
@@ -815,12 +825,21 @@ export default function StudyRoomLobby({
     }
   }, []);
 
-  const dispatchConnectionEvent = useCallback((event: ConnectionTransitionEvent) => {
+  const dispatchConnectionEvent = useCallback((event: ConnectionTransitionEvent, reason?: string) => {
     const next = reduceStudyConnectionStatus(roomRealtimeStatusRef.current, event);
+    const classified = reason ? classifyRecoveryError(reason) : undefined;
+    diagRef.current = recordDiagnosticTransition(diagRef.current, {
+      status: next,
+      attempt: next === 'connected' ? 0 : reconnectAttemptRef.current,
+      reason: reason ?? event.type,
+      errorKind: classified?.kind,
+      lastError: next === 'connected' ? '' : (classified?.message ?? undefined),
+    });
     if (next !== roomRealtimeStatusRef.current) {
       roomRealtimeStatusRef.current = next;
       setRoomRealtimeStatus(next);
     }
+    setDiagHint(formatDiagnosticHint(diagRef.current));
   }, []);
 
   const syncFromServer = useCallback(async (codeOverride?: string): Promise<boolean> => {
@@ -966,6 +985,23 @@ export default function StudyRoomLobby({
     const seq = ++reconnectSeqRef.current;
     reconnectingRef.current = true;
     dispatchConnectionEvent({ type: 'RECONNECT_START' });
+
+    const authCheck = await refreshRealtimeAuthForReconnect();
+    if (!authCheck.ok) {
+      diagRef.current = recordDiagnosticTransition(diagRef.current, {
+        status: 'disconnected',
+        errorKind: authCheck.errorKind,
+        lastError: authCheck.errorMessage,
+        reason: authCheck.errorMessage,
+      });
+      setDiagHint(formatDiagnosticHint(diagRef.current));
+    } else if (authCheck.refreshed) {
+      diagRef.current = recordDiagnosticTransition(diagRef.current, {
+        status: 'reconnecting',
+        authRefreshedAtMs: Date.now(),
+        reason: 'Token auth diperbarui sebelum rejoin',
+      });
+    }
 
     const oldChannel = channelRef.current;
     channelRef.current = null;
@@ -3740,6 +3776,11 @@ export default function StudyRoomLobby({
                 }`} />
                 {getConnectionStatusLabel(roomRealtimeStatus, pendingAnswerCount, { attempt: reconnectAttempt, hostOffline, isHost })}
               </p>
+              {diagHint && roomRealtimeStatus !== 'connected' && (
+                <span className="text-[10px] text-ink-2 truncate max-w-[260px]" title={diagHint}>
+                  {diagHint}
+                </span>
+              )}
               {(roomRealtimeStatus !== 'connected' || pendingAnswerCount > 0 || (hostOffline && !isHost)) && (
                 <button
                   type="button"
