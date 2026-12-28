@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { RefreshCw } from 'lucide-react';
 import type { View } from '@/lib/gameState';
 import {
   APP_UPDATE_RESUME_KEY,
@@ -31,6 +32,7 @@ function readStudyLocation(): StudyResumeLocation | undefined {
 
 export default function AppUpdateManager({ view }: AppUpdateManagerProps) {
   const runningVersionRef = useRef(process.env.NEXT_PUBLIC_APP_VERSION ?? '');
+  const [mismatchVersion, setMismatchVersion] = useState('');
 
   useEffect(() => {
     let active = true;
@@ -46,11 +48,18 @@ export default function AppUpdateManager({ view }: AppUpdateManagerProps) {
         const payload = (await response.json()) as { version?: unknown };
         if (typeof payload.version !== 'string' || !payload.version) return;
         if (!runningVersionRef.current) runningVersionRef.current = payload.version;
-        if (payload.version === runningVersionRef.current) return;
+        if (payload.version === runningVersionRef.current) {
+          setMismatchVersion('');
+          return;
+        }
 
         const study = view === 'study' ? readStudyLocation() : undefined;
         const isSafeStudyLocation = view !== 'study' || study?.safe === true;
-        if (!SAFE_VIEWS.has(view) || !isSafeStudyLocation) return;
+        if (!SAFE_VIEWS.has(view) || !isSafeStudyLocation) {
+          // Never force-reload mid-room or mid-exam, but warn HP/laptop clearly so versions match!
+          setMismatchVersion(payload.version);
+          return;
+        }
 
         const snapshot: AppUpdateResumeSnapshot = {
           version: 1,
@@ -80,6 +89,7 @@ export default function AppUpdateManager({ view }: AppUpdateManagerProps) {
     document.addEventListener('visibilitychange', onVisible);
     window.addEventListener('pageshow', onVisible);
     window.addEventListener('focus', onVisible);
+    window.addEventListener('online', onVisible);
 
     return () => {
       active = false;
@@ -87,8 +97,28 @@ export default function AppUpdateManager({ view }: AppUpdateManagerProps) {
       document.removeEventListener('visibilitychange', onVisible);
       window.removeEventListener('pageshow', onVisible);
       window.removeEventListener('focus', onVisible);
+      window.removeEventListener('online', onVisible);
     };
   }, [view]);
 
-  return null;
+  if (!mismatchVersion) return null;
+
+  return (
+    <div
+      role="status"
+      className="fixed bottom-3 left-3 right-3 z-[90] mx-auto flex max-w-md items-center justify-between gap-2 rounded-xl border border-amber-500/60 bg-amber-50 px-3 py-2.5 text-amber-950 shadow-lg"
+    >
+      <p className="text-[11px] font-bold leading-snug">
+        Versi aplikasi berbeda dengan server ({mismatchVersion.slice(0, 7)}). Perbarui agar sinkronisasi HP &amp; laptop cocok.
+      </p>
+      <button
+        type="button"
+        onClick={() => window.location.reload()}
+        className="inline-flex min-h-[40px] shrink-0 touch-manipulation items-center gap-1 rounded-lg bg-amber-500 px-3 py-1.5 text-[11px] font-black text-slate-950 cursor-pointer"
+      >
+        <RefreshCw className="h-3.5 w-3.5" />
+        Update
+      </button>
+    </div>
+  );
 }

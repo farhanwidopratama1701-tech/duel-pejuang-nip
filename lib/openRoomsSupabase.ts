@@ -1,4 +1,5 @@
 import { supabase } from './supabase';
+import { refreshRealtimeAuthForReconnect } from './realtimeRecovery';
 import type { BattleMode, BotDifficulty } from './types';
 
 export type OpenRoomKind = 'arena' | 'tryout' | 'boss-raid' | 'study';
@@ -434,13 +435,19 @@ export function subscribeOpenRooms(
       wasHidden = false;
       sharedChannelReconnecting = true;
       sharedChannelSubscribed = false;
-      void channel.unsubscribe().finally(() => {
+      void (async () => {
+        await refreshRealtimeAuthForReconnect().catch(() => {});
+        try {
+          await channel.unsubscribe();
+        } catch {
+          // Ignore unsubscribe errors on dead mobile sockets
+        }
         if (channel !== sharedChannel || sharedChannelRefCount === 0) {
           sharedChannelReconnecting = false;
           return;
         }
         channel.subscribe((status) => handleOpenRoomsChannelStatus(channel, status));
-      });
+      })();
     }
     void fetchOpenRoomsFromServer(kindFilter).finally(emitRooms);
   };

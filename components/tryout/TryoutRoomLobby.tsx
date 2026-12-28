@@ -12,6 +12,7 @@ import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X, AlertCircle, Globe, Lock } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
+import { refreshRealtimeAuthForReconnect } from '@/lib/realtimeRecovery';
 import {
   subscribeOpenRooms,
   startOpenRoomPublisher,
@@ -89,6 +90,9 @@ export default function TryoutRoomLobby({
   const [isTogglingReady, setIsTogglingReady] = useState(false);
   const [showHostLeaveModal, setShowHostLeaveModal] = useState(false);
   const [showDissolveConfirm, setShowDissolveConfirm] = useState(false);
+  const [waitingConnStatus, setWaitingConnStatus] = useState<'connected' | 'reconnecting' | 'disconnected'>('connected');
+  const waitingReconnectBusyRef = useRef(false);
+  const autoResumingExamRef = useRef(false);
   const [roomExamMode, setRoomExamMode] = useState<TryoutMode>('full');
   const durationSeconds = TRYOUT_MODE_INFO[roomExamMode].durationSeconds;
   const expectedQuestionCount = TRYOUT_MODE_INFO[roomExamMode].composition.TOTAL;
@@ -249,27 +253,100 @@ export default function TryoutRoomLobby({
 
   useEffect(() => {
     if (mode !== 'waiting' || !roomCode) return;
-    const poll = () => {
-      void fetchRoomDirectoryEntry('tryout', roomCode).then((entry) => {
-        if (entry) applyServerDirectoryEntry(entry);
-      });
+    let cancelled = false;
+    autoResumingExamRef.current = false;
+
+    const tryAutoEnterActiveExam = async () => {
+      if (cancelled || autoResumingExamRef.current || handingOffChannelRef.current || !channelRef.current) return;
+      autoResumingExamRef.current = true;
+      try {
+        const sync = await fetchTryoutRoomSync(roomCode);
+        const sess = sync.session;
+        if (!sess || !sess.questionIds.length || !sess.startedAtMs || (sess as { dissolved?: boolean }).dissolved) {
+          autoResumingExamRef.current = false;
+          return;
+        }
+        const qs = await lookupQuestions(sess.questionIds);
+        const byId = new Map(toTryoutQuestions(qs).map((q) => [q.id, q]));
+        const selected = sess.questionIds.flatMap((id) => (byId.has(id) ? [byId.get(id)!] : []));
+        if (selected.length !== sess.questionIds.length || !channelRef.current || cancelled) {
+          autoResumingExamRef.current = false;
+          return;
+        }
+        handingOffChannelRef.current = true;
+        onStartExam(
+          selected,
+          roomCode,
+          channelRef.current,
+          myUserIdRef.current || getStableTryoutUserId(getOrCreateUserId()),
+          sess.hostUserId === myUserIdRef.current,
+          sess.participants.length ? sess.participants : participantsRef.current,
+          sess.startedAtMs,
+          sess.durationSeconds
+        );
+      } catch {
+        autoResumingExamRef.current = false;
+      }
     };
+
+    const poll = async () => {
+      if (cancelled) return;
+      if (typeof navigator !== 'undefined' && !navigator.onLine) {
+        setWaitingConnStatus('disconnected');
+        return;
+      }
+      const ch = channelRef.current;
+      const chState = ch ? (ch as { state?: string }).state : 'closed';
+      if (ch && chState !== 'joined' && !waitingReconnectBusyRef.current) {
+        waitingReconnectBusyRef.current = true;
+        setWaitingConnStatus('reconnecting');
+        try {
+          await refreshRealtimeAuthForReconnect().catch(() => {});
+          if (!cancelled && channelRef.current === ch) {
+            ch.subscribe();
+          }
+        } finally {
+          waitingReconnectBusyRef.current = false;
+        }
+      }
+      const entry = await fetchRoomDirectoryEntry('tryout', roomCode);
+      if (cancelled) return;
+      if (!entry) {
+        setWaitingConnStatus('disconnected');
+        return;
+      }
+      applyServerDirectoryEntry(entry);
+      if (entry.status === 'active' && !isStartingExam) {
+        void tryAutoEnterActiveExam();
+        return;
+      }
+      const latestState = channelRef.current ? (channelRef.current as { state?: string }).state : 'closed';
+      setWaitingConnStatus(latestState === 'joined' ? 'connected' : 'reconnecting');
+    };
+
+    void poll();
     const timer = window.setInterval(() => {
-      if (document.visibilityState !== 'hidden') poll();
+      if (document.visibilityState !== 'hidden') void poll();
     }, 3500);
     const onWake = () => {
-      if (document.visibilityState === 'visible') poll();
+      if (document.visibilityState === 'visible') void poll();
     };
+    const onOffline = () => setWaitingConnStatus('disconnected');
     document.addEventListener('visibilitychange', onWake);
+    window.addEventListener('pageshow', onWake);
     window.addEventListener('focus', onWake);
     window.addEventListener('online', onWake);
+    window.addEventListener('offline', onOffline);
     return () => {
+      cancelled = true;
       window.clearInterval(timer);
       document.removeEventListener('visibilitychange', onWake);
+      window.removeEventListener('pageshow', onWake);
       window.removeEventListener('focus', onWake);
       window.removeEventListener('online', onWake);
+      window.removeEventListener('offline', onOffline);
     };
-  }, [mode, roomCode]);
+  }, [mode, roomCode, isStartingExam, onStartExam]);
 
   useEffect(() => {
     publisherRef.current?.update({ hostName: nickname || 'Host', playerCount: participants.length });
@@ -1313,7 +1390,32 @@ export default function TryoutRoomLobby({
           </motion.button>
           <div className="flex-1 min-w-0">
             <h1 className="font-display font-black text-ink text-lg">Ruang Tunggu</h1>
-            <p className="text-xs text-ink-2 font-semibold">{isHost ? '👑 Kamu adalah host' : '🎯 Menunggu host memulai'}</p>
+            <p className="text-xs text-ink-2 font-semibold flex flex-wrap items-center gap-1.5">
+              <span>{isHost ? '👑 Kamu adalah host' : '🎯 Menunggu host memulai'}</span>
+              <span
+                role="status"
+                className={`inline-flex items-center gap-1 rounded-full px-1.5 py-0.5 text-[10px] font-bold ${
+                  waitingConnStatus === 'connected'
+                    ? 'bg-emerald-500/15 text-emerald-700'
+                    : waitingConnStatus === 'reconnecting'
+                      ? 'bg-amber-500/15 text-amber-800'
+                      : 'bg-rose-500/15 text-rose-700'
+                }`}
+              >
+                <span className={`h-1.5 w-1.5 rounded-full ${
+                  waitingConnStatus === 'connected'
+                    ? 'bg-emerald-500'
+                    : waitingConnStatus === 'reconnecting'
+                      ? 'bg-amber-500 animate-pulse'
+                      : 'bg-rose-500'
+                }`} />
+                {waitingConnStatus === 'connected'
+                  ? 'Terhubung'
+                  : waitingConnStatus === 'reconnecting'
+                    ? 'Menyambungkan Ulang…'
+                    : 'Terputus'}
+              </span>
+            </p>
           </div>
           <div className="flex items-center gap-1 text-sm font-bold text-ink-2 tabular-nums">
             <Users className="w-4 h-4 text-sky-400" />
@@ -1424,12 +1526,12 @@ export default function TryoutRoomLobby({
                 </span>
                 {/* Transfer host & Kick button (host only, bukan diri sendiri) */}
                 {isHost && p.userId !== myUserId && (
-                  <div className="flex items-center gap-1 flex-shrink-0">
+                  <div className="flex items-center gap-1.5 flex-shrink-0">
                     <button
                       type="button"
                       title={`Jadikan ${p.nickname} sebagai Host`}
                       onClick={() => void handleTransferHost(p.userId, false)}
-                      className="h-9 px-2 rounded-lg bg-amber-500/15 border border-amber-500/35 text-[10px] font-extrabold text-amber-700 hover:bg-amber-500/25 transition-colors cursor-pointer"
+                      className="min-h-[44px] min-w-[44px] touch-manipulation px-2.5 rounded-lg bg-amber-500/15 border border-amber-500/35 text-[11px] font-extrabold text-amber-700 hover:bg-amber-500/25 transition-colors cursor-pointer"
                     >
                       Host
                     </button>
@@ -1437,7 +1539,7 @@ export default function TryoutRoomLobby({
                       type="button"
                       aria-label={`Keluarkan ${p.nickname}`}
                       onClick={() => handleKick(p.userId)}
-                      className="w-9 h-9 rounded-lg bg-rose-500/15 border border-rose-500/30 flex items-center justify-center text-rose-300 hover:bg-rose-500/25 transition-colors cursor-pointer"
+                      className="min-h-[44px] min-w-[44px] touch-manipulation rounded-lg bg-rose-500/15 border border-rose-500/30 flex items-center justify-center text-rose-300 hover:bg-rose-500/25 transition-colors cursor-pointer"
                     >
                       <X className="w-4 h-4" />
                     </button>
@@ -1462,7 +1564,7 @@ export default function TryoutRoomLobby({
           type="button"
           disabled={isTogglingReady}
           onClick={() => void handleToggleReady()}
-          className={`w-full min-h-[44px] py-3.5 font-display font-black text-base rounded-2xl transition-all cursor-pointer disabled:opacity-60 ${
+          className={`w-full min-h-[48px] touch-manipulation py-3.5 font-display font-black text-base rounded-2xl transition-all cursor-pointer disabled:opacity-60 ${
             myState?.isReady
               ? 'bg-surface-2 border border-line text-ink hover:bg-primary-soft'
               : 'bg-emerald-500 hover:bg-emerald-400 text-white border-b-4 border-emerald-700 active:border-b-0'
@@ -1503,7 +1605,7 @@ export default function TryoutRoomLobby({
             <button
               type="button"
               onClick={() => setShowDissolveConfirm(true)}
-              className="w-full min-h-[40px] py-2 rounded-xl border border-rose-500/40 bg-rose-500/10 text-rose-700 font-display font-extrabold text-xs hover:bg-rose-500/20 transition-colors cursor-pointer"
+              className="w-full min-h-[44px] touch-manipulation py-2 rounded-xl border border-rose-500/40 bg-rose-500/10 text-rose-700 font-display font-extrabold text-xs hover:bg-rose-500/20 transition-colors cursor-pointer"
             >
               Bubarkan Room
             </button>

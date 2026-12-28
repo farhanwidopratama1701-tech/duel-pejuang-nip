@@ -15,6 +15,18 @@ import {
 import { dissolveTryoutRoomServer } from '@/lib/server/tryoutRoomStore';
 import { clearStudyRoomServer } from '@/lib/server/studyRoomStore';
 
+function dirHeaders() {
+  const version =
+    process.env.VERCEL_GIT_COMMIT_SHA ??
+    process.env.VERCEL_DEPLOYMENT_ID ??
+    process.env.NEXT_BUILD_ID ??
+    'local';
+  return {
+    'Cache-Control': 'no-store',
+    'x-app-version': version,
+  };
+}
+
 export async function GET(request: Request) {
   const params = new URL(request.url).searchParams;
   const rawKind = params.get('kind') || 'all';
@@ -27,12 +39,12 @@ export async function GET(request: Request) {
     }
     const kind = isValidRoomKind(rawKind) ? rawKind : 'study';
     const data = await getRoomDirectoryEntryServer(kind, code);
-    return NextResponse.json({ ok: true, ...data }, { headers: { 'Cache-Control': 'no-store' } });
+    return NextResponse.json({ ok: true, ...data }, { headers: dirHeaders() });
   }
 
   const kindFilter = rawKind === 'all' || isValidRoomKind(rawKind) ? rawKind : 'all';
   const data = await listOpenRoomDirectoryServer(kindFilter);
-  return NextResponse.json({ ok: true, ...data }, { headers: { 'Cache-Control': 'no-store' } });
+  return NextResponse.json({ ok: true, ...data }, { headers: dirHeaders() });
 }
 
 export async function POST(request: Request) {
