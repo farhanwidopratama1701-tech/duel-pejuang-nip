@@ -35,6 +35,28 @@ import type { Kategori, Question } from '@/lib/types';
 import { getQuestionSourceId, type MixSelection } from '@/lib/studyQuestionMix';
 import { loadSkdOverview, lookupQuestions, selectRoomSkd, type SkdOverview } from '@/lib/skdClient';
 import { scoreStudyDiscussion, type StudyAnswers } from '@/lib/studyDiscussionScore';
+import {
+  clearStudyDrafts,
+  clearStudyRoomServerRun,
+  clearStudyRunOutbox,
+  enqueueStudyAnswer,
+  fetchStudyRoomSync,
+  getConnectionStatusLabel,
+  getPendingStudyAnswers,
+  getReconnectDelayMs,
+  getStableStudyUserId,
+  getStoredRunAnswers,
+  getStoredRunAnswersByQuestion,
+  markStudyAnswersSynced,
+  mergeLockedAnswersByQuestion,
+  mergeStudyAnswers,
+  pushStudyAnswersToServer,
+  pushStudyRoomSnapshot,
+  readStudyDrafts,
+  saveStudyDrafts,
+  type StudyConnectionStatus,
+  type StudyRoomSnapshot,
+} from '@/lib/studyRoomSync';
 import { supabase } from '@/lib/supabase';
 import { getOrCreateUserId, isPlayableQuestion } from '@/lib/gameLogic';
 import { createCleanMicStream, type CleanMicResult } from '@/lib/voiceAudioFilter';
@@ -205,7 +227,10 @@ export default function StudyRoomLobby({
   const [lookupEmpty, setLookupEmpty] = useState(false);
   const [sendingRequest, setSendingRequest] = useState(false);
   const [busyRequestId, setBusyRequestId] = useState('');
-  const [roomRealtimeStatus, setRoomRealtimeStatus] = useState<'connecting' | 'connected' | 'error'>('connecting');
+  const [roomRealtimeStatus, setRoomRealtimeStatus] = useState<StudyConnectionStatus>('connecting');
+  const [pendingAnswerCount, setPendingAnswerCount] = useState(0);
+  const [hostOffline, setHostOffline] = useState(false);
+  const [myStudyUserId, setMyStudyUserId] = useState('');
 
   const channelRef = useRef<RealtimeChannel | null>(null);
   const chatIdRef = useRef(0);
@@ -243,6 +268,16 @@ export default function StudyRoomLobby({
   const studyAnswersRef = useRef<StudyAnswers>({});
   const roomPageRef = useRef<Map<string, Question>>(new Map());
   const nicknameRef = useRef(nickname);
+  const isHostRef = useRef(false);
+  const isPublicRef = useRef(true);
+  const reconnectTimerRef = useRef<number | null>(null);
+  const reconnectAttemptRef = useRef(0);
+  const reconnectSeqRef = useRef(0);
+  const reconnectingRef = useRef(false);
+  const flushingOutboxRef = useRef(false);
+  const intentionalExitRef = useRef(false);
+  const hostResumeTokenRef = useRef('');
+  const attachRoomEventsRef = useRef<((channel: RealtimeChannel, uid: string) => void) | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -419,11 +454,13 @@ export default function StudyRoomLobby({
   const currentQuestion = roomPage.get(roomSelection?.ids[currentIndex] ?? '') ?? null;
   const reviewQuestion = reviewIndex === null ? null : roomPage.get(roomSelection?.ids[reviewIndex] ?? '') ?? null;
   const discussionScore = useMemo(() => {
-    const score = scoreStudyDiscussion([...scoreQuestions.values()], studyAnswers);
+    const stored = roomCode && runId && myStudyUserId ? getStoredRunAnswers(roomCode, runId, myStudyUserId) : {};
+    const effectiveAnswers = mergeStudyAnswers(studyAnswers, stored);
+    const score = scoreStudyDiscussion([...scoreQuestions.values()], effectiveAnswers);
     const groups = roomSelection?.groups ?? { TWK: 0, TIU: 0, TKP: 0 };
     for (const kat of ['TWK', 'TIU', 'TKP'] as const) score.groups[kat].max = groups[kat];
     return { ...score, max: groups.TWK + groups.TIU + groups.TKP, unanswered: roomCount - score.answered };
-  }, [studyAnswers, roomSelection, roomCount, scoreQuestions]);
+  }, [studyAnswers, roomSelection, roomCount, scoreQuestions, roomCode, runId, myStudyUserId]);
   const lockedOption = currentQuestion ? studyAnswers[currentQuestion.id] ?? null : null;
   const draftOption = currentQuestion ? draftAnswers[currentQuestion.id] ?? null : null;
   const isCurrentLocked = Boolean(currentQuestion && lockedQuestions[currentQuestion.id]);
@@ -436,7 +473,7 @@ export default function StudyRoomLobby({
   );
 
   useEffect(() => {
-    userIdRef.current = `${getOrCreateUserId()}-${Math.random().toString(36).slice(2, 6)}`;
+    userIdRef.current = getStableStudyUserId(getOrCreateUserId());
   }, []);
 
   useEffect(() => {
@@ -509,6 +546,14 @@ export default function StudyRoomLobby({
     nicknameRef.current = nickname;
   }, [nickname]);
 
+  useEffect(() => {
+    isHostRef.current = isHost;
+  }, [isHost]);
+
+  useEffect(() => {
+    isPublicRef.current = isPublic;
+  }, [isPublic]);
+
   // Keep screen share <video> srcObject synced
   useEffect(() => {
     const videoEl = screenVideoRef.current;
@@ -569,6 +614,12 @@ export default function StudyRoomLobby({
 
   const resetStudyMixState = useCallback(() => {
     selectionReqIdRef.current += 1;
+    if (roomCodeRef.current) {
+      clearStudyRunOutbox(roomCodeRef.current, runIdRef.current || undefined);
+      clearStudyDrafts(roomCodeRef.current, runIdRef.current || undefined);
+    }
+    setPendingAnswerCount(0);
+    setHostOffline(false);
     setStartingMix(false);
     setMixSelections([]);
     mixSelectionsRef.current = [];
@@ -700,9 +751,132 @@ export default function StudyRoomLobby({
   const send = (event: string, payload: unknown) =>
     channelRef.current?.send({ type: 'broadcast', event, payload });
 
+  const buildRoomSnapshot = useCallback((): StudyRoomSnapshot => ({
+    roomCode: roomCodeRef.current,
+    hostId: hostIdRef.current,
+    hostNickname: nicknameRef.current || 'Host',
+    mode: modeRef.current === 'exam' ? 'exam' : 'waiting',
+    runId: runIdRef.current,
+    currentIndex: currentIndexRef.current,
+    revealed: revealedRef.current,
+    discussionFinished: finishedRef.current,
+    topicFilter: String(topicFilterRef.current),
+    subtopicFilter: subtopicFilterRef.current,
+    mixSelections: mixSelectionsRef.current,
+    mixQuestionIds: mixQuestionIdsRef.current,
+    selection: selectionRef.current,
+    lockedQuestions: lockedQuestionsRef.current,
+    lockedAnswersByQ: lockedAnswersByQRef.current,
+    updatedAt: Date.now(),
+  }), []);
+
+  const persistRoomSnapshot = useCallback(() => {
+    if (!roomCodeRef.current || userIdRef.current !== hostIdRef.current) return;
+    const snap = buildRoomSnapshot();
+    void pushStudyRoomSnapshot(snap, hostResumeTokenRef.current || undefined).catch(() => {});
+  }, [buildRoomSnapshot]);
+
+  const flushPendingAnswers = useCallback(async (opts?: { broadcast?: boolean }) => {
+    const code = roomCodeRef.current;
+    const currentRun = runIdRef.current;
+    if (!code || flushingOutboxRef.current) return;
+    const pending = getPendingStudyAnswers(code, currentRun || undefined);
+    setPendingAnswerCount(pending.length);
+    if (!pending.length) return;
+    flushingOutboxRef.current = true;
+    try {
+      if (opts?.broadcast !== false && channelRef.current) {
+        for (const entry of pending) {
+          void channelRef.current.send({
+            type: 'broadcast',
+            event: 'study_answer',
+            payload: {
+              userId: entry.userId,
+              nickname: entry.nickname,
+              option: entry.option,
+              index: entry.index,
+              questionId: entry.questionId,
+            },
+          });
+        }
+      }
+      const res = await pushStudyAnswersToServer(pending).catch(() => null);
+      if (res?.ok && res.ackKeys.length) {
+        markStudyAnswersSynced(res.ackKeys);
+      }
+    } finally {
+      flushingOutboxRef.current = false;
+      setPendingAnswerCount(getPendingStudyAnswers(code, runIdRef.current || undefined).length);
+    }
+  }, []);
+
+  const syncFromServer = useCallback(async (codeOverride?: string) => {
+    const code = (codeOverride ?? roomCodeRef.current).trim().toUpperCase();
+    if (!code) return;
+    try {
+      const data = await fetchStudyRoomSync(code, runIdRef.current || undefined);
+      if (roomCodeRef.current !== code) return;
+      const snap = data.snapshot;
+      if (snap && snap.hostId && snap.hostId !== userIdRef.current) {
+        // Authoritative server state when a participant reconnects after a long gap.
+        if (snap.mode === 'waiting' && modeRef.current === 'exam') {
+          clearRoomRecovery('study', code);
+          resetStudyMixState();
+          setMode('waiting');
+          return;
+        }
+        if (snap.runId && snap.runId !== runIdRef.current && snap.selection) {
+          runIdRef.current = snap.runId;
+          setRunId(snap.runId);
+          selectionRef.current = snap.selection;
+          setSharedSelection(snap.selection);
+          setRoomSelection(snap.selection);
+          setRoomPage(new Map());
+        }
+        if (snap.discussionFinished) {
+          setDiscussionFinished(true);
+          finishedRef.current = true;
+        }
+        if (snap.lockedQuestions && Object.keys(snap.lockedQuestions).length) {
+          const nextLocked = { ...lockedQuestionsRef.current, ...snap.lockedQuestions };
+          lockedQuestionsRef.current = nextLocked;
+          setLockedQuestions(nextLocked);
+        }
+      }
+      if (data.answersByQ && Object.keys(data.answersByQ).length) {
+        lockedAnswersByQRef.current = mergeLockedAnswersByQuestion(
+          lockedAnswersByQRef.current,
+          data.answersByQ
+        );
+        const uid = userIdRef.current;
+        const myServerAnswers: StudyAnswers = {};
+        for (const [qId, userMap] of Object.entries(data.answersByQ)) {
+          if (userMap[uid]) myServerAnswers[qId] = userMap[uid];
+        }
+        const activeRun = runIdRef.current || snap?.runId || '';
+        const myLocalStored = activeRun ? getStoredRunAnswers(code, activeRun, uid) : {};
+        const mergedMine = mergeStudyAnswers(studyAnswersRef.current, myLocalStored, myServerAnswers);
+        studyAnswersRef.current = mergedMine;
+        setStudyAnswers(mergedMine);
+        const activeQId = selectionRef.current?.ids[currentIndexRef.current];
+        if (activeQId && lockedAnswersByQRef.current[activeQId]) {
+          const qAnswers = lockedAnswersByQRef.current[activeQId];
+          setAnswerState(qAnswers);
+          setParticipants((prev) =>
+            prev.map((p) => ({ ...p, answerState: qAnswers[p.userId] ? 'answered' : 'waiting' }))
+          );
+        }
+      }
+    } catch {
+      // Best-effort server sync; local outbox remains intact.
+    }
+  }, [resetStudyMixState]);
+
   const commitDraftAnswer = useCallback((questionId: string, questionIndex: number) => {
     const draftOption = draftAnswersRef.current[questionId];
-    if (!draftOption || studyAnswersRef.current[questionId]) return;
+    if (!draftOption) return;
+    const existingLocked = studyAnswersRef.current[questionId];
+    const finalOption = existingLocked || draftOption;
     const question = roomPageRef.current.get(questionId);
     if (question) {
       const scoreQuestion: ScoreQuestion = {
@@ -711,93 +885,217 @@ export default function StudyRoomLobby({
       };
       setScoreQuestions((prev) => new Map(prev).set(scoreQuestion.id, scoreQuestion));
     }
-    const nextStudyAnswers = { ...studyAnswersRef.current, [questionId]: draftOption };
-    studyAnswersRef.current = nextStudyAnswers;
-    setStudyAnswers(nextStudyAnswers);
     const uid = userIdRef.current;
+    const code = roomCodeRef.current;
+    const currentRun = runIdRef.current;
+    if (!existingLocked) {
+      const nextStudyAnswers = { ...studyAnswersRef.current, [questionId]: finalOption };
+      studyAnswersRef.current = nextStudyAnswers;
+      setStudyAnswers(nextStudyAnswers);
+    }
     const prevByQ = lockedAnswersByQRef.current[questionId] ?? {};
-    lockedAnswersByQRef.current[questionId] = { ...prevByQ, [uid]: draftOption };
+    lockedAnswersByQRef.current[questionId] = { ...prevByQ, [uid]: finalOption };
     const currentId = selectionRef.current?.ids[currentIndexRef.current];
     if (!currentId || currentId === questionId) {
-      setAnswerState((prev) => ({ ...prev, [uid]: draftOption }));
+      setAnswerState((prev) => ({ ...prev, [uid]: finalOption }));
       setParticipants((prev) =>
         prev.map((p) => (p.userId === uid ? { ...p, answerState: 'answered' } : p))
       );
     }
-    channelRef.current?.send({
-      type: 'broadcast',
-      event: 'study_answer',
-      payload: {
+    if (code && currentRun) {
+      enqueueStudyAnswer({
+        roomCode: code,
+        runId: currentRun,
         userId: uid,
-        nickname: nicknameRef.current,
-        option: draftOption,
-        index: questionIndex,
+        nickname: nicknameRef.current || 'Pejuang',
         questionId,
-      },
-    });
-  }, []);
+        index: questionIndex,
+        option: finalOption,
+        lockedAt: Date.now(),
+      });
+      setPendingAnswerCount(getPendingStudyAnswers(code, currentRun).length);
+      void flushPendingAnswers({ broadcast: true });
+    } else {
+      channelRef.current?.send({
+        type: 'broadcast',
+        event: 'study_answer',
+        payload: {
+          userId: uid,
+          nickname: nicknameRef.current,
+          option: finalOption,
+          index: questionIndex,
+          questionId,
+        },
+      });
+    }
+  }, [flushPendingAnswers]);
 
-  // Mobile browsers may suspend realtime while another app is in front. Keep the
-  // room screen mounted and re-publish presence/request the authoritative state on resume.
+  const scheduleAutoReconnectRef = useRef<(() => void) | null>(null);
+
+  const reconnectRoomChannel = useCallback(async (opts?: { manual?: boolean }) => {
+    const code = roomCodeRef.current;
+    if (!supabase || !code || modeRef.current === 'choose' || intentionalExitRef.current) return;
+    if (opts?.manual) {
+      if (reconnectTimerRef.current !== null) {
+        window.clearTimeout(reconnectTimerRef.current);
+        reconnectTimerRef.current = null;
+      }
+      reconnectAttemptRef.current = 0;
+    }
+    const seq = ++reconnectSeqRef.current;
+    reconnectingRef.current = true;
+    setRoomRealtimeStatus('reconnecting');
+
+    const oldChannel = channelRef.current;
+    channelRef.current = null;
+    if (oldChannel) {
+      try {
+        await supabase.removeChannel(oldChannel);
+      } catch {
+        try { await oldChannel.unsubscribe(); } catch { /* ignore */ }
+      }
+    }
+    if (seq !== reconnectSeqRef.current || intentionalExitRef.current || !roomCodeRef.current) {
+      reconnectingRef.current = false;
+      return;
+    }
+
+    const uid = userIdRef.current || getStableStudyUserId(getOrCreateUserId());
+    userIdRef.current = uid;
+    const amHost = uid === hostIdRef.current || isHostRef.current;
+    const me: Participant = {
+      userId: uid,
+      nickname: nicknameRef.current || (amHost ? 'Host' : 'Pejuang'),
+      isHost: amHost,
+      isReady: participantsRef.current.find((item) => item.userId === uid)?.isReady ?? true,
+    };
+
+    const nextChannel = supabase.channel(`study-room-${code}`, {
+      config: { presence: { key: uid } },
+    });
+    channelRef.current = nextChannel;
+    attachRoomEventsRef.current?.(nextChannel, uid);
+
+    nextChannel.subscribe((status) => {
+      if (seq !== reconnectSeqRef.current || channelRef.current !== nextChannel) return;
+      if (status === 'SUBSCRIBED') {
+        setRoomRealtimeStatus('syncing');
+        void (async () => {
+          try {
+            const trackStatus = await nextChannel.track(me);
+            if (seq !== reconnectSeqRef.current || channelRef.current !== nextChannel) return;
+            if (trackStatus !== 'ok') {
+              setRoomRealtimeStatus('disconnected');
+              reconnectingRef.current = false;
+              scheduleAutoReconnectRef.current?.();
+              return;
+            }
+            if (amHost) {
+              setHostOffline(false);
+              setError((prev) => (prev.includes('Host sedang offline') || prev.includes('terputus') ? '' : prev));
+              const snap = buildRoomSnapshot();
+              await nextChannel.send({
+                type: 'broadcast',
+                event: 'room_state',
+                payload: {
+                  ...snap,
+                  participants: participantsRef.current.some((p) => p.userId === uid)
+                    ? participantsRef.current.map((p) => (p.userId === uid ? { ...p, ...me } : p))
+                    : [me, ...participantsRef.current],
+                  answerState: answerStateRef.current,
+                  screenPresenter: isSharingRef.current ? nicknameRef.current : null,
+                },
+              });
+              persistRoomSnapshot();
+            } else {
+              await nextChannel.send({
+                type: 'broadcast',
+                event: 'participant_join',
+                payload: me,
+              });
+              await nextChannel.send({
+                type: 'broadcast',
+                event: 'room_sync_request',
+                payload: {
+                  userId: uid,
+                  micEnabled: micEnabledRef.current,
+                  roomAudioSharing: Boolean(roomAudioStreamRef.current),
+                },
+              });
+            }
+            await flushPendingAnswers({ broadcast: true });
+            await syncFromServer(code);
+            if (seq !== reconnectSeqRef.current || channelRef.current !== nextChannel) return;
+            reconnectAttemptRef.current = 0;
+            reconnectingRef.current = false;
+            setRoomRealtimeStatus('connected');
+          } catch {
+            if (seq !== reconnectSeqRef.current || channelRef.current !== nextChannel) return;
+            reconnectingRef.current = false;
+            setRoomRealtimeStatus('disconnected');
+            scheduleAutoReconnectRef.current?.();
+          }
+        })();
+      } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
+        if (intentionalExitRef.current) return;
+        reconnectingRef.current = false;
+        setRoomRealtimeStatus('disconnected');
+        scheduleAutoReconnectRef.current?.();
+      }
+    });
+  }, [buildRoomSnapshot, flushPendingAnswers, persistRoomSnapshot, syncFromServer]);
+
+  const scheduleAutoReconnect = useCallback(() => {
+    if (intentionalExitRef.current || modeRef.current === 'choose' || !roomCodeRef.current) return;
+    if (reconnectTimerRef.current !== null) return;
+    const delay = getReconnectDelayMs(reconnectAttemptRef.current);
+    reconnectAttemptRef.current += 1;
+    setRoomRealtimeStatus('reconnecting');
+    reconnectTimerRef.current = window.setTimeout(() => {
+      reconnectTimerRef.current = null;
+      if (typeof navigator !== 'undefined' && !navigator.onLine) {
+        setRoomRealtimeStatus('disconnected');
+        return;
+      }
+      void reconnectRoomChannel();
+    }, delay);
+  }, [reconnectRoomChannel]);
+
+  useEffect(() => {
+    scheduleAutoReconnectRef.current = scheduleAutoReconnect;
+  }, [scheduleAutoReconnect]);
+
+  // Mobile & laptop resume recovery: rebuild the dead socket/channel instead of calling track() on a closed channel.
   useEffect(() => {
     if (mode === 'choose' || !roomCode) return;
-    let recoveryTimer = 0;
-    const recoverRoom = () => {
-      if (document.visibilityState !== 'visible' || !navigator.onLine) return;
-      window.clearTimeout(recoveryTimer);
-      recoveryTimer = window.setTimeout(() => {
-        const channel = channelRef.current;
-        if (!channel) return;
-        const uid = userIdRef.current;
-        const participant: Participant = {
-          userId: uid,
-          nickname: nicknameRef.current || 'Pejuang',
-          isHost: uid === hostIdRef.current,
-          isReady: participantsRef.current.find((item) => item.userId === uid)?.isReady ?? true,
-        };
-        void channel.track(participant).then((status) => {
-          if (channelRef.current !== channel || status !== 'ok') return;
-          setRoomRealtimeStatus('connected');
-          if (uid === hostIdRef.current) {
-            void channel.send({
-              type: 'broadcast',
-              event: 'room_state',
-              payload: {
-                runId: runIdRef.current,
-                selection: selectionRef.current,
-                hostId: hostIdRef.current,
-                participants: participantsRef.current,
-                mode: modeRef.current === 'exam' ? 'exam' : 'waiting',
-                currentIndex: currentIndexRef.current,
-                revealed: revealedRef.current,
-                topicFilter: topicFilterRef.current,
-                subtopicFilter: subtopicFilterRef.current,
-                mixSelections: mixSelectionsRef.current,
-                mixQuestionIds: mixQuestionIdsRef.current,
-                discussionFinished: finishedRef.current,
-                answerState: answerStateRef.current,
-              },
-            });
-          } else {
-            void channel.send({
-              type: 'broadcast',
-              event: 'room_sync_request',
-              payload: { userId: uid, micEnabled: micEnabledRef.current },
-            });
-          }
-        }).catch(() => setRoomRealtimeStatus('connecting'));
-      }, 350);
+    const handleResume = () => {
+      if (document.visibilityState !== 'visible') return;
+      if (!navigator.onLine) {
+        setRoomRealtimeStatus('disconnected');
+        return;
+      }
+      void reconnectRoomChannel();
     };
-    document.addEventListener('visibilitychange', recoverRoom);
-    window.addEventListener('pageshow', recoverRoom);
-    window.addEventListener('online', recoverRoom);
+    const handleOffline = () => {
+      setRoomRealtimeStatus('disconnected');
+    };
+    document.addEventListener('visibilitychange', handleResume);
+    window.addEventListener('pageshow', handleResume);
+    window.addEventListener('focus', handleResume);
+    window.addEventListener('online', handleResume);
+    window.addEventListener('offline', handleOffline);
     return () => {
-      window.clearTimeout(recoveryTimer);
-      document.removeEventListener('visibilitychange', recoverRoom);
-      window.removeEventListener('pageshow', recoverRoom);
-      window.removeEventListener('online', recoverRoom);
+      document.removeEventListener('visibilitychange', handleResume);
+      window.removeEventListener('pageshow', handleResume);
+      window.removeEventListener('focus', handleResume);
+      window.removeEventListener('online', handleResume);
+      window.removeEventListener('offline', handleOffline);
+      if (reconnectTimerRef.current !== null) {
+        window.clearTimeout(reconnectTimerRef.current);
+        reconnectTimerRef.current = null;
+      }
     };
-  }, [mode, roomCode]);
+  }, [mode, roomCode, reconnectRoomChannel]);
 
   const closeVoicePeer = (peerUserId: string) => {
     peerConnectionsRef.current.get(peerUserId)?.close();
@@ -1267,6 +1565,10 @@ export default function StudyRoomLobby({
           isReady: Boolean(meta.isReady),
         }))).filter((participant) => participant.userId);
         if (onlineParticipants.length) {
+          if (hostIdRef.current && onlineParticipants.some((p) => p.userId === hostIdRef.current)) {
+            setHostOffline(false);
+            setError((prev) => (prev.includes('Host sedang offline') ? '' : prev));
+          }
           participantsRef.current = onlineParticipants;
           setParticipants(onlineParticipants);
         }
@@ -1281,6 +1583,10 @@ export default function StudyRoomLobby({
             isReady: Boolean(meta.isReady),
           }))).filter((participant) => participant.userId);
           if (onlineParticipants.length) {
+            if (hostIdRef.current && onlineParticipants.some((p) => p.userId === hostIdRef.current)) {
+              setHostOffline(false);
+              setError((prev) => (prev.includes('Host sedang offline') ? '' : prev));
+            }
             participantsRef.current = onlineParticipants;
             setParticipants(onlineParticipants);
           }
@@ -1288,12 +1594,21 @@ export default function StudyRoomLobby({
       })
       .on('presence', { event: 'leave' }, () => {
         window.setTimeout(() => {
+          if (channelRef.current !== channel) return;
           const presence = channel.presenceState() as Record<string, Array<Record<string, unknown>>>;
           const onlineIds = new Set(Object.values(presence).flatMap((metas) => metas.map((meta) => meta.userId).filter((id): id is string => typeof id === 'string')));
           if (hostIdRef.current && !onlineIds.has(hostIdRef.current)) {
+            // If I AM the host and my own presence disappeared (sleep/network blip),
+            // auto-reconnect instead of locking myself out with a host-offline error.
+            if (uid === hostIdRef.current) {
+              setRoomRealtimeStatus('reconnecting');
+              scheduleAutoReconnectRef.current?.();
+              return;
+            }
             // Keep members in the room while the host is offline. A host leave is
             // not a room-close signal; only the explicit room_closed broadcast closes it.
-            setError('Host sedang offline. Room tetap terbuka dan akan tersambung kembali saat host masuk.');
+            setHostOffline(true);
+            setError('Host sedang terkendala jaringan. Room tetap terbuka — gunakan Refresh Jaringan bila status belum pulih.');
             const stillOnline = participantsRef.current.filter((participant) => onlineIds.has(participant.userId));
             const hostPlaceholder = participantsRef.current.find((participant) => participant.userId === hostIdRef.current);
             participantsRef.current = hostPlaceholder ? [...stillOnline, { ...hostPlaceholder, isReady: false }] : stillOnline;
@@ -1325,36 +1640,82 @@ export default function StudyRoomLobby({
           mixQuestionIds?: string[] | null;
           discussionFinished?: boolean;
           answerState?: Record<string, string>;
+          lockedQuestions?: Record<string, boolean>;
+          lockedAnswersByQ?: Record<string, Record<string, string>>;
           screenPresenter?: string | null;
         };
         if (state.mode === 'exam' && state.runId && state.selection) {
           const isNewRun = state.runId !== runIdRef.current;
+          const activeCode = roomCodeRef.current;
           runIdRef.current = state.runId;
           setRunId(state.runId);
           selectionRef.current = state.selection;
           setSharedSelection(state.selection);
           setRoomSelection(state.selection);
-          if (isNewRun) {
-            setRoomPage(new Map());
-            setDraftAnswers({});
-            draftAnswersRef.current = {};
-            setLockedQuestions({});
-            lockedQuestionsRef.current = {};
-            lockedAnswersByQRef.current = {};
-            setStudyAnswers({});
-            studyAnswersRef.current = {};
+          if (state.lockedQuestions) {
+            lockedQuestionsRef.current = { ...lockedQuestionsRef.current, ...state.lockedQuestions };
+            setLockedQuestions(lockedQuestionsRef.current);
+          }
+          if (state.lockedAnswersByQ) {
+            lockedAnswersByQRef.current = mergeLockedAnswersByQuestion(
+              lockedAnswersByQRef.current,
+              state.lockedAnswersByQ
+            );
           }
           const saved = readRoomRecovery('study');
-          if (saved?.kind === 'study' && saved.roomCode === roomCodeRef.current && saved.runId === state.runId) {
-            studyAnswersRef.current = saved.answers;
-            setStudyAnswers(saved.answers);
-            const restoredLocked = Object.fromEntries(Object.keys(saved.answers).map((id) => [id, true]));
+          const storedMine = activeCode ? getStoredRunAnswers(activeCode, state.runId, uid) : {};
+          const storedByQ = activeCode ? getStoredRunAnswersByQuestion(activeCode, state.runId) : {};
+          if (Object.keys(storedByQ).length) {
+            lockedAnswersByQRef.current = mergeLockedAnswersByQuestion(lockedAnswersByQRef.current, storedByQ);
+          }
+          if (isNewRun) {
+            setRoomPage(new Map());
+            const restoredDrafts = activeCode ? readStudyDrafts(activeCode, state.runId) : {};
+            draftAnswersRef.current = restoredDrafts;
+            setDraftAnswers(restoredDrafts);
+            const savedMine = saved?.kind === 'study' && saved.roomCode === activeCode && saved.runId === state.runId ? saved.answers : {};
+            const merged = mergeStudyAnswers(savedMine, storedMine);
+            studyAnswersRef.current = merged;
+            setStudyAnswers(merged);
+            const restoredLocked = Object.fromEntries(Object.keys(merged).map((id) => [id, true]));
             lockedQuestionsRef.current = { ...lockedQuestionsRef.current, ...restoredLocked };
-            setLockedQuestions((prev) => ({ ...prev, ...restoredLocked }));
-            const answer = saved.answers[saved.selection.ids[state.currentIndex]];
-            if (answer) setAnswerState(prev => ({ ...prev, [uid]: answer }));
-          } else if (saved?.kind === 'study' && saved.roomCode === roomCodeRef.current && saved.runId !== state.runId) {
-            clearRoomRecovery('study', roomCodeRef.current);
+            setLockedQuestions({ ...lockedQuestionsRef.current });
+            if (saved?.kind === 'study' && saved.roomCode === activeCode && saved.runId !== state.runId) {
+              clearRoomRecovery('study', activeCode);
+            }
+          } else {
+            // Reconnect on the SAME runId: NEVER wipe local locked answers or drafts!
+            const merged = mergeStudyAnswers(studyAnswersRef.current, storedMine);
+            studyAnswersRef.current = merged;
+            setStudyAnswers(merged);
+            const restoredLocked = Object.fromEntries(Object.keys(merged).map((id) => [id, true]));
+            lockedQuestionsRef.current = { ...lockedQuestionsRef.current, ...restoredLocked };
+            setLockedQuestions({ ...lockedQuestionsRef.current });
+          }
+          // If the host already locked/revealed a question where this participant had a draft, commit it now!
+          const activeQId = state.selection.ids[state.currentIndex];
+          if (activeQId && (state.revealed || lockedQuestionsRef.current[activeQId]) && draftAnswersRef.current[activeQId]) {
+            commitDraftAnswer(activeQId, state.currentIndex);
+          }
+          for (const [qId, isLocked] of Object.entries(lockedQuestionsRef.current)) {
+            if (isLocked && draftAnswersRef.current[qId] && !studyAnswersRef.current[qId]) {
+              const qIdx = state.selection.ids.indexOf(qId);
+              if (qIdx >= 0) commitDraftAnswer(qId, qIdx);
+            }
+          }
+          if (state.discussionFinished) {
+            for (const [qId, opt] of Object.entries(draftAnswersRef.current)) {
+              if (opt && !studyAnswersRef.current[qId]) {
+                const qIdx = state.selection.ids.indexOf(qId);
+                if (qIdx >= 0) commitDraftAnswer(qId, qIdx);
+              }
+            }
+          }
+          const qAnswers = activeQId ? lockedAnswersByQRef.current[activeQId] : undefined;
+          if (qAnswers) {
+            setAnswerState(qAnswers);
+          } else if (activeQId && studyAnswersRef.current[activeQId]) {
+            setAnswerState((prev) => ({ ...prev, [uid]: studyAnswersRef.current[activeQId] }));
           }
         } else if (state.mode === 'waiting') {
           selectionReqIdRef.current += 1;
@@ -1377,6 +1738,8 @@ export default function StudyRoomLobby({
         const amHost = state.hostId === uid;
         setIsHost(amHost);
         setIsCoHost(amHost);
+        setHostOffline(false);
+        setError((prev) => (prev.includes('Host sedang offline') || prev.includes('Host sedang terkendala') ? '' : prev));
         participantsRef.current = state.participants;
         setParticipants(state.participants);
         setRoomRealtimeStatus('connected');
@@ -1515,18 +1878,8 @@ export default function StudyRoomLobby({
         setParticipants(nextParticipants);
         if (participant.userId !== uid && uid === hostIdRef.current) {
           send('room_state', {
-            runId: runIdRef.current,
-            selection: selectionRef.current,
-            hostId: hostIdRef.current,
+            ...buildRoomSnapshot(),
             participants: nextParticipants,
-            mode: modeRef.current === 'exam' ? 'exam' : 'waiting',
-            currentIndex: currentIndexRef.current,
-            revealed: revealedRef.current,
-            topicFilter: topicFilterRef.current,
-            subtopicFilter: subtopicFilterRef.current,
-            mixSelections: mixSelectionsRef.current,
-                mixQuestionIds: mixQuestionIdsRef.current,
-            discussionFinished: finishedRef.current,
             answerState: answerStateRef.current,
             screenPresenter: isSharingRef.current ? nicknameRef.current : null,
           });
@@ -1560,18 +1913,8 @@ export default function StudyRoomLobby({
         const request = payload as { userId?: string; micEnabled?: boolean; roomAudioSharing?: boolean };
         if (uid === hostIdRef.current && request.userId) {
           send('room_state', {
-            runId: runIdRef.current,
-            selection: selectionRef.current,
-            hostId: hostIdRef.current,
+            ...buildRoomSnapshot(),
             participants: participantsRef.current,
-            mode: modeRef.current === 'exam' ? 'exam' : 'waiting',
-            currentIndex: currentIndexRef.current,
-            revealed: revealedRef.current,
-            topicFilter: topicFilterRef.current,
-            subtopicFilter: subtopicFilterRef.current,
-            mixSelections: mixSelectionsRef.current,
-                mixQuestionIds: mixQuestionIdsRef.current,
-            discussionFinished: finishedRef.current,
             answerState: answerStateRef.current,
             screenPresenter: isSharingRef.current ? nicknameRef.current : null,
           });
@@ -1660,7 +2003,16 @@ export default function StudyRoomLobby({
         setRevealed(true);
       })
       .on('broadcast', { event: 'study_finished' }, () => {
+        const ids = selectionRef.current?.ids ?? [];
+        for (const [qId, opt] of Object.entries(draftAnswersRef.current)) {
+          if (opt && !studyAnswersRef.current[qId]) {
+            const qIdx = ids.indexOf(qId);
+            if (qIdx >= 0) commitDraftAnswer(qId, qIdx);
+          }
+        }
+        void flushPendingAnswers({ broadcast: true }).then(() => syncFromServer());
         setDiscussionFinished(true);
+        finishedRef.current = true;
         setReviewIndex(null);
       })
       .on('broadcast', { event: 'back_to_lobby' }, () => {
@@ -1859,6 +2211,10 @@ export default function StudyRoomLobby({
       });
   };
 
+  useEffect(() => {
+    attachRoomEventsRef.current = attachRoomEvents;
+  });
+
   const handleCreate = (recovery?: StudyRecovery) => {
     if (!supabase) {
       setError('Study Room memerlukan koneksi Supabase.');
@@ -1868,8 +2224,13 @@ export default function StudyRoomLobby({
       setError('Belum ada soal yang bisa dimainkan pada paket ini.');
       return;
     }
-    const uid = userIdRef.current || getOrCreateUserId();
+    intentionalExitRef.current = false;
+    reconnectAttemptRef.current = 0;
+    const uid = userIdRef.current || getStableStudyUserId(getOrCreateUserId());
+    userIdRef.current = uid;
+    setMyStudyUserId(uid);
     const code = recovery?.roomCode ?? generateTryoutRoomCode();
+    if (!hostResumeTokenRef.current) hostResumeTokenRef.current = crypto.randomUUID();
     const me: Participant = {
       userId: uid,
       nickname,
@@ -1877,7 +2238,9 @@ export default function StudyRoomLobby({
       isReady: true,
     };
     hostIdRef.current = uid;
+    roomCodeRef.current = code;
     setRoomCode(code);
+    setHostOffline(false);
     setRoomRealtimeStatus('connecting');
     setIsHost(true);
     setIsCoHost(true);
@@ -1887,12 +2250,17 @@ export default function StudyRoomLobby({
       setRunId(recovery.runId);
       setSharedSelection(recovery.selection);
       setRoomSelection(recovery.selection);
-      setStudyAnswers(recovery.answers);
-      studyAnswersRef.current = recovery.answers;
-      const restoredLocked = Object.fromEntries(Object.keys(recovery.answers).map((id) => [id, true]));
+      const storedMine = getStoredRunAnswers(code, recovery.runId, uid);
+      const mergedAnswers = mergeStudyAnswers(recovery.answers, storedMine);
+      setStudyAnswers(mergedAnswers);
+      studyAnswersRef.current = mergedAnswers;
+      const restoredDrafts = readStudyDrafts(code, recovery.runId);
+      draftAnswersRef.current = restoredDrafts;
+      setDraftAnswers(restoredDrafts);
+      const restoredLocked = Object.fromEntries(Object.keys(mergedAnswers).map((id) => [id, true]));
       lockedQuestionsRef.current = restoredLocked;
       setLockedQuestions(restoredLocked);
-      const restoredAnswer = recovery.answers[recovery.selection.ids[recovery.currentIndex]];
+      const restoredAnswer = mergedAnswers[recovery.selection.ids[recovery.currentIndex]];
       if (restoredAnswer) setAnswerState({ [uid]: restoredAnswer });
       setCurrentIndex(Math.min(recovery.currentIndex, Math.max(0, recovery.selection.ids.length - 1)));
       setRevealed(recovery.revealed);
@@ -1909,24 +2277,29 @@ export default function StudyRoomLobby({
     setError('');
     startPartyAsHost(code, nickname || 'Host', uid);
 
+    const prevCh = channelRef.current;
+    if (prevCh) {
+      channelRef.current = null;
+      void supabase.removeChannel(prevCh).catch(() => {});
+    }
     const channel = supabase.channel(`study-room-${code}`, {
       config: { presence: { key: uid } },
     });
     channelRef.current = channel;
     attachRoomEvents(channel, uid);
     channel.subscribe((status) => {
+      if (channelRef.current !== channel) return;
       if (status === 'SUBSCRIBED') {
-        setRoomRealtimeStatus('connecting');
+        setRoomRealtimeStatus('syncing');
         void (async () => {
           try {
             const trackStatus = await channel.track(me);
             if (channelRef.current !== channel) return;
             if (trackStatus !== 'ok') {
-              setRoomRealtimeStatus('error');
-              setError(`Room tersambung, tetapi daftar peserta gagal disinkronkan (${trackStatus}). Coba keluar lalu masuk lagi.`);
+              setRoomRealtimeStatus('disconnected');
+              scheduleAutoReconnectRef.current?.();
               return;
             }
-            setRoomRealtimeStatus('connected');
             await channel.send({
               type: 'broadcast',
               event: 'room_state',
@@ -1942,17 +2315,27 @@ export default function StudyRoomLobby({
                 subtopicFilter: recovery?.subtopicFilter ?? subtopicFilter,
                 mixSelections: recovery?.mixSelections ?? mixSelections,
                 discussionFinished: recovery?.finished ?? false,
+                lockedQuestions: lockedQuestionsRef.current,
+                lockedAnswersByQ: lockedAnswersByQRef.current,
               },
             });
+            persistRoomSnapshot();
+            await flushPendingAnswers({ broadcast: true });
+            await syncFromServer(code);
+            if (channelRef.current !== channel) return;
+            reconnectAttemptRef.current = 0;
+            setRoomRealtimeStatus('connected');
           } catch {
             if (channelRef.current !== channel) return;
-            setRoomRealtimeStatus('error');
-            setError('Room tersambung, tetapi daftar peserta gagal disinkronkan. Coba keluar lalu masuk lagi.');
+            setRoomRealtimeStatus('disconnected');
+            scheduleAutoReconnectRef.current?.();
           }
         })();
-      } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
-        setRoomRealtimeStatus('error');
-        setError(`Koneksi realtime room terputus (${status}). Periksa koneksi internet lalu coba masuk lagi.`);
+      } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
+        if (intentionalExitRef.current) return;
+        setRoomRealtimeStatus('disconnected');
+        setError(`Koneksi realtime room terputus (${status}). Menyambungkan ulang atau tekan Refresh Jaringan.`);
+        scheduleAutoReconnectRef.current?.();
       } else {
         setRoomRealtimeStatus('connecting');
       }
@@ -1981,13 +2364,19 @@ export default function StudyRoomLobby({
         setError('Masukkan kode room.');
         return;
       }
-      const uid = userIdRef.current || getOrCreateUserId();
+      intentionalExitRef.current = false;
+      reconnectAttemptRef.current = 0;
+      const uid = userIdRef.current || getStableStudyUserId(getOrCreateUserId());
+      userIdRef.current = uid;
+      setMyStudyUserId(uid);
       const me: Participant = {
         userId: uid,
         nickname,
         isReady: false,
       };
+      roomCodeRef.current = code;
       setRoomCode(code);
+      setHostOffline(false);
       setRoomRealtimeStatus('connecting');
       setIsHost(false);
       setIsCoHost(false);
@@ -1996,24 +2385,29 @@ export default function StudyRoomLobby({
       setMode('waiting');
       joinPartyAsMember(code, nickname || 'Pejuang', uid);
 
+      const prevCh = channelRef.current;
+      if (prevCh) {
+        channelRef.current = null;
+        void supabase.removeChannel(prevCh).catch(() => {});
+      }
       const channel = supabase.channel(`study-room-${code}`, {
         config: { presence: { key: uid } },
       });
       channelRef.current = channel;
       attachRoomEvents(channel, uid);
       channel.subscribe((status) => {
+        if (channelRef.current !== channel) return;
         if (status === 'SUBSCRIBED') {
-          setRoomRealtimeStatus('connecting');
+          setRoomRealtimeStatus('syncing');
           void (async () => {
             try {
               const trackStatus = await channel.track(me);
               if (channelRef.current !== channel) return;
               if (trackStatus !== 'ok') {
-                setRoomRealtimeStatus('error');
-                setError(`Room tersambung, tetapi daftar peserta gagal disinkronkan (${trackStatus}). Coba keluar lalu masuk lagi.`);
+                setRoomRealtimeStatus('disconnected');
+                scheduleAutoReconnectRef.current?.();
                 return;
               }
-              setRoomRealtimeStatus('connected');
               await channel.send({ type: 'broadcast', event: 'participant_join', payload: me });
               await channel.send({
                 type: 'broadcast',
@@ -2024,15 +2418,22 @@ export default function StudyRoomLobby({
                   roomAudioSharing: Boolean(roomAudioStreamRef.current),
                 },
               });
+              await flushPendingAnswers({ broadcast: true });
+              await syncFromServer(code);
+              if (channelRef.current !== channel) return;
+              reconnectAttemptRef.current = 0;
+              setRoomRealtimeStatus('connected');
             } catch {
               if (channelRef.current !== channel) return;
-              setRoomRealtimeStatus('error');
-              setError('Room tersambung, tetapi daftar peserta gagal disinkronkan. Coba keluar lalu masuk lagi.');
+              setRoomRealtimeStatus('disconnected');
+              scheduleAutoReconnectRef.current?.();
             }
           })();
-        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
-          setRoomRealtimeStatus('error');
-          setError(`Gagal tersambung ke room (${status}). Periksa kode room dan koneksi internet, lalu coba lagi.`);
+        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
+          if (intentionalExitRef.current) return;
+          setRoomRealtimeStatus('disconnected');
+          setError(`Gagal tersambung ke room (${status}). Menyambungkan ulang atau tekan Refresh Jaringan.`);
+          scheduleAutoReconnectRef.current?.();
         } else {
           setRoomRealtimeStatus('connecting');
         }
@@ -2187,6 +2588,7 @@ export default function StudyRoomLobby({
       setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
       send('mix_change', { selections: activeSelections, questionIds });
       send('subtopic_change', { subtopic: 'ALL', runId: nextRunId, selection: nextSelection });
+      persistRoomSnapshot();
     } finally {
       setStartingMix(false);
     }
@@ -2267,6 +2669,7 @@ export default function StudyRoomLobby({
     setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
     send('mix_change', { selections: [], questionIds: null });
     send('subtopic_change', { subtopic: nextSubtopic, runId: nextRunId, selection: nextSelection });
+    persistRoomSnapshot();
   };
 
   const handleAssignTeam = (userId: string, team: 'A' | 'B' | null) => {
@@ -2292,6 +2695,9 @@ export default function StudyRoomLobby({
     const nextDrafts = { ...draftAnswersRef.current, [qId]: option };
     draftAnswersRef.current = nextDrafts;
     setDraftAnswers(nextDrafts);
+    if (roomCodeRef.current && runIdRef.current) {
+      saveStudyDrafts(roomCodeRef.current, runIdRef.current, nextDrafts);
+    }
   };
 
   const canControlRoom = isHost || isCoHost;
@@ -2306,22 +2712,37 @@ export default function StudyRoomLobby({
     commitDraftAnswer(qId, currentIndex);
     revealedRef.current = true;
     setRevealed(true);
+    persistRoomSnapshot();
     send('study_reveal', { currentIndex, questionId: qId });
   };
 
   const finishDiscussion = () => {
     if (!canControlRoom) return;
+    const ids = selectionRef.current?.ids ?? [];
+    for (const [qId, opt] of Object.entries(draftAnswersRef.current)) {
+      if (opt && !studyAnswersRef.current[qId]) {
+        const qIdx = ids.indexOf(qId);
+        if (qIdx >= 0) commitDraftAnswer(qId, qIdx);
+      }
+    }
     setDiscussionFinished(true);
+    finishedRef.current = true;
     setReviewIndex(null);
+    persistRoomSnapshot();
     send('study_finished', {});
+    void flushPendingAnswers({ broadcast: true }).then(() => syncFromServer());
   };
 
   const handleBackToLobby = () => {
     if (!canControlRoom) return;
-    clearRoomRecovery('study', roomCodeRef.current);
+    const code = roomCodeRef.current;
+    const oldRun = runIdRef.current;
+    clearRoomRecovery('study', code);
     resetStudyMixState();
     setError('');
     setMode('waiting');
+    modeRef.current = 'waiting';
+    if (code) void clearStudyRoomServerRun(code, oldRun || undefined, 'clear_run').catch(() => {});
     send('mix_change', { selections: [], questionIds: null });
     send('back_to_lobby', {});
   };
@@ -2340,6 +2761,7 @@ export default function StudyRoomLobby({
     setParticipants((prev) =>
       prev.map((p) => ({ ...p, answerState: targetAnswers[p.userId] ? 'answered' : 'waiting' }))
     );
+    persistRoomSnapshot();
     send('study_next', { currentIndex: prevIndex, revealed: targetLocked });
   };
 
@@ -2357,13 +2779,21 @@ export default function StudyRoomLobby({
     setParticipants((prev) =>
       prev.map((p) => ({ ...p, answerState: targetAnswers[p.userId] ? 'answered' : 'waiting' }))
     );
+    persistRoomSnapshot();
     send('study_next', { currentIndex: nextIndex, revealed: targetLocked });
   };
 
   const handleCloseRoom = useCallback(async () => {
     if (!isHost || closingRoomRef.current) return;
     closingRoomRef.current = true;
-    clearRoomRecovery('study', roomCodeRef.current);
+    intentionalExitRef.current = true;
+    if (reconnectTimerRef.current !== null) {
+      window.clearTimeout(reconnectTimerRef.current);
+      reconnectTimerRef.current = null;
+    }
+    const code = roomCodeRef.current;
+    const token = hostResumeTokenRef.current;
+    clearRoomRecovery('study', code);
     const activeChannel = channelRef.current;
     publisherRef.current?.stop();
     publisherRef.current = null;
@@ -2378,11 +2808,14 @@ export default function StudyRoomLobby({
     } finally {
       cleanupMedia();
       try {
+        if (code) await clearStudyRoomServerRun(code, undefined, 'close_room', token || undefined).catch(() => {});
         await closePartyForEveryone();
       } finally {
         if (channelRef.current === activeChannel) channelRef.current = null;
-        await activeChannel?.unsubscribe();
+        if (activeChannel && supabase) await supabase.removeChannel(activeChannel).catch(() => {});
+        else await activeChannel?.unsubscribe();
         resetStudyMixState();
+        roomCodeRef.current = '';
         setRoomCode('');
         setIsHost(false);
         setIsCoHost(false);
@@ -2398,6 +2831,11 @@ export default function StudyRoomLobby({
   }, [isHost, roomCode, mode, handleCloseRoom]);
 
   const handleLeave = async () => {
+    intentionalExitRef.current = true;
+    if (reconnectTimerRef.current !== null) {
+      window.clearTimeout(reconnectTimerRef.current);
+      reconnectTimerRef.current = null;
+    }
     clearRoomRecovery('study', roomCode);
     const activeChannel = channelRef.current;
     if (activeChannel) {
@@ -2413,8 +2851,10 @@ export default function StudyRoomLobby({
     cleanupMedia();
     leaveParty(false);
     if (channelRef.current === activeChannel) channelRef.current = null;
-    await activeChannel?.unsubscribe();
+    if (activeChannel && supabase) await supabase.removeChannel(activeChannel).catch(() => {});
+    else await activeChannel?.unsubscribe();
     resetStudyMixState();
+    roomCodeRef.current = '';
     setRoomCode('');
     setMode('choose');
   };
@@ -3204,11 +3644,34 @@ export default function StudyRoomLobby({
               {participants.length}/{maxParticipants} peserta · Soal {currentIndex + 1}/
               {roomCount}
             </p>
-            {roomRealtimeStatus !== 'connected' && (
-              <p role="status" className={`text-[10px] font-semibold ${roomRealtimeStatus === 'error' ? 'text-danger' : 'text-amber-700'}`}>
-                {roomRealtimeStatus === 'error' ? 'Koneksi room bermasalah' : 'Menghubungkan peserta…'}
+            <div className="flex flex-wrap items-center gap-2">
+              <p role="status" className={`inline-flex items-center gap-1.5 text-[10px] font-semibold ${
+                roomRealtimeStatus === 'connected' && pendingAnswerCount === 0
+                  ? 'text-emerald-700'
+                  : roomRealtimeStatus === 'disconnected' || roomRealtimeStatus === 'error'
+                    ? 'text-danger'
+                    : 'text-amber-700'
+              }`}>
+                <span className={`inline-block h-1.5 w-1.5 rounded-full ${
+                  roomRealtimeStatus === 'connected' && pendingAnswerCount === 0
+                    ? 'bg-emerald-500'
+                    : roomRealtimeStatus === 'disconnected' || roomRealtimeStatus === 'error'
+                      ? 'bg-danger'
+                      : 'bg-amber-500 animate-pulse'
+                }`} />
+                {getConnectionStatusLabel(roomRealtimeStatus, pendingAnswerCount)}
               </p>
-            )}
+              {(roomRealtimeStatus !== 'connected' || pendingAnswerCount > 0 || hostOffline) && (
+                <button
+                  type="button"
+                  onClick={() => void reconnectRoomChannel({ manual: true })}
+                  className="inline-flex items-center gap-1 rounded-full border border-line bg-surface-2 px-2 py-0.5 text-[10px] font-bold text-ink hover:bg-primary-soft cursor-pointer"
+                >
+                  <RefreshCw className={`h-2.5 w-2.5 ${roomRealtimeStatus === 'reconnecting' || roomRealtimeStatus === 'syncing' ? 'animate-spin' : ''}`} />
+                  Refresh Jaringan
+                </button>
+              )}
+            </div>
           </div>
         </div>
 
@@ -3291,14 +3754,25 @@ export default function StudyRoomLobby({
           className="rounded-[16px] border border-danger/30 bg-danger-soft px-4 py-3 text-xs sm:text-sm font-semibold text-on-danger-soft flex items-start justify-between gap-3"
         >
           <span>{error}</span>
-          <button
-            type="button"
-            onClick={() => setError('')}
-            aria-label="Tutup pesan error"
-            className="shrink-0 p-0.5 rounded-full hover:bg-danger/15 cursor-pointer"
-          >
-            <X className="w-4 h-4" />
-          </button>
+          <div className="flex items-center gap-1.5 shrink-0">
+            {(hostOffline || roomRealtimeStatus !== 'connected') && (
+              <button
+                type="button"
+                onClick={() => void reconnectRoomChannel({ manual: true })}
+                className="inline-flex items-center gap-1 rounded-full bg-danger/15 px-2.5 py-1 text-[11px] font-bold text-on-danger-soft hover:bg-danger/25 cursor-pointer"
+              >
+                <RefreshCw className="w-3 h-3" /> Sambungkan Ulang
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => setError('')}
+              aria-label="Tutup pesan error"
+              className="shrink-0 p-0.5 rounded-full hover:bg-danger/15 cursor-pointer"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          </div>
         </div>
       )}
 
@@ -3687,6 +4161,7 @@ export default function StudyRoomLobby({
                               setRunId(nextRunId);
                               setSharedSelection(roomSelection);
                               send('study_started', { currentIndex: 0, runId: nextRunId, selection: roomSelection });
+                              persistRoomSnapshot();
                             }}
                             className={`min-h-[46px] rounded-full font-semibold text-sm transition-colors ${
                               allReady
