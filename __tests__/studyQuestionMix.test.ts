@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import { POST as roomSelectionPost } from '@/app/api/questions/[pack]/route';
+import { getServerQuestion } from '@/lib/server/questionBank';
 import type { Kategori, Question } from '@/lib/types';
 import { buildStudyQuestionMix, type MixSelection } from '@/lib/studyQuestionMix';
 
@@ -151,5 +153,42 @@ describe('study question mix', () => {
     ], { clampToAvailable: true });
     expect(run5.questions).toHaveLength(5);
     expect(run5.questions.every((q) => q.subkategori === 'Analogi')).toBe(true);
+  });
+
+  it('POST /api/questions/room-selection returns exact 10 questions for Pola Bilangan Matriks (5) + Pola Bilangan Suku ke-n (5) even when topic is SOURCE:sahatu-twk (986)', async () => {
+    const payload = {
+      topic: 'SOURCE:sahatu-twk',
+      subtopic: null,
+      selections: [
+        { id: 'mix-matriks', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Pola Bilangan Matriks', count: 5 },
+        { id: 'mix-suku-n', sourceId: '*', sourceIds: [], kategori: 'TIU', subtopic: 'TIU::Pola Bilangan Suku ke-n', count: 5 },
+      ],
+    };
+    const req = new Request('http://localhost/api/questions/room-selection', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const res = await roomSelectionPost(req, { params: Promise.resolve({ pack: 'room-selection' }) });
+    expect(res.status).toBe(200);
+    expect(res.headers.get('Cache-Control')).toBe('no-store');
+    const data = await res.json() as {
+      ok: boolean;
+      ids: string[];
+      groups: Record<Kategori, number>;
+      actualCounts: Record<string, number>;
+      clamped: unknown[];
+      shortage?: unknown;
+    };
+    expect(data.ok).toBe(true);
+    expect(data.shortage).toBeUndefined();
+    expect(data.ids).toHaveLength(10);
+    expect(new Set(data.ids).size).toBe(10);
+    expect(data.actualCounts).toEqual({ 'mix-matriks': 5, 'mix-suku-n': 5 });
+    expect(data.clamped).toHaveLength(0);
+    expect(data.groups).toEqual({ TWK: 0, TIU: 50, TKP: 0 });
+    const picked = data.ids.map((id) => getServerQuestion(id)!);
+    expect(picked.filter((q) => q.kategori === 'TIU' && q.subkategori === 'Pola Bilangan Matriks')).toHaveLength(5);
+    expect(picked.filter((q) => q.kategori === 'TIU' && q.subkategori === 'Pola Bilangan Suku ke-n')).toHaveLength(5);
   });
 });
